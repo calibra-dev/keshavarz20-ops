@@ -1,0 +1,71 @@
+name: Keshavarz20 Audit Summary
+
+on:
+  push:
+    paths:
+      - 'audit-summary/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  summarize:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Build compact summaries
+        shell: bash
+        run: |
+          set -euo pipefail
+          BEFORE='${{ github.event.before }}'
+          AFTER='${{ github.sha }}'
+          git diff --name-only "$BEFORE" "$AFTER" -- 'audit-summary/*.json' > /tmp/summary-requests.txt
+          mkdir -p audit-summaries
+          while IFS= read -r request; do
+            [[ -z "$request" ]] && continue
+            name="$(basename "$request" .json)"
+            tmp="$(mktemp)"
+            while IFS= read -r result_file; do
+              [[ -z "$result_file" ]] && continue
+              jq --arg result_file "$result_file" '
+                (.response.before // {}) as $b |
+                {
+                  result_file: $result_file,
+                  id: $b.id,
+                  title: $b.title,
+                  status: $b.status,
+                  url: $b.url,
+                  category_ids: ($b.category_ids // []),
+                  content_chars: (($b.content // "") | length),
+                  excerpt_chars: (($b.excerpt // "") | length),
+                  h2_count: ((($b.content // "") | split("<h2") | length) - 1),
+                  h3_count: ((($b.content // "") | split("<h3") | length) - 1),
+                  site_url_mentions: ((($b.content // "") | split("keshavarz20.com") | length) - 1),
+                  yoast_title: ($b.yoast_title // ""),
+                  yoast_metadesc: ($b.yoast_metadesc // ""),
+                  yoast_focuskw: ($b.yoast_focuskw // "")
+                }
+              ' "$result_file" >> "$tmp"
+            done < <(jq -r '.result_files[]' "$request")
+            jq -s --arg request_file "$request" '{request_file: $request_file, count: length, products: .}' "$tmp" > "audit-summaries/${name}.json"
+            rm -f "$tmp"
+          done < /tmp/summary-requests.txt
+
+      - name: Commit summaries
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- audit-summaries/)" ]]; then
+            exit 0
+          fi
+          git config user.name 'keshavarz20-audit-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add audit-summaries/
+          git commit -m "audit: record compact product summaries for ${{ github.sha }}"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
