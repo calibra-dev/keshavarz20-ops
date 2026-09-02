@@ -1,0 +1,77 @@
+name: Keshavarz20 Post Audit V2
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'post-audit-v2-trigger/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-post-audit-v2
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Audit every WordPress post through v2 bridge
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p post-audit-v2-results
+          printf '%s' '{"mode":"list","resource":"post","changes":{}}' > /tmp/list.json
+          curl -fsS --connect-timeout 20 --max-time 120 --user "${WP_USERNAME}:${WP_APP_PASSWORD}" -H 'Content-Type: application/json' --data-binary @/tmp/list.json "${WP_BASE_URL%/}/wp-json/keshavarz20-ops/v2/execute" > /tmp/posts.json
+          jq -r '.items[].id' /tmp/posts.json > /tmp/ids.txt
+          : > /tmp/audit.ndjson
+          while IFS= read -r id; do
+            [ -z "$id" ] && continue
+            printf '{"mode":"inspect","resource":"post","id":%s,"changes":{}}' "$id" > /tmp/inspect.json
+            curl -fsS --connect-timeout 20 --max-time 120 --user "${WP_USERNAME}:${WP_APP_PASSWORD}" -H 'Content-Type: application/json' --data-binary @/tmp/inspect.json "${WP_BASE_URL%/}/wp-json/keshavarz20-ops/v2/execute" > /tmp/one.json
+            jq -c '.before' /tmp/one.json >> /tmp/audit.ndjson
+          done < /tmp/ids.txt
+          python3 - <<'PY'
+          import json,re,html
+          rows=[]
+          for line in open('/tmp/audit.ndjson',encoding='utf-8'):
+              p=json.loads(line); c=p.get('content') or ''
+              plain=html.unescape(re.sub(r'<[^>]+>',' ',c)); words=[x for x in re.split(r'\s+',plain.strip()) if x]
+              links=re.findall(r'href=["\']([^"\']+)',c,re.I)
+              rows.append({'id':p.get('id'),'title':p.get('title'),'slug':p.get('slug'),'status':p.get('status'),'url':p.get('url'),'words':len(words),'h2':len(re.findall(r'<h2\b',c,re.I)),'h3':len(re.findall(r'<h3\b',c,re.I)),'internal_links':sum(1 for u in links if 'keshavarz20.com' in u or u.startswith('/')),'external_links':sum(1 for u in links if u.startswith('http') and 'keshavarz20.com' not in u),'has_summary':'خلاصه مدیریتی' in plain,'has_faq':('پرسش‌های پرتکرار' in plain or 'سؤالات متداول' in plain or 'سوالات متداول' in plain or '<details' in c),'has_sources':('منابع' in plain or 'References' in plain),'has_style':'<style' in c,'excerpt_len':len((p.get('excerpt') or '').strip()),'featured_media':p.get('featured_media') or 0,'yoast_title':p.get('yoast_title') or '','yoast_metadesc':p.get('yoast_metadesc') or '','yoast_focuskw':p.get('yoast_focuskw') or '','categories':p.get('categories') or [],'tags':p.get('tags') or []})
+          issues=[]
+          for r in rows:
+              flags=[]
+              if r['words']<900: flags.append('thin_content')
+              if r['h2']<4: flags.append('weak_structure')
+              if r['internal_links']<3: flags.append('few_internal_links')
+              if not r['has_summary']: flags.append('no_summary')
+              if not r['has_faq']: flags.append('no_faq')
+              if not r['has_sources']: flags.append('no_sources')
+              if not r['has_style']: flags.append('no_scoped_style')
+              if r['excerpt_len']<80: flags.append('weak_excerpt')
+              if not r['featured_media']: flags.append('no_featured_image')
+              if not r['yoast_metadesc']: flags.append('no_yoast_metadesc')
+              if not r['yoast_title']: flags.append('no_yoast_title')
+              if flags: issues.append({'id':r['id'],'title':r['title'],'flags':flags})
+          with open('post-audit-v2-results/2026-09-03-all-posts.json','w',encoding='utf-8') as f: json.dump({'count':len(rows),'posts':rows,'issue_count':len(issues),'issues':issues},f,ensure_ascii=False,indent=2)
+          PY
+      - name: Commit audit result
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add post-audit-v2-results/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'audit: full v2 quality report for all WordPress posts'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
