@@ -1,0 +1,6 @@
+{
+  "mode":"read_only",
+  "scope":"all_published_products",
+  "workers":8,
+  "purpose":"Fast read-only full catalog quality baseline before priority product rewrites. No WordPress writes."
+}
