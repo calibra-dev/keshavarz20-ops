@@ -20,5 +20,6 @@
     "ops-v2-results/2026-09-02-p69-135483.json",
     "ops-v2-results/2026-09-02-p70-140374.json",
     "ops-v2-results/2026-09-02-p71-134980.json"
-  ]
+  ],
+  "classification_pass": 2
 }
