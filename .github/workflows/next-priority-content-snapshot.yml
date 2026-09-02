@@ -1,0 +1,64 @@
+name: Next Priority Content Snapshot
+
+on:
+  push:
+    paths:
+      - 'next-priority-content-snapshot/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Snapshot current live content read-only
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p next-priority-content-snapshot-results
+          for spec in $(git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'next-priority-content-snapshot/*.json'); do
+            name=$(basename "$spec" .json)
+            source=$(jq -r '.source' "$spec")
+            outdir="next-priority-content-snapshot-results/$name"
+            rm -rf "$outdir" && mkdir -p "$outdir"
+            jq -c '.[]' "$source" | while IFS= read -r row; do
+              priority=$(jq -r '.priority' <<<"$row")
+              id=$(jq -r '.id' <<<"$row")
+              curl -fsS --connect-timeout 20 --max-time 60 \
+                -A 'Keshavarz20ContentSnapshot/1.0' \
+                "https://keshavarz20.com/wp-json/wp/v2/product/${id}" -o /tmp/product.json
+              jq --argjson priority "$priority" --argjson matrix "$row" '{
+                priority:$priority,
+                matrix:$matrix,
+                live:{
+                  id:.id,slug:.slug,link:.link,status:.status,
+                  title:.title.rendered,
+                  content:.content.rendered,
+                  excerpt:.excerpt.rendered,
+                  featured_media:.featured_media,
+                  yoast_title:(.yoast_head_json.title // null),
+                  yoast_description:(.yoast_head_json.description // null),
+                  yoast_canonical:(.yoast_head_json.canonical // null),
+                  robots:(.yoast_head_json.robots // null)
+                }
+              }' /tmp/product.json > "$outdir/${priority}-${id}.json"
+            done
+            jq -n --arg source "$source" --arg dir "$outdir" '{ok:true,source:$source,result_dir:$dir}' > "$outdir/_summary.json"
+          done
+      - name: Commit snapshots
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- next-priority-content-snapshot-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-discovery-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add next-priority-content-snapshot-results/
+          git commit -m 'audit: snapshot next priority product content'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
