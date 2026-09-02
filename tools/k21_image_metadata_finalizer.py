@@ -1,0 +1,202 @@
+#!/usr/bin/env python3
+import base64
+import json
+import mimetypes
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from collections import defaultdict
+
+BASE=os.environ.get('WP_BASE_URL','https://keshavarz20.com').rstrip('/')
+USER=os.environ.get('WP_USERNAME','')
+PASS=os.environ.get('WP_APP_PASSWORD','')
+V1=BASE+'/wp-json/keshavarz20-ops/v1/execute'
+V2=BASE+'/wp-json/keshavarz20-ops/v2/execute'
+
+
+def norm(x):
+    return re.sub(r'\s+',' ',str(x or '')).strip()
+
+def auth_header():
+    return 'Basic '+base64.b64encode((USER+':'+PASS).encode()).decode()
+
+def req_json(url, method='GET', payload=None, auth=False, timeout=180):
+    data=None; headers={'User-Agent':'K20-K21-Image-Finalizer/1.0'}
+    if payload is not None:
+        data=json.dumps(payload,ensure_ascii=False).encode('utf-8')
+        headers['Content-Type']='application/json; charset=utf-8'
+    if auth: headers['Authorization']=auth_header()
+    r=urllib.request.Request(url,data=data,method=method,headers=headers)
+    try:
+        with urllib.request.urlopen(r,timeout=timeout) as h:
+            raw=h.read().decode('utf-8','replace')
+            return h.status,json.loads(raw) if raw else {}
+    except urllib.error.HTTPError as e:
+        raw=e.read().decode('utf-8','replace')
+        try: body=json.loads(raw)
+        except Exception: body={'raw':raw}
+        return e.code,body
+
+def download(url, timeout=180):
+    r=urllib.request.Request(url,headers={'User-Agent':'K20-K21-Image-Finalizer/1.0'})
+    with urllib.request.urlopen(r,timeout=timeout) as h:
+        data=h.read(12582913)
+        if len(data)>12582912: raise RuntimeError('image exceeds 12 MiB')
+        mime=(h.headers.get_content_type() or '').strip()
+        return data,mime
+
+def bridge_v1(payload): return req_json(V1,'POST',payload,True)
+def bridge_v2(payload): return req_json(V2,'POST',payload,True)
+
+def store_product(pid):
+    c,p=req_json(BASE+f'/wp-json/wc/store/v1/products/{pid}')
+    if c!=200 or not isinstance(p,dict): raise RuntimeError(f'Store API product {pid}: HTTP {c}')
+    imgs=p.get('images') or []
+    return {
+      'id':int(p.get('id') or pid),'name':norm(p.get('name')),'url':p.get('permalink',''),
+      'prices':p.get('prices'),'is_in_stock':p.get('is_in_stock'),'low_stock_remaining':p.get('low_stock_remaining'),
+      'image_id':int(imgs[0].get('id') or 0) if imgs else 0,
+      'image_src':imgs[0].get('src','') if imgs else '',
+      'image_alt':norm(imgs[0].get('alt','')) if imgs else ''
+    }
+
+def catalog_image_usage():
+    usage=defaultdict(list); page=1; total=0
+    while True:
+        url=BASE+f'/wp-json/wc/store/v1/products?per_page=100&page={page}'
+        c,rows=req_json(url,timeout=180)
+        if c not in (200,400): raise RuntimeError(f'catalog page {page}: HTTP {c}')
+        if c==400 or not isinstance(rows,list) or not rows: break
+        for p in rows:
+            total+=1
+            imgs=p.get('images') or []
+            if imgs and imgs[0].get('id'):
+                usage[int(imgs[0]['id'])].append(int(p.get('id') or 0))
+        if len(rows)<100: break
+        page+=1
+        if page>100: raise RuntimeError('catalog pagination safety stop')
+    return usage,total
+
+def image_copy(title):
+    alt=f'تصویر محصول {title}'
+    if len(alt)>125: alt=alt[:122].rstrip(' ،-')+'…'
+    media_title=title
+    caption=f'تصویر محصول {title} در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.'
+    description=(f'تصویر اصلی محصول {title} در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. '
+                 'برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست.')
+    return alt,media_title,caption,description
+
+def inspect_attachment(aid):
+    c,r=bridge_v2({'mode':'inspect','resource':'attachment','id':int(aid),'changes':{}})
+    if c!=200 or not isinstance(r,dict) or not r.get('ok'): raise RuntimeError(f'attachment inspect {aid}: HTTP {c} {r}')
+    return r.get('before') or {}
+
+def apply_attachment(aid,title):
+    alt,mt,cap,desc=image_copy(title)
+    c,r=bridge_v2({'mode':'apply','resource':'attachment','id':int(aid),'changes':{'alt':alt,'title':mt,'caption':cap,'description':desc}})
+    if c!=200 or not isinstance(r,dict) or not r.get('ok'): raise RuntimeError(f'attachment apply {aid}: HTTP {c} {r}')
+    return {'alt':alt,'title':mt,'caption':cap,'description':desc,'response':r}
+
+def create_attachment_from_existing(src,title,pid,priority):
+    data,mime=download(src)
+    if not mime or mime=='application/octet-stream':
+        mime=mimetypes.guess_type(urllib.parse.urlsplit(src).path)[0] or 'image/jpeg'
+    ext=mimetypes.guess_extension(mime) or os.path.splitext(urllib.parse.urlsplit(src).path)[1] or '.jpg'
+    if ext=='.jpe': ext='.jpg'
+    alt,mt,cap,desc=image_copy(title)
+    filename=f'k20-product-{pid}-p{priority}-featured{ext}'
+    payload={'mode':'create','resource':'attachment','changes':{
+      'filename':filename,'mime_type':mime,'data_base64':base64.b64encode(data).decode(),
+      'alt':alt,'title':mt,'caption':cap,'description':desc
+    }}
+    c,r=bridge_v2(payload)
+    if c<200 or c>=300 or not isinstance(r,dict) or not r.get('ok'): raise RuntimeError(f'attachment create P{priority}: HTTP {c} {r}')
+    candidates=[]
+    for obj in (r,r.get('after') if isinstance(r,dict) else None,r.get('created') if isinstance(r,dict) else None,r.get('attachment') if isinstance(r,dict) else None):
+        if isinstance(obj,dict):
+            for k in ('id','attachment_id','ID'):
+                if obj.get(k): candidates.append(obj[k])
+    if not candidates: raise RuntimeError(f'attachment create P{priority}: no id in response {r}')
+    aid=int(candidates[0])
+    return aid,{'alt':alt,'title':mt,'caption':cap,'description':desc,'filename':filename,'mime_type':mime,'bytes':len(data),'response':r}
+
+def set_featured_media(pid,aid):
+    c,r=bridge_v1({'mode':'apply','resource':'product','id':int(pid),'changes':{'featured_media':int(aid)}})
+    if c!=200 or not isinstance(r,dict) or not r.get('ok'): raise RuntimeError(f'featured_media apply product {pid}: HTTP {c} {r}')
+    return r
+
+def metadata_matches(actual,desired):
+    return all(norm(actual.get(k))==norm(desired.get(k)) for k in ('alt','title','caption','description'))
+
+def load_targets(paths):
+    targets=[]; seen=set()
+    for path in paths:
+        s=json.load(open(path,encoding='utf-8'))
+        for p in s.get('products') or []:
+            pid=int(p['id']); priority=int(p['priority'])
+            if pid in seen: continue
+            seen.add(pid)
+            targets.append({'id':pid,'priority':priority,'title':norm(p.get('title')),'url':p.get('url','')})
+    targets.sort(key=lambda x:x['priority'])
+    return targets
+
+def main():
+    if len(sys.argv)<3: raise SystemExit('usage: k21_image_metadata_finalizer.py out.json summary1.json [summary2.json ...]')
+    out=sys.argv[1]; targets=load_targets(sys.argv[2:])
+    usage,catalog_count=catalog_image_usage()
+    results=[]; errors=[]
+    for t in targets:
+        pid=t['id']; pr=t['priority']
+        print(f'Image finalizer P{pr} product={pid} {t["title"]}',flush=True)
+        try:
+            before=store_product(pid)
+            if not before['image_id'] or not before['image_src']: raise RuntimeError('product has no featured image')
+            title=before['name'] or t['title']
+            original_attachment=before['image_id']
+            global_usage=usage.get(original_attachment,[])
+            clone_required=len(global_usage)>1
+            if clone_required:
+                final_attachment,desired=create_attachment_from_existing(before['image_src'],title,pid,pr)
+                set_featured_media(pid,final_attachment)
+            else:
+                final_attachment=original_attachment
+                desired=apply_attachment(final_attachment,title)
+            time.sleep(.15)
+            after=store_product(pid)
+            meta=inspect_attachment(final_attachment)
+            checks={
+              'featured_media_correct':after['image_id']==final_attachment,
+              'metadata_complete':metadata_matches(meta,desired),
+              'alt_visible_store_api':norm(after['image_alt'])==norm(desired['alt']),
+              'title_preserved':norm(after['name'])==norm(before['name']),
+              'url_preserved':after['url']==before['url'],
+              'price_preserved':after['prices']==before['prices'],
+              'stock_preserved':after['is_in_stock']==before['is_in_stock'] and after['low_stock_remaining']==before['low_stock_remaining'],
+              'source_image_had_content':bool(before['image_src']),
+            }
+            ok=all(checks.values())
+            results.append({'priority':pr,'id':pid,'title':title,'url':after['url'],'original_attachment':original_attachment,
+                            'final_attachment':final_attachment,'original_global_usage_count':len(global_usage),'cloned_for_conflict':clone_required,
+                            'metadata':{k:desired[k] for k in ('alt','title','caption','description')},'checks':checks,'ok':ok})
+            if not ok: errors.append({'priority':pr,'id':pid,'error':'post-validation failed','checks':checks})
+        except Exception as e:
+            errors.append({'priority':pr,'id':pid,'title':t.get('title'),'error':str(e)})
+        time.sleep(.15)
+    summary={'ok':len(results)==len(targets) and not errors and all(x.get('ok') for x in results),'requested':len(targets),'processed':len(results),
+             'passed':sum(1 for x in results if x.get('ok')),'errors':errors,'catalog_products_scanned':catalog_count,
+             'cloned_for_shared_attachment':sum(1 for x in results if x.get('cloned_for_conflict')),
+             'updated_in_place_unique_attachment':sum(1 for x in results if not x.get('cloned_for_conflict')),
+             'full_metadata_verified':sum(1 for x in results if x.get('checks',{}).get('metadata_complete')),
+             'stable_alt_verified':sum(1 for x in results if x.get('checks',{}).get('alt_visible_store_api')),
+             'protected_fields_verified':sum(1 for x in results if all(x.get('checks',{}).get(k) for k in ('title_preserved','url_preserved','price_preserved','stock_preserved'))),
+             'products':results}
+    os.makedirs(os.path.dirname(out) or '.',exist_ok=True)
+    json.dump(summary,open(out,'w',encoding='utf-8'),ensure_ascii=False,indent=2)
+    print(json.dumps({k:v for k,v in summary.items() if k!='products'},ensure_ascii=False,indent=2))
+    if not summary['ok']: raise SystemExit(3)
+
+if __name__=='__main__': main()
