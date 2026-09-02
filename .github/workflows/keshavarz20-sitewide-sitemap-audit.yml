@@ -1,0 +1,86 @@
+name: Keshavarz20 Sitewide Sitemap Audit
+
+on:
+  push:
+    paths:
+      - 'sitewide-audit/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Audit non-product sitemap URLs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p sitewide-audit-results /tmp/sitewide-rows
+          for request in $(git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'sitewide-audit/*.json'); do
+            name=$(basename "$request" .json)
+            curl -fsSL --connect-timeout 15 --max-time 60 'https://keshavarz20.com/sitemap_index.xml' -o /tmp/sitemap-index.xml
+            grep -oE '<loc>[^<]+' /tmp/sitemap-index.xml | sed 's#<loc>##' > /tmp/sitemaps.all
+            grep -vE '/product-sitemap[^/]*\.xml$' /tmp/sitemaps.all > /tmp/sitemaps.txt
+            : > /tmp/urls.txt
+            while IFS= read -r sm; do
+              [[ -z "$sm" ]] && continue
+              f="/tmp/sm-$(echo "$sm" | sha256sum | cut -c1-12).xml"
+              curl -fsSL --connect-timeout 15 --max-time 60 "$sm" -o "$f" || continue
+              grep -oE '<loc>[^<]+' "$f" | sed 's#<loc>##' >> /tmp/urls.txt || true
+            done < /tmp/sitemaps.txt
+            sort -u /tmp/urls.txt -o /tmp/urls.txt
+
+            audit_one() {
+              url="$1"
+              key=$(printf '%s' "$url" | sha256sum | cut -c1-20)
+              body="/tmp/body-${key}.html"
+              hdr="/tmp/hdr-${key}.txt"
+              code=$(curl -sSL --connect-timeout 15 --max-time 40 -D "$hdr" -o "$body" -w '%{http_code}' "$url" || true)
+              title=$(grep -Eio '<title[^>]*>[^<]*</title>' "$body" | head -1 | sed -E 's#</?title[^>]*>##Ig' || true)
+              canonical=$(grep -Eio '<link[^>]+rel=["'"']canonical["'"'][^>]*>' "$body" | head -1 | sed -nE 's/.*href=["'"']([^"'"']+).*/\1/p' || true)
+              robots=$(grep -Eio '<meta[^>]+name=["'"']robots["'"'][^>]*>' "$body" | head -1 | sed -nE 's/.*content=["'"']([^"'"']+).*/\1/p' || true)
+              h1=$(grep -Eio '<h1([ >])' "$body" | wc -l | tr -d ' ' || true)
+              legacy=$(grep -Eio '(baran\.keshavarz20\.com|irankesht\.keshavarz20\.com|فروشگاه باران|فروشگاه ایران کشت)' "$body" | wc -l | tr -d ' ' || true)
+              noindex=0; printf '%s' "$robots" | grep -Eiq 'noindex' && noindex=1 || true
+              jq -nc --arg url "$url" --arg code "${code:-0}" --arg title "$title" --arg canonical "$canonical" --arg robots "$robots" --argjson h1 "${h1:-0}" --argjson legacy "${legacy:-0}" --argjson noindex "$noindex" '{url:$url,http_code:($code|tonumber),title:$title,canonical:$canonical,robots:$robots,h1_count:$h1,legacy_mentions:$legacy,noindex:$noindex}' > "/tmp/sitewide-rows/${key}.json"
+              rm -f "$body" "$hdr"
+            }
+            export -f audit_one
+            cat /tmp/urls.txt | xargs -P6 -I{} bash -c 'audit_one "$1"' _ '{}'
+            jq -s --arg generated_at "$(date -u +'%Y-%m-%dT%H:%M:%SZ')" --slurpfile sitemap_lines <(jq -Rn '[inputs]' < /tmp/sitemaps.txt) '{
+              ok:true,generated_at:$generated_at,
+              sitemap_count:($sitemap_lines[0]|length),
+              audited_url_count:length,
+              summary:{
+                non_200:(map(select(.http_code!=200))|length),
+                missing_title:(map(select(.title==""))|length),
+                missing_canonical:(map(select(.canonical==""))|length),
+                no_h1:(map(select(.h1_count==0))|length),
+                multiple_h1:(map(select(.h1_count>1))|length),
+                noindex_in_sitemap:(map(select(.noindex==1))|length),
+                legacy_brand_mentions:(map(select(.legacy_mentions>0))|length)
+              },
+              bad_status:(map(select(.http_code!=200))|.[0:50]),
+              noindex_in_sitemap:(map(select(.noindex==1))|.[0:50]),
+              missing_canonical:(map(select(.canonical==""))|.[0:50]),
+              legacy_pages:(map(select(.legacy_mentions>0))|sort_by(-.legacy_mentions)|.[0:50]),
+              urls:.
+            }' /tmp/sitewide-rows/*.json > "sitewide-audit-results/${name}.json"
+          done
+      - name: Commit audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-site-audit-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          if [[ -z "$(git status --porcelain -- sitewide-audit-results/)" ]]; then exit 0; fi
+          git add sitewide-audit-results/
+          git commit -m 'audit: record non-product sitemap sitewide baseline'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
