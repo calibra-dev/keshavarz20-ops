@@ -1,0 +1,70 @@
+name: Sitewide Target Image Reuse
+
+on:
+  push:
+    paths:
+      - 'sitewide-target-image-reuse/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Find specs
+        shell: bash
+        run: |
+          set -euo pipefail
+          git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'sitewide-target-image-reuse/*.json' > /tmp/specs.txt
+      - name: Scan Store API image usage
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p sitewide-target-image-reuse-results
+          python3 - <<'PY'
+          import json,pathlib,urllib.parse,urllib.request,urllib.error,time
+          specs=[x.strip() for x in pathlib.Path('/tmp/specs.txt').read_text().splitlines() if x.strip()]
+          for sp in specs:
+              spec=json.load(open(sp,encoding='utf-8'))
+              targets={int(x) for x in spec['image_ids']}
+              usage={x:[] for x in targets}
+              page=1; total=0
+              while True:
+                  qs=urllib.parse.urlencode({'per_page':100,'page':page})
+                  url='https://keshavarz20.com/wp-json/wc/store/v1/products?'+qs
+                  try:
+                      req=urllib.request.Request(url,headers={'User-Agent':'Keshavarz20ImageReuseAudit/1.0'})
+                      with urllib.request.urlopen(req,timeout=60) as r:
+                          rows=json.loads(r.read().decode('utf-8'))
+                  except urllib.error.HTTPError as e:
+                      if e.code in (400,404): break
+                      raise
+                  if not rows: break
+                  total+=len(rows)
+                  for p in rows:
+                      for im in p.get('images') or []:
+                          iid=int(im.get('id') or 0)
+                          if iid in usage:
+                              usage[iid].append({'product_id':p.get('id'),'name':p.get('name'),'url':p.get('permalink'),'image_name':im.get('name'),'image_alt':im.get('alt')})
+                  page+=1; time.sleep(.1)
+              result={'ok':True,'products_scanned':total,'images':[{'image_id':iid,'usage_count':len(items),'products':items} for iid,items in sorted(usage.items())]}
+              out=pathlib.Path('sitewide-target-image-reuse-results')/(pathlib.Path(sp).stem+'.json')
+              out.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+      - name: Commit audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- sitewide-target-image-reuse-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-audit-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add sitewide-target-image-reuse-results/
+          git commit -m 'audit: record sitewide target image reuse'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
