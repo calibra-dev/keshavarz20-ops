@@ -1,0 +1,61 @@
+name: Keshavarz20 Bridge V2 Ops
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'bridge-v2-ops/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-bridge-v2-ops
+  cancel-in-progress: false
+
+jobs:
+  execute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Execute changed Bridge v2 operations
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p bridge-v2-results
+          git diff-tree --no-commit-id --name-only -r "${{ github.sha }}" | grep '^bridge-v2-ops/.*\.json$' > /tmp/bridge-v2-ops.txt || true
+          while IFS= read -r req; do
+            [ -z "$req" ] && continue
+            name="$(basename "$req" .json)"
+            code=$(curl -sS --connect-timeout 20 --max-time 180 -o "/tmp/${name}.response.json" -w '%{http_code}' \
+              --user "${WP_USERNAME}:${WP_APP_PASSWORD}" \
+              -H 'Content-Type: application/json' \
+              --data-binary "@$req" \
+              "${WP_BASE_URL%/}/wp-json/keshavarz20-ops/v2/execute" || true)
+            if [[ ! -s "/tmp/${name}.response.json" ]]; then echo '{}' > "/tmp/${name}.response.json"; fi
+            jq --arg http_code "${code:-0}" --arg request "$req" '{http_code:($http_code|tonumber),request_file:$request,response:.}' "/tmp/${name}.response.json" > "bridge-v2-results/${name}.json"
+            if [[ "${code:-0}" -lt 200 || "${code:-0}" -ge 300 ]]; then
+              cat "/tmp/${name}.response.json" >&2
+              exit 4
+            fi
+          done < /tmp/bridge-v2-ops.txt
+      - name: Commit audit results
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- bridge-v2-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add bridge-v2-results/
+          git commit -m "ops: record Bridge v2 results for ${{ github.sha }}"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
