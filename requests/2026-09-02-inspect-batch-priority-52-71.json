@@ -20,5 +20,6 @@
     {"mode":"inspect","resource":"product","id":135483,"changes":{}},
     {"mode":"inspect","resource":"product","id":140374,"changes":{}},
     {"mode":"inspect","resource":"product","id":134980,"changes":{}}
-  ]
+  ],
+  "retry": 1
 }
