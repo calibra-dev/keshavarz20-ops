@@ -1,0 +1,63 @@
+name: Keshavarz20 Live Post Meta Polish
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'post-polish-trigger/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-live-post-meta-polish
+  cancel-in-progress: false
+
+jobs:
+  polish:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Polish missing SEO metadata from existing excerpts
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p post-polish-results
+          req=$(mktemp); resp=$(mktemp)
+          echo '{"mode":"list","resource":"post","query":{"per_page":100,"page":1,"status":"publish","orderby":"date","order":"desc"},"changes":{}}' > "$req"
+          code=$(curl -sS --connect-timeout 20 --max-time 120 -o "$resp" -w '%{http_code}' --user "${WP_USERNAME}:${WP_APP_PASSWORD}" -H 'Content-Type: application/json' --data-binary "@$req" "${WP_BASE_URL%/}/wp-json/keshavarz20-ops/v2/execute")
+          test "$code" = 200
+          echo '{"updates":[' > post-polish-results/2026-09-03-all-posts-meta-polish.json
+          first=1
+          jq -c '.items[]' "$resp" | while IFS= read -r item; do
+            id=$(printf '%s' "$item" | jq -r '.id'); title=$(printf '%s' "$item" | jq -r '.title // ""'); excerpt=$(printf '%s' "$item" | jq -r '.excerpt // ""'); yt=$(printf '%s' "$item" | jq -r '.yoast_title // ""'); ym=$(printf '%s' "$item" | jq -r '.yoast_metadesc // ""')
+            [ -n "$yt" ] && [ -n "$ym" ] && continue
+            clean_excerpt=$(printf '%s' "$excerpt" | php -r '$s=stream_get_contents(STDIN); $s=html_entity_decode(strip_tags($s), ENT_QUOTES|ENT_HTML5, "UTF-8"); $s=preg_replace("/\\s+/u"," ",$s); echo trim($s);')
+            if [ -z "$clean_excerpt" ]; then clean_excerpt="راهنمای تخصصی کشاورز بیست درباره ${title}؛ نکات کاربردی و معیارهای تصمیم‌گیری برای انتخاب دقیق‌تر در مزرعه."; fi
+            meta=$(printf '%s' "$clean_excerpt" | php -r '$s=trim(stream_get_contents(STDIN)); if(mb_strlen($s,"UTF-8")>156){$s=mb_substr($s,0,153,"UTF-8")."…";} echo $s;')
+            if [ -z "$yt" ]; then seo=$(printf '%s' "$title" | php -r '$s=trim(stream_get_contents(STDIN)); $suffix=" | کشاورز بیست"; if(mb_strlen($s.$suffix,"UTF-8")>62){$s=mb_substr($s,0,44,"UTF-8")."…";} echo $s.$suffix;'); else seo="$yt"; fi
+            if [ -n "$ym" ]; then meta="$ym"; fi
+            payload=$(jq -n --argjson id "$id" --arg seo "$seo" --arg meta "$meta" '{mode:"apply",resource:"post",id:$id,changes:{yoast_title:$seo,yoast_metadesc:$meta}}')
+            r2=$(mktemp); c2=$(curl -sS --connect-timeout 20 --max-time 120 -o "$r2" -w '%{http_code}' --user "${WP_USERNAME}:${WP_APP_PASSWORD}" -H 'Content-Type: application/json' --data-binary "$payload" "${WP_BASE_URL%/}/wp-json/keshavarz20-ops/v2/execute" || true)
+            [ "$first" -eq 0 ] && printf ',' >> post-polish-results/2026-09-03-all-posts-meta-polish.json; first=0
+            jq -c --arg http_code "$c2" --argjson id "$id" --arg title "$title" '{id:$id,title:$title,http_code:($http_code|tonumber),before:{yoast_title:.before.yoast_title,yoast_metadesc:.before.yoast_metadesc},after:{yoast_title:.after.yoast_title,yoast_metadesc:.after.yoast_metadesc}}' "$r2" >> post-polish-results/2026-09-03-all-posts-meta-polish.json
+            rm -f "$r2"
+          done
+          echo ']}' >> post-polish-results/2026-09-03-all-posts-meta-polish.json
+          jq . post-polish-results/2026-09-03-all-posts-meta-polish.json > /tmp/p.json && mv /tmp/p.json post-polish-results/2026-09-03-all-posts-meta-polish.json
+          rm -f "$req" "$resp"
+      - name: Commit audit log
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'; git config user.email 'actions@users.noreply.github.com'
+          git add post-polish-results/; git diff --cached --quiet && exit 0
+          git commit -m "content: record live post SEO metadata polish"
+          git fetch origin main; git rebase origin/main; git push origin HEAD:main
