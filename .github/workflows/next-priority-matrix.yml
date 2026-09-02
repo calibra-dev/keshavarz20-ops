@@ -1,0 +1,48 @@
+name: Next Priority Matrix
+
+on:
+  push:
+    paths:
+      - 'next-priority-matrix/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  matrix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Build compact TSV matrix
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p next-priority-matrix-results
+          for spec in $(git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'next-priority-matrix/*.json'); do
+            name=$(basename "$spec" .json)
+            source=$(jq -r '.source' "$spec")
+            {
+              printf 'priority\tid\ttitle\tsku\tbrands\tcategories\timage_name\timage_alt\tcontent_chars\th2\tfaq\tproduct_links\n'
+              jq -r '.[] | [
+                (.priority|tostring),(.id|tostring),.title,(.store.sku//""),
+                ((.store.brands//[])|map(.name)|join(" | ")),
+                ((.store.categories//[])|map(.name)|join(" | ")),
+                (.store.image.name//""),(.store.image.alt//""),
+                (.content_chars|tostring),(.h2_count|tostring),(.faq_count|tostring),(.product_links|tostring)
+              ] | @tsv' "$source"
+            } > "next-priority-matrix-results/${name}.tsv"
+          done
+      - name: Commit matrix
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- next-priority-matrix-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-discovery-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add next-priority-matrix-results/
+          git commit -m 'discovery: add next-priority product matrix'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
