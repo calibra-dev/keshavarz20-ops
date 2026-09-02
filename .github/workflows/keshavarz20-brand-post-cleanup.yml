@@ -1,0 +1,111 @@
+name: Keshavarz20 Brand Post Cleanup
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'brand-post-cleanup-trigger/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-brand-post-cleanup
+  cancel-in-progress: false
+
+jobs:
+  cleanup:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replace four legacy brand posts with clean expert pages
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p brand-post-cleanup-results
+          python3 - <<'PY'
+          import os,json,re,html,base64,urllib.request,urllib.parse,time
+          from pathlib import Path
+          base=os.environ['WP_BASE_URL'].rstrip('/'); endpoint=base+'/wp-json/keshavarz20-ops/v2/execute'
+          auth=base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          plan=json.load(open('post-polish-v2/plan.json',encoding='utf-8'))
+
+          def call(payload,retries=2):
+              data=json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode()
+              req=urllib.request.Request(endpoint,data=data,headers={'Content-Type':'application/json','Authorization':'Basic '+auth})
+              for a in range(retries+1):
+                  try:
+                      with urllib.request.urlopen(req,timeout=180) as r:return r.getcode(),json.loads(r.read().decode())
+                  except Exception:
+                      if a>=retries: raise
+                      time.sleep(3+a*2)
+
+          def products_for(brand):
+              url=base+'/wp-json/wc/store/v1/products?search='+urllib.parse.quote(brand)+'&per_page=30'
+              rq=urllib.request.Request(url,headers={'User-Agent':'Keshavarz20-Brand-QA/1.0'})
+              try:
+                  with urllib.request.urlopen(rq,timeout=90) as r:data=json.loads(r.read().decode())
+              except Exception:return []
+              out=[]; seen=set()
+              for p in data:
+                  name=(p.get('name') or '').strip(); link=p.get('permalink') or ''
+                  if name and link and link not in seen:
+                      seen.add(link); out.append((name,link))
+                  if len(out)>=12: break
+              return out
+
+          def build(info,items):
+              brand=info['brand']; b=html.escape(brand); lead=info['lead']; source=info['source']; search=html.escape(info['search_url'],quote=True)
+              if items:
+                  cards=''.join('<a class="k20-brand-product-card" href="'+html.escape(u,quote=True)+'"><strong>'+html.escape(n)+'</strong><span>مشاهده مشخصات و موجودی</span></a>' for n,u in items)
+              else:
+                  cards='<a class="k20-brand-product-card" href="'+search+'"><strong>جست‌وجوی محصولات '+b+'</strong><span>مشاهده نتایج فعلی فروشگاه</span></a>'
+              return f'''<style>
+          .k20-brand-clean,.k20-brand-clean *{{box-sizing:border-box}}.k20-brand-clean{{direction:rtl;text-align:right;max-width:1000px;margin:auto;font-family:inherit;color:#27352e;font-size:17px;line-height:2}}.k20-brand-clean p{{margin:0 0 18px}}.k20-brand-clean h2{{font-size:26px;line-height:1.7;color:#145a36;margin:42px 0 14px}}.k20-brand-clean h3{{font-size:20px;color:#187145;margin:25px 0 9px}}.k20-brand-clean a{{color:#126ca3;text-decoration:none}}.k20-brand-clean a:hover{{text-decoration:underline}}.k20-brand-clean ul{{padding-right:24px;margin:10px 0 24px}}.k20-brand-hero{{padding:23px;margin:10px 0 28px;border:1px solid #d2e5d9;border-right:6px solid #17643a;border-radius:18px;background:linear-gradient(135deg,#edf8f2,#f8fbf9)}}.k20-brand-summary{{padding:19px;border:1px solid #cce2d4;border-radius:14px;background:#eef8f2}}.k20-brand-grid{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:18px 0 29px}}.k20-brand-card{{padding:17px;border:1px solid #dce6e0;border-radius:13px;background:#fff}}.k20-brand-products{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;margin:18px 0 30px}}.k20-brand-product-card{{display:flex;flex-direction:column;gap:4px;padding:15px;border:1px solid #dce6e0;border-radius:12px;background:#fff}}.k20-brand-product-card span{{font-size:14px;color:#647168}}.k20-brand-warning{{padding:18px;border:1px solid #eadcc8;border-right:5px solid #c77824;border-radius:13px;background:#fff8ef}}.k20-brand-faq details{{padding:14px 16px;margin:9px 0;border:1px solid #dce6e0;border-radius:11px;background:#fff}}.k20-brand-faq summary{{cursor:pointer;font-weight:700;color:#145a36}}.k20-brand-source{{padding:17px;margin-top:30px;border:1px dashed #cfdad4;border-radius:12px;background:#fafafa;font-size:14px;color:#526058}}.k20-brand-cta{{padding:21px;margin:30px 0;border-radius:15px;background:#10472b;color:#fff}}.k20-brand-cta a{{display:inline-block;margin-top:8px;padding:9px 15px;border-radius:9px;background:#fff;color:#10472b!important;font-weight:700}}@media(max-width:700px){{.k20-brand-clean{{font-size:16px;line-height:1.92}}.k20-brand-clean h2{{font-size:22px}}.k20-brand-grid,.k20-brand-products{{grid-template-columns:1fr}}}}
+          </style>
+          <article class="k20-brand-clean" data-keshavarz20-brand-clean="2026-09-03" dir="rtl">
+          <div class="k20-brand-hero"><strong>{b}</strong> را بر اساس «مدل دقیق محصول» انتخاب کنید، نه فقط نام برند. در تجهیزات آبیاری، سازگاری سایز، نوع اتصال، فشار و دبی واقعی پروژه تعیین می‌کند یک قطعه برای مزرعه شما مناسب است یا نه.</div>
+          <section><h2>خلاصه مدیریتی</h2><div class="k20-brand-summary">{lead}</div></section>
+          <section><h2>{b}؛ قبل از خرید چه مسئله‌ای را حل می‌کنیم؟</h2><p>وقتی یک شبکه آبیاری در حال اجراست، خرید قطعه جدید معمولاً یکی از سه هدف را دارد: جایگزینی قطعه فرسوده، توسعه یک انشعاب یا اجرای بخش تازه‌ای از شبکه. در هر سه حالت، انتخاب درست زمانی انجام می‌شود که ابتدا نقطه نصب و قطعات دو طرف آن مشخص باشند. به همین دلیل عبارت‌هایی مانند «یک شیر دو اینچ» یا «یک رابط این برند» برای خرید حرفه‌ای کافی نیستند.</p><p>در کشاورز بیست تلاش می‌کنیم مشخصات هر مدل را جداگانه ببینیم. اگر صفحه یک محصول درباره فشار، جنس، استاندارد یا سازگاری مدرک کافی نداشته باشد، آن ویژگی را به‌صورت حدسی به محصول اضافه نمی‌کنیم. برای سفارش پروژه‌ای نیز بهتر است اطلاعات فنی روی پیش‌فاکتور با قطعات موجود در زمین تطبیق داده شود.</p></section>
+          <section><h2>چک‌لیست انتخاب محصول {b}</h2><div class="k20-brand-grid"><div class="k20-brand-card"><strong>۱. سایز واقعی</strong><br>سایز اسمی را با قطر لوله، دهانه یا رزوه قطعه مقابل تطبیق دهید. اینچ اسمی همیشه به معنی اندازه‌گیری مستقیم با خط‌کش نیست.</div><div class="k20-brand-card"><strong>۲. نوع اتصال</strong><br>پیچی، رزوه‌ای، جوشی، رابطی، اورینگی یا اتصال اختصاصی هر کدام روش نصب و آب‌بندی متفاوتی دارند.</div><div class="k20-brand-card"><strong>۳. فشار و دبی</strong><br>عدد فشار و دبی را فقط وقتی مبنا قرار دهید که برای همان مدل در برچسب، کاتالوگ یا مشخصات معتبر درج شده باشد.</div><div class="k20-brand-card"><strong>۴. شرایط پروژه</strong><br>طول خط، اختلاف ارتفاع، تعداد خروجی‌ها، کیفیت آب و تعداد زون‌های هم‌زمان روی انتخاب نهایی اثر می‌گذارند.</div></div></section>
+          <section><h2>محصولات {b} موجود در کشاورز بیست</h2><p>کارت‌های زیر از نتایج زنده فروشگاه هنگام بازسازی این صفحه استخراج شده‌اند. قیمت ثابت داخل مقاله نمی‌نویسیم چون موجودی و قیمت می‌تواند تغییر کند؛ برای تصمیم نهایی، صفحه خود محصول را باز کنید.</p><div class="k20-brand-products">{cards}</div><p><a href="{search}">مشاهده همه نتایج فعلی {b} در فروشگاه</a></p></section>
+          <section><h2>تحلیل کشاورز بیست؛ نام برند کجای تصمیم خرید قرار می‌گیرد؟</h2><p>برند می‌تواند به شما کمک کند خانواده محصول، سازنده و قطعات هم‌خانواده را راحت‌تر پیدا کنید؛ اما در پروژه آبیاری، برند جای طراحی را نمی‌گیرد. یک قطعه باکیفیت اگر در سایز یا فشار نامناسب استفاده شود باز هم می‌تواند باعث افت فشار، نشتی، محدودیت دبی یا دوباره‌کاری شود.</p><p>برای شبکه موجود، بهترین نقطه شروع این است که از قطعه فعلی عکس واضح بگیرید، نوشته روی بدنه یا بسته‌بندی را ثبت کنید، سایز لوله دو طرف را مشخص کنید و فشار تقریبی کار را بدانید. برای شبکه جدید، قبل از خرید باید دبی منبع، طول مسیر، شیب و تعداد خروجی‌های هم‌زمان مشخص شود. این اطلاعات معمولاً از مقایسه چند برند مهم‌تر است.</p><div class="k20-brand-warning"><strong>نکته مهم:</strong> اگر مشخصات فنی یک محصول در صفحه فروشگاه کامل نیست، به‌جای فرض‌کردن عدد، قبل از خرید از فروشنده تصویر برچسب یا کاتالوگ همان مدل را بخواهید. این روش از انتقال مشخصات یک مدل به مدل دیگر جلوگیری می‌کند.</div></section>
+          <section><h2>محصولات مکمل را از قلم نیندازید</h2><p>خرید یک قطعه به‌تنهایی همیشه به معنی آماده‌بودن برای نصب نیست. بسته به پروژه ممکن است رابط، تبدیل، بست، اورینگ یا واشر، آب‌بند، شیر، فیلتر، درپوش انتهایی یا ابزار نصب هم لازم باشد. قبل از ثبت سفارش، مسیر نصب را یک بار از ابتدا تا انتها مرور کنید.</p><p>برای تکمیل تصمیم، <a href="https://keshavarz20.com/complete-drip-irrigation-system-guide/">راهنمای طراحی و خرید تجهیزات آبیاری قطره‌ای</a>، <a href="https://keshavarz20.com/irrigation-valves-buying-guide/">راهنمای خرید شیرآلات آبیاری</a>، <a href="https://keshavarz20.com/polyethylene-compression-fittings-guide/">راهنمای اتصالات پلی‌اتیلن پیچی</a> و <a href="https://keshavarz20.com/irrigation-filter-selection-guide/">راهنمای انتخاب فیلتر آبیاری</a> را ببینید.</p></section>
+          <section><h2>اشتباهات رایج هنگام سفارش</h2><ul><li>خرید فقط بر اساس نام برند بدون کنترل کد یا مدل دقیق.</li><li>برابر گرفتن اینچ اسمی با قطر واقعی لوله یا رزوه.</li><li>نادیده گرفتن فشار شبکه یا اختلاف ارتفاع زمین.</li><li>خرید قطعه اصلی بدون بست، رابط یا آب‌بند لازم برای نصب.</li><li>استفاده از مشخصات یک محصول برای تمام محصولات همان برند.</li><li>تصمیم بر اساس قیمت بدون توجه به هزینه دوباره‌کاری، نشتی یا ارسال مجدد.</li></ul></section>
+          <section class="k20-brand-faq"><h2>پرسش‌های پرتکرار</h2><details><summary>آیا همه محصولات {b} با هم سازگارند؟</summary><p>خیر. سازگاری باید در سطح مدل، سایز و نوع اتصال بررسی شود. هم‌برند بودن به‌تنهایی سازگاری را تضمین نمی‌کند.</p></details><details><summary>برای سفارش چه اطلاعاتی بفرستم؟</summary><p>نام یا عکس مدل، سایز لوله و قطعه مقابل، نوع رزوه یا اتصال، فشار تقریبی و محل استفاده را ارسال کنید. برای پروژه جدید، دبی، طول مسیر و شیب هم مفید است.</p></details><details><summary>چرا قیمت ثابت در این مقاله نیست؟</summary><p>قیمت و موجودی تجهیزات تغییر می‌کند. قیمت روز باید از صفحه همان کالا یا پیش‌فاکتور بررسی شود تا مقاله به عدد تاریخ‌گذشته وابسته نشود.</p></details><details><summary>از کجا بفهمم فشار کاری مناسب است؟</summary><p>فقط به مشخصات همان مدل در برچسب، کاتالوگ یا صفحه فنی معتبر تکیه کنید و فشار واقعی شبکه را نیز در نظر بگیرید.</p></details><details><summary>اگر قطعه فعلی نامشخص باشد چه کنم؟</summary><p>عکس واضح از چند زاویه، نوشته روی بدنه، قطر لوله و شکل اتصال را ثبت کنید. این اطلاعات معمولاً برای شناسایی دقیق‌تر از حدس نام قطعه بهتر است.</p></details><details><summary>آیا می‌توانم فقط با سایز پمپ قطعات شبکه را انتخاب کنم؟</summary><p>خیر. سایز پمپ به‌تنهایی دبی، افت فشار، طول مسیر و سایز مناسب تمام خطوط و اتصالات را تعیین نمی‌کند.</p></details></section>
+          <div class="k20-brand-cta"><strong>برای خرید پروژه‌ای، سبد کامل را بررسی کنید.</strong><br>هدف این است که قطعه اصلی و تمام لوازم نصب در یک مرحله با هم تطبیق داده شوند.<br><a href="{search}">مشاهده محصولات {b}</a></div>
+          <section class="k20-brand-source"><h2>منابع و روش بررسی</h2><p>{source}</p><p>فهرست محصولات از داده زنده فروشگاه کشاورز بیست در زمان بازسازی صفحه گرفته شده است. مشخصات فنی حساس مانند فشار، دبی، استاندارد، جنس و ضمانت فقط در سطح مدل و با مدرک همان محصول قابل اتکا است.</p></section>
+          </article>'''
+
+          results=[]
+          for pid_s,info in plan['brands'].items():
+              pid=int(pid_s); items=products_for(info['brand']); content=build(info,items)
+              _,ins=call({'mode':'inspect','resource':'post','id':pid,'changes':{}}); before=ins['before']
+              title=plan['titles'][pid_s]; focus=plan['focus_keywords'][pid_s]
+              plain=re.sub(r'<style\b[^>]*>.*?</style>',' ',content,flags=re.I|re.S); plain=html.unescape(re.sub(r'<[^>]+>',' ',plain)); plain=re.sub(r'\s+',' ',plain).strip()
+              excerpt=(plain[:235].rsplit(' ',1)[0]+'…') if len(plain)>235 else plain
+              meta=(plain[:155].rsplit(' ',1)[0]+'…') if len(plain)>155 else plain
+              ytitle=title if len(title)<=66 else focus+' | کشاورز بیست'
+              changes={'title':title,'content':content,'excerpt':excerpt,'yoast_title':ytitle,'yoast_metadesc':meta,'yoast_focuskw':focus}
+              _,ap=call({'mode':'apply','resource':'post','id':pid,'changes':changes}); after=ap['after']
+              results.append({'id':pid,'title':after.get('title'),'url':after.get('url'),'products':len(items),'featured_media':after.get('featured_media'),'word_count_estimate':len(plain.split()),'excerpt':after.get('excerpt'),'yoast_title':after.get('yoast_title'),'yoast_metadesc':after.get('yoast_metadesc')})
+              print('CLEANED',pid,info['brand'],len(items),flush=True)
+          Path('brand-post-cleanup-results/2026-09-03-four-brands.json').write_text(json.dumps({'count':len(results),'posts':results},ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+      - name: Commit cleanup report
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add brand-post-cleanup-results/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'content: rebuild four legacy brand posts cleanly'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
