@@ -48,12 +48,12 @@ jobs:
             curl -fsSL --connect-timeout 20 --max-time 120 "$src" -o /tmp/image.bin
             bytes=$(wc -c < /tmp/image.bin)
             [ "$bytes" -le 12582912 ] || { echo 'Image exceeds 12 MiB limit' >&2; exit 3; }
-            data=$(base64 -w0 /tmp/image.bin)
-            jq -n --arg filename "$filename" --arg mime "$mime" --arg data "$data" --arg alt "$alt" --arg title "$title" --arg caption "$caption" --arg description "$description" '{mode:"create",resource:"attachment",changes:{filename:$filename,mime_type:$mime,data_base64:$data,alt:$alt,title:$title,caption:$caption,description:$description}}' > /tmp/wp-request.json
+            base64 -w0 /tmp/image.bin > /tmp/image.b64
+            jq -n --arg filename "$filename" --arg mime "$mime" --rawfile data /tmp/image.b64 --arg alt "$alt" --arg title "$title" --arg caption "$caption" --arg description "$description" '{mode:"create",resource:"attachment",changes:{filename:$filename,mime_type:$mime,data_base64:$data,alt:$alt,title:$title,caption:$caption,description:$description}}' > /tmp/wp-request.json
             code=$(curl -sS --connect-timeout 20 --max-time 180 -o "/tmp/${name}.response.json" -w '%{http_code}' --user "${WP_USERNAME}:${WP_APP_PASSWORD}" -H 'Content-Type: application/json' --data-binary @/tmp/wp-request.json "${WP_BASE_URL%/}/wp-json/keshavarz20-ops/v2/execute" || true)
             jq --arg http_code "${code:-0}" --arg request "$req" '{http_code:($http_code|tonumber),request_file:$request,response:.}' "/tmp/${name}.response.json" > "media-ops-results/${name}.json"
-            [ "${code:-0}" -ge 200 ] && [ "${code:-0}" -lt 300 ] || exit 4
-            rm -f /tmp/image.bin /tmp/wp-request.json "/tmp/${name}.response.json"
+            [ "${code:-0}" -ge 200 ] && [ "${code:-0}" -lt 300 ] || { cat "/tmp/${name}.response.json" >&2; exit 4; }
+            rm -f /tmp/image.bin /tmp/image.b64 /tmp/wp-request.json "/tmp/${name}.response.json"
           done < /tmp/media-ops.txt
       - name: Commit media results
         shell: bash
