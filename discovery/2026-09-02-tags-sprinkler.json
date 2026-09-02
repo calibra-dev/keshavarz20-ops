@@ -1,0 +1,4 @@
+{
+  "path": "/wp-json/wp/v2/product_tag?search=%D8%A2%D8%A8%D9%BE%D8%A7%D8%B4&per_page=100",
+  "purpose": "Read-only lookup of existing clean product tags for sprinkler pages; avoid creating duplicate tag archives."
+}
