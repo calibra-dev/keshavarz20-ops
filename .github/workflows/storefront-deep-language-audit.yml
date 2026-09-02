@@ -27,17 +27,20 @@ jobs:
           set -euo pipefail
           mkdir -p storefront-deep-language-audit-results
           python3 - <<'PY'
-          import json, pathlib, re, urllib.parse, urllib.request, urllib.error, time
+          import json, pathlib, urllib.parse, urllib.request, urllib.error, time
           markers=[
             'روش تدوین','محدودیت اطلاعات','آخرین بازبینی','سطح اطمینان',
             'بدون عدد فنی حدسی','دوز حدسی','حدس زده نشده','حدس نزده',
             'صداقت دوز','مبنای اعداد','داده فعلی فروشگاه','اطلاعات فعلی ترکیب',
-            'از تصویر فعلی','استخراج شدند','استخراج شد','با منابع دانشگاهی بررسی',
-            'با منابع رسمی بررسی','منابع رسمی در دسترس','نیازمند پشت برچسب',
-            'نیازمند پشت بسته','بدون پشت بسته','بدون کاتالوگ رسمی',
-            'کاتالوگ رسمی همان سری','قابل تطبیق با همین مدل','ثبت‌شده در فروشگاه',
+            'از تصویر فعلی محصول استخراج','از تصویر فعلی بسته‌بندی استخراج',
+            'از کاتالوگ ارسالی استخراج','از کاتالوگ رسمی استخراج',
+            'با منابع دانشگاهی بررسی','با منابع رسمی بررسی','منابع رسمی در دسترس',
+            'نیازمند پشت برچسب','نیازمند پشت بسته','بدون پشت بسته','بدون کاتالوگ رسمی',
+            'کاتالوگ رسمی همان سری','کاتالوگ رسمی قابل تطبیق',
+            'قابل تطبیق با همین مدل','ثبت‌شده در فروشگاه',
             'شماره ثبت و کشور سازنده باید','شماره ثبت و دوز رسمی نیازمند',
-            'در عنوان فعلی سایز','بدون مشاهده مشخصات','تأییدنشده حذف','اعداد قدیمی'
+            'در عنوان فعلی سایز','بدون مشاهده مشخصات','تأییدنشده حذف','اعداد قدیمی',
+            'کنترل صحت مشخصات','مشخصه قطعی این مدل در فروشگاه'
           ]
           reqs=[x.strip() for x in pathlib.Path('/tmp/requests.txt').read_text().splitlines() if x.strip()]
           for req in reqs:
@@ -46,7 +49,7 @@ jobs:
                   qs=urllib.parse.urlencode({'status':'publish','per_page':100,'page':page,'_fields':'id,link,title,content,excerpt'})
                   url='https://keshavarz20.com/wp-json/wp/v2/product?'+qs
                   try:
-                      r=urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Keshavarz20DeepLanguageAudit/1.0'}),timeout=45)
+                      r=urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Keshavarz20DeepLanguageAudit/1.1'}),timeout=45)
                       batch=json.loads(r.read().decode('utf-8'))
                   except urllib.error.HTTPError as e:
                       body=e.read().decode('utf-8','replace')
