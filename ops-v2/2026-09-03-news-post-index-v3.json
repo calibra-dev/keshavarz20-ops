@@ -1,0 +1,6 @@
+{
+  "mode": "list",
+  "resource": "post",
+  "per_page": 100,
+  "page": 1
+}
