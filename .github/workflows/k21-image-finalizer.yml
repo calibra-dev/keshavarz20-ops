@@ -1,0 +1,72 @@
+name: K21 Stable Product Image Metadata Finalizer
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'k21-image-finalizer-requests/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: k21-stable-image-finalizer
+  cancel-in-progress: false
+
+jobs:
+  finalize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Resolve request
+        id: req
+        shell: bash
+        run: |
+          set -euo pipefail
+          req=$(git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'k21-image-finalizer-requests/*.json' | tail -n 1 || true)
+          if [[ -z "$req" ]]; then req=$(find k21-image-finalizer-requests -maxdepth 1 -type f -name '*.json' | sort | tail -n 1); fi
+          test -n "$req"
+          name=$(basename "$req" .json)
+          mkdir -p "k21-image-finalizer-results/$name"
+          python3 - "$req" > /tmp/args.txt <<'PY'
+          import json,sys
+          r=json.load(open(sys.argv[1],encoding='utf-8'))
+          paths=r.get('summary_paths') or []
+          if not paths: raise SystemExit('summary_paths missing')
+          for p in paths: print(p)
+          PY
+          echo "request=$req" >> "$GITHUB_OUTPUT"
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+      - name: Validate finalizer
+        run: python3 -m py_compile tools/k21_image_metadata_finalizer.py
+      - name: Finalize image metadata and resolve shared attachments
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mapfile -t summaries < /tmp/args.txt
+          out="k21-image-finalizer-results/${{ steps.req.outputs.name }}/summary.json"
+          python3 tools/k21_image_metadata_finalizer.py "$out" "${summaries[@]}"
+      - name: Commit final-state image QA
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- k21-image-finalizer-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add k21-image-finalizer-results/
+          git commit -m 'seo: record stable product image metadata QA'
+          for attempt in 1 2 3 4; do
+            git fetch origin main
+            if git rebase origin/main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort >/dev/null 2>&1 || true
+            sleep $((attempt*2))
+          done
+          exit 1
