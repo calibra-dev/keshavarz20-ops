@@ -1,10 +1,11 @@
 {
   "ok": true,
+  "full_exclusion_guard": true,
   "start_priority": 122,
   "end_priority": 171,
   "count": 50,
-  "excluded_urls": 50,
-  "eligible_candidates": 200,
+  "excluded_urls": 70,
+  "eligible_candidates": 189,
   "selection": [
     {
       "priority": 122,
@@ -560,86 +561,6 @@
     },
     {
       "priority": 155,
-      "id": 140373,
-      "title": "اتصال ماده آبلوله 110 میلیمتر",
-      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
-      "family": "اتصال رزوه‌ای",
-      "impact_score": 125,
-      "reasons": [
-        "missing_excerpt",
-        "missing_yoast_title",
-        "no_h2",
-        "no_faq",
-        "legacy_mentions",
-        "meta_over_180"
-      ]
-    },
-    {
-      "priority": 156,
-      "id": 135499,
-      "title": "اتصال ماده آبلوله 2 × 75",
-      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-2-75/",
-      "family": "اتصال رزوه‌ای",
-      "impact_score": 125,
-      "reasons": [
-        "missing_excerpt",
-        "missing_yoast_title",
-        "no_h2",
-        "no_faq",
-        "legacy_mentions",
-        "meta_over_180"
-      ]
-    },
-    {
-      "priority": 157,
-      "id": 135483,
-      "title": "اتصال ماده آبلوله 25 میلیمتر",
-      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-25-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-2/",
-      "family": "اتصال رزوه‌ای",
-      "impact_score": 125,
-      "reasons": [
-        "missing_excerpt",
-        "missing_yoast_title",
-        "no_h2",
-        "no_faq",
-        "legacy_mentions",
-        "meta_over_180"
-      ]
-    },
-    {
-      "priority": 158,
-      "id": 134980,
-      "title": "اتصال ماده آبلوله 32 میلیمتر",
-      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-32-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
-      "family": "اتصال رزوه‌ای",
-      "impact_score": 125,
-      "reasons": [
-        "missing_excerpt",
-        "missing_yoast_title",
-        "no_h2",
-        "no_faq",
-        "legacy_mentions",
-        "meta_over_180"
-      ]
-    },
-    {
-      "priority": 159,
-      "id": 140374,
-      "title": "اتصال ماده آبلوله 3× 90",
-      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-3-x-90/",
-      "family": "اتصال رزوه‌ای",
-      "impact_score": 125,
-      "reasons": [
-        "missing_excerpt",
-        "missing_yoast_title",
-        "no_h2",
-        "no_faq",
-        "legacy_mentions",
-        "meta_over_180"
-      ]
-    },
-    {
-      "priority": 160,
       "id": 134982,
       "title": "اتصال ماده آبلوله 75 میلیمتر",
       "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
@@ -655,7 +576,7 @@
       ]
     },
     {
-      "priority": 161,
+      "priority": 156,
       "id": 140385,
       "title": "اتصال نر 32 میلیمتر",
       "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%86%d8%b1-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-32-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
@@ -671,7 +592,7 @@
       ]
     },
     {
-      "priority": 162,
+      "priority": 157,
       "id": 140400,
       "title": "بوشن رزوه ای پلیمری 2 اینچ ویسپار (پایا) u-pvc",
       "url": "https://keshavarz20.com/product/%d8%a8%d9%88%d8%b4%d9%86-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%d9%8a%d9%85%d8%b1%d9%8a-2-%d8%a7%db%8c%d9%86%da%86-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%d9%8a%d8%a7-u-pvc/",
@@ -687,7 +608,7 @@
       ]
     },
     {
-      "priority": 163,
+      "priority": 158,
       "id": 135130,
       "title": "کمربند انشعاب نخ دار (لی فلت) سایز 2 اینچ",
       "url": "https://keshavarz20.com/product/%d9%83%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%84%d9%8a-%d9%81%d9%84%d8%aa-2-%d8%a7%db%8c%d9%86%da%86/",
@@ -703,7 +624,7 @@
       ]
     },
     {
-      "priority": 164,
+      "priority": 159,
       "id": 140589,
       "title": "کمربند پلیمری پلی رود \"1/2*40mm",
       "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-1-240mm/",
@@ -719,7 +640,7 @@
       ]
     },
     {
-      "priority": 165,
+      "priority": 160,
       "id": 140005,
       "title": "تبدیل دنده ای پلیمری 1 * 1.1/2 اینچ",
       "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-1-1-2-%d8%a7%db%8c%d9%86%da%86/",
@@ -735,7 +656,7 @@
       ]
     },
     {
-      "priority": 166,
+      "priority": 161,
       "id": 135138,
       "title": "تبدیل دنده ای پلیمری 1 * 2 اینچ",
       "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-2-%d8%a7%db%8c%d9%86%da%86/",
@@ -751,7 +672,7 @@
       ]
     },
     {
-      "priority": 167,
+      "priority": 162,
       "id": 140418,
       "title": "تبدیل دنده ای پلیمری 1.1/2*2 اینچ (50*63 میلیمتر)",
       "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-1-2-38/",
@@ -767,7 +688,7 @@
       ]
     },
     {
-      "priority": 168,
+      "priority": 163,
       "id": 140415,
       "title": "تبدیل دنده ای پلیمری 1/2 * 3/4 اینچ (20*25 میلیمتر)",
       "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-2-3-4-%d8%a7%db%8c%d9%86%da%86/",
@@ -783,7 +704,7 @@
       ]
     },
     {
-      "priority": 169,
+      "priority": 164,
       "id": 140417,
       "title": "تبدیل دنده ای پلیمری 1/2*1 اینچ (20*32 میلیمتر)",
       "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-2-1-%d8%a7%db%8c%d9%86%da%86/",
@@ -799,7 +720,7 @@
       ]
     },
     {
-      "priority": 170,
+      "priority": 165,
       "id": 140419,
       "title": "تبدیل دنده ای پلیمری 2 * 3 اینچ (63*90 میلیمتر)",
       "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2-3-%d8%a7%db%8c%d9%86%da%86/",
@@ -815,11 +736,91 @@
       ]
     },
     {
-      "priority": 171,
+      "priority": 166,
       "id": 140416,
       "title": "تبدیل دنده ای پلیمری 2.1/2 * 3 اینچ (75*90 میلیمتر)",
       "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2-1-2-3-%d8%a7%db%8c%d9%86%da%86/",
       "family": "تبدیل",
+      "impact_score": 125,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 167,
+      "id": 140004,
+      "title": "تبدیل دنده ای پلیمری 3/4 * 1 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-3-4-1-%d8%a7%db%8c%d9%86%da%86/",
+      "family": "تبدیل",
+      "impact_score": 125,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 168,
+      "id": 140420,
+      "title": "تبدیل دنده ای پلیمری 3/4 * 1.1/2 اینچ (25*50 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-3-4-1-1-2-%d8%a7%db%8c%d9%86%da%86/",
+      "family": "تبدیل",
+      "impact_score": 125,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 169,
+      "id": 135163,
+      "title": "درپوش انتهایی پیچی 40 میلیمتر پلی اتیلن",
+      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%a7%d9%86%d8%aa%d9%87%d8%a7%db%8c%db%8c-%d9%be%db%8c%da%86%db%8c-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-40-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "family": "درپوش",
+      "impact_score": 125,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 170,
+      "id": 135151,
+      "title": "درپوش انتهایی پیچی 75 میلیمتر پلی اتیلن",
+      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%a7%d9%86%d8%aa%d9%87%d8%a7%db%8c%db%8c-%d9%be%db%8c%da%86%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "family": "درپوش",
+      "impact_score": 125,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 171,
+      "id": 135092,
+      "title": "درپوش رزوه ای پلیمری 1 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-%d8%a7%db%8c%d9%86%da%86/",
+      "family": "درپوش",
       "impact_score": 125,
       "reasons": [
         "missing_excerpt",
