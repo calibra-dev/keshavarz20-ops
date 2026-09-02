@@ -1,0 +1,24 @@
+{
+  "batch": [
+    {"mode":"inspect","resource":"product","id":141523,"changes":{}},
+    {"mode":"inspect","resource":"product","id":141518,"changes":{}},
+    {"mode":"inspect","resource":"product","id":141517,"changes":{}},
+    {"mode":"inspect","resource":"product","id":141516,"changes":{}},
+    {"mode":"inspect","resource":"product","id":141515,"changes":{}},
+    {"mode":"inspect","resource":"product","id":135856,"changes":{}},
+    {"mode":"inspect","resource":"product","id":135854,"changes":{}},
+    {"mode":"inspect","resource":"product","id":135523,"changes":{}},
+    {"mode":"inspect","resource":"product","id":135525,"changes":{}},
+    {"mode":"inspect","resource":"product","id":135527,"changes":{}},
+    {"mode":"inspect","resource":"product","id":135529,"changes":{}},
+    {"mode":"inspect","resource":"product","id":135531,"changes":{}},
+    {"mode":"inspect","resource":"product","id":135533,"changes":{}},
+    {"mode":"inspect","resource":"product","id":135699,"changes":{}},
+    {"mode":"inspect","resource":"product","id":135701,"changes":{}},
+    {"mode":"inspect","resource":"product","id":140373,"changes":{}},
+    {"mode":"inspect","resource":"product","id":135499,"changes":{}},
+    {"mode":"inspect","resource":"product","id":135483,"changes":{}},
+    {"mode":"inspect","resource":"product","id":140374,"changes":{}},
+    {"mode":"inspect","resource":"product","id":134980,"changes":{}}
+  ]
+}
