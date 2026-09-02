@@ -1,0 +1,8 @@
+{
+  "batch_path": "priority72-121-batches/2026-09-03-p72-p121-refresh-v2.json",
+  "success_summary_path": "priority72-121-results/2026-09-03-p72-p121-refresh-v2/summary.json",
+  "start_priority": 72,
+  "end_priority": 121,
+  "count": 50,
+  "mode": "run only if original 50-of-50 health summary is absent or failing"
+}
