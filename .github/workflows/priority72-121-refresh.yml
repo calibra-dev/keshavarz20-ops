@@ -1,0 +1,73 @@
+name: Priority 72-121 Product SEO Refresh
+
+on:
+  push:
+    paths:
+      - 'priority72-121-batches/*.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-product-priority72-121
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Validate builder
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m py_compile tools/priority72_121_refresh_builder.py
+
+      - name: Find changed batches
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ '${{ github.event_name }}' == 'workflow_dispatch' ]]; then
+            find priority72-121-batches -maxdepth 1 -type f -name '*.json' | sort > /tmp/batches.txt
+          else
+            git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'priority72-121-batches/*.json' > /tmp/batches.txt
+          fi
+          test -s /tmp/batches.txt
+          cat /tmp/batches.txt
+
+      - name: Refresh products and validate live site
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          K20_CATALOG: catalog-audit-results/2026-09-02-full-published-products-fast.json
+        run: |
+          set -euo pipefail
+          mkdir -p priority72-121-results
+          while IFS= read -r batch; do
+            [[ -z "$batch" ]] && continue
+            name=$(basename "$batch" .json)
+            out="priority72-121-results/$name"
+            rm -rf "$out" && mkdir -p "$out"
+            python3 tools/priority72_121_refresh_builder.py "$batch" "$out"
+          done < /tmp/batches.txt
+
+      - name: Commit product validation results
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- priority72-121-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add priority72-121-results/
+          git commit -m 'seo: record P72-P121 refresh and health results'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
