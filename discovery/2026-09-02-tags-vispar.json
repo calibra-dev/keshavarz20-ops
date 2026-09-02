@@ -1,0 +1,4 @@
+{
+  "path": "/wp-json/wp/v2/product_tag?search=%D9%88%DB%8C%D8%B3%D9%BE%D8%A7%D8%B1&per_page=100",
+  "purpose": "Read-only lookup of existing Vispar product tags; avoid duplicate tag creation."
+}
