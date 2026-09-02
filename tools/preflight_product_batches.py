@@ -33,8 +33,36 @@ def direct_spec_keys(fn_name):
                 keys.add(sl.value)
     return keys
 
-required = {fam: direct_spec_keys(fn) for fam, fn in family_map.items()}
-print('Builder family schema:')
+def called_local_functions(fn_name):
+    node = func_nodes.get(fn_name)
+    if not node:
+        return set()
+    names = set()
+    for n in ast.walk(node):
+        if isinstance(n, ast.Call) and isinstance(n.func, ast.Name) and n.func.id in func_nodes:
+            names.add(n.func.id)
+    return names
+
+def recursive_spec_keys(fn_name, seen=None):
+    if seen is None:
+        seen = set()
+    if fn_name in seen:
+        return set()
+    seen.add(fn_name)
+    keys = set(direct_spec_keys(fn_name))
+    for callee in called_local_functions(fn_name):
+        keys.update(recursive_spec_keys(callee, seen))
+    return keys
+
+# Keys referenced directly by process() are required for every product.
+common_required = direct_spec_keys('process')
+required = {
+    fam: common_required | recursive_spec_keys(fn)
+    for fam, fn in family_map.items()
+}
+
+print('Builder common schema:', sorted(common_required))
+print('Builder family schema including helper dependencies:')
 for fam in sorted(required):
     print(f'  {fam}: {sorted(required[fam])}')
 
@@ -42,14 +70,26 @@ errors = []
 for batch_name in sys.argv[2:]:
     batch_path = Path(batch_name)
     data = json.loads(batch_path.read_text(encoding='utf-8'))
-    for i, spec in enumerate(data.get('products', []), 1):
+    products = data.get('products', [])
+    if not isinstance(products, list) or not products:
+        errors.append(f'{batch_path}: products must be a non-empty list')
+        continue
+    seen_ids = set()
+    for i, spec in enumerate(products, 1):
+        if not isinstance(spec, dict):
+            errors.append(f'{batch_path}: product #{i} is not an object')
+            continue
+        pid = spec.get('id')
+        if pid in seen_ids:
+            errors.append(f'{batch_path}: duplicate product id={pid}')
+        seen_ids.add(pid)
         fam = spec.get('family')
         if fam not in required:
-            errors.append(f'{batch_path}: product #{i} id={spec.get("id")} unknown family={fam!r}')
+            errors.append(f'{batch_path}: product #{i} id={pid} unknown family={fam!r}')
             continue
         missing = sorted(k for k in required[fam] if k not in spec)
         if missing:
-            errors.append(f'{batch_path}: product #{i} id={spec.get("id")} family={fam} missing={missing}')
+            errors.append(f'{batch_path}: product #{i} id={pid} family={fam} missing={missing}')
 
 if errors:
     print('\nPRECHECK FAILED:')
