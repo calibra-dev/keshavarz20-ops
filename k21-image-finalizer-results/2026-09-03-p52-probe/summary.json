@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "requested": 1,
+  "processed": 1,
+  "passed": 1,
+  "errors": [],
+  "catalog_products_scanned": 677,
+  "cloned_for_shared_attachment": 0,
+  "updated_in_place_unique_attachment": 1,
+  "full_metadata_verified": 1,
+  "stable_alt_verified": 1,
+  "protected_fields_verified": 1,
+  "products": [
+    {
+      "priority": 52,
+      "id": 134980,
+      "title": "اتصال ماده آبلوله 32 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-32-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139862,
+      "final_attachment": 139862,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول اتصال ماده آبلوله 32 میلیمتر",
+        "title": "اتصال ماده آبلوله 32 میلیمتر",
+        "caption": "تصویر محصول اتصال ماده آبلوله 32 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول اتصال ماده آبلوله 32 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    }
+  ]
+}
