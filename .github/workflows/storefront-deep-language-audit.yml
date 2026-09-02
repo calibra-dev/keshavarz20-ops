@@ -1,0 +1,86 @@
+name: Storefront Deep Language Audit
+
+on:
+  push:
+    paths:
+      - 'storefront-deep-language-audit/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Find changed audit requests
+        shell: bash
+        run: |
+          set -euo pipefail
+          git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'storefront-deep-language-audit/*.json' > /tmp/requests.txt
+      - name: Scan all published products for editorial/process language
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p storefront-deep-language-audit-results
+          python3 - <<'PY'
+          import json, pathlib, re, urllib.parse, urllib.request, urllib.error, time
+          markers=[
+            'روش تدوین','محدودیت اطلاعات','آخرین بازبینی','سطح اطمینان',
+            'بدون عدد فنی حدسی','دوز حدسی','حدس زده نشده','حدس نزده',
+            'صداقت دوز','مبنای اعداد','داده فعلی فروشگاه','اطلاعات فعلی ترکیب',
+            'از تصویر فعلی','استخراج شدند','استخراج شد','با منابع دانشگاهی بررسی',
+            'با منابع رسمی بررسی','منابع رسمی در دسترس','نیازمند پشت برچسب',
+            'نیازمند پشت بسته','بدون پشت بسته','بدون کاتالوگ رسمی',
+            'کاتالوگ رسمی همان سری','قابل تطبیق با همین مدل','ثبت‌شده در فروشگاه',
+            'شماره ثبت و کشور سازنده باید','شماره ثبت و دوز رسمی نیازمند',
+            'در عنوان فعلی سایز','بدون مشاهده مشخصات','تأییدنشده حذف','اعداد قدیمی'
+          ]
+          reqs=[x.strip() for x in pathlib.Path('/tmp/requests.txt').read_text().splitlines() if x.strip()]
+          for req in reqs:
+              hits=[]; page=1; total=0
+              while True:
+                  qs=urllib.parse.urlencode({'status':'publish','per_page':100,'page':page,'_fields':'id,link,title,content,excerpt'})
+                  url='https://keshavarz20.com/wp-json/wp/v2/product?'+qs
+                  try:
+                      r=urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Keshavarz20DeepLanguageAudit/1.0'}),timeout=45)
+                      batch=json.loads(r.read().decode('utf-8'))
+                  except urllib.error.HTTPError as e:
+                      body=e.read().decode('utf-8','replace')
+                      try: obj=json.loads(body)
+                      except Exception: obj={}
+                      if e.code==400 and obj.get('code')=='rest_post_invalid_page_number': break
+                      raise
+                  if not batch: break
+                  total+=len(batch)
+                  for p in batch:
+                      content=(p.get('content') or {}).get('rendered','')
+                      excerpt=(p.get('excerpt') or {}).get('rendered','')
+                      text=content+'\n'+excerpt
+                      found=[m for m in markers if m in text]
+                      if found:
+                          contexts=[]
+                          for m in found:
+                              pos=text.find(m)
+                              contexts.append({'marker':m,'context':text[max(0,pos-220):min(len(text),pos+420)]})
+                          hits.append({'id':p['id'],'title':(p.get('title') or {}).get('rendered',''),'url':p.get('link',''),'markers':found,'contexts':contexts})
+                  page+=1; time.sleep(.12)
+              out={'ok':True,'published_total':total,'matched_count':len(hits),'markers':markers,'products':hits}
+              path=pathlib.Path('storefront-deep-language-audit-results')/(pathlib.Path(req).stem+'.json')
+              path.write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+      - name: Commit audit results
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- storefront-deep-language-audit-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add storefront-deep-language-audit-results/
+          git commit -m "audit: record deep storefront language scan"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
