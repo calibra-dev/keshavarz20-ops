@@ -20,58 +20,96 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p sitewide-audit-results /tmp/sitewide-rows
-          for request in $(git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'sitewide-audit/*.json'); do
-            name=$(basename "$request" .json)
-            curl -fsSL --connect-timeout 15 --max-time 60 'https://keshavarz20.com/sitemap_index.xml' -o /tmp/sitemap-index.xml
-            grep -oE '<loc>[^<]+' /tmp/sitemap-index.xml | sed 's#<loc>##' > /tmp/sitemaps.all
-            grep -vE '/product-sitemap[^/]*\.xml$' /tmp/sitemaps.all > /tmp/sitemaps.txt
-            : > /tmp/urls.txt
-            while IFS= read -r sm; do
-              [[ -z "$sm" ]] && continue
-              f="/tmp/sm-$(echo "$sm" | sha256sum | cut -c1-12).xml"
-              curl -fsSL --connect-timeout 15 --max-time 60 "$sm" -o "$f" || continue
-              grep -oE '<loc>[^<]+' "$f" | sed 's#<loc>##' >> /tmp/urls.txt || true
-            done < /tmp/sitemaps.txt
-            sort -u /tmp/urls.txt -o /tmp/urls.txt
+          mkdir -p sitewide-audit-results
+          export BEFORE='${{ github.event.before }}'
+          export AFTER='${{ github.sha }}'
+          python3 - <<'PY'
+          import concurrent.futures, html, json, os, re, subprocess, urllib.request
+          import xml.etree.ElementTree as ET
+          from datetime import datetime, timezone
+          from pathlib import Path
 
-            audit_one() {
-              url="$1"
-              key=$(printf '%s' "$url" | sha256sum | cut -c1-20)
-              body="/tmp/body-${key}.html"
-              hdr="/tmp/hdr-${key}.txt"
-              code=$(curl -sSL --connect-timeout 15 --max-time 40 -D "$hdr" -o "$body" -w '%{http_code}' "$url" || true)
-              title=$(grep -Eio '<title[^>]*>[^<]*</title>' "$body" | head -1 | sed -E 's#</?title[^>]*>##Ig' || true)
-              canonical=$(grep -Eio '<link[^>]+rel=["'"']canonical["'"'][^>]*>' "$body" | head -1 | sed -nE 's/.*href=["'"']([^"'"']+).*/\1/p' || true)
-              robots=$(grep -Eio '<meta[^>]+name=["'"']robots["'"'][^>]*>' "$body" | head -1 | sed -nE 's/.*content=["'"']([^"'"']+).*/\1/p' || true)
-              h1=$(grep -Eio '<h1([ >])' "$body" | wc -l | tr -d ' ' || true)
-              legacy=$(grep -Eio '(baran\.keshavarz20\.com|irankesht\.keshavarz20\.com|فروشگاه باران|فروشگاه ایران کشت)' "$body" | wc -l | tr -d ' ' || true)
-              noindex=0; printf '%s' "$robots" | grep -Eiq 'noindex' && noindex=1 || true
-              jq -nc --arg url "$url" --arg code "${code:-0}" --arg title "$title" --arg canonical "$canonical" --arg robots "$robots" --argjson h1 "${h1:-0}" --argjson legacy "${legacy:-0}" --argjson noindex "$noindex" '{url:$url,http_code:($code|tonumber),title:$title,canonical:$canonical,robots:$robots,h1_count:$h1,legacy_mentions:$legacy,noindex:$noindex}' > "/tmp/sitewide-rows/${key}.json"
-              rm -f "$body" "$hdr"
-            }
-            export -f audit_one
-            cat /tmp/urls.txt | xargs -P6 -I{} bash -c 'audit_one "$1"' _ '{}'
-            jq -s --arg generated_at "$(date -u +'%Y-%m-%dT%H:%M:%SZ')" --slurpfile sitemap_lines <(jq -Rn '[inputs]' < /tmp/sitemaps.txt) '{
-              ok:true,generated_at:$generated_at,
-              sitemap_count:($sitemap_lines[0]|length),
-              audited_url_count:length,
-              summary:{
-                non_200:(map(select(.http_code!=200))|length),
-                missing_title:(map(select(.title==""))|length),
-                missing_canonical:(map(select(.canonical==""))|length),
-                no_h1:(map(select(.h1_count==0))|length),
-                multiple_h1:(map(select(.h1_count>1))|length),
-                noindex_in_sitemap:(map(select(.noindex==1))|length),
-                legacy_brand_mentions:(map(select(.legacy_mentions>0))|length)
-              },
-              bad_status:(map(select(.http_code!=200))|.[0:50]),
-              noindex_in_sitemap:(map(select(.noindex==1))|.[0:50]),
-              missing_canonical:(map(select(.canonical==""))|.[0:50]),
-              legacy_pages:(map(select(.legacy_mentions>0))|sort_by(-.legacy_mentions)|.[0:50]),
-              urls:.
-            }' /tmp/sitewide-rows/*.json > "sitewide-audit-results/${name}.json"
-          done
+          changed = subprocess.check_output([
+              'git','diff','--name-only',os.environ['BEFORE'],os.environ['AFTER'],'--','sitewide-audit/*.json'
+          ], text=True).splitlines()
+          ua = {'User-Agent':'Keshavarz20-Site-Audit/1.0'}
+
+          def get(url, timeout=40):
+              req = urllib.request.Request(url, headers=ua)
+              try:
+                  with urllib.request.urlopen(req, timeout=timeout) as r:
+                      return int(r.status), r.geturl(), r.read().decode('utf-8','replace')
+              except Exception as e:
+                  code = getattr(e, 'code', 0) or 0
+                  try:
+                      body = e.read().decode('utf-8','replace')
+                  except Exception:
+                      body = ''
+                  return int(code), url, body
+
+          def locs(xml_text):
+              try:
+                  root = ET.fromstring(xml_text)
+                  return [el.text.strip() for el in root.iter() if el.tag.endswith('loc') and el.text]
+              except Exception:
+                  return re.findall(r'<loc>\s*([^<]+)\s*</loc>', xml_text, flags=re.I)
+
+          def audit(url):
+              code, final_url, body = get(url)
+              title_m = re.search(r'<title[^>]*>(.*?)</title>', body, flags=re.I|re.S)
+              title = html.unescape(re.sub(r'<[^>]+>',' ', title_m.group(1))).strip() if title_m else ''
+              can_m = re.search(r'<link[^>]+rel=["\']canonical["\'][^>]*href=["\']([^"\']+)', body, flags=re.I)
+              if not can_m:
+                  can_m = re.search(r'<link[^>]+href=["\']([^"\']+)["\'][^>]+rel=["\']canonical["\']', body, flags=re.I)
+              canonical = html.unescape(can_m.group(1)).strip() if can_m else ''
+              rob_m = re.search(r'<meta[^>]+name=["\']robots["\'][^>]*content=["\']([^"\']+)', body, flags=re.I)
+              if not rob_m:
+                  rob_m = re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+name=["\']robots["\']', body, flags=re.I)
+              robots = rob_m.group(1).strip() if rob_m else ''
+              return {
+                  'url': url, 'final_url': final_url, 'http_code': code, 'title': title,
+                  'canonical': canonical, 'robots': robots,
+                  'h1_count': len(re.findall(r'<h1(?:\s|>)', body, flags=re.I)),
+                  'legacy_mentions': len(re.findall(r'baran\.keshavarz20\.com|irankesht\.keshavarz20\.com|فروشگاه باران|فروشگاه ایران کشت', body, flags=re.I)),
+                  'noindex': 1 if 'noindex' in robots.lower() else 0,
+              }
+
+          for req_path in changed:
+              name = Path(req_path).stem
+              code, _, index_xml = get('https://keshavarz20.com/sitemap_index.xml', 60)
+              if code != 200:
+                  raise SystemExit(f'sitemap index HTTP {code}')
+              sitemap_urls = [u for u in locs(index_xml) if not re.search(r'/product-sitemap[^/]*\.xml$', u)]
+              urls = []
+              for sm in sitemap_urls:
+                  scode, _, sx = get(sm, 60)
+                  if scode == 200:
+                      urls.extend(locs(sx))
+              urls = sorted(set(urls))
+              with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+                  rows = list(ex.map(audit, urls))
+              out = {
+                  'ok': True,
+                  'generated_at': datetime.now(timezone.utc).isoformat(),
+                  'sitemap_count': len(sitemap_urls),
+                  'audited_url_count': len(rows),
+                  'summary': {
+                      'non_200': sum(r['http_code'] != 200 for r in rows),
+                      'missing_title': sum(not r['title'] for r in rows),
+                      'missing_canonical': sum(not r['canonical'] for r in rows),
+                      'no_h1': sum(r['h1_count'] == 0 for r in rows),
+                      'multiple_h1': sum(r['h1_count'] > 1 for r in rows),
+                      'noindex_in_sitemap': sum(r['noindex'] == 1 for r in rows),
+                      'legacy_brand_mentions': sum(r['legacy_mentions'] > 0 for r in rows),
+                  },
+                  'bad_status': [r for r in rows if r['http_code'] != 200][:50],
+                  'noindex_in_sitemap': [r for r in rows if r['noindex'] == 1][:50],
+                  'missing_canonical': [r for r in rows if not r['canonical']][:50],
+                  'legacy_pages': sorted([r for r in rows if r['legacy_mentions'] > 0], key=lambda r:-r['legacy_mentions'])[:50],
+                  'urls': rows,
+              }
+              Path(f'sitewide-audit-results/{name}.json').write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding='utf-8')
+          PY
       - name: Commit audit
         shell: bash
         run: |
