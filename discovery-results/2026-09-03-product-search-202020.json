@@ -1,0 +1,1156 @@
+{
+  "http_code": 200,
+  "request_file": "discovery/2026-09-03-product-search-202020.json",
+  "path": "/wp-json/wc/store/v1/products?search=20-20-20&per_page=12",
+  "response": [
+    {
+      "id": 142973,
+      "name": "کود 20-20-20 شنژن ( SHENZHEN) 10 کیلوگرمی",
+      "slug": "shenzhen-%da%a9%d9%88%d8%af-20-20-20-%d8%b4%d9%86%da%98%d9%86",
+      "parent": 0,
+      "type": "simple",
+      "variation": "",
+      "permalink": "https://keshavarz20.com/product/shenzhen-%da%a9%d9%88%d8%af-20-20-20-%d8%b4%d9%86%da%98%d9%86/",
+      "sku": "",
+      "short_description": "<div class=\"elementor-element elementor-element-8c02901 elementor-widget elementor-widget-heading\" data-id=\"8c02901\" data-element_type=\"widget\" data-widget_type=\"heading.default\">\n<div class=\"elementor-widget-container\">\n<h2 class=\"elementor-heading-title elementor-size-default\">ویژگی محصولات</h2>\n</div>\n</div>\n<div class=\"elementor-element elementor-element-c737d64 elementor-widget elementor-widget-wd_text_block\" data-id=\"c737d64\" data-element_type=\"widget\" data-widget_type=\"wd_text_block.default\">\n<div class=\"elementor-widget-container\">\n<div class=\"wd-text-block reset-last-child text-right\">\n<p>ظاهر کریستالی، کاملا محلول در آب و بدون ته نشینی</p>\n<p>قابل استفاده در تمامی سیستم های آبیاری (تحت فشار یا غرقابی)</p>\n<p>تامین تمامی احتیاجات کودی (به علت دارا بودن عناصر ماکرو و میکرو)</p>\n<p>قابلیت استفاده بصورت محلولپاشی (دارا بودن حلالیت بالا)</p>\n<p>رشد اندام های سبز و افزایش سبزینگی گیاه و فتوسنتز بهتر و بیشتر پس از مصرف</p>\n<p>افزایش میزان باردهی گیاه</p>\n<p>جذب سریع از طریق برگ و ریشه از طریق محلولپاشی و آبیاری</p>\n<p>افزایش عملکرد و کیفیت محصول (افزایش تناژ)</p>\n<p>قابلیت اختلاط: از اختلاط این کود با سموم مسی و روغن های معدنی اجتناب نمایید.</p>\n</div>\n</div>\n</div>",
+      "description": "<p>کود سه بیست SHENZHEN با شکل ظاهری کاملا کریستال به همراه ریزمغذی ها (TE)، آمینو اسید و جلبک با حلالیت بسیار بالا، قابل مصرف در کلیه سیستم های آبیاری (غرقابی، بارانی و قطره ای) و به صورت محلول پاشی نیز قابل استفاده است. این محصول علاوه بر اینکه باعث رشد گیاه و افزایش حاصلخیزی خاک شده، از کمبود عناصر غذایی نیز جلوگیری می کند.</p>\n<p>نیتروژن (N) در رشد رویشی گیاه، فسفر (P) در ریشه زایی و توسعه ریشه و پتاسیم (K) در گل دهی، میوه دهی و مقاومت در برابر بیماری ها و افزایش کیفیت محصول نقش به سزایی دارد.</p>\n<p>آهن (Fe) در عمل فتوسنتز، تنفس گیاه، ساختمان بعضی آنزیم ها و بعضی از مواد رنگی؛ روی (Zn) در سنتز اسیدهای آمینه، افزایش تولید هورمون توکسین و افزایش تلقیح و باروری؛ بُر (B) در افزایش باروری و گیاهان، بهبود فرآیند تشکیل مغز دانه و فرآیند تشکیل گل و گرده افشانی نقش دارند. منیزیم (Mg) سازنده کلروفیل، فتوسنتز گیاه و انتقال قند از برگ به میوه موثر است . این محصول دارای PH اسیدی بوده (pH:4) که باعث جذب حداکثری عناصر مورد نیاز گیاهان می شود.</p>\n<ul>\n<li class=\"elementor-heading-title elementor-size-default\">\n<h4>تحت لیسانس</h4>\n</li>\n</ul>\n<div class=\"wd-negative-gap elementor-element elementor-element-d77ddac e-flex e-con-boxed wd-section-disabled e-con e-parent e-lazyloaded\" data-id=\"d77ddac\" data-element_type=\"container\" data-settings=\"{&quot;background_background&quot;:&quot;classic&quot;}\">\n<div class=\"e-con-inner\">\n<div class=\"elementor-element elementor-element-2302526 elementor-widget__width-auto elementor-widget elementor-widget-heading\" data-id=\"2302526\" data-element_type=\"widget\" data-widget_type=\"heading.default\">\n<div class=\"elementor-widget-container\">\n<p class=\"elementor-heading-title elementor-size-default\">هنگ کنگ</p>\n</div>\n</div>\n</div>\n</div>\n<ul>\n<li>\n<h4>نحوه مصرف:</h4>\n</li>\n</ul>\n<p>سبزیجات و صیفی جات (محلولپاشی): 4-2 کیلوگرم در هکتار</p>\n<p>سبزیجات و صیفی جات (آبیاری): 10-5 کیلوگرم در هکتار</p>\n<p>درختان میوه (محلولپاشی): 4-2 کیلوگرم در هزار لیتر آب</p>\n<p>درختان میوه (آبیاری): 10-5 کیلوگرم در هکتار</p>\n<table>\n<tbody>\n<tr>\n<td>نیتروژن</td>\n<td>20%</td>\n</tr>\n<tr>\n<td>فسفر</td>\n<td>20%</td>\n</tr>\n<tr>\n<td>پتاسیم</td>\n<td>20%</td>\n</tr>\n<tr>\n<td>بُر</td>\n<td>0/01%</td>\n</tr>\n<tr>\n<td>آهن</td>\n<td>0/02%</td>\n</tr>\n<tr>\n<td>منیزیم</td>\n<td>0/02%</td>\n</tr>\n<tr>\n<td>روی</td>\n<td>0/02%</td>\n</tr>\n<tr>\n<td>آمینو اسید+جلبک</td>\n<td>1%&gt;</td>\n</tr>\n</tbody>\n</table>\n<p>از دلایل خرید از <a href=\"https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona/\">کشاورز20</a> این است که تنوع محصولات این سایت بالا می باشد، خرید آسان صورت میگیرد،میتوانید هزینه هایتان را بهینه میکنید و همچنین از خدمات مشاوره بهره مند گردید.</p>",
+      "on_sale": true,
+      "prices": {
+        "price": "7677687",
+        "regular_price": "7834375",
+        "sale_price": "7677687",
+        "price_range": null,
+        "currency_code": "IRT",
+        "currency_symbol": "تومان",
+        "currency_minor_unit": 0,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ",",
+        "currency_prefix": "",
+        "currency_suffix": " تومان"
+      },
+      "price_html": "<div class=\"price\"><span class=\"discount\">2%</span><del aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\">7,834,375&nbsp;<span class=\"woocommerce-Price-currencySymbol\">تومان</span></span></del> <span class=\"screen-reader-text\">قیمت اصلی: 7,834,375&nbsp;تومان بود.</span><ins aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\">7,677,687&nbsp;<span class=\"woocommerce-Price-currencySymbol\">تومان</span></span></ins><span class=\"screen-reader-text\">قیمت فعلی: 7,677,687&nbsp;تومان.</span></div>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 142974,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/05/shenzhen20-20-20.KESHAVARZ20.jpg",
+          "thumbnail": "https://keshavarz20.com/wp-content/uploads/2025/05/shenzhen20-20-20.KESHAVARZ20-100x100.jpg",
+          "srcset": "https://keshavarz20.com/wp-content/uploads/2025/05/shenzhen20-20-20.KESHAVARZ20.jpg 800w, https://keshavarz20.com/wp-content/uploads/2025/05/shenzhen20-20-20.KESHAVARZ20-300x300.jpg 300w, https://keshavarz20.com/wp-content/uploads/2025/05/shenzhen20-20-20.KESHAVARZ20-150x150.jpg 150w, https://keshavarz20.com/wp-content/uploads/2025/05/shenzhen20-20-20.KESHAVARZ20-768x768.jpg 768w, https://keshavarz20.com/wp-content/uploads/2025/05/shenzhen20-20-20.KESHAVARZ20-100x100.jpg 100w, https://keshavarz20.com/wp-content/uploads/2025/05/shenzhen20-20-20.KESHAVARZ20-600x600.jpg 600w, https://keshavarz20.com/wp-content/uploads/2025/05/shenzhen20-20-20.KESHAVARZ20-64x64.jpg 64w",
+          "sizes": "(max-width: 800px) 100vw, 800px",
+          "thumbnail_srcset": "https://keshavarz20.com/wp-content/uploads/2025/05/shenzhen20-20-20.KESHAVARZ20-100x100.jpg 100w, https://keshavarz20.com/wp-content/uploads/2025/05/shenzhen20-20-20.KESHAVARZ20-300x300.jpg 300w, https://keshavarz20.com/wp-content/uploads/2025/05/shenzhen20-20-20.KESHAVARZ20-150x150.jpg 150w, https://keshavarz20.com/wp-content/uploads/2025/05/shenzhen20-20-20.KESHAVARZ20-768x768.jpg 768w, https://keshavarz20.com/wp-content/uploads/2025/05/shenzhen20-20-20.KESHAVARZ20-600x600.jpg 600w, https://keshavarz20.com/wp-content/uploads/2025/05/shenzhen20-20-20.KESHAVARZ20-64x64.jpg 64w, https://keshavarz20.com/wp-content/uploads/2025/05/shenzhen20-20-20.KESHAVARZ20.jpg 800w",
+          "thumbnail_sizes": "(max-width: 100px) 100vw, 100px",
+          "name": "shenzhen20-20-20.KESHAVARZ20",
+          "alt": ""
+        }
+      ],
+      "categories": [
+        {
+          "id": 997,
+          "name": "شنژن (shenzhen)",
+          "slug": "%d8%b4%d9%86%da%98%d9%86-shenzhen",
+          "link": "https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d8%b4%d9%86%da%98%d9%86-shenzhen/"
+        },
+        {
+          "id": 802,
+          "name": "كودهای کشاورزی",
+          "slug": "%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+          "link": "https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+        },
+        {
+          "id": 724,
+          "name": "محصولات کشاورزی",
+          "slug": "%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+          "link": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+        },
+        {
+          "id": 798,
+          "name": "نهاده های کشاورزی",
+          "slug": "%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+          "link": "https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+        }
+      ],
+      "tags": [
+        {
+          "id": 958,
+          "name": "20-20-20",
+          "slug": "20-20-20",
+          "link": "https://keshavarz20.com/product-tag/20-20-20/"
+        },
+        {
+          "id": 931,
+          "name": "Shenzhen",
+          "slug": "shenzhen",
+          "link": "https://keshavarz20.com/product-tag/shenzhen/"
+        },
+        {
+          "id": 934,
+          "name": "شنژن",
+          "slug": "%d8%b4%d9%86%da%98%d9%86",
+          "link": "https://keshavarz20.com/product-tag/%d8%b4%d9%86%da%98%d9%86/"
+        },
+        {
+          "id": 895,
+          "name": "کود",
+          "slug": "%da%a9%d9%88%d8%af",
+          "link": "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af/"
+        },
+        {
+          "id": 957,
+          "name": "کود سه بیست",
+          "slug": "%da%a9%d9%88%d8%af-%d8%b3%d9%87-%d8%a8%db%8c%d8%b3%d8%aa",
+          "link": "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%d8%b3%d9%87-%d8%a8%db%8c%d8%b3%d8%aa/"
+        }
+      ],
+      "brands": [
+        {
+          "id": 924,
+          "name": "شنژن Shenzhen",
+          "slug": "%d8%b4%d9%86%da%98%d9%86-shenzhen",
+          "link": "https://keshavarz20.com/product_brand/%d8%b4%d9%86%da%98%d9%86-shenzhen/"
+        }
+      ],
+      "attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "has_options": false,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "stock_availability": {
+        "text": "3 در انبار",
+        "class": "in-stock"
+      },
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "formatted_weight": "نامعلوم",
+      "formatted_dimensions": "نامعلوم",
+      "add_to_cart": {
+        "text": "افزودن به سبد خرید",
+        "description": "افزودن به سبد خرید: &ldquo;کود 20-20-20 شنژن ( SHENZHEN) 10 کیلوگرمی&rdquo;",
+        "url": "/wp-json/wc/store/v1/products?search=20-20-20&#038;per_page=12&#038;add-to-cart=142973",
+        "single_text": "افزودن به سبد خرید",
+        "minimum": 1,
+        "maximum": 3,
+        "multiple_of": 1
+      },
+      "is_password_protected": false,
+      "extensions": {
+        "woocommerce_google_analytics_integration": {
+          "identifier": "142973"
+        }
+      },
+      "_links": {
+        "self": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wc/store/v1/products/142973",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wc/store/v1/products"
+          }
+        ],
+        "related": [
+          {
+            "embeddable": true,
+            "href": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=142973&per_page=10"
+          }
+        ]
+      }
+    },
+    {
+      "id": 142923,
+      "name": "کود کامل NPK 20-20-20 بلونا 10 کیلویی (20-20-20 BELLONA)",
+      "slug": "%da%a9%d9%88%d8%af-%da%a9%d8%a7%d9%85%d9%84-20-20-20-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona",
+      "parent": 0,
+      "type": "simple",
+      "variation": "",
+      "permalink": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%da%a9%d8%a7%d9%85%d9%84-20-20-20-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona/",
+      "sku": "",
+      "short_description": "",
+      "description": "<p><a href=\"https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona/\">کود کامل NPK 20-20-20+TE</a> ، حاوی % 20 ازت (N)، 20% فسفر (P)، 20% پتاسیم (K) با فرمولاسیون کاملا متعادل می باشد و با عناصر ریزمغذی آهن، روی، منیزیم و منگنز غنی شده است که سبب توازن تغذیه گیاه در طول مراحل رشد می شود. عناصر ریزمغذی در این کود همگی به فرم کلات EDTA کاملا پایدار و همگی محلول در آب می باشند. نقش عناصر ریزمغذی در این محصول: آهن (Fe) در عمل فتوسنتز، تنفس گیاه، ساختمان بعضی آنزیم ها و بعضی از مواد رنگی؛ روی (Zn) در سنتز اسیدهای آمینه، افزایش تولید هورمون توکسین و افزایش تلقیح و باروری؛ بُر (B) در افزایش باروری در گیاهان، بهبود فرآیند تشکیل گل و گرده افشانی؛ منگنز (Mn) در تولید کلروفیل نقش اساسی دارد و متابولیسم ازت و واکنش های آبی فتوسنتز از این عنصر تاثیر می پذیرند.</p>\n<p>کود کامل NPK 20-20-20+TE، علاوه بر اینکه باعث رشد گیاه و افزایش حاصل خیزی خاک شده ، از کمبود عناصر غذایی نیز جلوگیری می کند . نیتروژن در رشد رویشی گیاه، فسفر در ریشه زایی توسعه ریشه و پتاسیم در گل دهی، میوه دهی و مقاومت در برابر بیماری ها افزایش کیفیت محصول نقش به سزایی دارد، همچنین این عناصر استفاده بیشتری در چرخه تغذیه و زندگی گیاهان دارند.</p>\n<p>این محصول دارای pH اسیدی بوده (pH:4) که باعث جذب حداکثری عناصر مورد نیاز گیاهان می شود.</p>\n<p>&nbsp;</p>\n<div class=\"row mt-2 mb-2 variables\">\n<div class=\"col-12 col-md-6\">\n<div class=\"row mt-2 mb-2\">\n<div class=\"col-12 col-md-6 font-weight-bold\">\n<ul>\n<li class=\"bg-light p-2 title\">\n<h3><strong>شرکت سازنده</strong></h3>\n</li>\n</ul>\n</div>\n<div class=\"col-12 col-md-6 pr-md-0 font-weight-light\">\n<div class=\"bg-light p-2 sub-title\">الماس سرشت آریا</div>\n<div></div>\n</div>\n</div>\n</div>\n<div class=\"col-12 col-md-6\">\n<div class=\"row mt-2 mb-2\">\n<div class=\"col-12 col-md-6 font-weight-bold\">\n<ul>\n<li class=\"bg-light p-2 title\">\n<h3>نام علمی</h3>\n</li>\n</ul>\n</div>\n<div class=\"col-12 col-md-6 pr-md-0 font-weight-light\">\n<div class=\"bg-light p-2 sub-title\">NPK 20-20-20</div>\n<div></div>\n</div>\n</div>\n</div>\n<div class=\"col-12 col-md-6\">\n<div class=\"row mt-2 mb-2\">\n<div class=\"col-12 col-md-6 font-weight-bold\">\n<ul>\n<li class=\"bg-light p-2 title\">\n<h3>ترکیبات</h3>\n</li>\n</ul>\n</div>\n<div class=\"col-12 col-md-6 pr-md-0 font-weight-light\">\n<div class=\"bg-light p-2 sub-title\">نیتروژن: 20% &#8211; فسفر: 20% &#8211; پتاسیم: 20% &#8211; آهن کلاته با ادتا: 0/02% &#8211; روی کلاته با ادتا: 0/02% &#8211; منیزیم کلاته با ادتا: 0/02% &#8211; بُر: 0/01% &#8211; آمینو اسید: 1%</div>\n<div></div>\n</div>\n</div>\n</div>\n<div class=\"col-12 col-md-6\">\n<div class=\"row mt-2 mb-2\">\n<div class=\"col-12 col-md-6 font-weight-bold\">\n<ul>\n<li class=\"bg-light p-2 title\">\n<h3>میزان مصرف</h3>\n</li>\n</ul>\n</div>\n<div class=\"col-12 col-md-6 pr-md-0 font-weight-light\">\n<ul>\n<li class=\"bg-light p-2 sub-title\">سبزیجات و صیفی جات (محلول پاشی): 3-2 کیلوگرم در هکتار</li>\n<li class=\"bg-light p-2 sub-title\">سبزیجات و صیفی جات (آبیاری): 10-5 کیلوگرم در هکتار</li>\n<li class=\"bg-light p-2 sub-title\">درختان میوه (محلول پاشی): 4-3 کیلوگرم در هزار لیتر آب</li>\n<li class=\"bg-light p-2 sub-title\">درختان میوه (آبیاری): 10-5 کیلوگرم در هکتار</li>\n</ul>\n<div></div>\n</div>\n</div>\n</div>\n<div class=\"col-12 col-md-6\">\n<div class=\"row mt-2 mb-2\">\n<div class=\"col-12 col-md-6 pr-md-0 font-weight-light\"></div>\n</div>\n</div>\n<div class=\"col-12 col-md-6\">\n<div class=\"row mt-2 mb-2\"></div>\n</div>\n<div class=\"col-12 col-md-6\">\n<div class=\"row mt-2 mb-2\">\n<div class=\"col-12 col-md-6 font-weight-bold\">\n<ul>\n<li class=\"bg-light p-2 title\">\n<h3>وزن بسته بندی</h3>\n</li>\n</ul>\n</div>\n<div class=\"col-12 col-md-6 pr-md-0 font-weight-light\">\n<div class=\"bg-light p-2 sub-title\">10Kg</div>\n<div>\n<p id=\"caption-attachment-1869\" class=\"wp-caption-text\"> از دلایل خرید از <a href=\"https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona/\">کشاورز20</a> این است که تنوع محصولات این سایت بالا می باشد، خرید آسان صورت میگیرد،میتوانید هزینه هایتان را بهینه میکنید و همچنین از خدمات مشاوره بهره مند گردید.</p>\n</div>\n</div>\n</div>\n</div>\n</div>\n<hr />",
+      "on_sale": true,
+      "prices": {
+        "price": "6872250",
+        "regular_price": "7012500",
+        "sale_price": "6872250",
+        "price_range": null,
+        "currency_code": "IRT",
+        "currency_symbol": "تومان",
+        "currency_minor_unit": 0,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ",",
+        "currency_prefix": "",
+        "currency_suffix": " تومان"
+      },
+      "price_html": "<div class=\"price\"><span class=\"discount\">2%</span><del aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\">7,012,500&nbsp;<span class=\"woocommerce-Price-currencySymbol\">تومان</span></span></del> <span class=\"screen-reader-text\">قیمت اصلی: 7,012,500&nbsp;تومان بود.</span><ins aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\">6,872,250&nbsp;<span class=\"woocommerce-Price-currencySymbol\">تومان</span></span></ins><span class=\"screen-reader-text\">قیمت فعلی: 6,872,250&nbsp;تومان.</span></div>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 142924,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA20-20-20.KESHAVARZ20.jpg",
+          "thumbnail": "https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA20-20-20.KESHAVARZ20-100x100.jpg",
+          "srcset": "https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA20-20-20.KESHAVARZ20.jpg 800w, https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA20-20-20.KESHAVARZ20-300x300.jpg 300w, https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA20-20-20.KESHAVARZ20-150x150.jpg 150w, https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA20-20-20.KESHAVARZ20-768x768.jpg 768w, https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA20-20-20.KESHAVARZ20-100x100.jpg 100w, https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA20-20-20.KESHAVARZ20-600x600.jpg 600w, https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA20-20-20.KESHAVARZ20-64x64.jpg 64w",
+          "sizes": "(max-width: 800px) 100vw, 800px",
+          "thumbnail_srcset": "https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA20-20-20.KESHAVARZ20-100x100.jpg 100w, https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA20-20-20.KESHAVARZ20-300x300.jpg 300w, https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA20-20-20.KESHAVARZ20-150x150.jpg 150w, https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA20-20-20.KESHAVARZ20-768x768.jpg 768w, https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA20-20-20.KESHAVARZ20-600x600.jpg 600w, https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA20-20-20.KESHAVARZ20-64x64.jpg 64w, https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA20-20-20.KESHAVARZ20.jpg 800w",
+          "thumbnail_sizes": "(max-width: 100px) 100vw, 100px",
+          "name": "BELLONA20-20-20.KESHAVARZ20",
+          "alt": ""
+        }
+      ],
+      "categories": [
+        {
+          "id": 974,
+          "name": "بلونا (BELLONA)",
+          "slug": "%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona",
+          "link": "https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona/"
+        },
+        {
+          "id": 802,
+          "name": "كودهای کشاورزی",
+          "slug": "%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+          "link": "https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+        },
+        {
+          "id": 724,
+          "name": "محصولات کشاورزی",
+          "slug": "%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+          "link": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+        },
+        {
+          "id": 798,
+          "name": "نهاده های کشاورزی",
+          "slug": "%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+          "link": "https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+        }
+      ],
+      "tags": [
+        {
+          "id": 958,
+          "name": "20-20-20",
+          "slug": "20-20-20",
+          "link": "https://keshavarz20.com/product-tag/20-20-20/"
+        },
+        {
+          "id": 942,
+          "name": "آهن کلاته",
+          "slug": "%d8%a2%d9%87%d9%86-%da%a9%d9%84%d8%a7%d8%aa%d9%87",
+          "link": "https://keshavarz20.com/product-tag/%d8%a2%d9%87%d9%86-%da%a9%d9%84%d8%a7%d8%aa%d9%87/"
+        },
+        {
+          "id": 977,
+          "name": "ازت",
+          "slug": "%d8%a7%d8%b2%d8%aa",
+          "link": "https://keshavarz20.com/product-tag/%d8%a7%d8%b2%d8%aa/"
+        },
+        {
+          "id": 918,
+          "name": "بلونا",
+          "slug": "%d8%a8%d9%84%d9%88%d9%86%d8%a7",
+          "link": "https://keshavarz20.com/product-tag/%d8%a8%d9%84%d9%88%d9%86%d8%a7/"
+        },
+        {
+          "id": 903,
+          "name": "پتاسیم",
+          "slug": "%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85",
+          "link": "https://keshavarz20.com/product-tag/%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85/"
+        },
+        {
+          "id": 975,
+          "name": "سه بیست",
+          "slug": "%d8%b3%d9%87-%d8%a8%db%8c%d8%b3%d8%aa",
+          "link": "https://keshavarz20.com/product-tag/%d8%b3%d9%87-%d8%a8%db%8c%d8%b3%d8%aa/"
+        },
+        {
+          "id": 976,
+          "name": "فسفر",
+          "slug": "%d9%81%d8%b3%d9%81%d8%b1",
+          "link": "https://keshavarz20.com/product-tag/%d9%81%d8%b3%d9%81%d8%b1/"
+        },
+        {
+          "id": 895,
+          "name": "کود",
+          "slug": "%da%a9%d9%88%d8%af",
+          "link": "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af/"
+        },
+        {
+          "id": 978,
+          "name": "کود کشاورزی",
+          "slug": "%da%a9%d9%88%d8%af-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+          "link": "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+        }
+      ],
+      "brands": [
+        {
+          "id": 913,
+          "name": "بلونا Bellona",
+          "slug": "%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona",
+          "link": "https://keshavarz20.com/product_brand/%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona/"
+        }
+      ],
+      "attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "has_options": false,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "stock_availability": {
+        "text": "10 در انبار",
+        "class": "in-stock"
+      },
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "formatted_weight": "نامعلوم",
+      "formatted_dimensions": "نامعلوم",
+      "add_to_cart": {
+        "text": "افزودن به سبد خرید",
+        "description": "افزودن به سبد خرید: &ldquo;کود کامل NPK 20-20-20 بلونا 10 کیلویی (20-20-20 BELLONA)&rdquo;",
+        "url": "/wp-json/wc/store/v1/products?search=20-20-20&#038;per_page=12&#038;add-to-cart=142923",
+        "single_text": "افزودن به سبد خرید",
+        "minimum": 1,
+        "maximum": 10,
+        "multiple_of": 1
+      },
+      "is_password_protected": false,
+      "extensions": {
+        "woocommerce_google_analytics_integration": {
+          "identifier": "142923"
+        }
+      },
+      "_links": {
+        "self": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wc/store/v1/products/142923",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wc/store/v1/products"
+          }
+        ],
+        "related": [
+          {
+            "embeddable": true,
+            "href": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=142923&per_page=10"
+          }
+        ]
+      }
+    },
+    {
+      "id": 142874,
+      "name": "کود کامل NPK 20-20-20 بلونا ایتالیا 2 کیلویی (Bellona)",
+      "slug": "%da%a9%d9%88%d8%af-20-20-20-%d8%a8%d9%84%d9%88%d9%86%d8%a7-%d8%a7%db%8c%d8%aa%d8%a7%d9%84%db%8c%d8%a7%db%8c%db%8c-bellona",
+      "parent": 0,
+      "type": "simple",
+      "variation": "",
+      "permalink": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-20-20-20-%d8%a8%d9%84%d9%88%d9%86%d8%a7-%d8%a7%db%8c%d8%aa%d8%a7%d9%84%db%8c%d8%a7%db%8c%db%8c-bellona/",
+      "sku": "",
+      "short_description": "",
+      "description": "<div class=\"bs-box OsxDWi dataset-inp-PdpAttributes-desktop p9gsX0 yruXqx\">\n<div>\n<div class=\"bs-collapse jDR6LL\">\n<div class=\"bs-collapse__header TkNmES\" tabindex=\"0\" role=\"button\">\n<h4>ویژگی‌های محصول</h4>\n</div>\n<div class=\"bs-collapse__content-wrapper\">\n<div class=\"bs-collapse__content wyvRAU\">\n<ul class=\"bAa2Iv\">\n<li class=\"_7VQwG_\">\n<h5>مقدار: <span class=\"g6Kwwz\">2 کیلو‌گرم</span></h5>\n</li>\n<li class=\"_7VQwG_\">\n<h5>مناسب برای : <span class=\"g6Kwwz\">تمامي درختان و گل هاي آپارتماني </span></h5>\n</li>\n</ul>\n</div>\n</div>\n</div>\n</div>\n<h4 class=\"_2oq3bq\">درباره محصول</h4>\n<div>\n<div class=\"bs-read-more\">\n<ul>\n<li class=\"fhJOs1 bs-read-more__text\">ظاهر کریستالی</li>\n<li class=\"fhJOs1 bs-read-more__text\">کاملا محلول در آب و بدون ته نشینی</li>\n<li class=\"fhJOs1 bs-read-more__text\">قابل استفاده در تمامی سیستم های آبیاری (تحت فشار یا غرقابی)</li>\n<li class=\"fhJOs1 bs-read-more__text\">تأمین تمامی احتیاجات کودی (به علت دارا بودن عناصر ماکرو و میکرو)</li>\n<li class=\"fhJOs1 bs-read-more__text\">قابلیت استفاده بصورت محلول پاشی (دارا بودن حلالیت بالا)</li>\n<li class=\"fhJOs1 bs-read-more__text\">رشد اندام های سبز و افزایش سبزینگی گیاه و فتوسنتز بهتر و بیشتر پس از مصرف</li>\n<li class=\"fhJOs1 bs-read-more__text\">افزایش میزان باردهی گیاه</li>\n<li class=\"fhJOs1 bs-read-more__text\">جذب سریع از طریق برگ و ریشه از طریق محلولپاشی و آبیاری</li>\n<li class=\"fhJOs1 bs-read-more__text\">افزایش عملکرد و کیفیت محصول (افزایش تناژ)</li>\n<li class=\"fhJOs1 bs-read-more__text\">قابلیت اختلاط : از اختلاط این کود با سموم مسی و روغن های معدنی اجتناب نمائید.</li>\n</ul>\n<p>از دلایل خرید از <a href=\"https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona/\">کشاورز20</a> این است که تنوع محصولات این سایت بالا می باشد، خرید آسان صورت میگیرد،میتوانید هزینه هایتان را بهینه میکنید و همچنین از خدمات مشاوره بهره مند گردید.</p>\n</div>\n</div>\n</div>",
+      "on_sale": true,
+      "prices": {
+        "price": "1482250",
+        "regular_price": "1512500",
+        "sale_price": "1482250",
+        "price_range": null,
+        "currency_code": "IRT",
+        "currency_symbol": "تومان",
+        "currency_minor_unit": 0,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ",",
+        "currency_prefix": "",
+        "currency_suffix": " تومان"
+      },
+      "price_html": "<div class=\"price\"><span class=\"discount\">2%</span><del aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\">1,512,500&nbsp;<span class=\"woocommerce-Price-currencySymbol\">تومان</span></span></del> <span class=\"screen-reader-text\">قیمت اصلی: 1,512,500&nbsp;تومان بود.</span><ins aria-hidden=\"true\"><span class=\"woocommerce-Price-amount amount\">1,482,250&nbsp;<span class=\"woocommerce-Price-currencySymbol\">تومان</span></span></ins><span class=\"screen-reader-text\">قیمت فعلی: 1,482,250&nbsp;تومان.</span></div>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 142930,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/04/BELLONA20-20-20-2K.KESHAVARZ20.jpg",
+          "thumbnail": "https://keshavarz20.com/wp-content/uploads/2025/04/BELLONA20-20-20-2K.KESHAVARZ20-100x100.jpg",
+          "srcset": "https://keshavarz20.com/wp-content/uploads/2025/04/BELLONA20-20-20-2K.KESHAVARZ20.jpg 800w, https://keshavarz20.com/wp-content/uploads/2025/04/BELLONA20-20-20-2K.KESHAVARZ20-300x300.jpg 300w, https://keshavarz20.com/wp-content/uploads/2025/04/BELLONA20-20-20-2K.KESHAVARZ20-150x150.jpg 150w, https://keshavarz20.com/wp-content/uploads/2025/04/BELLONA20-20-20-2K.KESHAVARZ20-768x768.jpg 768w, https://keshavarz20.com/wp-content/uploads/2025/04/BELLONA20-20-20-2K.KESHAVARZ20-100x100.jpg 100w, https://keshavarz20.com/wp-content/uploads/2025/04/BELLONA20-20-20-2K.KESHAVARZ20-600x600.jpg 600w, https://keshavarz20.com/wp-content/uploads/2025/04/BELLONA20-20-20-2K.KESHAVARZ20-64x64.jpg 64w",
+          "sizes": "(max-width: 800px) 100vw, 800px",
+          "thumbnail_srcset": "https://keshavarz20.com/wp-content/uploads/2025/04/BELLONA20-20-20-2K.KESHAVARZ20-100x100.jpg 100w, https://keshavarz20.com/wp-content/uploads/2025/04/BELLONA20-20-20-2K.KESHAVARZ20-300x300.jpg 300w, https://keshavarz20.com/wp-content/uploads/2025/04/BELLONA20-20-20-2K.KESHAVARZ20-150x150.jpg 150w, https://keshavarz20.com/wp-content/uploads/2025/04/BELLONA20-20-20-2K.KESHAVARZ20-768x768.jpg 768w, https://keshavarz20.com/wp-content/uploads/2025/04/BELLONA20-20-20-2K.KESHAVARZ20-600x600.jpg 600w, https://keshavarz20.com/wp-content/uploads/2025/04/BELLONA20-20-20-2K.KESHAVARZ20-64x64.jpg 64w, https://keshavarz20.com/wp-content/uploads/2025/04/BELLONA20-20-20-2K.KESHAVARZ20.jpg 800w",
+          "thumbnail_sizes": "(max-width: 100px) 100vw, 100px",
+          "name": "BELLONA20-20-20 2K.KESHAVARZ20",
+          "alt": ""
+        }
+      ],
+      "categories": [
+        {
+          "id": 974,
+          "name": "بلونا (BELLONA)",
+          "slug": "%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona",
+          "link": "https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona/"
+        },
+        {
+          "id": 802,
+          "name": "كودهای کشاورزی",
+          "slug": "%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+          "link": "https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+        },
+        {
+          "id": 798,
+          "name": "نهاده های کشاورزی",
+          "slug": "%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+          "link": "https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+        }
+      ],
+      "tags": [
+        {
+          "id": 958,
+          "name": "20-20-20",
+          "slug": "20-20-20",
+          "link": "https://keshavarz20.com/product-tag/20-20-20/"
+        },
+        {
+          "id": 959,
+          "name": "bellona",
+          "slug": "bellona",
+          "link": "https://keshavarz20.com/product-tag/bellona/"
+        },
+        {
+          "id": 960,
+          "name": "ecfertilizer",
+          "slug": "ecfertilizer",
+          "link": "https://keshavarz20.com/product-tag/ecfertilizer/"
+        },
+        {
+          "id": 918,
+          "name": "بلونا",
+          "slug": "%d8%a8%d9%84%d9%88%d9%86%d8%a7",
+          "link": "https://keshavarz20.com/product-tag/%d8%a8%d9%84%d9%88%d9%86%d8%a7/"
+        },
+        {
+          "id": 882,
+          "name": "کشاورز20",
+          "slug": "%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b220",
+          "link": "https://keshavarz20.com/product-tag/%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b220/"
+        },
+        {
+          "id": 895,
+          "name": "کود",
+          "slug": "%da%a9%d9%88%d8%af",
+          "link": "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af/"
+        },
+        {
+          "id": 957,
+          "name": "کود سه بیست",
+          "slug": "%da%a9%d9%88%d8%af-%d8%b3%d9%87-%d8%a8%db%8c%d8%b3%d8%aa",
+          "link": "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%d8%b3%d9%87-%d8%a8%db%8c%d8%b3%d8%aa/"
+        },
+        {
+          "id": 956,
+          "name": "کود سه بیست بلونا",
+          "slug": "%da%a9%d9%88%d8%af-%d8%b3%d9%87-%d8%a8%db%8c%d8%b3%d8%aa-%d8%a8%d9%84%d9%88%d9%86%d8%a7",
+          "link": "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%d8%b3%d9%87-%d8%a8%db%8c%d8%b3%d8%aa-%d8%a8%d9%84%d9%88%d9%86%d8%a7/"
+        }
+      ],
+      "brands": [
+        {
+          "id": 913,
+          "name": "بلونا Bellona",
+          "slug": "%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona",
+          "link": "https://keshavarz20.com/product_brand/%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona/"
+        }
+      ],
+      "attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "has_options": false,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "stock_availability": {
+        "text": "7 در انبار",
+        "class": "in-stock"
+      },
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "formatted_weight": "نامعلوم",
+      "formatted_dimensions": "نامعلوم",
+      "add_to_cart": {
+        "text": "افزودن به سبد خرید",
+        "description": "افزودن به سبد خرید: &ldquo;کود کامل NPK 20-20-20 بلونا ایتالیا 2 کیلویی (Bellona)&rdquo;",
+        "url": "/wp-json/wc/store/v1/products?search=20-20-20&#038;per_page=12&#038;add-to-cart=142874",
+        "single_text": "افزودن به سبد خرید",
+        "minimum": 1,
+        "maximum": 7,
+        "multiple_of": 1
+      },
+      "is_password_protected": false,
+      "extensions": {
+        "woocommerce_google_analytics_integration": {
+          "identifier": "142874"
+        }
+      },
+      "_links": {
+        "self": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wc/store/v1/products/142874",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wc/store/v1/products"
+          }
+        ],
+        "related": [
+          {
+            "embeddable": true,
+            "href": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=142874&per_page=10"
+          }
+        ]
+      }
+    },
+    {
+      "id": 141027,
+      "name": "کود پودری ماکرو 20-20-20 روم هلند 10 کیلویی (Macro Room 20-20-20+TE)",
+      "slug": "%da%a9%d9%88%d8%af-20-20-20-room",
+      "parent": 0,
+      "type": "simple",
+      "variation": "",
+      "permalink": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-20-20-20-room/",
+      "sku": "",
+      "short_description": "",
+      "description": "<p>کودهای ماکرو روم سری NPK هستند .که از بهترین مواد اولیه با خلوص بالا تهیه شده اند. که علاوه بر سه عنصر ضروری نیتروژن، فسفر و پتاسیم در نسبت های مختلف، حاوی عناصر کم مصرف کلات شده (ME) می باشند.</p>\n<p><strong>بسته بندی : کیسه 10 کیلوگرم</strong></p>\n<div class=\"table-responsive\">\n<table border=\"1\" cellspacing=\"1\" cellpadding=\"1\" align=\"center\">\n<tbody>\n<tr>\n<td colspan=\"1\" rowspan=\"2\"><strong>تجزیه ضمانت شده</strong></td>\n<td colspan=\"4\" rowspan=\"1\"><strong>درصد وزنی / وزنی</strong></td>\n</tr>\n<tr>\n<td><strong>20-20-20</strong></td>\n<td><strong>10-50-10</strong></td>\n<td><strong>15-05-30</strong></td>\n<td><strong>12-12-36</strong></td>\n</tr>\n<tr>\n<td>نیتروژن</td>\n<td>20</td>\n<td>10</td>\n<td>15</td>\n<td>12</td>\n</tr>\n<tr>\n<td>فسفر</td>\n<td>20</td>\n<td>50</td>\n<td>5</td>\n<td>12</td>\n</tr>\n<tr>\n<td>پتاسیم</td>\n<td>20</td>\n<td>10</td>\n<td>30</td>\n<td>36</td>\n</tr>\n<tr>\n<td>ریز مغذی ها</td>\n<td>TE</td>\n<td>TE</td>\n<td>TE</td>\n<td>TE</td>\n</tr>\n</tbody>\n</table>\n<p>&nbsp;</p>\n<div class=\"table-responsive\">\n<table border=\"1\" cellspacing=\"1\" cellpadding=\"1\" align=\"center\">\n<tbody>\n<tr>\n<td colspan=\"1\" rowspan=\"2\"><strong>گیاه</strong></td>\n<td><strong>20-20-20</strong></td>\n<td><strong>10-50-10</strong></td>\n<td><strong>15-05-30</strong></td>\n<td><strong>12-12-36</strong></td>\n</tr>\n<tr>\n<td colspan=\"4\" rowspan=\"1\"><strong>کودآبیاری (کیلوگرم در هکتار)</strong></td>\n</tr>\n<tr>\n<td>غلات</td>\n<td>50-60؛ از سبز شدن تا پنجه زنی</td>\n<td>30-40 ؛ از سبز شدن تا پنجه زنی</td>\n<td>30-40 ؛ از پنجه زنی تا پر شدن دانه</td>\n<td>30-40 ؛ از پنجه زنی تا پر شدن دانه</td>\n</tr>\n<tr>\n<td>حبوبات</td>\n<td>50-60؛ آبیاری پس از سبز شدن</td>\n<td>30-40 ؛ آبیاری پس از سبز شدن</td>\n<td>30-40 ؛ پس از تشکیل غلاف</td>\n<td>30-40 ؛ پس از تشکیل غلاف</td>\n</tr>\n<tr>\n<td>گوجه فرنگی و سایر صیفی جات</td>\n<td>70-80 ؛ آبیاری پس از سبز شدن</td>\n<td>50-60 ؛ آبیاری پس از سبز شدن</td>\n<td>50-60 ؛ پس از تشکیل میوه</td>\n<td>50-60 ؛ پس از تشکیل میوه</td>\n</tr>\n<tr>\n<td>سیب زمینی</td>\n<td>70-80 ؛ آبیاری پس از سبز شدن</td>\n<td>30-40؛ آبیاری پس از سبز شدن</td>\n<td>50-60 ؛ از ابتدای گلدهی</td>\n<td>50-60 ؛ از ابتدای گلدهی</td>\n</tr>\n<tr>\n<td>پیاز</td>\n<td>70-80 ؛ آبیاری پس از سبز شدن</td>\n<td>30-40 ؛ آبیاری پس از سبز شدن</td>\n<td>40-50 ؛ شروع پر شدن سوخ</td>\n<td>40-50 ؛ شروع پر شدن سوخ</td>\n</tr>\n<tr>\n<td>دانه های روغنی</td>\n<td>50-60 ؛ آبیاری پس از سبز شدن</td>\n<td>30-40 ؛ آبیاری پس از سبز شدن</td>\n<td>40-50 ؛ شروع پر شدن دانه</td>\n<td>40-50 ؛ شروع پر شدن دانه</td>\n</tr>\n<tr>\n<td>پسته و درختان میوه</td>\n<td>80-100 ؛ پس از ریزش گلبرگ ها</td>\n<td>50-60 ؛ آبیاری اول فصل و آخر فصل</td>\n<td>80-100 ؛ از تشکیل میوه تا رسیدگی</td>\n<td>80-100 ؛ از تشکیل میوه تا رسیدگی</td>\n</tr>\n<tr>\n<td>زعفران</td>\n<td>30-40 ؛ آبیاری پس از برداشت گل</td>\n<td>20-30 ؛ آبیاری پس از برداشت گل</td>\n<td>30-40 ؛ آبیاری پس از برداشت گل</td>\n<td>30-40 ؛ آبیاری پس از برداشت گل</td>\n</tr>\n</tbody>\n</table>\n</div>\n</div>",
+      "on_sale": false,
+      "prices": {
+        "price": "2808960",
+        "regular_price": "2808960",
+        "sale_price": "2808960",
+        "price_range": null,
+        "currency_code": "IRT",
+        "currency_symbol": "تومان",
+        "currency_minor_unit": 0,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ",",
+        "currency_prefix": "",
+        "currency_suffix": " تومان"
+      },
+      "price_html": "<div class=\"price\"><span class=\"woocommerce-Price-amount amount\">2,808,960&nbsp;<span class=\"woocommerce-Price-currencySymbol\">تومان</span></span></div>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 141035,
+          "src": "https://keshavarz20.com/wp-content/uploads/2024/06/20-20-20_Copy_667988063.jpg",
+          "thumbnail": "https://keshavarz20.com/wp-content/uploads/2024/06/20-20-20_Copy_667988063-100x100.jpg",
+          "srcset": "https://keshavarz20.com/wp-content/uploads/2024/06/20-20-20_Copy_667988063.jpg 700w, https://keshavarz20.com/wp-content/uploads/2024/06/20-20-20_Copy_667988063-300x300.jpg 300w, https://keshavarz20.com/wp-content/uploads/2024/06/20-20-20_Copy_667988063-150x150.jpg 150w, https://keshavarz20.com/wp-content/uploads/2024/06/20-20-20_Copy_667988063-100x100.jpg 100w, https://keshavarz20.com/wp-content/uploads/2024/06/20-20-20_Copy_667988063-600x600.jpg 600w, https://keshavarz20.com/wp-content/uploads/2024/06/20-20-20_Copy_667988063-64x64.jpg 64w",
+          "sizes": "(max-width: 700px) 100vw, 700px",
+          "thumbnail_srcset": "https://keshavarz20.com/wp-content/uploads/2024/06/20-20-20_Copy_667988063-100x100.jpg 100w, https://keshavarz20.com/wp-content/uploads/2024/06/20-20-20_Copy_667988063-300x300.jpg 300w, https://keshavarz20.com/wp-content/uploads/2024/06/20-20-20_Copy_667988063-150x150.jpg 150w, https://keshavarz20.com/wp-content/uploads/2024/06/20-20-20_Copy_667988063-600x600.jpg 600w, https://keshavarz20.com/wp-content/uploads/2024/06/20-20-20_Copy_667988063-64x64.jpg 64w, https://keshavarz20.com/wp-content/uploads/2024/06/20-20-20_Copy_667988063.jpg 700w",
+          "thumbnail_sizes": "(max-width: 100px) 100vw, 100px",
+          "name": "کود پودری ماکرو 20-20-20 روم هلند 10 کیلویی (Macro Room 20-20-20+TE)",
+          "alt": "کشاورز بیست (keshavarz20.com) - کود پودری ماکرو 20-20-20 روم هلند 10 کیلویی (Macro Room 20-20-20+TE)"
+        }
+      ],
+      "categories": [
+        {
+          "id": 810,
+          "name": "روم",
+          "slug": "%d8%b1%d9%88%d9%85",
+          "link": "https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d8%b1%d9%88%d9%85/"
+        },
+        {
+          "id": 802,
+          "name": "كودهای کشاورزی",
+          "slug": "%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+          "link": "https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+        },
+        {
+          "id": 798,
+          "name": "نهاده های کشاورزی",
+          "slug": "%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+          "link": "https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+        }
+      ],
+      "tags": [
+        {
+          "id": 821,
+          "name": "کود،سم،بذر،کیمیا روم،روم،Room،تقویتی،ریشه زا،فروت ست،کود مایع،پتاسیم،منیزیم،نیتات،فسفر،سولو پتاس،هیومیک",
+          "slug": "%da%a9%d9%88%d8%af%d8%8c%d8%b3%d9%85%d8%8c%d8%a8%d8%b0%d8%b1%d8%8c%da%a9%db%8c%d9%85%db%8c%d8%a7-%d8%b1%d9%88%d9%85%d8%8c%d8%b1%d9%88%d9%85%d8%8croom%d8%8c%d8%aa%d9%82%d9%88%db%8c%d8%aa%db%8c%d8%8c",
+          "link": "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af%d8%8c%d8%b3%d9%85%d8%8c%d8%a8%d8%b0%d8%b1%d8%8c%da%a9%db%8c%d9%85%db%8c%d8%a7-%d8%b1%d9%88%d9%85%d8%8c%d8%b1%d9%88%d9%85%d8%8croom%d8%8c%d8%aa%d9%82%d9%88%db%8c%d8%aa%db%8c%d8%8c/"
+        }
+      ],
+      "brands": [
+        {
+          "id": 809,
+          "name": "کیمیا روم (kimiaroom)",
+          "slug": "%da%a9%db%8c%d9%85%db%8c%d8%a7-%d8%b1%d9%88%d9%85-kimiaroom",
+          "link": "https://keshavarz20.com/product_brand/%da%a9%db%8c%d9%85%db%8c%d8%a7-%d8%b1%d9%88%d9%85-kimiaroom/"
+        }
+      ],
+      "attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "has_options": false,
+      "is_purchasable": true,
+      "is_in_stock": false,
+      "is_on_backorder": false,
+      "low_stock_remaining": 0,
+      "stock_availability": {
+        "text": "در انبار موجود نمی باشد",
+        "class": "out-of-stock"
+      },
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "formatted_weight": "نامعلوم",
+      "formatted_dimensions": "نامعلوم",
+      "add_to_cart": {
+        "text": "اطلاعات بیشتر",
+        "description": "خواندن بیشتر درباره &ldquo;کود پودری ماکرو 20-20-20 روم هلند 10 کیلویی (Macro Room 20-20-20+TE)&rdquo;",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-20-20-20-room/",
+        "single_text": "افزودن به سبد خرید",
+        "minimum": 1,
+        "maximum": 9999,
+        "multiple_of": 1
+      },
+      "is_password_protected": false,
+      "extensions": {
+        "woocommerce_google_analytics_integration": {
+          "identifier": "141027"
+        }
+      },
+      "_links": {
+        "self": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wc/store/v1/products/141027",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wc/store/v1/products"
+          }
+        ],
+        "related": [
+          {
+            "embeddable": true,
+            "href": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=141027&per_page=10"
+          }
+        ]
+      }
+    },
+    {
+      "id": 140792,
+      "name": "کود کامل مایع 20-20-20 فینال ایکس گرین ۱ لیتری حاوی ریزمغذی و عصاره جلبک دریایی (Final XGreen)",
+      "slug": "%d9%81%db%8c%d9%86%d8%a7%d9%84-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86",
+      "parent": 0,
+      "type": "simple",
+      "variation": "",
+      "permalink": "https://keshavarz20.com/product/%d9%81%db%8c%d9%86%d8%a7%d9%84-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "sku": "",
+      "short_description": "<div dir=\"rtl\" style=\"direction: rtl;text-align: right;line-height: 2;background: linear-gradient(135deg,#f0ffe5,#fff8df);border: 1px solid #d8e6bd;border-right: 6px solid #68932b;border-radius: 20px;padding: 20px;color: #30392c\">\n<div style=\"display: inline-block;background: #e7f6cc;color: #53781f;border-radius: 999px;padding: 5px 12px;font-weight: 800\">کود کامل 20-20-20</div>\n<h3 style=\"color: #536f27;margin: 10px 0\">کود کامل مایع فینال ۱ لیتری</h3>\n<p>حاوی ۲۰٪ نیتروژن، ۲۰٪ فسفر قابل استفاده، ۲۰٪ پتاسیم محلول، منیزیم، گوگرد، ریزمغذی‌ها و ۲۸٪ عصاره جلبک دریایی؛ مناسب برای تغذیه تکمیلی باغ، مزرعه و گلخانه.</p>\n<div style=\"background: #fff3e5;border: 1px solid #efd0a1;border-radius: 12px;padding: 10px\">مقدار مصرف باید با برنامه کود قبلی، EC آب و مرحله رشد هماهنگ شود.</div>\n</div>",
+      "description": "<div dir=\"rtl\" style=\"direction: rtl;text-align: right;font-family: inherit;line-height: 2;color: #29352b;background: #fff;border: 1px solid #d9e7d1;border-radius: 24px;padding: 22px\">\n<div style=\"background: linear-gradient(135deg,#efffe5,#fff7db 55%,#fff);border: 1px solid #d7e8b9;border-right: 6px solid #6d982f;border-radius: 20px;padding: 22px;margin-bottom: 22px\">\n<div style=\"display: inline-block;background: #e2f5c7;color: #4f771f;border-radius: 999px;padding: 5px 13px;font-size: 13px;font-weight: 800\">کود کامل مایع 20-20-20</div>\n<h2 style=\"margin: 12px 0 8px;color: #496b26;font-size: 25px\">کود کامل مایع فینال ۱ لیتری؛ تغذیه متعادل همراه ریزمغذی و عصاره جلبک</h2>\n<p style=\"margin: 0\">فینال یک کود کامل مایع با نسبت متعادل نیتروژن، فسفر و پتاسیم است که علاوه بر عناصر پرمصرف، منیزیم، گوگرد، آهن، روی، منگنز، مس، بور، مولیبدن و عصاره جلبک دریایی دارد. این محصول برای برنامه‌های تغذیه‌ای طی فصل رشد قابل بررسی است؛ با این حال مقدار و زمان مصرف باید با سن گیاه، نتیجه آزمون خاک یا برگ، شوری آب و مرحله رشد هماهنگ شود.</p>\n</div>\n<h3 style=\"color: #527b27;border-right: 5px solid #7ba63b;padding-right: 10px\">خلاصه تصمیم خرید</h3>\n<div style=\"background: #f4fae9;border: 1px solid #d9e7bd;border-radius: 15px;padding: 14px\">فینال برای زمانی مناسب است که گیاه به یک منبع متعادل NPK همراه با مجموعه‌ای از ریزمغذی‌ها نیاز دارد. در مزارعی که نیتروژن، فسفر یا پتاسیم کافی دریافت کرده‌اند، مصرف اضافه می‌تواند تعادل رشد را بر هم بزند؛ بنابراین این محصول نباید بدون بررسی برنامه قبلی کوددهی به‌صورت تکراری استفاده شود.</div>\n<h3 style=\"color: #527b27;border-right: 5px solid #7ba63b;padding-right: 10px\">مشخصات فنی براساس کاتالوگ</h3>\n<div>\n<table style=\"width: 100%;border-collapse: collapse;min-width: 620px\">\n<thead>\n<tr style=\"background: #638d2c;color: #fff\">\n<th style=\"padding: 11px;border: 1px solid #d7dfca\">ترکیب</th>\n<th style=\"padding: 11px;border: 1px solid #d7dfca\">درصد حجمی</th>\n<th style=\"padding: 11px;border: 1px solid #d7dfca\">نقش تغذیه‌ای</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">نیتروژن کل</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">۲۰٪</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">رشد رویشی و ساخت پروتئین</td>\n</tr>\n<tr>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">فسفر قابل استفاده</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">۲۰٪</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">ریشه‌زایی، انتقال انرژی و رشد اولیه</td>\n</tr>\n<tr>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">پتاسیم محلول در آب</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">۲۰٪</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">تنظیم آب، کیفیت و پرشدن محصول</td>\n</tr>\n<tr>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">گوگرد محلول</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">۳٪</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">ساخت اسیدهای آمینه گوگرددار</td>\n</tr>\n<tr>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">منیزیم محلول</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">۲٪</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">جزء مرکزی کلروفیل</td>\n</tr>\n<tr>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">بور محلول</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">۰٫۱٪</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">رشد مریستم و فرایندهای زایشی</td>\n</tr>\n<tr>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">آهن محلول</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">۰٫۱۵٪</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">ساخت کلروفیل و فعالیت آنزیمی</td>\n</tr>\n<tr>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">روی محلول</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">۰٫۱۵٪</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">رشد جوانه و فعالیت آنزیم‌ها</td>\n</tr>\n<tr>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">منگنز محلول</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">۰٫۱٪</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">فتوسنتز و واکنش‌های آنزیمی</td>\n</tr>\n<tr>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">مس محلول</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">۰٫۱۵٪</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">متابولیسم و استحکام بافت</td>\n</tr>\n<tr>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">مولیبدن محلول</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">۰٫۰۰۵٪</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">متابولیسم نیتروژن</td>\n</tr>\n<tr>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">عصاره جلبک دریایی</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">۲۸٪</td>\n<td style=\"padding: 10px;border: 1px solid #dfe6d7\">ماده همراه برنامه تغذیه و تنش</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h3 style=\"color: #527b27;border-right: 5px solid #7ba63b;padding-right: 10px\">مقدار و زمان مصرف ثبت‌شده در کاتالوگ</h3>\n<div>\n<table style=\"width: 100%;border-collapse: collapse;min-width: 620px\">\n<thead>\n<tr style=\"background: #8a9f2c;color: #fff\">\n<th style=\"padding: 10px\">گروه محصول</th>\n<th style=\"padding: 10px\">محلول‌پاشی</th>\n<th style=\"padding: 10px\">زمان مصرف</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"padding: 10px;border: 1px solid #ddd\">مرکبات، باغات و درختان میوه</td>\n<td style=\"padding: 10px;border: 1px solid #ddd\">۲ تا ۳ لیتر در ۱۰۰۰ لیتر آب</td>\n<td style=\"padding: 10px;border: 1px solid #ddd\">طی فصل رشد</td>\n</tr>\n<tr>\n<td style=\"padding: 10px;border: 1px solid #ddd\">گیاهان زراعی، سبزی و صیفی</td>\n<td style=\"padding: 10px;border: 1px solid #ddd\">۳ تا ۴ لیتر در هکتار</td>\n<td style=\"padding: 10px;border: 1px solid #ddd\">طی فصل رشد</td>\n</tr>\n<tr>\n<td style=\"padding: 10px;border: 1px solid #ddd\">گلخانه، گل و گیاهان زینتی</td>\n<td style=\"padding: 10px;border: 1px solid #ddd\">۱ تا ۲ لیتر در ۱۰۰۰ لیتر آب</td>\n<td style=\"padding: 10px;border: 1px solid #ddd\">طی فصل رشد</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div style=\"background: #fff4e4;border: 1px solid #edce9d;border-right: 5px solid #df8a25;border-radius: 14px;padding: 13px;margin-top: 17px\"><strong>کودآبیاری:</strong> کاتالوگ ارسالی دُز عددی مستقلی برای کودآبیاری درج نکرده است. مقدار مصرف ریشه‌ای باید براساس سن گیاه، حجم خاک، EC آب، برنامه کودهای پایه و آزمون خاک تعیین شود.</div>\n<h3 style=\"color: #527b27;border-right: 5px solid #7ba63b;padding-right: 10px\">کاربردهای اصلی</h3>\n<ul>\n<li>تکمیل برنامه غذایی در دوره‌های رشد فعال و پس از رفع تنش.</li>\n<li>تأمین هم‌زمان NPK و مقادیر تکمیلی ریزمغذی‌ها.</li>\n<li>کمک به رشد متعادل در باغ، مزرعه و گلخانه، مشروط به نبود شوری و بیش‌بود عناصر.</li>\n<li>مناسب‌تر برای گیاهانی که چند کمبود هم‌زمان یا تغذیه ناقص دارند.</li>\n</ul>\n<h3 style=\"color: #527b27;border-right: 5px solid #7ba63b;padding-right: 10px\">اختلاط و ناسازگاری</h3>\n<div>\n<table style=\"width: 100%;border-collapse: collapse\">\n<tbody>\n<tr style=\"background: #638d2c;color: #fff\">\n<th style=\"padding: 10px\">ترکیب همراه</th>\n<th style=\"padding: 10px\">وضعیت</th>\n<th style=\"padding: 10px\">توضیح</th>\n</tr>\n<tr>\n<td style=\"padding: 10px;border: 1px solid #ddd\">اسیدهای آمینه و جلبک</td>\n<td style=\"padding: 10px;border: 1px solid #ddd\">پس از آزمون ظرف</td>\n<td style=\"padding: 10px;border: 1px solid #ddd\">در صورت نیاز واقعی و هم‌پوشانی نداشتن ترکیبات.</td>\n</tr>\n<tr>\n<td style=\"padding: 10px;border: 1px solid #ddd\">کودهای کلسیمی</td>\n<td style=\"padding: 10px;border: 1px solid #ddd\">جداگانه</td>\n<td style=\"padding: 10px;border: 1px solid #ddd\">به‌علت وجود فسفر و گوگرد، خطر رسوب در محلول غلیظ وجود دارد.</td>\n</tr>\n<tr>\n<td style=\"padding: 10px;border: 1px solid #ddd\">ترکیبات مسی و قلیایی</td>\n<td style=\"padding: 10px;border: 1px solid #ddd\">احتیاط بالا</td>\n<td style=\"padding: 10px;border: 1px solid #ddd\">بدون تأیید برچسب و آزمون سازگاری مخلوط نشود.</td>\n</tr>\n<tr>\n<td style=\"padding: 10px;border: 1px solid #ddd\">سموم و تنظیم‌کننده‌های رشد</td>\n<td style=\"padding: 10px;border: 1px solid #ddd\">فقط با تأیید برچسب</td>\n<td style=\"padding: 10px;border: 1px solid #ddd\">ابتدا آزمایش محدود روی چند بوته انجام شود.</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h3 style=\"color: #527b27;border-right: 5px solid #7ba63b;padding-right: 10px\">مزایا و محدودیت‌ها</h3>\n<div style=\"display: flex;flex-wrap: wrap;gap: 12px\">\n<div style=\"flex: 1 1 270px;background: #eff9e8;border: 1px solid #cfe2bd;border-radius: 15px;padding: 14px\"><strong>مزایا</strong><br />فرمول متعادل، تنوع عناصر، مصرف برگی در گروه‌های مختلف، مناسب برای برنامه تغذیه تکمیلی.</div>\n<div style=\"flex: 1 1 270px;background: #fff0ed;border: 1px solid #efc7c0;border-radius: 15px;padding: 14px\"><strong>محدودیت‌ها</strong><br />خطر برگ‌سوزی در گرما یا غلظت بالا، امکان افزایش رشد رویشی ناخواسته، جایگزین آزمون خاک و کود پایه نیست.</div>\n</div>\n<h3 style=\"color: #527b27;border-right: 5px solid #7ba63b;padding-right: 10px\">توصیه مصرف در شرایط ایران</h3>\n<ul>\n<li>در مناطق گرم و خشک، محلول‌پاشی صبح زود یا نزدیک غروب و روی گیاه بدون تنش آبی انجام شود.</li>\n<li>در آب شور یا سخت، ابتدا EC و pH مخزن بررسی و از غلظت پایین دامنه توصیه شروع شود.</li>\n<li>در باغ‌های با رشد رویشی زیاد، مصرف نیتروژن موجود در این محصول در محاسبات فصل لحاظ شود.</li>\n<li>در سرمای شدید، گرمای شدید، باد، گل‌دهی حساس یا بلافاصله پیش از بارندگی محلول‌پاشی نشود.</li>\n</ul>\n<h3 style=\"color: #527b27;border-right: 5px solid #7ba63b;padding-right: 10px\">پرسش‌های پرتکرار</h3>\n<details>\n<summary><strong>۱. فینال برای چه مرحله‌ای مناسب است؟</strong></summary>\n<p>برای مراحل رشد فعال و زمانی که نیاز متعادل به NPK و ریزمغذی‌ها وجود دارد.</p>\n</details>\n<details>\n<summary><strong>۲. آیا برای گل‌دهی مناسب است؟</strong></summary>\n<p>به‌دلیل نیتروژن ۲۰ درصد، مصرف در گل‌دهی باید با احتیاط و متناسب با رشد رویشی انجام شود.</p>\n</details>\n<details>\n<summary><strong>۳. آیا جایگزین همه کودهاست؟</strong></summary>\n<p>خیر؛ برنامه کودی باید براساس خاک، آب، محصول و مرحله رشد طراحی شود.</p>\n</details>\n<details>\n<summary><strong>۴. آیا کودآبیاری می‌شود؟</strong></summary>\n<p>محصول برای برنامه تغذیه قابل بررسی است، اما کاتالوگ ارسالی دُز عددی کودآبیاری ارائه نکرده است.</p>\n</details>\n<details>\n<summary><strong>۵. برای درختان میوه چقدر مصرف شود؟</strong></summary>\n<p>طبق کاتالوگ، ۲ تا ۳ لیتر در ۱۰۰۰ لیتر آب به‌صورت محلول‌پاشی.</p>\n</details>\n<details>\n<summary><strong>۶. با کلسیم مخلوط می‌شود؟</strong></summary>\n<p>اختلاط غلیظ توصیه نمی‌شود؛ فسفر و گوگرد می‌توانند با کلسیم رسوب ایجاد کنند.</p>\n</details>\n<details>\n<summary><strong>۷. آیا در آب شور قابل استفاده است؟</strong></summary>\n<p>فقط پس از بررسی شوری و با غلظت محافظه‌کارانه؛ کود نمی‌تواند مشکل اصلی شوری را برطرف کند.</p>\n</details>\n<details>\n<summary><strong>۸. چند بار تکرار شود؟</strong></summary>\n<p>فاصله و تعداد تکرار در کاتالوگ مشخص نشده و باید براساس پاسخ گیاه تعیین شود.</p>\n</details>\n<details>\n<summary><strong>۹. آیا باعث درشت‌شدن میوه می‌شود؟</strong></summary>\n<p>فقط زمانی که محدودیت غذایی مرتبط وجود داشته باشد؛ تضمین افزایش اندازه بدون بررسی ممکن نیست.</p>\n</details>\n<details>\n<summary><strong>۱۰. آیا برای گیاه کم‌سن مناسب است؟</strong></summary>\n<p>با دُز پایین، پس از استقرار ریشه و براساس برچسب قابل بررسی است.</p>\n</details>\n<details>\n<summary><strong>۱۱. بهترین ساعت محلول‌پاشی چیست؟</strong></summary>\n<p>صبح زود یا عصر، زمانی که دما پایین و گیاه بدون تنش آبی باشد.</p>\n</details>\n<details>\n<summary><strong>۱۲. آیا روی گل باز اسپری شود؟</strong></summary>\n<p>در دوره گل‌دهی حساس بهتر است ابتدا روی سطح محدود آزمایش شود.</p>\n</details>\n<details>\n<summary><strong>۱۳. نشانه مصرف بیش‌ازحد چیست؟</strong></summary>\n<p>سوختگی حاشیه برگ، رشد رویشی نرم، شوری بستر یا تیرگی غیرعادی برگ‌ها.</p>\n</details>\n<details>\n<summary><strong>۱۴. برای گلخانه چقدر مصرف شود؟</strong></summary>\n<p>طبق کاتالوگ، ۱ تا ۲ لیتر در ۱۰۰۰ لیتر آب.</p>\n</details>\n<details>\n<summary><strong>۱۵. قبل از مصرف چه چیزی بررسی شود؟</strong></summary>\n<p>برنامه کود قبلی، EC آب، pH، دمای هوا و کمبودهای تأییدشده.</p>\n</details>\n<div style=\"background: linear-gradient(135deg,#5e8e2a,#9b8524);color: #fff;border-radius: 17px;padding: 18px;margin-top: 22px\"><strong style=\"font-size: 19px\">توصیه کشاورز بیست</strong></p>\n<p style=\"margin: 7px 0 15px\">فینال را زمانی انتخاب کنید که به تغذیه متعادل نیاز دارید، نه زمانی که تنها یک کمبود مشخص مانند آهن یا کلسیم وجود دارد. برای جلوگیری از مصرف تکراری NPK، فهرست تمام کودهای استفاده‌شده در همان هفته بررسی شود.</p>\n<p><a style=\"display: inline-block;background: #fff;color: #557b26;text-decoration: none;font-weight: 900;border-radius: 12px;padding: 10px 18px\" href=\"لینک-دریافت-پیش-فاکتور\">دریافت پیش‌فاکتور و بررسی برنامه مصرف</a></div>\n</div>",
+      "on_sale": false,
+      "prices": {
+        "price": "1200000",
+        "regular_price": "1200000",
+        "sale_price": "1200000",
+        "price_range": null,
+        "currency_code": "IRT",
+        "currency_symbol": "تومان",
+        "currency_minor_unit": 0,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ",",
+        "currency_prefix": "",
+        "currency_suffix": " تومان"
+      },
+      "price_html": "<div class=\"price\"><span class=\"woocommerce-Price-amount amount\">1,200,000&nbsp;<span class=\"woocommerce-Price-currencySymbol\">تومان</span></span></div>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 140798,
+          "src": "https://keshavarz20.com/wp-content/uploads/2024/06/Final.jpg",
+          "thumbnail": "https://keshavarz20.com/wp-content/uploads/2024/06/Final-100x100.jpg",
+          "srcset": "https://keshavarz20.com/wp-content/uploads/2024/06/Final.jpg 500w, https://keshavarz20.com/wp-content/uploads/2024/06/Final-300x300.jpg 300w, https://keshavarz20.com/wp-content/uploads/2024/06/Final-150x150.jpg 150w, https://keshavarz20.com/wp-content/uploads/2024/06/Final-100x100.jpg 100w, https://keshavarz20.com/wp-content/uploads/2024/06/Final-64x64.jpg 64w",
+          "sizes": "(max-width: 500px) 100vw, 500px",
+          "thumbnail_srcset": "https://keshavarz20.com/wp-content/uploads/2024/06/Final-100x100.jpg 100w, https://keshavarz20.com/wp-content/uploads/2024/06/Final-300x300.jpg 300w, https://keshavarz20.com/wp-content/uploads/2024/06/Final-150x150.jpg 150w, https://keshavarz20.com/wp-content/uploads/2024/06/Final-64x64.jpg 64w, https://keshavarz20.com/wp-content/uploads/2024/06/Final.jpg 500w",
+          "thumbnail_sizes": "(max-width: 100px) 100vw, 100px",
+          "name": "کود مایع فینال ایکس گرین آمریکا 1 لیتری (Final XGreen)",
+          "alt": "بطری یک لیتری کود کامل مایع فینال 20-20-20 حاوی ریزمغذی و عصاره جلبک دریایی"
+        }
+      ],
+      "categories": [
+        {
+          "id": 846,
+          "name": "ایکس گرین (XGreen)",
+          "slug": "%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-xgreen",
+          "link": "https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-xgreen/"
+        },
+        {
+          "id": 802,
+          "name": "كودهای کشاورزی",
+          "slug": "%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+          "link": "https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+        },
+        {
+          "id": 798,
+          "name": "نهاده های کشاورزی",
+          "slug": "%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+          "link": "https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+        }
+      ],
+      "tags": [
+        {
+          "id": 2101,
+          "name": "عصاره جلبک دریایی",
+          "slug": "%d8%b9%d8%b5%d8%a7%d8%b1%d9%87-%d8%ac%d9%84%d8%a8%da%a9-%d8%af%d8%b1%db%8c%d8%a7%db%8c%db%8c",
+          "link": "https://keshavarz20.com/product-tag/%d8%b9%d8%b5%d8%a7%d8%b1%d9%87-%d8%ac%d9%84%d8%a8%da%a9-%d8%af%d8%b1%db%8c%d8%a7%db%8c%db%8c/"
+        },
+        {
+          "id": 2099,
+          "name": "کود 20-20-20",
+          "slug": "%da%a9%d9%88%d8%af-20-20-20",
+          "link": "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-20-20-20/"
+        },
+        {
+          "id": 1962,
+          "name": "کود NPK",
+          "slug": "%da%a9%d9%88%d8%af-npk",
+          "link": "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-npk/"
+        },
+        {
+          "id": 1047,
+          "name": "کود باغی",
+          "slug": "%da%a9%d9%88%d8%af-%d8%a8%d8%a7%d8%ba%db%8c",
+          "link": "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%d8%a8%d8%a7%d8%ba%db%8c/"
+        },
+        {
+          "id": 2100,
+          "name": "کود ریزمغذی",
+          "slug": "%da%a9%d9%88%d8%af-%d8%b1%db%8c%d8%b2%d9%85%d8%ba%d8%b0%db%8c",
+          "link": "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%d8%b1%db%8c%d8%b2%d9%85%d8%ba%d8%b0%db%8c/"
+        },
+        {
+          "id": 1991,
+          "name": "کود زراعی",
+          "slug": "%da%a9%d9%88%d8%af-%d8%b2%d8%b1%d8%a7%d8%b9%db%8c",
+          "link": "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%d8%b2%d8%b1%d8%a7%d8%b9%db%8c/"
+        },
+        {
+          "id": 2097,
+          "name": "کود فینال",
+          "slug": "%da%a9%d9%88%d8%af-%d9%81%db%8c%d9%86%d8%a7%d9%84",
+          "link": "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%d9%81%db%8c%d9%86%d8%a7%d9%84/"
+        },
+        {
+          "id": 2098,
+          "name": "کود کامل مایع",
+          "slug": "%da%a9%d9%88%d8%af-%da%a9%d8%a7%d9%85%d9%84-%d9%85%d8%a7%db%8c%d8%b9",
+          "link": "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%da%a9%d8%a7%d9%85%d9%84-%d9%85%d8%a7%db%8c%d8%b9/"
+        },
+        {
+          "id": 2102,
+          "name": "کود گلخانه",
+          "slug": "%da%a9%d9%88%d8%af-%da%af%d9%84%d8%ae%d8%a7%d9%86%d9%87",
+          "link": "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%da%af%d9%84%d8%ae%d8%a7%d9%86%d9%87/"
+        }
+      ],
+      "brands": [
+        {
+          "id": 807,
+          "name": "ایکس گرین (XGreen)",
+          "slug": "%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-xgreen",
+          "link": "https://keshavarz20.com/product_brand/%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-xgreen/"
+        }
+      ],
+      "attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "has_options": false,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": 1,
+      "stock_availability": {
+        "text": "1 در انبار",
+        "class": "in-stock"
+      },
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "formatted_weight": "نامعلوم",
+      "formatted_dimensions": "نامعلوم",
+      "add_to_cart": {
+        "text": "افزودن به سبد خرید",
+        "description": "افزودن به سبد خرید: &ldquo;کود کامل مایع 20-20-20 فینال ایکس گرین ۱ لیتری حاوی ریزمغذی و عصاره جلبک دریایی (Final XGreen)&rdquo;",
+        "url": "/wp-json/wc/store/v1/products?search=20-20-20&#038;per_page=12&#038;add-to-cart=140792",
+        "single_text": "افزودن به سبد خرید",
+        "minimum": 12,
+        "maximum": 12,
+        "multiple_of": 12
+      },
+      "is_password_protected": false,
+      "extensions": {
+        "woocommerce_google_analytics_integration": {
+          "identifier": "140792"
+        }
+      },
+      "_links": {
+        "self": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wc/store/v1/products/140792",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wc/store/v1/products"
+          }
+        ],
+        "related": [
+          {
+            "embeddable": true,
+            "href": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=140792&per_page=10"
+          }
+        ]
+      }
+    },
+    {
+      "id": 140726,
+      "name": "کود کامل پودری هایپر NPK 20-20-20 + TE ده کیلویی ایکس گرین (Hyper 20-20-20 XGreen)",
+      "slug": "%d9%87%d8%a7%db%8c%d9%be%d8%b1-%db%b2%db%b0-%db%b2%db%b0-%db%b2%db%b0-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86",
+      "parent": 0,
+      "type": "simple",
+      "variation": "",
+      "permalink": "https://keshavarz20.com/product/%d9%87%d8%a7%db%8c%d9%be%d8%b1-%db%b2%db%b0-%db%b2%db%b0-%db%b2%db%b0-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "sku": "",
+      "short_description": "<div dir=\"rtl\" style=\"direction: rtl;text-align: right;line-height: 2;color: #343b2e\">\n<div style=\"background: #f2ffe7;color: #3f5f1f;border: 1px solid #d9e9c3;border-right: 5px solid #75a337;border-radius: 16px;padding: 17px 19px;margin: 20px 0\"><strong>کود کامل پودری NPK 20-20-20 + TE ده کیلویی</strong><br />آنالیز تثبیت‌شده N=۲۰٪، P₂O₅=۲۰٪، K₂O=۲۰٪، Zn=۰٫۰۵٪، Fe=۰٫۰۵٪ و Mn=۰٫۰۵٪ است. به دلیل وجود فسفات، در محلول مادر غلیظ با نیترات کلسیم مخلوط نشود.</div>\n<div style=\"width: 100%;border: 1px solid #dce5d8;border-radius: 18px;margin: 16px 0 27px;background: #fff\">\n<table style=\"width: 100%;min-width: 560px;border-collapse: collapse\">\n<thead>\n<tr>\n<th style=\"padding: 13px;background: #567523;color: #fff;text-align: right;vertical-align: top\">مشخصه</th>\n<th style=\"padding: 13px;background: #567523;color: #fff;text-align: right;vertical-align: top\">مقدار</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">N</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">۲۰٪</td>\n</tr>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">P₂O₅</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">۲۰٪</td>\n</tr>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">K₂O</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">۲۰٪</td>\n</tr>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">وزن</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">۱۰ کیلوگرم</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div style=\"background: #fff7df;color: #6d531d;border: 1px solid #eadfbd;border-right: 5px solid #c58b25;border-radius: 16px;padding: 17px 19px;margin: 20px 0\"><strong>نکته انتخاب:</strong> برای برنامه متعادل NPK در مراحل نیاز هم‌زمان مناسب است. اگر محصول در مرحله‌ای با نیاز پتاسیم بالاتر یا نیتروژن کمتر قرار دارد، استفاده صرفاً به‌خاطر «کامل بودن» می‌تواند نسبت برنامه را از هدف دور کند.</div>\n</div>",
+      "description": "<article dir=\"rtl\" style=\"direction: rtl;text-align: right;font-family: inherit;line-height: 2;color: #343b2e;max-width: 100%;margin: 0 auto\">\n<header style=\"background: linear-gradient(135deg,#e8ffd3 0%,#f5ffe9 38%,#fff5d6 72%,#fff 100%);border: 1px solid #d5e5b8;border-radius: 28px;padding: 31px 27px;margin: 10px 0 30px\">\n<div style=\"display: flex;flex-wrap: wrap;gap: 8px;margin-bottom: 14px\"><span style=\"background: #fff;color: #557c20;border: 1px solid #cfe2a6;border-radius: 999px;padding: 5px 12px;font-size: 13px;font-weight: 800\">N ۲۰٪</span><span style=\"background: #fff;color: #557c20;border: 1px solid #cfe2a6;border-radius: 999px;padding: 5px 12px;font-size: 13px;font-weight: 800\">P₂O₅ ۲۰٪</span><span style=\"background: #fff;color: #557c20;border: 1px solid #cfe2a6;border-radius: 999px;padding: 5px 12px;font-size: 13px;font-weight: 800\">K₂O ۲۰٪</span><span style=\"background: #fff;color: #557c20;border: 1px solid #cfe2a6;border-radius: 999px;padding: 5px 12px;font-size: 13px;font-weight: 800\">TE</span></div>\n<div style=\"color: #526f25;font-size: 29px;line-height: 1.7;font-weight: 900;margin-bottom: 13px\">کود کامل پودری NPK 20-20-20 + TE ده کیلویی</div>\n<p style=\"max-width: 980px;margin: 0 0 19px;font-size: 16px\">هایپر 20-20-20 + TE یک کود کامل پودری با نسبت مساوی نیتروژن، فسفر و پتاسیم است و روی، آهن و منگنز هرکدام ۰٫۰۵٪ دارد. این فرمول برای مراحلی مناسب است که نیاز به هر سه عنصر اصلی هم‌زمان وجود دارد؛ اما 20-20-20 به معنی مناسب‌بودن برای تمام مراحل رشد نیست.</p>\n<div style=\"display: flex;flex-wrap: wrap;gap: 11px\">\n<div style=\"flex: 1 1 155px;background: #fff;border: 1px solid #dfe7cf;border-radius: 16px;padding: 14px;text-align: center\"><strong style=\"display: block;color: #5c8622;font-size: 18px\">۲۰٪</strong><span style=\"font-size: 13px\">N</span></div>\n<div style=\"flex: 1 1 155px;background: #fff;border: 1px solid #dfe7cf;border-radius: 16px;padding: 14px;text-align: center\"><strong style=\"display: block;color: #5c8622;font-size: 18px\">۲۰٪</strong><span style=\"font-size: 13px\">P₂O₅</span></div>\n<div style=\"flex: 1 1 155px;background: #fff;border: 1px solid #dfe7cf;border-radius: 16px;padding: 14px;text-align: center\"><strong style=\"display: block;color: #5c8622;font-size: 18px\">۲۰٪</strong><span style=\"font-size: 13px\">K₂O</span></div>\n<div style=\"flex: 1 1 155px;background: #fff;border: 1px solid #dfe7cf;border-radius: 16px;padding: 14px;text-align: center\"><strong style=\"display: block;color: #5c8622;font-size: 18px\">۱۰ کیلو</strong><span style=\"font-size: 13px\">وزن بسته</span></div>\n</div>\n</header>\n<h2 style=\"font-size: 25px;color: #567523;border-right: 6px solid #7ca73c;padding-right: 14px;margin: 38px 0 16px;line-height: 1.75\">خلاصه تصمیم خرید</h2>\n<div style=\"background: #f2ffe7;color: #3f5f1f;border: 1px solid #d9e9c3;border-right: 5px solid #75a337;border-radius: 16px;padding: 17px 19px;margin: 20px 0\">برای برنامه متعادل NPK در مراحل نیاز هم‌زمان مناسب است. اگر محصول در مرحله‌ای با نیاز پتاسیم بالاتر یا نیتروژن کمتر قرار دارد، استفاده صرفاً به‌خاطر «کامل بودن» می‌تواند نسبت برنامه را از هدف دور کند.</div>\n<h2 style=\"font-size: 25px;color: #567523;border-right: 6px solid #7ca73c;padding-right: 14px;margin: 38px 0 16px;line-height: 1.75\">جدول کامل مشخصات فنی</h2>\n<div style=\"width: 100%;border: 1px solid #dce5d8;border-radius: 18px;margin: 16px 0 27px;background: #fff\">\n<table style=\"width: 100%;min-width: 760px;border-collapse: collapse\">\n<thead>\n<tr>\n<th style=\"padding: 13px;background: #567523;color: #fff;text-align: right;vertical-align: top\">مشخصه</th>\n<th style=\"padding: 13px;background: #567523;color: #fff;text-align: right;vertical-align: top\">مقدار تأییدشده</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">نوع محصول</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">کود کامل پودری محلول NPK + TE</td>\n</tr>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">N</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">۲۰٪</td>\n</tr>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">P₂O₅</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">۲۰٪</td>\n</tr>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">K₂O</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">۲۰٪</td>\n</tr>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">Zn</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">۰٫۰۵٪</td>\n</tr>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">Fe</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">۰٫۰۵٪</td>\n</tr>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">Mn</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">۰٫۰۵٪</td>\n</tr>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">وزن بسته</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">۱۰ کیلوگرم</td>\n</tr>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">نکته اختلاط</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">به علت وجود فسفات، در محلول مادر غلیظ با نیترات کلسیم مخلوط نشود</td>\n</tr>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">دوز رسمی</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">در داده تثبیت‌شده موجود نیست</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h2 style=\"font-size: 25px;color: #567523;border-right: 6px solid #7ca73c;padding-right: 14px;margin: 38px 0 16px;line-height: 1.75\">کود 20-20-20 + TE چه جایگاهی در برنامه دارد؟</h2>\n<p>فرمول 20-20-20 هر سه عنصر اصلی را به نسبت مساوی تأمین می‌کند و مقدار کمی آهن، روی و منگنز نیز دارد. در رشد متعادل یا زمانی که برنامه به هر سه عنصر نیاز دارد کاربردی است، اما در بسیاری از کشت‌ها نسبت غذایی با تغییر مرحله رشد عوض می‌شود. بنابراین سهم این کود از کل N، P و K فصل باید محاسبه شود.</p>\n<div style=\"background: #f1f8ff;color: #365c78;border: 1px solid #d4e5f4;border-right: 5px solid #5c8fb8;border-radius: 16px;padding: 17px 19px;margin: 20px 0\"><strong>نکته مخزن:</strong> وجود فسفات باعث می‌شود محلول مادر غلیظ این کود از نیترات کلسیم جدا نگه داشته شود. این جداسازی برای کاهش خطر رسوب و گرفتگی شبکه است؛ پس از رقیق‌شدن، سازگاری محلول نهایی با فرمول و کیفیت آب بررسی می‌شود.</div>\n<h2 style=\"font-size: 25px;color: #567523;border-right: 6px solid #7ca73c;padding-right: 14px;margin: 38px 0 16px;line-height: 1.75\">کاربرد در باغ، زراعت، صیفی و گلخانه</h2>\n<div style=\"display: flex;flex-wrap: wrap;gap: 12px;margin: 16px 0\">\n<div style=\"flex: 1 1 220px;background: #fff;border: 1px solid #dfe7d8;border-top: 4px solid #7ca73c;border-radius: 16px;padding: 15px\"><strong style=\"display: block;color: #567523;font-size: 17px;margin-bottom: 6px\">باغ و درختان میوه</strong>در مراحل نیاز متعادل NPK و خارج از دوره‌هایی که نسبت ویژه‌تری لازم است؛ دوز برچسبی همان سری ملاک است.</div>\n<div style=\"flex: 1 1 220px;background: #fff;border: 1px solid #dfe7d8;border-top: 4px solid #7ca73c;border-radius: 16px;padding: 15px\"><strong style=\"display: block;color: #567523;font-size: 17px;margin-bottom: 6px\">زراعت</strong>به‌عنوان کود کامل محلول در برنامه کودآبیاری، با محاسبه سهم NPK سایر منابع.</div>\n<div style=\"flex: 1 1 220px;background: #fff;border: 1px solid #dfe7d8;border-top: 4px solid #7ca73c;border-radius: 16px;padding: 15px\"><strong style=\"display: block;color: #567523;font-size: 17px;margin-bottom: 6px\">سبزی و صیفی</strong>در رشد فعال قابل استفاده است؛ نزدیک مرحله کیفیت میوه نسبت N/K دوباره بررسی شود.</div>\n<div style=\"flex: 1 1 220px;background: #fff;border: 1px solid #dfe7d8;border-top: 4px solid #7ca73c;border-radius: 16px;padding: 15px\"><strong style=\"display: block;color: #567523;font-size: 17px;margin-bottom: 6px\">گلخانه</strong>به‌عنوان جزء محلول غذایی ممکن است کاربرد داشته باشد؛ در مخزن مادر از نیترات کلسیم جدا و بر اساس ppm محاسبه شود.</div>\n</div>\n<h2 style=\"font-size: 25px;color: #567523;border-right: 6px solid #7ca73c;padding-right: 14px;margin: 38px 0 16px;line-height: 1.75\">بهترین زمان و منطق مصرف</h2>\n<div style=\"width: 100%;border: 1px solid #dce5d8;border-radius: 18px;margin: 16px 0 27px;background: #fff\">\n<table style=\"width: 100%;min-width: 760px;border-collapse: collapse\">\n<thead>\n<tr>\n<th style=\"padding: 13px;background: #567523;color: #fff;text-align: right;vertical-align: top\">مرحله یا وضعیت</th>\n<th style=\"padding: 13px;background: #567523;color: #fff;text-align: right;vertical-align: top\">هدف و منطق</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">رشد فعال و متعادل</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">وقتی نیاز به هر سه N، P و K وجود دارد.</td>\n</tr>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">پس از استقرار ریشه</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">در صورت نیاز برنامه‌ای و دسترسی مناسب ریشه.</td>\n</tr>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">گل و میوه</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">نسبت مساوی همیشه مناسب نیست؛ نیاز محصول و مرحله رشد تعیین‌کننده است.</td>\n</tr>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">گلخانه</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">بر اساس فرمول غذایی و نه صرفاً تعداد کیلوگرم در مخزن.</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h2 style=\"font-size: 25px;color: #567523;border-right: 6px solid #7ca73c;padding-right: 14px;margin: 38px 0 16px;line-height: 1.75\">مقدار و روش مصرف</h2>\n<div style=\"width: 100%;border: 1px solid #dce5d8;border-radius: 18px;margin: 16px 0 27px;background: #fff\">\n<table style=\"width: 100%;min-width: 800px;border-collapse: collapse\">\n<thead>\n<tr>\n<th style=\"padding: 13px;background: #567523;color: #fff;text-align: right;vertical-align: top\">گروه کشت یا روش</th>\n<th style=\"padding: 13px;background: #567523;color: #fff;text-align: right;vertical-align: top\">مقدار و توضیح</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">باغ</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">دوز رسمی در داده تثبیت‌شده موجود نیست؛ از برچسب همان سری استفاده شود.</td>\n</tr>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">زراعت</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">دوز عددی حدس زده نمی‌شود.</td>\n</tr>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">سبزی و صیفی</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">بر اساس برچسب، آزمون و کل NPK برنامه.</td>\n</tr>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">گلخانه</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">بر اساس ppm هدف و حجم مخزن محاسبه شود.</td>\n</tr>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">محلول‌پاشی</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">فقط در صورت اجازه برچسب؛ مقدار عددی ناموجود است.</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h2 style=\"font-size: 25px;color: #567523;border-right: 6px solid #7ca73c;padding-right: 14px;margin: 38px 0 16px;line-height: 1.75\">روش مصرف در محلول‌پاشی</h2>\n<ol style=\"padding-right: 24px;margin: 8px 0 16px\">\n<li style=\"margin: 8px 0\">مجاز بودن مصرف برگی روی برچسب همان سری بررسی شود.</li>\n<li style=\"margin: 8px 0\">محلول با آب مناسب و دوز برچسبی ساخته شود.</li>\n<li style=\"margin: 8px 0\">به دلیل نمک‌های NPK، ابتدا روی سطح محدود تست شود.</li>\n<li style=\"margin: 8px 0\">در هوای خنک و روی گیاه بدون تنش محلول‌پاشی شود.</li>\n<li style=\"margin: 8px 0\">با نیترات کلسیم یا ترکیبات دیگر بدون آزمون مخزن مخلوط نشود.</li>\n<li style=\"margin: 8px 0\">تکرار بر اساس مرحله رشد و پاسخ گیاه انجام شود.</li>\n</ol>\n<h2 style=\"font-size: 25px;color: #567523;border-right: 6px solid #7ca73c;padding-right: 14px;margin: 38px 0 16px;line-height: 1.75\">روش مصرف در کودآبیاری یا مصرف خاکی</h2>\n<ol style=\"padding-right: 24px;margin: 8px 0 16px\">\n<li style=\"margin: 8px 0\">کل نیاز N، P و K و سهم کودهای قبلی محاسبه شود.</li>\n<li style=\"margin: 8px 0\">کود در مخزن جداگانه کاملاً حل و صاف شود.</li>\n<li style=\"margin: 8px 0\">نیترات کلسیم در مخزن مادر جدا قرار گیرد.</li>\n<li style=\"margin: 8px 0\">در گلخانه، غلظت نهایی بر اساس ppm و EC تنظیم شود.</li>\n<li style=\"margin: 8px 0\">تزریق یکنواخت انجام و رسوب یا کدورت پایش شود.</li>\n<li style=\"margin: 8px 0\">پس از تزریق شبکه با آب تمیز شست‌وشو شود.</li>\n</ol>\n<h2 style=\"font-size: 25px;color: #567523;border-right: 6px solid #7ca73c;padding-right: 14px;margin: 38px 0 16px;line-height: 1.75\">اختلاط، مکمل‌ها و ناسازگاری</h2>\n<div style=\"width: 100%;border: 1px solid #dce5d8;border-radius: 18px;margin: 16px 0 27px;background: #fff\">\n<table style=\"width: 100%;min-width: 850px;border-collapse: collapse\">\n<thead>\n<tr>\n<th style=\"padding: 13px;background: #567523;color: #fff;text-align: right;vertical-align: top\">ترکیب همراه</th>\n<th style=\"padding: 13px;background: #567523;color: #fff;text-align: right;vertical-align: top\">وضعیت</th>\n<th style=\"padding: 13px;background: #567523;color: #fff;text-align: right;vertical-align: top\">توضیح فنی</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">نیترات کلسیم</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">مخزن مادر جدا</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">فسفات موجود در 20-20-20 می‌تواند با کلسیم در غلظت بالا رسوب دهد.</td>\n</tr>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">سولفات منیزیم</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">بررسی فرمول</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">می‌تواند جزء برنامه باشد؛ Mg و S موردنیاز و EC کل محاسبه شود.</td>\n</tr>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">کود پتاسیم بالا</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">مرحله‌ای</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">در دوره‌هایی که K بیشتری لازم است ممکن است مکمل باشد؛ نسبت کل اصلاح شود.</td>\n</tr>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">ریز‌مغذی جداگانه</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">فقط بر اساس آزمون</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #eefbdc\">خود محصول Fe، Zn و Mn دارد، هرچند در مقدار کم.</td>\n</tr>\n<tr>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">سموم</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">فقط برچسب + آزمون</td>\n<td style=\"padding: 13px;border-bottom: 1px solid #e7ebe4;text-align: right;vertical-align: top;background: #fff\">نمک‌های کود می‌توانند سازگاری و گیاه‌سوزی مخلوط را تغییر دهند.</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div style=\"background: #fff7df;color: #6d531d;border: 1px solid #eadfbd;border-right: 5px solid #c58b25;border-radius: 16px;padding: 17px 19px;margin: 20px 0\"><strong>محصولات مکمل در برنامه:</strong> نیترات کلسیم در مخزن جدا، منیزیم/گوگرد بر اساس آزمون، پتاسیم بالاتر در مراحل کیفیت و ریزمغذی اختصاصی فقط در صورت نیاز. هدف، ساخت نسبت غذایی درست است.</div>\n<h2 style=\"font-size: 25px;color: #567523;border-right: 6px solid #7ca73c;padding-right: 14px;margin: 38px 0 16px;line-height: 1.75\">مزایا، محدودیت‌ها و ریسک مصرف نادرست</h2>\n<div style=\"display: flex;flex-wrap: wrap;gap: 15px;margin: 18px 0\">\n<section style=\"flex: 1 1 320px;background: #f4fff0;border: 1px solid #d8ead0;border-top: 5px solid #73a23a;border-radius: 18px;padding: 20px\">\n<h3 style=\"color: #567523;margin: 0 0 8px\">مزایا و نقاط کاربردی</h3>\n<ul style=\"padding-right: 24px;margin: 8px 0 16px\">\n<li style=\"margin: 8px 0\">تأمین هر سه عنصر اصلی با نسبت مساوی 20-20-20.</li>\n<li style=\"margin: 8px 0\">وجود Fe، Zn و Mn در فرمول.</li>\n<li style=\"margin: 8px 0\">بسته ۱۰ کیلویی مناسب مصرف حرفه‌ای.</li>\n<li style=\"margin: 8px 0\">قابل استفاده در برنامه‌های کودآبیاری یا محلول غذایی در صورت انطباق برچسب.</li>\n</ul>\n</section>\n<section style=\"flex: 1 1 320px;background: #fff6f2;border: 1px solid #efd8cf;border-top: 5px solid #ce7354;border-radius: 18px;padding: 20px\">\n<h3 style=\"color: #86503b;margin: 0 0 8px\">محدودیت‌ها و ریسک‌ها</h3>\n<ul style=\"padding-right: 24px;margin: 8px 0 16px\">\n<li style=\"margin: 8px 0\">نسبت مساوی برای همه مراحل و همه کشت‌ها مناسب نیست.</li>\n<li style=\"margin: 8px 0\">اختلاط غلیظ با نیترات کلسیم خطر رسوب دارد.</li>\n<li style=\"margin: 8px 0\">دوز رسمی این سری در فایل تثبیت نشده است.</li>\n<li style=\"margin: 8px 0\">مصرف هم‌زمان با چند کود کامل می‌تواند NPK و EC را بیش از نیاز بالا ببرد.</li>\n</ul>\n</section>\n</div>\n<h2 style=\"font-size: 25px;color: #567523;border-right: 6px solid #7ca73c;padding-right: 14px;margin: 38px 0 16px;line-height: 1.75\">کارهایی که باید انجام شود</h2>\n<ul style=\"padding-right: 24px;margin: 8px 0 16px\">\n<li style=\"margin: 8px 0\">سهم NPK از همه منابع را پیش از مصرف محاسبه کنید.</li>\n<li style=\"margin: 8px 0\">در گلخانه از محاسبه ppm استفاده کنید.</li>\n<li style=\"margin: 8px 0\">نیترات کلسیم را در مخزن مادر جدا نگه دارید.</li>\n<li style=\"margin: 8px 0\">حل‌شدن کامل و شفافیت محلول را قبل از تزریق بررسی کنید.</li>\n<li style=\"margin: 8px 0\">مرحله رشد را در انتخاب فرمول مساوی لحاظ کنید.</li>\n</ul>\n<h2 style=\"font-size: 25px;color: #567523;border-right: 6px solid #7ca73c;padding-right: 14px;margin: 38px 0 16px;line-height: 1.75\">کارهایی که نباید انجام شود</h2>\n<ul style=\"padding-right: 24px;margin: 8px 0 16px\">\n<li style=\"margin: 8px 0\">20-20-20 را بهترین فرمول برای کل فصل معرفی نکنید.</li>\n<li style=\"margin: 8px 0\">در مخزن مادر غلیظ با نیترات کلسیم مخلوط نکنید.</li>\n<li style=\"margin: 8px 0\">دوز محصول مشابه را به این بسته نسبت ندهید.</li>\n<li style=\"margin: 8px 0\">ریز‌مغذی اضافه را بدون آزمون روی فرمول موجود اضافه نکنید.</li>\n<li style=\"margin: 8px 0\">EC آب و محلول نهایی را در گلخانه نادیده نگیرید.</li>\n</ul>\n<h2 style=\"font-size: 25px;color: #567523;border-right: 6px solid #7ca73c;padding-right: 14px;margin: 38px 0 16px;line-height: 1.75\">نکات مصرف در شرایط مختلف ایران</h2>\n<div style=\"display: flex;flex-wrap: wrap;gap: 12px;margin: 16px 0\">\n<div style=\"flex: 1 1 220px;background: #fff;border: 1px solid #dfe7d8;border-top: 4px solid #7ca73c;border-radius: 16px;padding: 15px\"><strong style=\"display: block;color: #567523;font-size: 17px;margin-bottom: 6px\">مناطق گرم و خشک</strong>مصرف کود کامل روی گیاه تنش‌دیده انجام نشود و آب کافی قبل از تغذیه فراهم باشد.</div>\n<div style=\"flex: 1 1 220px;background: #fff;border: 1px solid #dfe7d8;border-top: 4px solid #7ca73c;border-radius: 16px;padding: 15px\"><strong style=\"display: block;color: #567523;font-size: 17px;margin-bottom: 6px\">آب و خاک شور</strong>EC آب و محلول نهایی کنترل و از تجمیع چند کود کامل در یک نوبت پرهیز شود.</div>\n<div style=\"flex: 1 1 220px;background: #fff;border: 1px solid #dfe7d8;border-top: 4px solid #7ca73c;border-radius: 16px;padding: 15px\"><strong style=\"display: block;color: #567523;font-size: 17px;margin-bottom: 6px\">خاک آهکی</strong>فسفر و ریزمغذی‌ها بر اساس آزمون و pH مدیریت شوند.</div>\n<div style=\"flex: 1 1 220px;background: #fff;border: 1px solid #dfe7d8;border-top: 4px solid #7ca73c;border-radius: 16px;padding: 15px\"><strong style=\"display: block;color: #567523;font-size: 17px;margin-bottom: 6px\">گلخانه</strong>برنامه بر اساس ppm، EC و مخزن A/B تنظیم شود؛ دوز مزرعه مستقیم استفاده نشود.</div>\n</div>\n<h2 style=\"font-size: 25px;color: #567523;border-right: 6px solid #7ca73c;padding-right: 14px;margin: 38px 0 16px;line-height: 1.75\">۱۵ پرسش پرتکرار</h2>\n<div>\n<details style=\"background: #fff;border: 1px solid #dfe7d2;border-radius: 14px;padding: 14px 16px;margin-bottom: 10px\">\n<summary style=\"cursor: pointer;color: #567523;font-weight: 800\">۱. این کود چه آنالیزی دارد؟</summary>\n<p style=\"margin: 12px 0 2px\">N=۲۰٪، P₂O₅=۲۰٪، K₂O=۲۰٪ و Fe، Zn، Mn هرکدام ۰٫۰۵٪.</p>\n</details>\n<details style=\"background: #fff;border: 1px solid #dfe7d2;border-radius: 14px;padding: 14px 16px;margin-bottom: 10px\">\n<summary style=\"cursor: pointer;color: #567523;font-weight: 800\">۲. وزن بسته چقدر است؟</summary>\n<p style=\"margin: 12px 0 2px\">۱۰ کیلوگرم.</p>\n</details>\n<details style=\"background: #fff;border: 1px solid #dfe7d2;border-radius: 14px;padding: 14px 16px;margin-bottom: 10px\">\n<summary style=\"cursor: pointer;color: #567523;font-weight: 800\">۳. برای چه مرحله‌ای مناسب است؟</summary>\n<p style=\"margin: 12px 0 2px\">مراحلی که نیاز به N، P و K نسبتاً متعادل وجود دارد؛ نه لزوماً تمام فصل.</p>\n</details>\n<details style=\"background: #fff;border: 1px solid #dfe7d2;border-radius: 14px;padding: 14px 16px;margin-bottom: 10px\">\n<summary style=\"cursor: pointer;color: #567523;font-weight: 800\">۴. دوز مصرف چقدر است؟</summary>\n<p style=\"margin: 12px 0 2px\">دوز رسمی در داده تثبیت‌شده موجود نیست؛ از برچسب همان سری استفاده شود.</p>\n</details>\n<details style=\"background: #fff;border: 1px solid #dfe7d2;border-radius: 14px;padding: 14px 16px;margin-bottom: 10px\">\n<summary style=\"cursor: pointer;color: #567523;font-weight: 800\">۵. آیا برای گلخانه مناسب است؟</summary>\n<p style=\"margin: 12px 0 2px\">می‌تواند جزء محلول غذایی باشد، اما باید به ppm هدف تبدیل و با EC و سایر منابع جمع شود.</p>\n</details>\n<details style=\"background: #fff;border: 1px solid #dfe7d2;border-radius: 14px;padding: 14px 16px;margin-bottom: 10px\">\n<summary style=\"cursor: pointer;color: #567523;font-weight: 800\">۶. چرا با نیترات کلسیم مخلوط نشود؟</summary>\n<p style=\"margin: 12px 0 2px\">در محلول مادر غلیظ، فسفات موجود می‌تواند با کلسیم رسوب تشکیل دهد.</p>\n</details>\n<details style=\"background: #fff;border: 1px solid #dfe7d2;border-radius: 14px;padding: 14px 16px;margin-bottom: 10px\">\n<summary style=\"cursor: pointer;color: #567523;font-weight: 800\">۷. آیا می‌توان در مخزن A/B استفاده کرد؟</summary>\n<p style=\"margin: 12px 0 2px\">بله؛ 20-20-20 در مخزن جدا از نیترات کلسیم قرار می‌گیرد و پس از رقیق‌شدن دو جریان به سیستم می‌رسند.</p>\n</details>\n<details style=\"background: #fff;border: 1px solid #dfe7d2;border-radius: 14px;padding: 14px 16px;margin-bottom: 10px\">\n<summary style=\"cursor: pointer;color: #567523;font-weight: 800\">۸. آیا ریزمغذی دارد؟</summary>\n<p style=\"margin: 12px 0 2px\">بله؛ آهن، روی و منگنز هرکدام ۰٫۰۵٪.</p>\n</details>\n<details style=\"background: #fff;border: 1px solid #dfe7d2;border-radius: 14px;padding: 14px 16px;margin-bottom: 10px\">\n<summary style=\"cursor: pointer;color: #567523;font-weight: 800\">۹. آیا نیاز به ریزمغذی جداگانه هست؟</summary>\n<p style=\"margin: 12px 0 2px\">فقط اگر آزمون یا برنامه تخصصی نیاز را نشان دهد؛ مقدار موجود محصول باید در محاسبه لحاظ شود.</p>\n</details>\n<details style=\"background: #fff;border: 1px solid #dfe7d2;border-radius: 14px;padding: 14px 16px;margin-bottom: 10px\">\n<summary style=\"cursor: pointer;color: #567523;font-weight: 800\">۱۰. آیا برای نزدیک رسیدگی مناسب است؟</summary>\n<p style=\"margin: 12px 0 2px\">بسته به کشت ممکن است نسبت نیتروژن بالا باشد؛ نیاز مرحله‌ای باید بررسی شود.</p>\n</details>\n<details style=\"background: #fff;border: 1px solid #dfe7d2;border-radius: 14px;padding: 14px 16px;margin-bottom: 10px\">\n<summary style=\"cursor: pointer;color: #567523;font-weight: 800\">۱۱. آیا با کود پتاسیم بالا مصرف شود؟</summary>\n<p style=\"margin: 12px 0 2px\">در برنامه می‌تواند، اگر مرحله رشد به K بیشتری نیاز دارد و نسبت کل محاسبه شود.</p>\n</details>\n<details style=\"background: #fff;border: 1px solid #dfe7d2;border-radius: 14px;padding: 14px 16px;margin-bottom: 10px\">\n<summary style=\"cursor: pointer;color: #567523;font-weight: 800\">۱۲. آیا محلول‌پاشی می‌شود؟</summary>\n<p style=\"margin: 12px 0 2px\">فقط اگر برچسب همان محصول اجازه دهد؛ دوز برگی عددی در داده تثبیت‌شده نیست.</p>\n</details>\n<details style=\"background: #fff;border: 1px solid #dfe7d2;border-radius: 14px;padding: 14px 16px;margin-bottom: 10px\">\n<summary style=\"cursor: pointer;color: #567523;font-weight: 800\">۱۳. در آب سخت چه نکته‌ای مهم است؟</summary>\n<p style=\"margin: 12px 0 2px\">سختی، بی‌کربنات و EC آب روی حل‌شدن و رسوب اثر دارند؛ آزمون مخزن لازم است.</p>\n</details>\n<details style=\"background: #fff;border: 1px solid #dfe7d2;border-radius: 14px;padding: 14px 16px;margin-bottom: 10px\">\n<summary style=\"cursor: pointer;color: #567523;font-weight: 800\">۱۴. مصرف زیاد چه خطری دارد؟</summary>\n<p style=\"margin: 12px 0 2px\">افزایش EC و بیش‌تأمینی هم‌زمان چند عنصر می‌تواند به گیاه آسیب بزند.</p>\n</details>\n<details style=\"background: #fff;border: 1px solid #dfe7d2;border-radius: 14px;padding: 14px 16px;margin-bottom: 10px\">\n<summary style=\"cursor: pointer;color: #567523;font-weight: 800\">۱۵. مهم‌ترین خطای انتخاب 20-20-20 چیست؟</summary>\n<p style=\"margin: 12px 0 2px\">فرض اینکه چون فرمول کامل است، برای همه کشت‌ها و تمام مراحل رشد بهترین گزینه است.</p>\n</details>\n</div>\n<aside style=\"color: #fff;background: linear-gradient(135deg,#567523 0%,#7ca73c 50%,#c58b25 100%);border-radius: 22px;padding: 23px;margin: 30px 0\"><strong style=\"display: block;font-size: 21px;margin-bottom: 8px\">توصیه کشاورز بیست</strong>هایپر 20-20-20 + TE زمانی انتخاب خوب است که واقعاً N، P و K را با نسبت نزدیک به هم نیاز دارید. اگر مرحله کشت به پتاسیم بیشتر یا نیتروژن کمتر نیاز دارد، فرمول کامل مساوی نباید فقط به دلیل راحتی مصرف انتخاب شود.</aside>\n<section style=\"color: #fff;background: linear-gradient(135deg,#567523 0%,#7ca73c 48%,#c58b25 100%);border-radius: 22px;padding: 23px;margin: 30px 0;text-align: center\">\n<h2 style=\"color: #fff;font-size: 24px;margin: 0 0 8px;border: 0;padding: 0\">دریافت پیش‌فاکتور و بررسی برنامه مصرف</h2>\n<p style=\"margin: 8px 0 14px\">برای بررسی نسبت NPK موردنیاز و طراحی مخزن جدا از نیترات کلسیم، نام کشت، مساحت، شهر، روش آبیاری و در صورت وجود نتیجه آزمون آب، خاک یا برگ را ارسال کنید تا انتخاب محصول و مکمل‌ها پیش از خرید بررسی شود.</p>\n<p><a style=\"display: inline-block;margin-top: 8px;padding: 12px 21px;border-radius: 12px;background: #ffd978;color: #342b13;text-decoration: none;font-weight: 900\" href=\"https://wa.me/989179197005\" target=\"_blank\" rel=\"nofollow noopener\">دریافت پیش‌فاکتور در واتساپ</a></section>\n</article>",
+      "on_sale": false,
+      "prices": {
+        "price": "6715000",
+        "regular_price": "6715000",
+        "sale_price": "6715000",
+        "price_range": null,
+        "currency_code": "IRT",
+        "currency_symbol": "تومان",
+        "currency_minor_unit": 0,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ",",
+        "currency_prefix": "",
+        "currency_suffix": " تومان"
+      },
+      "price_html": "<div class=\"price\"><span class=\"woocommerce-Price-amount amount\">6,715,000&nbsp;<span class=\"woocommerce-Price-currencySymbol\">تومان</span></span></div>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 140730,
+          "src": "https://keshavarz20.com/wp-content/uploads/2024/06/202020-1.jpg",
+          "thumbnail": "https://keshavarz20.com/wp-content/uploads/2024/06/202020-1-100x100.jpg",
+          "srcset": "https://keshavarz20.com/wp-content/uploads/2024/06/202020-1.jpg 500w, https://keshavarz20.com/wp-content/uploads/2024/06/202020-1-300x300.jpg 300w, https://keshavarz20.com/wp-content/uploads/2024/06/202020-1-150x150.jpg 150w, https://keshavarz20.com/wp-content/uploads/2024/06/202020-1-100x100.jpg 100w, https://keshavarz20.com/wp-content/uploads/2024/06/202020-1-64x64.jpg 64w",
+          "sizes": "(max-width: 500px) 100vw, 500px",
+          "thumbnail_srcset": "https://keshavarz20.com/wp-content/uploads/2024/06/202020-1-100x100.jpg 100w, https://keshavarz20.com/wp-content/uploads/2024/06/202020-1-300x300.jpg 300w, https://keshavarz20.com/wp-content/uploads/2024/06/202020-1-150x150.jpg 150w, https://keshavarz20.com/wp-content/uploads/2024/06/202020-1-64x64.jpg 64w, https://keshavarz20.com/wp-content/uploads/2024/06/202020-1.jpg 500w",
+          "thumbnail_sizes": "(max-width: 100px) 100vw, 100px",
+          "name": "کود پودری هایپر ۲۰-۲۰-۲۰ ایکس گرین آمریکا 10 کیلویی (Hyper 20-20-20 XGreen)",
+          "alt": "کامل پودری NPK 20-20-20 + TE"
+        }
+      ],
+      "categories": [
+        {
+          "id": 846,
+          "name": "ایکس گرین (XGreen)",
+          "slug": "%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-xgreen",
+          "link": "https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-xgreen/"
+        },
+        {
+          "id": 802,
+          "name": "كودهای کشاورزی",
+          "slug": "%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+          "link": "https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+        },
+        {
+          "id": 798,
+          "name": "نهاده های کشاورزی",
+          "slug": "%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+          "link": "https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+        }
+      ],
+      "tags": [
+        {
+          "id": 2151,
+          "name": "NPK 20-20-20",
+          "slug": "npk-20-20-20",
+          "link": "https://keshavarz20.com/product-tag/npk-20-20-20/"
+        },
+        {
+          "id": 2133,
+          "name": "تغذیه گیاه",
+          "slug": "%d8%aa%d8%ba%d8%b0%db%8c%d9%87-%da%af%db%8c%d8%a7%d9%87",
+          "link": "https://keshavarz20.com/product-tag/%d8%aa%d8%ba%d8%b0%db%8c%d9%87-%da%af%db%8c%d8%a7%d9%87/"
+        },
+        {
+          "id": 2141,
+          "name": "ریزمغذی",
+          "slug": "%d8%b1%db%8c%d8%b2%d9%85%d8%ba%d8%b0%db%8c",
+          "link": "https://keshavarz20.com/product-tag/%d8%b1%db%8c%d8%b2%d9%85%d8%ba%d8%b0%db%8c/"
+        },
+        {
+          "id": 881,
+          "name": "کود پودری",
+          "slug": "%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c",
+          "link": "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c/"
+        },
+        {
+          "id": 2150,
+          "name": "کود کامل",
+          "slug": "%da%a9%d9%88%d8%af-%da%a9%d8%a7%d9%85%d9%84",
+          "link": "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%da%a9%d8%a7%d9%85%d9%84/"
+        },
+        {
+          "id": 2102,
+          "name": "کود گلخانه",
+          "slug": "%da%a9%d9%88%d8%af-%da%af%d9%84%d8%ae%d8%a7%d9%86%d9%87",
+          "link": "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%da%af%d9%84%d8%ae%d8%a7%d9%86%d9%87/"
+        },
+        {
+          "id": 1901,
+          "name": "کودآبیاری",
+          "slug": "%da%a9%d9%88%d8%af%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c",
+          "link": "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c/"
+        }
+      ],
+      "brands": [
+        {
+          "id": 807,
+          "name": "ایکس گرین (XGreen)",
+          "slug": "%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-xgreen",
+          "link": "https://keshavarz20.com/product_brand/%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-xgreen/"
+        }
+      ],
+      "attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "has_options": false,
+      "is_purchasable": true,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "stock_availability": {
+        "text": "20 در انبار",
+        "class": "in-stock"
+      },
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "formatted_weight": "نامعلوم",
+      "formatted_dimensions": "نامعلوم",
+      "add_to_cart": {
+        "text": "افزودن به سبد خرید",
+        "description": "افزودن به سبد خرید: &ldquo;کود کامل پودری هایپر NPK 20-20-20 + TE ده کیلویی ایکس گرین (Hyper 20-20-20 XGreen)&rdquo;",
+        "url": "/wp-json/wc/store/v1/products?search=20-20-20&#038;per_page=12&#038;add-to-cart=140726",
+        "single_text": "افزودن به سبد خرید",
+        "minimum": 3,
+        "maximum": 20,
+        "multiple_of": 1
+      },
+      "is_password_protected": false,
+      "extensions": {
+        "woocommerce_google_analytics_integration": {
+          "identifier": "140726"
+        }
+      },
+      "_links": {
+        "self": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wc/store/v1/products/140726",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wc/store/v1/products"
+          }
+        ],
+        "related": [
+          {
+            "embeddable": true,
+            "href": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=140726&per_page=10"
+          }
+        ]
+      }
+    },
+    {
+      "id": 140215,
+      "name": "کود پودری فرتینوکس 20-20-20 پلاس بنیز",
+      "slug": "%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b3-20-20-20-%d9%be%d9%84%d8%a7%d8%b3-%d8%a8%d9%86%db%8c%d8%b2",
+      "parent": 0,
+      "type": "simple",
+      "variation": "",
+      "permalink": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b3-20-20-20-%d9%be%d9%84%d8%a7%d8%b3-%d8%a8%d9%86%db%8c%d8%b2/",
+      "sku": "",
+      "short_description": "",
+      "description": "<h2>توضیحات</h2>\n<h4><strong>    کود پودری</strong></h4>\n<p><strong> ترکیبات سازنده: اوره ، نیترات پتاسیم، مونو پتاسیم فسفات، مونو آمونیوم فسفات، آهن EDTA، منگنز EDTA، روی EDTA، مس EDTA، اسید بوریک، مولیبدات آمونیوم،  اسید                 آمینه  آزاد</strong></p>\n<h4><strong>     ملاحظات</strong></h4>\n<p><strong>            این کود پودری حاوی مقادیر مساوی از عناصر نیتروژن، فسفر و پتاسیم به همراه ریزمغذی ها است که در تمامی مراحل رشد و باردهی گیاه کاربرد دارد. ریزمغذی های موجود در این ترکیب به صورت کلات شده به فرم EDTA به همراه آمینواسید می باشد. فرتینوکس 20-20-20 داری pH اسیدی و فاقد مواد مضر مانند سدیم و کلر است. این کود کاملا محلول در آب بوده و قابلیت مصرف خاکی و محلول پاشی را دارد.</strong></p>\n<h2 class=\"yikes-custom-woo-tab-title yikes-custom-woo-tab-title-جدول-عناصر\">جدول عناصر</h2>\n<table>\n<tbody>\n<tr>\n<td><strong>ترکیبات</strong></td>\n<td width=\"163\"><strong>mg/kg</strong></td>\n<td width=\"249\"><strong>(%)</strong></td>\n</tr>\n<tr>\n<td width=\"286\"><strong>ازت(N)</strong></td>\n<td><strong>–</strong></td>\n<td><strong>20</strong></td>\n</tr>\n<tr>\n<td width=\"286\"><strong>فسفر(P2O5)</strong></td>\n<td><strong>–</strong></td>\n<td><strong>20</strong></td>\n</tr>\n<tr>\n<td width=\"286\"><strong>پتاسیم(K2O)</strong></td>\n<td><strong>–</strong></td>\n<td><strong>20</strong></td>\n</tr>\n<tr>\n<td width=\"286\"><strong>اسید آمینه</strong></td>\n<td><strong>–</strong></td>\n<td><strong>1</strong></td>\n</tr>\n<tr>\n<td><strong>آهن</strong></td>\n<td><strong>1000</strong></td>\n<td>–</td>\n</tr>\n<tr>\n<td><strong>منگنز</strong></td>\n<td><strong>500</strong></td>\n<td>–</td>\n</tr>\n<tr>\n<td><strong>روی</strong></td>\n<td><strong>500</strong></td>\n<td>–</td>\n</tr>\n<tr>\n<td><strong>مس</strong></td>\n<td><strong>500</strong></td>\n<td>–</td>\n</tr>\n<tr>\n<td><strong>بور</strong></td>\n<td><strong>200</strong></td>\n<td>–</td>\n</tr>\n<tr>\n<td><strong>مولیبدن</strong></td>\n<td><strong>50</strong></td>\n<td>–</td>\n</tr>\n</tbody>\n</table>\n<h2 class=\"yikes-custom-woo-tab-title yikes-custom-woo-tab-title-روش-مصرف\">روش مصرف</h2>\n<table>\n<tbody>\n<tr>\n<td>محصول</td>\n<td width=\"135\"><strong>روش مصرف</strong></td>\n<td width=\"162\"><strong>میزان مصرف</strong></td>\n<td width=\"256\"><strong>زمان مصرف</strong></td>\n</tr>\n<tr>\n<td width=\"137\"><strong>گیاهان زراعی</strong></td>\n<td width=\"135\"><strong>محلول پاشی</strong>&nbsp;</p>\n<p><strong>کودآبیاری</strong></td>\n<td width=\"162\"><strong>3-4کیلوگرم در1000لیتر</strong>&nbsp;</p>\n<p><strong>10-20 کیلوگرم در هکتار</strong></td>\n<td width=\"256\"><strong>2-3بار در طول فصل رشد</strong>&nbsp;</p>\n<p><strong>پس از رویش تا گل­دهی</strong></td>\n</tr>\n<tr>\n<td width=\"137\"><strong>درختان میوه</strong></td>\n<td width=\"135\"><strong>محلول پاشی</strong>&nbsp;</p>\n<p><strong>کودآبیاری</strong></td>\n<td width=\"162\"><strong>2-3کیلوگرم در1000لیتر</strong>&nbsp;</p>\n<p><strong>15-20 کیلوگرم در هکتار</strong></td>\n<td width=\"256\"><strong>2-3بار در طول فصل رشد</strong>&nbsp;</p>\n<p><strong>پس از ریزش گل و رشد میوه</strong></td>\n</tr>\n<tr>\n<td width=\"137\"><strong>سبزی و صیفی</strong></td>\n<td><strong>محلول پاشی</strong>&nbsp;</p>\n<p><strong>کودآبیاری</strong></td>\n<td width=\"162\"><strong>2-3کیلوگرم در1000لیتر</strong>&nbsp;</p>\n<p><strong>15-25 کیلوگرم در هکتار</strong></td>\n<td width=\"256\"><strong>یک یا دو بار در اوایل فصل رشد</strong>&nbsp;</p>\n<p><strong>پس از رویش تا گل­دهی</strong></td>\n</tr>\n<tr>\n<td><strong>گلخانه</strong></td>\n<td><strong>محلول پاشی</strong>&nbsp;</p>\n<p><strong>کودآبیاری</strong></td>\n<td><strong>2-3کیلوگرم در1000لیتر</strong>&nbsp;</p>\n<p><strong>10-15 کیلوگرم در هکتار</strong></td>\n<td width=\"256\"><strong>یک یا دو بار در اوایل فصل رشد</strong>&nbsp;</p>\n<p><strong>پس از رویش تا گل­دهی</strong></td>\n</tr>\n</tbody>\n</table>",
+      "on_sale": false,
+      "prices": {
+        "price": "0",
+        "regular_price": "0",
+        "sale_price": "0",
+        "price_range": null,
+        "currency_code": "IRT",
+        "currency_symbol": "تومان",
+        "currency_minor_unit": 0,
+        "currency_decimal_separator": ",",
+        "currency_thousand_separator": ",",
+        "currency_prefix": "",
+        "currency_suffix": " تومان"
+      },
+      "price_html": "<div class=\"price\"></div>",
+      "average_rating": "0",
+      "review_count": 0,
+      "images": [
+        {
+          "id": 140255,
+          "src": "https://keshavarz20.com/wp-content/uploads/2024/05/fertinox-20-20-20-keshavarz20.jpg",
+          "thumbnail": "https://keshavarz20.com/wp-content/uploads/2024/05/fertinox-20-20-20-keshavarz20-100x100.jpg",
+          "srcset": "https://keshavarz20.com/wp-content/uploads/2024/05/fertinox-20-20-20-keshavarz20.jpg 600w, https://keshavarz20.com/wp-content/uploads/2024/05/fertinox-20-20-20-keshavarz20-300x300.jpg 300w, https://keshavarz20.com/wp-content/uploads/2024/05/fertinox-20-20-20-keshavarz20-150x150.jpg 150w, https://keshavarz20.com/wp-content/uploads/2024/05/fertinox-20-20-20-keshavarz20-100x100.jpg 100w, https://keshavarz20.com/wp-content/uploads/2024/05/fertinox-20-20-20-keshavarz20-64x64.jpg 64w",
+          "sizes": "(max-width: 600px) 100vw, 600px",
+          "thumbnail_srcset": "https://keshavarz20.com/wp-content/uploads/2024/05/fertinox-20-20-20-keshavarz20-100x100.jpg 100w, https://keshavarz20.com/wp-content/uploads/2024/05/fertinox-20-20-20-keshavarz20-300x300.jpg 300w, https://keshavarz20.com/wp-content/uploads/2024/05/fertinox-20-20-20-keshavarz20-150x150.jpg 150w, https://keshavarz20.com/wp-content/uploads/2024/05/fertinox-20-20-20-keshavarz20-64x64.jpg 64w, https://keshavarz20.com/wp-content/uploads/2024/05/fertinox-20-20-20-keshavarz20.jpg 600w",
+          "thumbnail_sizes": "(max-width: 100px) 100vw, 100px",
+          "name": "کود پودری فرتینوکس 20-20-20 پلاس بنیز",
+          "alt": "کشاورز بیست (keshavarz20.com) - کود پودری فرتینوکس 20-20-20 پلاس بنیز"
+        }
+      ],
+      "categories": [
+        {
+          "id": 802,
+          "name": "كودهای کشاورزی",
+          "slug": "%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+          "link": "https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+        },
+        {
+          "id": 798,
+          "name": "نهاده های کشاورزی",
+          "slug": "%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+          "link": "https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+        }
+      ],
+      "tags": [],
+      "brands": [],
+      "attributes": [],
+      "variations": [],
+      "grouped_products": [],
+      "has_options": false,
+      "is_purchasable": false,
+      "is_in_stock": true,
+      "is_on_backorder": false,
+      "low_stock_remaining": null,
+      "stock_availability": {
+        "text": "",
+        "class": "in-stock"
+      },
+      "sold_individually": false,
+      "weight": "",
+      "dimensions": {
+        "length": "",
+        "width": "",
+        "height": ""
+      },
+      "formatted_weight": "نامعلوم",
+      "formatted_dimensions": "نامعلوم",
+      "add_to_cart": {
+        "text": "اطلاعات بیشتر",
+        "description": "خواندن بیشتر درباره &ldquo;کود پودری فرتینوکس 20-20-20 پلاس بنیز&rdquo;",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b3-20-20-20-%d9%be%d9%84%d8%a7%d8%b3-%d8%a8%d9%86%db%8c%d8%b2/",
+        "single_text": "افزودن به سبد خرید",
+        "minimum": 1,
+        "maximum": 9999,
+        "multiple_of": 1
+      },
+      "is_password_protected": false,
+      "extensions": {
+        "woocommerce_google_analytics_integration": {
+          "identifier": "140215"
+        }
+      },
+      "_links": {
+        "self": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wc/store/v1/products/140215",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wc/store/v1/products"
+          }
+        ],
+        "related": [
+          {
+            "embeddable": true,
+            "href": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=140215&per_page=10"
+          }
+        ]
+      }
+    }
+  ]
+}
