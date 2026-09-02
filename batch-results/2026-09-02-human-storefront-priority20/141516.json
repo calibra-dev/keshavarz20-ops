@@ -1,0 +1,63 @@
+{
+  "id": 141516,
+  "title": "آبپاش پلیمری تنظیمی ویسپار ۱ اینچ",
+  "family": "sprinkler",
+  "before_summary": {
+    "content_chars": 12476,
+    "excerpt_chars": 201,
+    "yoast_title": "خرید آبپاش پلیمری تنظیمی ویسپار ۱ اینچ | راهنمای انتخاب | کشاورز بیست",
+    "yoast_metadesc_chars": 120
+  },
+  "after_summary": {
+    "content_chars": 11516,
+    "excerpt_chars": 201,
+    "yoast_title": "خرید آبپاش پلیمری تنظیمی ویسپار ۱ اینچ | کشاورز بیست",
+    "yoast_metadesc": "آبپاش پلیمری تنظیمی ویسپار ۱ اینچ؛ راهنمای انتخاب و نصب آبپاش، سایز اتصال، فشار و دبی شبکه، محصولات مرتبط و پاسخ سوالات خرید در کشاورز بیست.",
+    "focuskw": "آبپاش پلیمری تنظیمی ویسپار ۱ اینچ",
+    "faq_count": 15,
+    "related_count": 4
+  },
+  "checks": {
+    "http_200": true,
+    "content_updated": true,
+    "excerpt_updated": true,
+    "yoast_title": true,
+    "yoast_meta": true,
+    "focuskw": true,
+    "faq_15": true,
+    "related_links": true
+  },
+  "alt_result": {
+    "http_code": 200,
+    "response": {
+      "ok": true,
+      "mode": "apply",
+      "resource": "attachment",
+      "before": {
+        "id": 141521,
+        "url": "https://keshavarz20.com/wp-content/uploads/2024/07/abpash-tanzimi-1.keshavarz20.jpg",
+        "alt": "آبپاش پلیمری تنظیمی ویسپار ۱ اینچ؛ تصویر محصول"
+      },
+      "after": {
+        "id": 141521,
+        "url": "https://keshavarz20.com/wp-content/uploads/2024/07/abpash-tanzimi-1.keshavarz20.jpg",
+        "alt": "آبپاش پلیمری تنظیمی ویسپار ۱ اینچ؛ تصویر محصول"
+      }
+    },
+    "attachment_id": 141521,
+    "alt": "آبپاش پلیمری تنظیمی ویسپار ۱ اینچ؛ تصویر محصول"
+  },
+  "preserved_by_bridge": [
+    "url",
+    "slug",
+    "price",
+    "regular_price",
+    "sale_price",
+    "stock",
+    "stock_status",
+    "canonical",
+    "robots",
+    "schema",
+    "sku"
+  ]
+}

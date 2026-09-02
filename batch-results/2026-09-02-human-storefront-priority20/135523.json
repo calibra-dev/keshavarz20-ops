@@ -1,0 +1,63 @@
+{
+  "id": 135523,
+  "title": "اتصال زانو مساوی آبلوله پلی اتیلن 20 میلیمتر (1/2 اینچ)",
+  "family": "pe_elbow",
+  "before_summary": {
+    "content_chars": 10063,
+    "excerpt_chars": 247,
+    "yoast_title": "زانو مساوی پلی اتیلن ۲۰ میلیمتر آبلوله | کشاورز بیست",
+    "yoast_metadesc_chars": 148
+  },
+  "after_summary": {
+    "content_chars": 9682,
+    "excerpt_chars": 247,
+    "yoast_title": "خرید زانو مساوی پلی اتیلن ۲۰ میلیمتر آبلوله | کشاورز بیست",
+    "yoast_metadesc": "اتصال زانو مساوی آبلوله پلی اتیلن 20 میلیمتر (1/2 اینچ)؛ زانو مساوی برای تغییر مسیر ۹۰ درجه لوله پلی‌اتیلن، راهنمای نصب، اتصالات مکمل و سوالات خرید در کشاورز بی",
+    "focuskw": "زانو مساوی پلی اتیلن ۲۰ میلیمتر آبلوله",
+    "faq_count": 15,
+    "related_count": 4
+  },
+  "checks": {
+    "http_200": true,
+    "content_updated": true,
+    "excerpt_updated": true,
+    "yoast_title": true,
+    "yoast_meta": true,
+    "focuskw": true,
+    "faq_15": true,
+    "related_links": true
+  },
+  "alt_result": {
+    "http_code": 200,
+    "response": {
+      "ok": true,
+      "mode": "apply",
+      "resource": "attachment",
+      "before": {
+        "id": 139267,
+        "url": "https://keshavarz20.com/wp-content/uploads/2024/04/42032020-1.jpg",
+        "alt": "اتصال زانو مساوی آبلوله پلی اتیلن 20 میلیمتر (1/2 اینچ)؛ تصویر محصول"
+      },
+      "after": {
+        "id": 139267,
+        "url": "https://keshavarz20.com/wp-content/uploads/2024/04/42032020-1.jpg",
+        "alt": "اتصال زانو مساوی آبلوله پلی اتیلن 20 میلیمتر (1/2 اینچ)؛ تصویر محصول"
+      }
+    },
+    "attachment_id": 139267,
+    "alt": "اتصال زانو مساوی آبلوله پلی اتیلن 20 میلیمتر (1/2 اینچ)؛ تصویر محصول"
+  },
+  "preserved_by_bridge": [
+    "url",
+    "slug",
+    "price",
+    "regular_price",
+    "sale_price",
+    "stock",
+    "stock_status",
+    "canonical",
+    "robots",
+    "schema",
+    "sku"
+  ]
+}
