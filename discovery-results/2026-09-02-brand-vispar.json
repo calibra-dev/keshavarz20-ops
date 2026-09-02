@@ -1,0 +1,224 @@
+{
+  "http_code": 200,
+  "request_file": "discovery/2026-09-02-brand-vispar.json",
+  "path": "/wp-json/wp/v2/product_brand?search=%D9%88%DB%8C%D8%B3%D9%BE%D8%A7%D8%B1&per_page=100",
+  "response": [
+    {
+      "id": 788,
+      "count": 0,
+      "description": "شرکت پایا بسپار آریا یکی از شرکت‌های زیر مجموعه گروه صنعتی ویسپار است که در سال 1386، در راستای برطرف نمودن نیاز مشتریان در حوزه آبیاری، محصولات تخصصی خود را با برند تجاری ویسپار به بازار عرضه کرد.\r\n\r\nبرند تجاری ويسپار تولیدكننده بیش از 500 محصول در سایز های متنوع شامل انواع لوله، اتصالات و شيرآلات پليمری در حوزه های کشاورزی، ساختمانی، صنايع نفت، گاز و پتروشـيمی، صـنايع فلـزی، تاسيسات صنعتی، تاسيسات استخر، سونا و جكـوزی و همچنـين آب شـيرين‌كن بـا بـيش از پـانزده سـال سـابقه موفـق است.\r\n\r\nاین شرکت با حضور و همراهی بیش از 700 نیروی شایسته و متخصص در فضایی بالغ بر 20 هزار مترمربع در شهرک صنعتی بوعلی همدان واقع شده است.\r\n\r\nویسپار همواره در تلاش است تا با رویکردی نوآورانه، رصد مداوم بازار و ارائه سبد جامعی از محصولات متنوع و باکیفیت، در جهت رفع نیاز مشتریان و مصرف‌کنندگان عزیز گام بردارد. این مجموعه با داشتن شبکه فروش قوی و ارائه خدمات پس از فروش، ‌تأمین سریع و پاسخگویی مستمر، ضمن حفظ جایگاه خود در بازار، از ویسپار برندی قابل اعتماد و شناخته‌شده ساخته است.\r\n\r\nویسپار برای چندین سال متوالی به کارآفرین برتر ملی و استانی شناخته شده است. این مجموعه در سال اخیر نیز، با توجه به کیفیت بالای محصولات و صادرات به بیش از 10 کشور، موفق به کسب نشان چهار ستاره صادرات شرکت‌های دانش بنیان و نیز مقام صادر‌کننده برتر ملی و استانی شده است.\r\n\r\nاتصالات ،زانو،لوله،لوازم کشاورزی،<a href=\"https://keshavarz20.com/\">کشاورز بیست</a>،فروشگاه باران،شیرالات،آبیاری بارانی،ابیاری قطره ای،سه راهی،اتصالات پلی اتیلن،پلی اتیلن جوشی،اتصالات چدنی،کشاورزی،باغبانی،لوازم کشاورزی،انواع فلنج",
+      "link": "https://keshavarz20.com/product_brand/%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1/",
+      "name": "ویسپار (vispar)",
+      "slug": "%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1",
+      "taxonomy": "product_brand",
+      "parent": 0,
+      "meta": [],
+      "yoast_head": "<!-- This site is optimized with the Yoast SEO Premium plugin v28.2 (Yoast SEO v28.3) - https://yoast.com/product/yoast-seo-premium-wordpress/ -->\n<title>ویسپار (vispar) - کشاورز بیست</title>\n<meta name=\"description\" content=\"شرکت پایا بسپار آریا یکی از شرکت‌های زیر مجموعه گروه صنعتی ویسپار است که در سال 1386، در راستای برطرف نمودن نیاز مشتریان در حوزه آبیاری، محصولات تخصصی خود را با برند تجاری ویسپار به بازار عرضه کرد.برند تجاری ويسپار تولیدكننده بیش از 500 محصول در سایز های متنوع شامل انواع لوله، اتصالات و شيرآلات پليمری در حوزه های کشاورزی، ساختمانی، صنايع نفت، گاز و پتروشـيمی، صـنايع فلـزی، تاسيسات صنعتی، تاسيسات استخر، سونا و جكـوزی و همچنـين آب شـيرين‌كن بـا بـيش از پـانزده سـال سـابقه موفـق است. این شرکت با حضور و همراهی بیش از 700 نیروی شایسته و متخصص در فضایی بالغ بر 20 هزار مترمربع در شهرک صنعتی بوعلی همدان واقع شده است.ویسپار همواره در تلاش است تا با رویکردی نوآورانه، رصد مداوم بازار و ارائه سبد جامعی از محصولات متنوع و باکیفیت، در جهت رفع نیاز مشتریان و مصرف‌کنندگان عزیز گام بردارد. این مجموعه با داشتن شبکه فروش قوی و ارائه خدمات پس از فروش، ‌تأمین سریع و پاسخگویی مستمر، ضمن حفظ جایگاه خود در بازار، از ویسپار برندی قابل اعتماد و شناخته‌شده ساخته است.ویسپار برای چندین سال متوالی به کارآفرین برتر ملی و استانی شناخته شده است. این مجموعه در سال اخیر نیز، با توجه به کیفیت بالای محصولات و صادرات به بیش از 10 کشور، موفق به کسب نشان چهار ستاره صادرات شرکت‌های دانش بنیان و نیز مقام صادر‌کننده برتر ملی و استانی شده است.اتصالات ،زانو،لوله،لوازم کشاورزی،کشاورز بیست،فروشگاه باران،شیرالات،آبیاری بارانی،ابیاری قطره ای،سه راهی،اتصالات پلی اتیلن،پلی اتیلن جوشی،اتصالات چدنی،کشاورزی،باغبانی،لوازم کشاورزی،انواع فلنج\" />\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://keshavarz20.com/product_brand/ویسپار/\" />\n<meta property=\"og:locale\" content=\"fa_IR\" />\n<meta property=\"og:type\" content=\"article\" />\n<meta property=\"og:title\" content=\"ویسپار (vispar) - کشاورز بیست\" />\n<meta property=\"og:description\" content=\"خرید و استعلام محصولات برندهای کشاورزی شامل کود، نهاده و محصولات تقویتی گیاه برای تغذیه و رشد بهتر محصولات باغی، زراعی و گلخانه‌ای از کشاورز بیست.\" />\n<meta property=\"og:url\" content=\"https://keshavarz20.com/product_brand/ویسپار/\" />\n<meta property=\"og:site_name\" content=\"کشاورز بیست\" />\n<meta property=\"og:image\" content=\"https://keshavarz20.com/wp-content/uploads/2024/08/keshavarz20.jpg\" />\n\t<meta property=\"og:image:width\" content=\"1672\" />\n\t<meta property=\"og:image:height\" content=\"899\" />\n\t<meta property=\"og:image:type\" content=\"image/jpeg\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/keshavarz20.com\\/product_brand\\/%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1\\/\",\"url\":\"https:\\/\\/keshavarz20.com\\/product_brand\\/%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1\\/\",\"name\":\"ویسپار (vispar) - کشاورز بیست\",\"isPartOf\":{\"@id\":\"https:\\/\\/keshavarz20.com\\/#website\"},\"description\":\"شرکت پایا بسپار آریا یکی از شرکت‌های زیر مجموعه گروه صنعتی ویسپار است که در سال 1386، در راستای برطرف نمودن نیاز مشتریان در حوزه آبیاری، محصولات تخصصی خود را با برند تجاری ویسپار به بازار عرضه کرد.برند تجاری ويسپار تولیدكننده بیش از 500 محصول در سایز های متنوع شامل انواع لوله، اتصالات و شيرآلات پليمری در حوزه های کشاورزی، ساختمانی، صنايع نفت، گاز و پتروشـيمی، صـنايع فلـزی، تاسيسات صنعتی، تاسيسات استخر، سونا و جكـوزی و همچنـين آب شـيرين‌كن بـا بـيش از پـانزده سـال سـابقه موفـق است. این شرکت با حضور و همراهی بیش از 700 نیروی شایسته و متخصص در فضایی بالغ بر 20 هزار مترمربع در شهرک صنعتی بوعلی همدان واقع شده است.ویسپار همواره در تلاش است تا با رویکردی نوآورانه، رصد مداوم بازار و ارائه سبد جامعی از محصولات متنوع و باکیفیت، در جهت رفع نیاز مشتریان و مصرف‌کنندگان عزیز گام بردارد. این مجموعه با داشتن شبکه فروش قوی و ارائه خدمات پس از فروش، ‌تأمین سریع و پاسخگویی مستمر، ضمن حفظ جایگاه خود در بازار، از ویسپار برندی قابل اعتماد و شناخته‌شده ساخته است.ویسپار برای چندین سال متوالی به کارآفرین برتر ملی و استانی شناخته شده است. این مجموعه در سال اخیر نیز، با توجه به کیفیت بالای محصولات و صادرات به بیش از 10 کشور، موفق به کسب نشان چهار ستاره صادرات شرکت‌های دانش بنیان و نیز مقام صادر‌کننده برتر ملی و استانی شده است.اتصالات ،زانو،لوله،لوازم کشاورزی،کشاورز بیست،فروشگاه باران،شیرالات،آبیاری بارانی،ابیاری قطره ای،سه راهی،اتصالات پلی اتیلن،پلی اتیلن جوشی،اتصالات چدنی،کشاورزی،باغبانی،لوازم کشاورزی،انواع فلنج\",\"breadcrumb\":{\"@id\":\"https:\\/\\/keshavarz20.com\\/product_brand\\/%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1\\/#breadcrumb\"},\"inLanguage\":\"fa-IR\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/keshavarz20.com\\/product_brand\\/%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/keshavarz20.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"ویسپار (vispar)\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/keshavarz20.com\\/#website\",\"url\":\"https:\\/\\/keshavarz20.com\\/\",\"name\":\"فروشگاه اینترنتی کشاورز بیست\",\"description\":\"تأمین معتبر، راهنمای انتخاب و خرید مطمئن کشاورزی\",\"publisher\":{\"@id\":\"https:\\/\\/keshavarz20.com\\/#organization\"},\"alternateName\":\"فروشگاه اینترنتی کشاورز بیست\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/keshavarz20.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"fa-IR\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/keshavarz20.com\\/#organization\",\"name\":\"فروشگاه اینترنتی کشاورز بیست\",\"alternateName\":\"فروشگاه اینترنتی کشاورز بیست\",\"url\":\"https:\\/\\/keshavarz20.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"fa-IR\",\"@id\":\"https:\\/\\/keshavarz20.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/keshavarz20.com\\/wp-content\\/uploads\\/2024\\/05\\/logo-deks22-keshavarz20.png\",\"contentUrl\":\"https:\\/\\/keshavarz20.com\\/wp-content\\/uploads\\/2024\\/05\\/logo-deks22-keshavarz20.png\",\"width\":150,\"height\":150,\"caption\":\"فروشگاه اینترنتی کشاورز بیست\"},\"image\":{\"@id\":\"https:\\/\\/keshavarz20.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.instagram.com\\/keshavarz__20\\/\"],\"description\":\"فروشگاه اینترنتی کشاورز بیست، بررسی، انتخاب و خرید آنلاین کشاورز بیست: مرکز جامع خرید آنلاین تجهیزات و نهاده‌های کشاورزی کشاورز بیست ارائه‌دهنده انواع کود، بذر، سم، لوازم آبیاری، و تجهیزات گلخانه‌ای با کیفیت بالا و قیمت مناسب است. فروش انواع نهاده‌های کشاورزی و لوازم آبیاری پخش لوله و اتصالات کشاورزی تولید و عرضه نشاء و محصولات گلخانه‌ای طراحی و تولید تجهیزات گلخانه‌ای داروخانه گیاهپزشکی رویال کشاورز بیست، فروشگاه کشاورزی، خرید آنلاین کود، بذر، سم، لوازم آبیاری، تجهیزات گلخانه‌ای، و داروخانه گیاهپزشکی. برای خرید بهترین تجهیزات و نهاده‌های کشاورزی، به کشاورز بیست سر بزنید و از تخفیف‌های ویژه بهره‌مند شوید.\",\"email\":\"keshavarz20.com@gmail.com\",\"telephone\":\"07136303146\",\"legalName\":\"گروه توسعه تجارت الکترونیک به جا خرید ایرانیان\",\"foundingDate\":\"2022-02-09\",\"vatID\":\"14009801520\",\"taxID\":\"14009801520\",\"numberOfEmployees\":{\"@type\":\"QuantitativeValue\",\"minValue\":\"1\",\"maxValue\":\"10\"},\"publishingPrinciples\":\"https:\\/\\/keshavarz20.com\\/%d8%aa%d9%85%d8%a7%d8%b3-%d8%a8%d8%a7-%d9%85%d8%a7\\/\",\"ownershipFundingInfo\":\"https:\\/\\/keshavarz20.com\\/%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%85%d8%a7\\/\",\"actionableFeedbackPolicy\":\"https:\\/\\/keshavarz20.com\\/send-message\\/\",\"hasShippingService\":{\"@type\":\"ShippingService\",\"@id\":\"https:\\/\\/keshavarz20.com\\/#shipping-service\",\"name\":\"سرویس ارسال سفارشات کشاورز بیست\",\"description\":\"آماده سازی سفارش های کشاورز بیست معمولاً 1 تا 3 روز زمان می برد. پس از تحویل سفارش به شرکت حمل، زمان حمل بسته به مقصد و مسیر معمولاً بین 1 تا 5 روز است. در مسیرهای مستقیم باربری، حمل معمولاً حداکثر حدود 48 ساعت زمان می برد. در مقصدهایی که نیاز به انتقال بار بین چند باربری وجود دارد، زمان حمل ممکن است تا حدود 5 روز افزایش پیدا کند. هزینه حمل ثابت نیست و بر اساس نوع کالا، وزن، حجم، مقصد، روش حمل و تعداد مراحل باربری محاسبه شده و بر عهده مشتری است.\",\"fulfillmentType\":\"https:\\/\\/schema.org\\/FulfillmentTypeDelivery\",\"handlingTime\":{\"@type\":\"ServicePeriod\",\"duration\":{\"@type\":\"QuantitativeValue\",\"minValue\":1,\"maxValue\":3,\"unitCode\":\"DAY\"}},\"shippingConditions\":{\"@type\":\"ShippingConditions\",\"shippingDestination\":{\"@type\":\"DefinedRegion\",\"addressCountry\":\"IR\"},\"shippingOrigin\":{\"@type\":\"DefinedRegion\",\"addressCountry\":\"IR\"},\"transitTime\":{\"@type\":\"ServicePeriod\",\"duration\":{\"@type\":\"QuantitativeValue\",\"minValue\":1,\"maxValue\":5,\"unitCode\":\"DAY\"}}}},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"میدان معلم\",\"addressLocality\":\"شیراز\",\"addressRegion\":\"فارس\",\"postalCode\":\"7185915694\",\"addressCountry\":\"IR\"}}]}</script>\n<!-- / Yoast SEO Premium plugin. -->",
+      "yoast_head_json": {
+        "title": "ویسپار (vispar) - کشاورز بیست",
+        "description": "شرکت پایا بسپار آریا یکی از شرکت‌های زیر مجموعه گروه صنعتی ویسپار است که در سال 1386، در راستای برطرف نمودن نیاز مشتریان در حوزه آبیاری، محصولات تخصصی خود را با برند تجاری ویسپار به بازار عرضه کرد.برند تجاری ويسپار تولیدكننده بیش از 500 محصول در سایز های متنوع شامل انواع لوله، اتصالات و شيرآلات پليمری در حوزه های کشاورزی، ساختمانی، صنايع نفت، گاز و پتروشـيمی، صـنايع فلـزی، تاسيسات صنعتی، تاسيسات استخر، سونا و جكـوزی و همچنـين آب شـيرين‌كن بـا بـيش از پـانزده سـال سـابقه موفـق است. این شرکت با حضور و همراهی بیش از 700 نیروی شایسته و متخصص در فضایی بالغ بر 20 هزار مترمربع در شهرک صنعتی بوعلی همدان واقع شده است.ویسپار همواره در تلاش است تا با رویکردی نوآورانه، رصد مداوم بازار و ارائه سبد جامعی از محصولات متنوع و باکیفیت، در جهت رفع نیاز مشتریان و مصرف‌کنندگان عزیز گام بردارد. این مجموعه با داشتن شبکه فروش قوی و ارائه خدمات پس از فروش، ‌تأمین سریع و پاسخگویی مستمر، ضمن حفظ جایگاه خود در بازار، از ویسپار برندی قابل اعتماد و شناخته‌شده ساخته است.ویسپار برای چندین سال متوالی به کارآفرین برتر ملی و استانی شناخته شده است. این مجموعه در سال اخیر نیز، با توجه به کیفیت بالای محصولات و صادرات به بیش از 10 کشور، موفق به کسب نشان چهار ستاره صادرات شرکت‌های دانش بنیان و نیز مقام صادر‌کننده برتر ملی و استانی شده است.اتصالات ،زانو،لوله،لوازم کشاورزی،کشاورز بیست،فروشگاه باران،شیرالات،آبیاری بارانی،ابیاری قطره ای،سه راهی،اتصالات پلی اتیلن،پلی اتیلن جوشی،اتصالات چدنی،کشاورزی،باغبانی،لوازم کشاورزی،انواع فلنج",
+        "robots": {
+          "index": "index",
+          "follow": "follow",
+          "max-snippet": "max-snippet:-1",
+          "max-image-preview": "max-image-preview:large",
+          "max-video-preview": "max-video-preview:-1"
+        },
+        "canonical": "https://keshavarz20.com/product_brand/ویسپار/",
+        "og_locale": "fa_IR",
+        "og_type": "article",
+        "og_title": "ویسپار (vispar) - کشاورز بیست",
+        "og_description": "خرید و استعلام محصولات برندهای کشاورزی شامل کود، نهاده و محصولات تقویتی گیاه برای تغذیه و رشد بهتر محصولات باغی، زراعی و گلخانه‌ای از کشاورز بیست.",
+        "og_url": "https://keshavarz20.com/product_brand/ویسپار/",
+        "og_site_name": "کشاورز بیست",
+        "og_image": [
+          {
+            "width": 1672,
+            "height": 899,
+            "url": "https://keshavarz20.com/wp-content/uploads/2024/08/keshavarz20.jpg",
+            "type": "image/jpeg"
+          }
+        ],
+        "twitter_card": "summary_large_image",
+        "schema": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "CollectionPage",
+              "@id": "https://keshavarz20.com/product_brand/%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1/",
+              "url": "https://keshavarz20.com/product_brand/%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1/",
+              "name": "ویسپار (vispar) - کشاورز بیست",
+              "isPartOf": {
+                "@id": "https://keshavarz20.com/#website"
+              },
+              "description": "شرکت پایا بسپار آریا یکی از شرکت‌های زیر مجموعه گروه صنعتی ویسپار است که در سال 1386، در راستای برطرف نمودن نیاز مشتریان در حوزه آبیاری، محصولات تخصصی خود را با برند تجاری ویسپار به بازار عرضه کرد.برند تجاری ويسپار تولیدكننده بیش از 500 محصول در سایز های متنوع شامل انواع لوله، اتصالات و شيرآلات پليمری در حوزه های کشاورزی، ساختمانی، صنايع نفت، گاز و پتروشـيمی، صـنايع فلـزی، تاسيسات صنعتی، تاسيسات استخر، سونا و جكـوزی و همچنـين آب شـيرين‌كن بـا بـيش از پـانزده سـال سـابقه موفـق است. این شرکت با حضور و همراهی بیش از 700 نیروی شایسته و متخصص در فضایی بالغ بر 20 هزار مترمربع در شهرک صنعتی بوعلی همدان واقع شده است.ویسپار همواره در تلاش است تا با رویکردی نوآورانه، رصد مداوم بازار و ارائه سبد جامعی از محصولات متنوع و باکیفیت، در جهت رفع نیاز مشتریان و مصرف‌کنندگان عزیز گام بردارد. این مجموعه با داشتن شبکه فروش قوی و ارائه خدمات پس از فروش، ‌تأمین سریع و پاسخگویی مستمر، ضمن حفظ جایگاه خود در بازار، از ویسپار برندی قابل اعتماد و شناخته‌شده ساخته است.ویسپار برای چندین سال متوالی به کارآفرین برتر ملی و استانی شناخته شده است. این مجموعه در سال اخیر نیز، با توجه به کیفیت بالای محصولات و صادرات به بیش از 10 کشور، موفق به کسب نشان چهار ستاره صادرات شرکت‌های دانش بنیان و نیز مقام صادر‌کننده برتر ملی و استانی شده است.اتصالات ،زانو،لوله،لوازم کشاورزی،کشاورز بیست،فروشگاه باران،شیرالات،آبیاری بارانی،ابیاری قطره ای،سه راهی،اتصالات پلی اتیلن،پلی اتیلن جوشی،اتصالات چدنی،کشاورزی،باغبانی،لوازم کشاورزی،انواع فلنج",
+              "breadcrumb": {
+                "@id": "https://keshavarz20.com/product_brand/%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1/#breadcrumb"
+              },
+              "inLanguage": "fa-IR"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://keshavarz20.com/product_brand/%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://keshavarz20.com/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "ویسپار (vispar)"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://keshavarz20.com/#website",
+              "url": "https://keshavarz20.com/",
+              "name": "فروشگاه اینترنتی کشاورز بیست",
+              "description": "تأمین معتبر، راهنمای انتخاب و خرید مطمئن کشاورزی",
+              "publisher": {
+                "@id": "https://keshavarz20.com/#organization"
+              },
+              "alternateName": "فروشگاه اینترنتی کشاورز بیست",
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://keshavarz20.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "fa-IR"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://keshavarz20.com/#organization",
+              "name": "فروشگاه اینترنتی کشاورز بیست",
+              "alternateName": "فروشگاه اینترنتی کشاورز بیست",
+              "url": "https://keshavarz20.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "fa-IR",
+                "@id": "https://keshavarz20.com/#/schema/logo/image/",
+                "url": "https://keshavarz20.com/wp-content/uploads/2024/05/logo-deks22-keshavarz20.png",
+                "contentUrl": "https://keshavarz20.com/wp-content/uploads/2024/05/logo-deks22-keshavarz20.png",
+                "width": 150,
+                "height": 150,
+                "caption": "فروشگاه اینترنتی کشاورز بیست"
+              },
+              "image": {
+                "@id": "https://keshavarz20.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.instagram.com/keshavarz__20/"
+              ],
+              "description": "فروشگاه اینترنتی کشاورز بیست، بررسی، انتخاب و خرید آنلاین کشاورز بیست: مرکز جامع خرید آنلاین تجهیزات و نهاده‌های کشاورزی کشاورز بیست ارائه‌دهنده انواع کود، بذر، سم، لوازم آبیاری، و تجهیزات گلخانه‌ای با کیفیت بالا و قیمت مناسب است. فروش انواع نهاده‌های کشاورزی و لوازم آبیاری پخش لوله و اتصالات کشاورزی تولید و عرضه نشاء و محصولات گلخانه‌ای طراحی و تولید تجهیزات گلخانه‌ای داروخانه گیاهپزشکی رویال کشاورز بیست، فروشگاه کشاورزی، خرید آنلاین کود، بذر، سم، لوازم آبیاری، تجهیزات گلخانه‌ای، و داروخانه گیاهپزشکی. برای خرید بهترین تجهیزات و نهاده‌های کشاورزی، به کشاورز بیست سر بزنید و از تخفیف‌های ویژه بهره‌مند شوید.",
+              "email": "keshavarz20.com@gmail.com",
+              "telephone": "07136303146",
+              "legalName": "گروه توسعه تجارت الکترونیک به جا خرید ایرانیان",
+              "foundingDate": "2022-02-09",
+              "vatID": "14009801520",
+              "taxID": "14009801520",
+              "numberOfEmployees": {
+                "@type": "QuantitativeValue",
+                "minValue": "1",
+                "maxValue": "10"
+              },
+              "publishingPrinciples": "https://keshavarz20.com/%d8%aa%d9%85%d8%a7%d8%b3-%d8%a8%d8%a7-%d9%85%d8%a7/",
+              "ownershipFundingInfo": "https://keshavarz20.com/%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%85%d8%a7/",
+              "actionableFeedbackPolicy": "https://keshavarz20.com/send-message/",
+              "hasShippingService": {
+                "@type": "ShippingService",
+                "@id": "https://keshavarz20.com/#shipping-service",
+                "name": "سرویس ارسال سفارشات کشاورز بیست",
+                "description": "آماده سازی سفارش های کشاورز بیست معمولاً 1 تا 3 روز زمان می برد. پس از تحویل سفارش به شرکت حمل، زمان حمل بسته به مقصد و مسیر معمولاً بین 1 تا 5 روز است. در مسیرهای مستقیم باربری، حمل معمولاً حداکثر حدود 48 ساعت زمان می برد. در مقصدهایی که نیاز به انتقال بار بین چند باربری وجود دارد، زمان حمل ممکن است تا حدود 5 روز افزایش پیدا کند. هزینه حمل ثابت نیست و بر اساس نوع کالا، وزن، حجم، مقصد، روش حمل و تعداد مراحل باربری محاسبه شده و بر عهده مشتری است.",
+                "fulfillmentType": "https://schema.org/FulfillmentTypeDelivery",
+                "handlingTime": {
+                  "@type": "ServicePeriod",
+                  "duration": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 1,
+                    "maxValue": 3,
+                    "unitCode": "DAY"
+                  }
+                },
+                "shippingConditions": {
+                  "@type": "ShippingConditions",
+                  "shippingDestination": {
+                    "@type": "DefinedRegion",
+                    "addressCountry": "IR"
+                  },
+                  "shippingOrigin": {
+                    "@type": "DefinedRegion",
+                    "addressCountry": "IR"
+                  },
+                  "transitTime": {
+                    "@type": "ServicePeriod",
+                    "duration": {
+                      "@type": "QuantitativeValue",
+                      "minValue": 1,
+                      "maxValue": 5,
+                      "unitCode": "DAY"
+                    }
+                  }
+                }
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "میدان معلم",
+                "addressLocality": "شیراز",
+                "addressRegion": "فارس",
+                "postalCode": "7185915694",
+                "addressCountry": "IR"
+              }
+            }
+          ]
+        }
+      },
+      "_links": {
+        "self": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/product_brand/788",
+            "targetHints": {
+              "allow": [
+                "GET"
+              ]
+            }
+          }
+        ],
+        "collection": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/product_brand"
+          }
+        ],
+        "about": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/taxonomies/product_brand"
+          }
+        ],
+        "wp:post_type": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/product?product_brand=788"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    }
+  ]
+}
