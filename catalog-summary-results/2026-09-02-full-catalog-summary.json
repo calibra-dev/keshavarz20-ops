@@ -1,0 +1,1842 @@
+{
+  "ok": true,
+  "total": 677,
+  "audited_ok": 677,
+  "failed": 0,
+  "generated_at": "2026-09-02T12:35:00Z",
+  "summary": {
+    "empty_content": 16,
+    "thin_under_500": 54,
+    "thin_under_1000": 116,
+    "missing_excerpt": 432,
+    "missing_yoast_title": 467,
+    "missing_yoast_meta": 116,
+    "missing_focuskw": 102,
+    "meta_over_180": 362,
+    "focus_keyword_stuffing": 341,
+    "no_internal_links": 321,
+    "legacy_brand_mentions": 330,
+    "no_h2": 374,
+    "no_faq_details": 602,
+    "duplicate_content_groups": 16
+  },
+  "priority_52_71": [
+    {
+      "id": 134980,
+      "title": "اتصال ماده  آبلوله 32 میلیمتر",
+      "text_chars": 2723,
+      "excerpt_chars": 0,
+      "h2_count": 0,
+      "h3_count": 1,
+      "faq_details_count": 0,
+      "internal_link_mentions": 44,
+      "legacy_mentions": 9,
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 999,
+      "yoast_focus_chars": 190,
+      "focus_comma_count": 0,
+      "category_ids": [
+        789,
+        790,
+        791,
+        767,
+        769,
+        724
+      ]
+    },
+    {
+      "id": 135483,
+      "title": "اتصال ماده آبلوله 25 میلیمتر",
+      "text_chars": 2723,
+      "excerpt_chars": 0,
+      "h2_count": 0,
+      "h3_count": 1,
+      "faq_details_count": 0,
+      "internal_link_mentions": 44,
+      "legacy_mentions": 9,
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 999,
+      "yoast_focus_chars": 190,
+      "focus_comma_count": 0,
+      "category_ids": [
+        789,
+        790,
+        791,
+        767,
+        769,
+        724
+      ]
+    },
+    {
+      "id": 135499,
+      "title": "اتصال ماده آبلوله 2 × 75",
+      "text_chars": 2711,
+      "excerpt_chars": 0,
+      "h2_count": 0,
+      "h3_count": 1,
+      "faq_details_count": 0,
+      "internal_link_mentions": 44,
+      "legacy_mentions": 9,
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 995,
+      "yoast_focus_chars": 190,
+      "focus_comma_count": 0,
+      "category_ids": [
+        789,
+        790,
+        791,
+        767,
+        769,
+        724
+      ]
+    },
+    {
+      "id": 135523,
+      "title": "اتصال زانو مساوی آبلوله پلی اتیلن 20 میلیمتر (1/2 اینچ)",
+      "text_chars": 2794,
+      "excerpt_chars": 0,
+      "h2_count": 0,
+      "h3_count": 1,
+      "faq_details_count": 0,
+      "internal_link_mentions": 44,
+      "legacy_mentions": 9,
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1023,
+      "yoast_focus_chars": 190,
+      "focus_comma_count": 0,
+      "category_ids": [
+        789,
+        790,
+        791,
+        745,
+        771,
+        724
+      ]
+    },
+    {
+      "id": 135525,
+      "title": "اتصال زانو مساوی آبلوله پلی اتیلن 25 میلیمتر (3/4 اینچ)",
+      "text_chars": 2794,
+      "excerpt_chars": 0,
+      "h2_count": 0,
+      "h3_count": 1,
+      "faq_details_count": 0,
+      "internal_link_mentions": 44,
+      "legacy_mentions": 9,
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1023,
+      "yoast_focus_chars": 190,
+      "focus_comma_count": 0,
+      "category_ids": [
+        789,
+        790,
+        791,
+        745,
+        771,
+        724
+      ]
+    },
+    {
+      "id": 135527,
+      "title": "اتصال زانو مساوی پلی اتیلن سایز 32 میلیمتر (1 اینچ)",
+      "text_chars": 2794,
+      "excerpt_chars": 0,
+      "h2_count": 0,
+      "h3_count": 1,
+      "faq_details_count": 0,
+      "internal_link_mentions": 44,
+      "legacy_mentions": 9,
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1023,
+      "yoast_focus_chars": 190,
+      "focus_comma_count": 0,
+      "category_ids": [
+        789,
+        790,
+        791,
+        745,
+        771,
+        724
+      ]
+    },
+    {
+      "id": 135529,
+      "title": "اتصال زانو مساوی پلی اتیلن 50 میلیمتر (1.1/2 اینچ)",
+      "text_chars": 2794,
+      "excerpt_chars": 0,
+      "h2_count": 0,
+      "h3_count": 1,
+      "faq_details_count": 0,
+      "internal_link_mentions": 44,
+      "legacy_mentions": 9,
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1023,
+      "yoast_focus_chars": 190,
+      "focus_comma_count": 0,
+      "category_ids": [
+        789,
+        790,
+        791,
+        745,
+        771,
+        724
+      ]
+    },
+    {
+      "id": 135531,
+      "title": "اتصال زانو مساوی آبلوله پلی اتیلن 63 میلیمتر (2 اینچ)",
+      "text_chars": 2794,
+      "excerpt_chars": 0,
+      "h2_count": 0,
+      "h3_count": 1,
+      "faq_details_count": 0,
+      "internal_link_mentions": 44,
+      "legacy_mentions": 9,
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1023,
+      "yoast_focus_chars": 190,
+      "focus_comma_count": 0,
+      "category_ids": [
+        789,
+        790,
+        791,
+        745,
+        771,
+        724
+      ]
+    },
+    {
+      "id": 135533,
+      "title": "اتصال زانو مساوی پلی اتیلن 90 میلیمتر (3 اینچ)",
+      "text_chars": 2794,
+      "excerpt_chars": 0,
+      "h2_count": 0,
+      "h3_count": 1,
+      "faq_details_count": 0,
+      "internal_link_mentions": 44,
+      "legacy_mentions": 9,
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1023,
+      "yoast_focus_chars": 190,
+      "focus_comma_count": 0,
+      "category_ids": [
+        789,
+        790,
+        791,
+        745,
+        771,
+        724
+      ]
+    },
+    {
+      "id": 135699,
+      "title": "اتصال فلنچدار پلی اتیلن آبلوله 2 × 63 میلیمتر",
+      "text_chars": 2678,
+      "excerpt_chars": 0,
+      "h2_count": 0,
+      "h3_count": 1,
+      "faq_details_count": 0,
+      "internal_link_mentions": 44,
+      "legacy_mentions": 9,
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1016,
+      "yoast_focus_chars": 190,
+      "focus_comma_count": 0,
+      "category_ids": [
+        789,
+        790,
+        791,
+        767,
+        782,
+        724
+      ]
+    },
+    {
+      "id": 135701,
+      "title": "اتصال فلنچدار پلی اتیلن آبلوله 3 × 90 میلیمتر",
+      "text_chars": 2678,
+      "excerpt_chars": 0,
+      "h2_count": 0,
+      "h3_count": 1,
+      "faq_details_count": 0,
+      "internal_link_mentions": 44,
+      "legacy_mentions": 9,
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1016,
+      "yoast_focus_chars": 190,
+      "focus_comma_count": 0,
+      "category_ids": [
+        789,
+        790,
+        791,
+        767,
+        782,
+        724
+      ]
+    },
+    {
+      "id": 135854,
+      "title": "آچار اتصالات (50-20)",
+      "text_chars": 2021,
+      "excerpt_chars": 0,
+      "h2_count": 0,
+      "h3_count": 0,
+      "faq_details_count": 0,
+      "internal_link_mentions": 44,
+      "legacy_mentions": 6,
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 986,
+      "yoast_focus_chars": 190,
+      "focus_comma_count": 0,
+      "category_ids": [
+        789,
+        727,
+        828
+      ]
+    },
+    {
+      "id": 135856,
+      "title": "آچار اتصالات (125-50)",
+      "text_chars": 2023,
+      "excerpt_chars": 0,
+      "h2_count": 0,
+      "h3_count": 0,
+      "faq_details_count": 0,
+      "internal_link_mentions": 44,
+      "legacy_mentions": 6,
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 987,
+      "yoast_focus_chars": 190,
+      "focus_comma_count": 0,
+      "category_ids": [
+        789,
+        727,
+        828
+      ]
+    },
+    {
+      "id": 140373,
+      "title": "اتصال ماده آبلوله 110 میلیمتر",
+      "text_chars": 2726,
+      "excerpt_chars": 0,
+      "h2_count": 0,
+      "h3_count": 1,
+      "faq_details_count": 0,
+      "internal_link_mentions": 44,
+      "legacy_mentions": 9,
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1000,
+      "yoast_focus_chars": 190,
+      "focus_comma_count": 0,
+      "category_ids": [
+        789,
+        790,
+        791,
+        767,
+        769,
+        724
+      ]
+    },
+    {
+      "id": 140374,
+      "title": "اتصال ماده آبلوله 3× 90",
+      "text_chars": 2711,
+      "excerpt_chars": 0,
+      "h2_count": 0,
+      "h3_count": 1,
+      "faq_details_count": 0,
+      "internal_link_mentions": 44,
+      "legacy_mentions": 9,
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 995,
+      "yoast_focus_chars": 190,
+      "focus_comma_count": 0,
+      "category_ids": [
+        789,
+        790,
+        791,
+        767,
+        769,
+        724
+      ]
+    },
+    {
+      "id": 141515,
+      "title": "آبپاش پلیمری تنظیمی ویسپار ۳/۴ اینچ",
+      "text_chars": 5379,
+      "excerpt_chars": 761,
+      "h2_count": 1,
+      "h3_count": 13,
+      "faq_details_count": 0,
+      "internal_link_mentions": 0,
+      "legacy_mentions": 0,
+      "yoast_title_chars": 49,
+      "yoast_meta_chars": 136,
+      "yoast_focus_chars": 26,
+      "focus_comma_count": 0,
+      "category_ids": [
+        789,
+        730,
+        826
+      ]
+    },
+    {
+      "id": 141516,
+      "title": "آبپاش پلیمری تنظیمی ویسپار ۱ اینچ",
+      "text_chars": 6155,
+      "excerpt_chars": 813,
+      "h2_count": 1,
+      "h3_count": 14,
+      "faq_details_count": 0,
+      "internal_link_mentions": 0,
+      "legacy_mentions": 0,
+      "yoast_title_chars": 47,
+      "yoast_meta_chars": 134,
+      "yoast_focus_chars": 33,
+      "focus_comma_count": 0,
+      "category_ids": [
+        789,
+        730,
+        826
+      ]
+    },
+    {
+      "id": 141517,
+      "title": "آبپاش پلیمری تمام دور ویسپار ۳/۴ اینچ",
+      "text_chars": 6034,
+      "excerpt_chars": 746,
+      "h2_count": 1,
+      "h3_count": 14,
+      "faq_details_count": 0,
+      "internal_link_mentions": 0,
+      "legacy_mentions": 0,
+      "yoast_title_chars": 51,
+      "yoast_meta_chars": 141,
+      "yoast_focus_chars": 28,
+      "focus_comma_count": 0,
+      "category_ids": [
+        789,
+        730,
+        826
+      ]
+    },
+    {
+      "id": 141518,
+      "title": "آبپاش پلیمری تمام دور ویسپار ۱ اینچ",
+      "text_chars": 6217,
+      "excerpt_chars": 787,
+      "h2_count": 1,
+      "h3_count": 14,
+      "faq_details_count": 0,
+      "internal_link_mentions": 0,
+      "legacy_mentions": 0,
+      "yoast_title_chars": 49,
+      "yoast_meta_chars": 201,
+      "yoast_focus_chars": 35,
+      "focus_comma_count": 0,
+      "category_ids": [
+        789,
+        730,
+        826
+      ]
+    },
+    {
+      "id": 141523,
+      "title": "آبپاش آلومینیوم تمام دور پایا ۳۶۰ درجه",
+      "text_chars": 5023,
+      "excerpt_chars": 718,
+      "h2_count": 1,
+      "h3_count": 13,
+      "faq_details_count": 0,
+      "internal_link_mentions": 0,
+      "legacy_mentions": 0,
+      "yoast_title_chars": 60,
+      "yoast_meta_chars": 136,
+      "yoast_focus_chars": 29,
+      "focus_comma_count": 0,
+      "category_ids": [
+        789,
+        730,
+        826
+      ]
+    }
+  ],
+  "worst_legacy": [
+    {
+      "id": 136172,
+      "title": "بذر گوجه تي دي",
+      "legacy_mentions": 23,
+      "text_chars": 2130
+    },
+    {
+      "id": 136176,
+      "title": "بذر گوجه افرا هند",
+      "legacy_mentions": 23,
+      "text_chars": 1889
+    },
+    {
+      "id": 136179,
+      "title": "بذر گوجه افرا تايلند",
+      "legacy_mentions": 23,
+      "text_chars": 1892
+    },
+    {
+      "id": 136182,
+      "title": "بذر گوجه افرا پرو",
+      "legacy_mentions": 23,
+      "text_chars": 1889
+    },
+    {
+      "id": 136185,
+      "title": "بذر گوجه سانسيد 6189",
+      "legacy_mentions": 23,
+      "text_chars": 2263
+    },
+    {
+      "id": 136187,
+      "title": "بذر گوجه سيمينس برنتا تايلند",
+      "legacy_mentions": 23,
+      "text_chars": 1857
+    },
+    {
+      "id": 136206,
+      "title": "بذر گوجه سيمينس باسيمو هند",
+      "legacy_mentions": 23,
+      "text_chars": 1926
+    },
+    {
+      "id": 136209,
+      "title": "بذر گوجه سيمينس باسيمو تايلند",
+      "legacy_mentions": 23,
+      "text_chars": 1929
+    },
+    {
+      "id": 136212,
+      "title": "بذر گوجه سيمينس بدرو هند",
+      "legacy_mentions": 23,
+      "text_chars": 2388
+    },
+    {
+      "id": 136215,
+      "title": "بذر گوجه سيمينس بدرو تايلند",
+      "legacy_mentions": 23,
+      "text_chars": 2391
+    },
+    {
+      "id": 136218,
+      "title": "بذر گوجه سيمينس بريويو هند",
+      "legacy_mentions": 23,
+      "text_chars": 2286
+    },
+    {
+      "id": 136220,
+      "title": "بذر گوجه سيمينس بريويو تايلند",
+      "legacy_mentions": 23,
+      "text_chars": 2292
+    },
+    {
+      "id": 136225,
+      "title": "بذر گوجه تيوا",
+      "legacy_mentions": 23,
+      "text_chars": 767
+    },
+    {
+      "id": 136227,
+      "title": "بذر گوجه سيمينس 8320 پاكت هند",
+      "legacy_mentions": 23,
+      "text_chars": 2144
+    },
+    {
+      "id": 136230,
+      "title": "بذر گوجه سيمينس 8320 قوطي هند",
+      "legacy_mentions": 23,
+      "text_chars": 2144
+    },
+    {
+      "id": 136234,
+      "title": "بذر گوجه سرين دنفلد",
+      "legacy_mentions": 23,
+      "text_chars": 1978
+    },
+    {
+      "id": 136236,
+      "title": "بذر گوجه سما",
+      "legacy_mentions": 23,
+      "text_chars": 1364
+    },
+    {
+      "id": 136258,
+      "title": "بذر گوجه سرين سينجينتا",
+      "legacy_mentions": 23,
+      "text_chars": 2575
+    },
+    {
+      "id": 136270,
+      "title": "بذر گوجه متين تايلند",
+      "legacy_mentions": 23,
+      "text_chars": 2439
+    },
+    {
+      "id": 136278,
+      "title": "بذر گوجه سهند",
+      "legacy_mentions": 23,
+      "text_chars": 1897
+    },
+    {
+      "id": 136292,
+      "title": "بذر گوجه فلات واي",
+      "legacy_mentions": 23,
+      "text_chars": 1624
+    },
+    {
+      "id": 136304,
+      "title": "بذر گوجه نرو",
+      "legacy_mentions": 23,
+      "text_chars": 1937
+    },
+    {
+      "id": 136343,
+      "title": "بذر گوجه دورتا",
+      "legacy_mentions": 23,
+      "text_chars": 1344
+    },
+    {
+      "id": 136346,
+      "title": "بذر گوجه اليسا تايلند",
+      "legacy_mentions": 23,
+      "text_chars": 1358
+    },
+    {
+      "id": 140937,
+      "title": "گوگرد سوسپانسیون 80 Room گالن 5 لیتری",
+      "legacy_mentions": 18,
+      "text_chars": 1789
+    },
+    {
+      "id": 140938,
+      "title": "گوگرد پودری و گوگرد بنتونیت دار Room کیسه 25 کیلو گرمی",
+      "legacy_mentions": 18,
+      "text_chars": 1966
+    },
+    {
+      "id": 140940,
+      "title": "کود مایع کلات آهن اف ای 8 روم هلند 1 لیتری (Fe8 Room)",
+      "legacy_mentions": 18,
+      "text_chars": 1778
+    },
+    {
+      "id": 140941,
+      "title": "کود مایع کلات منگنز 8 روم هلند 1 لیتری (Mn8 Room)",
+      "legacy_mentions": 18,
+      "text_chars": 1732
+    },
+    {
+      "id": 140978,
+      "title": "کود مایع سه گانه تریانگل 1 لیتری روم هلند (Triangle Room)",
+      "legacy_mentions": 18,
+      "text_chars": 1736
+    },
+    {
+      "id": 140979,
+      "title": "کود مایع فروت ست روم هلند 1 لیتری (Bloom Set Room)",
+      "legacy_mentions": 18,
+      "text_chars": 1744
+    }
+  ],
+  "empty_or_thin": [
+    {
+      "id": 141530,
+      "title": "سوپاپ چدنی 2 اینچ",
+      "text_chars": 0,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 141531,
+      "title": "سوپاپ چدنی 5 اینچ",
+      "text_chars": 0,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 141532,
+      "title": "سوپاپ چدنی 3 اینچ",
+      "text_chars": 0,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 141533,
+      "title": "سوپاپ چدنی 4 اینچ",
+      "text_chars": 0,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 141536,
+      "title": "سوپاپ چدنی 6 اینچ",
+      "text_chars": 0,
+      "excerpt_chars": 228,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 142237,
+      "title": "محصول متغییر",
+      "text_chars": 0,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 142452,
+      "title": "کود مایع کلسی 1 لیتری لرد سبزگل (Calsi Lord)",
+      "text_chars": 0,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 142470,
+      "title": "کود مایع بورن 1 لیتری لرد سبزگل (Boron Lord)",
+      "text_chars": 0,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 142472,
+      "title": "کود مایع بالانس 1 لیتری لرد سبزگل (Balance Lord)",
+      "text_chars": 0,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 143032,
+      "title": "موتور جوش فلایژن (FLYGEN) مدل ‎FG 160A",
+      "text_chars": 0,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 140892,
+      "title": "کود پودری SOP 0-0-52 ایکس گرین آمریکا (Sop 0-0-52 XGreen)",
+      "text_chars": 27,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 142248,
+      "title": "پیچ و مهره 50*14",
+      "text_chars": 31,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 142254,
+      "title": "پیچ و مهره 80*14",
+      "text_chars": 31,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 142255,
+      "title": "پیچ و مهره 150*14",
+      "text_chars": 32,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 141553,
+      "title": "رابط آهنی پرسی شیلنگ 2 اینچ (63 میلیمتر)",
+      "text_chars": 40,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 141554,
+      "title": "رابط آهنی پرسی شیلنگ 2.1/2 اینچ (75 میلیمتر)",
+      "text_chars": 44,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 142194,
+      "title": "پمپ کف کش 17 متری ساده 1 اینچ کمل Camel",
+      "text_chars": 91,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 142195,
+      "title": "پمپ کف کش 16 متری ساده 2 اینچ کمل Camel",
+      "text_chars": 91,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 142199,
+      "title": "پمپ کف کش 16 متری 2 اینچ فلوتردار کمل Camel",
+      "text_chars": 91,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 142985,
+      "title": "کود مایع مرغی بیوفارم (beau farm) 20 لیتری",
+      "text_chars": 101,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 142192,
+      "title": "پمپ کف کش 17 متری 1 اینچ فلوتردار کمل Camel",
+      "text_chars": 125,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 140406,
+      "title": "مخزن تزریق کود (تانک کود) 100 لیتری",
+      "text_chars": 153,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 140407,
+      "title": "مخزن تزریق کود (تانک کود) 200 لیتری",
+      "text_chars": 159,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 141590,
+      "title": "تبدیل آهنی فلنچدار سایز 3*4 اینچ",
+      "text_chars": 194,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 141591,
+      "title": "تبدیل آهنی فلنچدار سایز 5*6 اینچ",
+      "text_chars": 194,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 141592,
+      "title": "تبدیل آهنی فلنچدار سایز 4*5 اینچ",
+      "text_chars": 194,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 142183,
+      "title": "پمپ کف کش 12 متری 1 اینچ فلوتردار کمل Camel",
+      "text_chars": 198,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 142980,
+      "title": "کود هیومیک اسید پودری بیوفارم (beau farm) 3کیلوگرمی",
+      "text_chars": 304,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 1
+    },
+    {
+      "id": 142182,
+      "title": "ست کنترل اتوماتیک پمپ آب فلایژن FLYGEN",
+      "text_chars": 320,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 142204,
+      "title": "پمپ آب 1 اسب بشقابی فلای ژن (FLYGEN CPM158)",
+      "text_chars": 322,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 135852,
+      "title": "پانچر لی فلت 16",
+      "text_chars": 324,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 4
+    },
+    {
+      "id": 142466,
+      "title": "کود مایع هیومی 1 لیتری لرد سبزگل (Humi lord)",
+      "text_chars": 342,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 142454,
+      "title": "کود پودری هیومی 1 کیلویی لرد سبزگل (Humi Lord)",
+      "text_chars": 355,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 142185,
+      "title": "پمپ کف کش 32 متری 1 اینچ فلوتردار کمل Camel",
+      "text_chars": 369,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 142465,
+      "title": "کود مایع فرمولا 1 لرد سبزگل 1 لیتری (Formula 1 Lord)",
+      "text_chars": 385,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 142184,
+      "title": "پمپ کف کش 25 متری 1 اینچ فلوتردار کمل Camel",
+      "text_chars": 390,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 142787,
+      "title": "کود آهن 6% اورتوفر اسپانیا 1 کیلویی (Ortofer)",
+      "text_chars": 400,
+      "excerpt_chars": 1107,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 141693,
+      "title": "فلنچ کور آهنی 3 اینچ",
+      "text_chars": 469,
+      "excerpt_chars": 20,
+      "internal_link_mentions": 5
+    },
+    {
+      "id": 141694,
+      "title": "فلنچ کور آهنی 4 اینچ",
+      "text_chars": 469,
+      "excerpt_chars": 20,
+      "internal_link_mentions": 5
+    },
+    {
+      "id": 141695,
+      "title": "فلنچ کور آهنی 5 اینچ",
+      "text_chars": 469,
+      "excerpt_chars": 20,
+      "internal_link_mentions": 5
+    },
+    {
+      "id": 141696,
+      "title": "فلنچ کور آهنی 6 اینچ",
+      "text_chars": 469,
+      "excerpt_chars": 20,
+      "internal_link_mentions": 5
+    },
+    {
+      "id": 135325,
+      "title": "شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱ و ۱/۴ اینچ (۴۰ میلی‌متر)",
+      "text_chars": 495,
+      "excerpt_chars": 428,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 141188,
+      "title": "سر شلنگی فلزی سایز 2 اینچ (63 میلیمتر)",
+      "text_chars": 495,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 141196,
+      "title": "سر شلنگی فلزی سایز 1 اینچ (32 میلیمتر)",
+      "text_chars": 495,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 141197,
+      "title": "سر شلنگی فلزی سایز 3 اینچ (90 میلیمتر)",
+      "text_chars": 495,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 141198,
+      "title": "سر شلنگی فلزی سایز 4 اینچ (110 میلیمتر)",
+      "text_chars": 495,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 141199,
+      "title": "سر شلنگی فلزی سایز 2.1/2 اینچ (75 میلیمتر)",
+      "text_chars": 495,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 141201,
+      "title": "سر شلنگی فلزی سایز 5 اینچ (125 میلیمتر)",
+      "text_chars": 495,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 141202,
+      "title": "سر شلنگی فلزی سایز 6 اینچ (160 میلیمتر)",
+      "text_chars": 495,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    },
+    {
+      "id": 141479,
+      "title": "بست دو کپه 2 اینچ (63 میلیمتر)",
+      "text_chars": 498,
+      "excerpt_chars": 0,
+      "internal_link_mentions": 0
+    }
+  ],
+  "missing_yoast_sample": [
+    {
+      "id": 134980,
+      "title": "اتصال ماده  آبلوله 32 میلیمتر",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 999,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 134982,
+      "title": "اتصال ماده آبلوله 75 میلیمتر",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 999,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 134984,
+      "title": "اتصال نر پلی رود 2*50 میلیمتر",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1000,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 134992,
+      "title": "رابط تبدیل آبلوله 32 × 50 میلیمتر",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1004,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 134994,
+      "title": "رابط تبدیل پلی رود 32 × 63 میلیمتر",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1005,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 134996,
+      "title": "رابط تبدیل آبلوله 40 × 63 میلیمتر",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1004,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135000,
+      "title": "سه راه ماده مساوی 90 میلیمتر پلی اتیلن",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1017,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135002,
+      "title": "سه راه ماده مساوی آبلوله 25 میلیمتر پلی اتیلن",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1016,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135004,
+      "title": "سه راه ماده مساوی آبلوله 32 میلیمتر پلی اتیلن",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1016,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135006,
+      "title": "سه راه ماده مساوی آبلوله 50 میلیمتر پلی اتیلن",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1016,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135008,
+      "title": "سه راه ماده مساوی آبلوله 63 میلیمتر پلی اتیلن",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1016,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135010,
+      "title": "درپوش انتهایی پیچی آبلوله 110 میلیمتر پلی اتیلن",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1014,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135020,
+      "title": "درپوش انتهایی پیچی آبلوله 110 میلیمتر پلی اتیلن",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1018,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135092,
+      "title": "درپوش رزوه ای پلیمری 1 اینچ",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 998,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135098,
+      "title": "درپوش رزوه ای پلیمری 2 اینچ",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 998,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135100,
+      "title": "فلنچ پلی اتیلن جوشی 3 اینچ (90 میلیمتر) 6 اتمسفر",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1020,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135102,
+      "title": "فلنچ پلی اتیلن جوشی 4 اینچ (110 میلیمتر) 6 اتمسفر",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1020,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135104,
+      "title": "فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1021,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135106,
+      "title": "فلنچ پلی اتیلن جوشی گلو بلند 3 اینچ (90 میلیمتر)",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1019,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135108,
+      "title": "فلنچ پلی اتیلن جوشی گلو بلند 4 اینچ (110 میلیمتر)",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1020,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135110,
+      "title": "فلنچ پلی اتیلن جوشی گلو بلند 5 اینچ (125 میلیمتر)",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1020,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135112,
+      "title": "فلنچ پلی اتیلن جوشی 6 اینچ (160 میلیمتر) 6 اتمسفر",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1020,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135114,
+      "title": "سر شلنگی و رابط پلیمری 2 اینچ (2*63 میلیمتر)",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1013,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135116,
+      "title": "سر شلنگی و رابط پلیمری 2.1/2 اینچ (2.1/2*75 میلیمتر)",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1017,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135118,
+      "title": "سر شلنگی و رابط پلیمری 3 اینچ (3*90 میلیمتر)",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1013,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135120,
+      "title": "چهار راه انشعاب \"100x2/5x2",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1013,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135122,
+      "title": "سه راه انشعاب \"100x2/5x2",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1011,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135124,
+      "title": "رابط لوله نخدار (فلت) 50x50",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1003,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135126,
+      "title": "رابط لوله نخدار (فلت) 75x75",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1003,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135128,
+      "title": "رابط لوله نخدار (فلت) 100x100",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1005,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135130,
+      "title": "کمربند انشعاب نخ دار (لی فلت) سایز 2 اینچ",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 991,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135138,
+      "title": "تبدیل دنده ای پلیمری 1 * 2 اینچ",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1002,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135140,
+      "title": "تبدیل دنده ای پلیمری 1.1/2 * 2 اینچ",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1006,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135142,
+      "title": "تبدیل دنده ای پلیمری 1.1/2 * 2.1/2 اینچ",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1010,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135147,
+      "title": "درپوش انتهایی پیچی آبلوله 50 میلیمتر پلی اتیلن",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1017,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135149,
+      "title": "درپوش انتهایی پیچی آبلوله 63میلیمتر پلی اتیلن",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1016,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135151,
+      "title": "درپوش انتهایی پیچی 75 میلیمتر پلی اتیلن",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1017,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135157,
+      "title": "درپوش انتهایی پیچی آبلوله 20 میلیمتر پلی اتیلن",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1017,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135159,
+      "title": "درپوش انتهایی پیچی 25 میلیمتر پلی اتیلن",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1018,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135163,
+      "title": "درپوش انتهایی پیچی 40 میلیمتر پلی اتیلن",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1018,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135167,
+      "title": "درپوش انتهایی پیچی پلی رود 63 میلیمتر پلی اتیلن",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1018,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135171,
+      "title": "درپوش انتهایی پیچی آبلوله 40 میلیمتر پلی اتیلن",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1017,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135173,
+      "title": "رابط مساوی 5 اینچ (125 میلیمتر)",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1010,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135175,
+      "title": "رابط مساوی 4 اینچ (110 میلیمتر)",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1010,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135177,
+      "title": "رابط مساوی  1.1/2 اینچ (50 میلیمتر)",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1013,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135179,
+      "title": "رابط مساوی 2.1/2 اینچ (75میلیمتر)",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1012,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135183,
+      "title": "زانو جوشي 90درجه 110 میلیمتر 6 اتمسفر",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1016,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135185,
+      "title": "زانو جوشي 90درجه 90 میلیمتر 6 اتمسفر",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1015,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135195,
+      "title": "کمربند انشعاب پلی اتیلن 40 × 63 پلی رود",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1010,
+      "yoast_focus_chars": 190
+    },
+    {
+      "id": 135249,
+      "title": "شیر توپی دو سر نر آبافرین 2 اینچ (63 میلیمتر)",
+      "yoast_title_chars": 0,
+      "yoast_meta_chars": 1020,
+      "yoast_focus_chars": 190
+    }
+  ],
+  "no_internal_links_sample": [
+    {
+      "id": 135050,
+      "title": "کمربند پلی‌اتیلن ۴۰ × ۱/۲ اینچ | انشعاب لوله ۲۰ میلی‌متر",
+      "text_chars": 2741
+    },
+    {
+      "id": 135132,
+      "title": "شیر انشعاب 16 به نوار تیپ پیچی",
+      "text_chars": 4527
+    },
+    {
+      "id": 135134,
+      "title": "شیر انشعاب 20 به نوار تیپ پیچی",
+      "text_chars": 4519
+    },
+    {
+      "id": 135173,
+      "title": "رابط مساوی 5 اینچ (125 میلیمتر)",
+      "text_chars": 1147
+    },
+    {
+      "id": 135175,
+      "title": "رابط مساوی 4 اینچ (110 میلیمتر)",
+      "text_chars": 1147
+    },
+    {
+      "id": 135177,
+      "title": "رابط مساوی  1.1/2 اینچ (50 میلیمتر)",
+      "text_chars": 1150
+    },
+    {
+      "id": 135179,
+      "title": "رابط مساوی 2.1/2 اینچ (75میلیمتر)",
+      "text_chars": 1149
+    },
+    {
+      "id": 135205,
+      "title": "لوله پلی‌اتیلن ۲۵ میلی‌متر ۱۰ اتمسفر استاندارد ۲۰۰ متری",
+      "text_chars": 6580
+    },
+    {
+      "id": 135209,
+      "title": "لوله پلی‌اتیلن ۹۰ میلی‌متر ۸ اتمسفر استاندارد ۱۰۰ متری",
+      "text_chars": 8399
+    },
+    {
+      "id": 135213,
+      "title": "لوله پلی‌اتیلن ۱۱۰ میلی‌متر ۸ اتمسفر استاندارد ۱۰۰ متری",
+      "text_chars": 8375
+    },
+    {
+      "id": 135215,
+      "title": "لوله پلی‌اتیلن ۵۰ میلی‌متر ۶ اتمسفر استاندارد ۱۰۰ متری",
+      "text_chars": 7685
+    },
+    {
+      "id": 135217,
+      "title": "لوله پلی‌اتیلن ۶۳ میلی‌متر ۶ اتمسفر استاندارد ۱۰۰ متری",
+      "text_chars": 8258
+    },
+    {
+      "id": 135219,
+      "title": "لوله پلی‌اتیلن ۷۵ میلی‌متر ۶ اتمسفر استاندارد ۱۰۰ متری",
+      "text_chars": 8142
+    },
+    {
+      "id": 135221,
+      "title": "لوله پلی اتیلن ۳۲ میلیمتر ۸ اتمسفر استاندارد ۲۰۰ متری",
+      "text_chars": 4471
+    },
+    {
+      "id": 135233,
+      "title": "نوار تیپ آبیاری قطره‌ای ۲۰ سانتی‌متری مخصوص کشت باز",
+      "text_chars": 3729
+    },
+    {
+      "id": 135235,
+      "title": "نوار تیپ آبیاری قطره‌ای ۲۰ سانتی‌متری مناسب کشت زیر پلاستیک",
+      "text_chars": 4239
+    },
+    {
+      "id": 135253,
+      "title": "شیر توپی دو سر ماده آبافرین دسته پلیمری ۲ اینچ (۶۳ میلی‌متر)",
+      "text_chars": 1200
+    },
+    {
+      "id": 135255,
+      "title": "شیر توپی دو سر ماده آبافرین دسته پلیمری ۳ اینچ (۹۰ میلی‌متر)",
+      "text_chars": 1269
+    },
+    {
+      "id": 135261,
+      "title": "شیر توپی یکسر نر یکسر ماده آبافرین دسته پلیمری ۲ اینچ (۶۳ میلی‌متر)",
+      "text_chars": 1929
+    },
+    {
+      "id": 135309,
+      "title": "لوله نخدار ۲ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+      "text_chars": 2213
+    },
+    {
+      "id": 135311,
+      "title": "لوله نخدار ۲.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+      "text_chars": 2162
+    },
+    {
+      "id": 135313,
+      "title": "لوله نخدار ۳.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+      "text_chars": 2241
+    },
+    {
+      "id": 135315,
+      "title": "لوله نخدار ۴ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+      "text_chars": 2199
+    },
+    {
+      "id": 135317,
+      "title": "لوله نخدار ۴.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+      "text_chars": 2236
+    },
+    {
+      "id": 135319,
+      "title": "لوله نخدار ۵.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+      "text_chars": 2202
+    },
+    {
+      "id": 135321,
+      "title": "لوله نخدار ۶ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+      "text_chars": 2203
+    },
+    {
+      "id": 135323,
+      "title": "شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱ اینچ (۳۲ میلی‌متر)",
+      "text_chars": 551
+    },
+    {
+      "id": 135325,
+      "title": "شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱ و ۱/۴ اینچ (۴۰ میلی‌متر)",
+      "text_chars": 495
+    },
+    {
+      "id": 135327,
+      "title": "شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱ و ۱/۲ اینچ (۵۰ میلی‌متر)",
+      "text_chars": 554
+    },
+    {
+      "id": 135329,
+      "title": "شیر توپی تک‌ضرب دسته پلیمری ویسپار ۲ اینچ (۶۳ میلی‌متر)",
+      "text_chars": 627
+    },
+    {
+      "id": 135331,
+      "title": "شیر توپی تک‌ضرب دسته پلیمری ویسپار ۲ و ۱/۲ اینچ (۷۵ میلی‌متر)",
+      "text_chars": 665
+    },
+    {
+      "id": 135337,
+      "title": "شیر پروانه‌ای پلیمری ویسپار ۳ اینچ با دسته فلزی (90 میلی‌متر)",
+      "text_chars": 1354
+    },
+    {
+      "id": 135339,
+      "title": "شیر پروانه‌ای پلیمری ویسپار ۴ اینچ با دسته فلزی (110 میلی‌متر)",
+      "text_chars": 1281
+    },
+    {
+      "id": 135341,
+      "title": "شیر پروانه‌ای پلیمری ویسپار ۵ اینچ با دسته فلزی (۱۲۵ میلی‌متر)",
+      "text_chars": 7588
+    },
+    {
+      "id": 135343,
+      "title": "شیر پروانه‌ای پلیمری ویسپار ۶ اینچ با دسته فلزی (160 میلی‌متر)",
+      "text_chars": 1512
+    },
+    {
+      "id": 135345,
+      "title": "شیر توپی تک‌ضرب دسته فلزی ویسپار ۱ اینچ (۳۲ میلی‌متر)",
+      "text_chars": 598
+    },
+    {
+      "id": 135347,
+      "title": "شیر توپی تک‌ضرب دسته فلزی ویسپار ۱ و ۱/۲ اینچ (۵۰ میلی‌متر)",
+      "text_chars": 615
+    },
+    {
+      "id": 135349,
+      "title": "شیر توپی تک‌ضرب دسته فلزی ویسپار ۲ اینچ (۶۳ میلی‌متر)",
+      "text_chars": 660
+    },
+    {
+      "id": 135351,
+      "title": "شیر توپی تک‌ضرب دسته فلزی ویسپار ۲ و ۱/۲ اینچ (۷۵ میلی‌متر)",
+      "text_chars": 839
+    },
+    {
+      "id": 135353,
+      "title": "رابط لی فلت به تیپ فرات پلیمر",
+      "text_chars": 4756
+    },
+    {
+      "id": 135355,
+      "title": "شیر انشعاب رزوه 1/2 به نوار تیپ فرات",
+      "text_chars": 4589
+    },
+    {
+      "id": 135357,
+      "title": "شیر انشعاب لی فلت به تیپ فرات پلیمر",
+      "text_chars": 4850
+    },
+    {
+      "id": 135359,
+      "title": "شیر انشعاب 16 به تیپ فرات پلیمر",
+      "text_chars": 4643
+    },
+    {
+      "id": 135365,
+      "title": "کورکن کامل لی‌فلت فرات پلیمر",
+      "text_chars": 4531
+    },
+    {
+      "id": 135381,
+      "title": "رابط لوله نواری تیپ به تیپ",
+      "text_chars": 4565
+    },
+    {
+      "id": 135383,
+      "title": "رابط مساوی 4 اینچ (110 میلیمتر)",
+      "text_chars": 1148
+    },
+    {
+      "id": 135385,
+      "title": "رابط مساوی آبلوله 3 اینچ (90 میلیمتر)",
+      "text_chars": 1147
+    },
+    {
+      "id": 135387,
+      "title": "رابط مساوی آبلوله 2 اینچ (63 میلیمتر)",
+      "text_chars": 1145
+    },
+    {
+      "id": 135389,
+      "title": "رابط مساوی آبلوله 1.1/2 اینچ (50 میلیمتر)",
+      "text_chars": 1149
+    },
+    {
+      "id": 135391,
+      "title": "رابط مساوی آبلوله 1 اینچ (32 میلیمتر)",
+      "text_chars": 1145
+    }
+  ],
+  "duplicate_groups_top": [
+    {
+      "hash": "236a57cb984660455bbd6516f2add20cefc272f823494f0daea95b7b988c30ce",
+      "count": 7,
+      "ids": [
+        141188,
+        141196,
+        141197,
+        141198,
+        141199,
+        141201,
+        141202
+      ],
+      "titles": [
+        "سر شلنگی فلزی سایز 2 اینچ (63 میلیمتر)",
+        "سر شلنگی فلزی سایز 1 اینچ (32 میلیمتر)",
+        "سر شلنگی فلزی سایز 3 اینچ (90 میلیمتر)",
+        "سر شلنگی فلزی سایز 4 اینچ (110 میلیمتر)",
+        "سر شلنگی فلزی سایز 2.1/2 اینچ (75 میلیمتر)",
+        "سر شلنگی فلزی سایز 5 اینچ (125 میلیمتر)",
+        "سر شلنگی فلزی سایز 6 اینچ (160 میلیمتر)"
+      ]
+    },
+    {
+      "hash": "37246ce52de2d1ff23bb3c66f60e29a84ac06f38a0894f82cab33693fa13da71",
+      "count": 6,
+      "ids": [
+        141466,
+        141467,
+        141468,
+        141469,
+        141470,
+        141471
+      ],
+      "titles": [
+        "بست هندلی سایز 2 اینچ (63 میلیمتر)",
+        "بست هندلی سایز 2.1/2 اینچ (75 میلیمتر)",
+        "بست هندلی سایز 3 اینچ (90 میلیمتر)",
+        "بست هندلی سایز 4 اینچ (110 میلیمتر)",
+        "بست هندلی سایز 5 اینچ (125 میلیمتر)",
+        "بست هندلی سایز 5.5 اینچ (150 میلیمتر)"
+      ]
+    },
+    {
+      "hash": "43729f934c68cdd1731f7e9323d2d65f6b214d645509230abce3c60324c9c3bd",
+      "count": 5,
+      "ids": [
+        141525,
+        141526,
+        141527,
+        141528,
+        141529
+      ],
+      "titles": [
+        "سوپاپ آهنی 2 اینچ",
+        "سوپاپ آهنی 3 اینچ",
+        "سوپاپ آهنی 4 اینچ",
+        "سوپاپ آهنی 5 اینچ",
+        "سوپاپ آهنی 6 اینچ"
+      ]
+    },
+    {
+      "hash": "d780de564468428bc240e796011d6aa5e97faaf4c5e238e7dcc6e024ec042b1c",
+      "count": 5,
+      "ids": [
+        141502,
+        141503,
+        141504,
+        141505,
+        141506
+      ],
+      "titles": [
+        "مینی فیلتر دیسکی 1 اینچ فرات پلیمر",
+        "مینی فیلتر دیسکی 2 اینچ فرات پلیمر",
+        "فیلتر دیسکی پایه بلند هیلیکس 2 اینچ فرات پلیمر",
+        "فیلتر دیسکی پایه بلند هیلیکس 3 اینچ فرات پلیمر",
+        "مینی فیلتر دیسکی 3/4 اینچ فرات پلیمر"
+      ]
+    },
+    {
+      "hash": "f6a8d271391f6aa102ce8e8d826afb4ca8bacf25241f314b941723bf40591df7",
+      "count": 5,
+      "ids": [
+        141479,
+        141480,
+        141481,
+        141482,
+        141483
+      ],
+      "titles": [
+        "بست دو کپه 2 اینچ (63 میلیمتر)",
+        "بست دو کپه 3 اینچ (90 میلیمتر)",
+        "بست دو کپه 4 اینچ (110 میلیمتر)",
+        "بست دو کپه 2.1/2 اینچ (75 میلیمتر)",
+        "بست دو کپه 6 اینچ (160 میلیمتر)"
+      ]
+    },
+    {
+      "hash": "1724aa7499dac596be13740731b13f3749c10049676d4fdf258a47caaf463066",
+      "count": 4,
+      "ids": [
+        141710,
+        141711,
+        141712,
+        141713
+      ],
+      "titles": [
+        "فلنج دنده ای آهنی 3 اینچ",
+        "فلنج دنده ای آهنی 4 اینچ",
+        "فلنج دنده ای آهنی 6 اینچ",
+        "فلنج دنده ای آهنی 5 اینچ"
+      ]
+    },
+    {
+      "hash": "6f33ecbe97cb8af4f690109359ca392c32437b20145a1b2f89dff13c06333c87",
+      "count": 4,
+      "ids": [
+        141448,
+        141451,
+        141452,
+        141453
+      ],
+      "titles": [
+        "بست تک کپه سایز 6 اینچ (160 میلیمتر)",
+        "بست تک کپه سایز 3 اینچ (90 میلیمتر)",
+        "بست تک کپه سایز 4 اینچ (110 میلیمتر)",
+        "بست تک کپه سایز 5 اینچ (125 میلیمتر)"
+      ]
+    },
+    {
+      "hash": "567a0371034dbb9f310ff429aa75e4120a1ccef81fcec3b9699a68dab37870c7",
+      "count": 3,
+      "ids": [
+        141028,
+        141029,
+        141030
+      ],
+      "titles": [
+        "کود پودری ماکرو 30-05-15 روم هلند 10 کیلویی (Macro Room 15-05-30+TE)",
+        "کود پودری ماکرو 36-12-12 روم هلند 10 کیلویی (Macro Room 12-12-36+TE)",
+        "کود پودری ماکرو 10-52-10 روم هلند 10 کیلویی (macro Room 10-52-10+TE)"
+      ]
+    },
+    {
+      "hash": "3c93638b45cadb51aa7a041663cc13815507758f1c6fcb439cb3dc48a1ef5472",
+      "count": 2,
+      "ids": [
+        142000,
+        142001
+      ],
+      "titles": [
+        "سم قارچ کش بردوفیکس باغبان تاک 5 لیتری",
+        "سم قارچ کش بردوفیکس باغبان تاک 20 لیتری"
+      ]
+    },
+    {
+      "hash": "46cce14b3a2dc52d591a147b7fb0e68a9d98177378c01a2690d526778a6f407b",
+      "count": 2,
+      "ids": [
+        135112,
+        140565
+      ],
+      "titles": [
+        "فلنچ پلی اتیلن جوشی 6 اینچ (160 میلیمتر) 6 اتمسفر",
+        "فلنچ پلی اتیلن جوشی 6 اینچ (160 میلیمتر) 6 اتمسفر"
+      ]
+    },
+    {
+      "hash": "7578bf1e71494f0949afb62577a8aef2f774d3e902cffe3ddc50a9b35bdca45c",
+      "count": 2,
+      "ids": [
+        135106,
+        140571
+      ],
+      "titles": [
+        "فلنچ پلی اتیلن جوشی گلو بلند 3 اینچ (90 میلیمتر)",
+        "فلنچ پلی اتیلن جوشی گلو بلند 3 اینچ (90 میلیمتر)"
+      ]
+    },
+    {
+      "hash": "9945dfeef2be9a6df52eb569f7fb0364862b1c5449452efa3d7b89847b5d4a66",
+      "count": 2,
+      "ids": [
+        140612,
+        140613
+      ],
+      "titles": [
+        "کمربند پلیمری 90 × 2 اینچ",
+        "کمربند پلیمری آبافرین \"2*90mm"
+      ]
+    },
+    {
+      "hash": "b94763392cb5dc0afb736e9fe2017363447e8d7d7a0578045844df11c8b3e9a7",
+      "count": 2,
+      "ids": [
+        142480,
+        142481
+      ],
+      "titles": [
+        "تبدیل گلدانی پلیمری ویسپار 1.1/2*2 اینچ (50*63 میلیمتر)",
+        "تبدیل گلدانی پلیمری ویسپار 1*1.1/2 اینچ (32*50 میلیمتر)"
+      ]
+    },
+    {
+      "hash": "c5aa1a4955cb2a99afe98e74a2957f26ead0429ce91dc09b2944b0a7442596f6",
+      "count": 2,
+      "ids": [
+        135585,
+        140532
+      ],
+      "titles": [
+        "سه راه مساوی آبلوله 63 میلیمتر پلی اتیلن (2 اینچ)",
+        "سه راه مساوی 40 میلیمتر پلی اتیلن"
+      ]
+    },
+    {
+      "hash": "d8d16db3e21545e42277ec78cd9e08df358e9e29551a7e9a67a473c886a0f370",
+      "count": 2,
+      "ids": [
+        140563,
+        140564
+      ],
+      "titles": [
+        "فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر",
+        "فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر"
+      ]
+    },
+    {
+      "hash": "f307611a3a1bfe4c9fe8d7b8acedce8e65a13da6c59b5e473da2cf5b94e6f23b",
+      "count": 2,
+      "ids": [
+        140559,
+        140561
+      ],
+      "titles": [
+        "فلنچ پلی اتیلن جوشی 4 اینچ (110 میلیمتر) 6 اتمسفر",
+        "فلنچ پلی اتیلن جوشی 4 اینچ (110 میلیمتر) 6 اتمسفر"
+      ]
+    }
+  ]
+}
