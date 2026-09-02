@@ -1,0 +1,869 @@
+{
+  "http_code": 200,
+  "request_file": "discovery/2026-09-03-news-types.json",
+  "path": "/wp-json/wp/v2/types",
+  "response": {
+    "post": {
+      "description": "",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "نوشته‌ها",
+      "slug": "post",
+      "icon": "dashicons-admin-post",
+      "taxonomies": [
+        "category",
+        "post_tag"
+      ],
+      "rest_base": "posts",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "yoast_head": "<!-- This site is optimized with the Yoast SEO Premium plugin v28.2 (Yoast SEO v28.3) - https://yoast.com/product/yoast-seo-premium-wordpress/ -->\n<title>کشاورز بیست - تأمین معتبر، راهنمای انتخاب و خرید مطمئن کشاورزی</title>\n<meta name=\"description\" content=\"تأمین معتبر، راهنمای انتخاب و خرید مطمئن کشاورزی\" />\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://keshavarz20.com/\" />\n<meta property=\"og:locale\" content=\"fa_IR\" />\n<meta property=\"og:type\" content=\"website\" />\n<meta property=\"og:title\" content=\"کشاورز بیست\" />\n<meta property=\"og:description\" content=\"تأمین معتبر، راهنمای انتخاب و خرید مطمئن کشاورزی\" />\n<meta property=\"og:url\" content=\"https://keshavarz20.com/\" />\n<meta property=\"og:site_name\" content=\"کشاورز بیست\" />\n<meta property=\"og:image\" content=\"https://keshavarz20.com/wp-content/uploads/2024/08/keshavarz20.jpg\" />\n\t<meta property=\"og:image:width\" content=\"1672\" />\n\t<meta property=\"og:image:height\" content=\"899\" />\n\t<meta property=\"og:image:type\" content=\"image/jpeg\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/keshavarz20.com\\/\",\"url\":\"https:\\/\\/keshavarz20.com\\/\",\"name\":\"کشاورز بیست - تأمین معتبر، راهنمای انتخاب و خرید مطمئن کشاورزی\",\"isPartOf\":{\"@id\":\"https:\\/\\/keshavarz20.com\\/#website\"},\"description\":\"تأمین معتبر، راهنمای انتخاب و خرید مطمئن کشاورزی\",\"breadcrumb\":{\"@id\":\"https:\\/\\/keshavarz20.com\\/#breadcrumb\"},\"inLanguage\":\"fa-IR\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/keshavarz20.com\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/keshavarz20.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Home\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/keshavarz20.com\\/#website\",\"url\":\"https:\\/\\/keshavarz20.com\\/\",\"name\":\"فروشگاه اینترنتی کشاورز بیست\",\"description\":\"تأمین معتبر، راهنمای انتخاب و خرید مطمئن کشاورزی\",\"publisher\":{\"@id\":\"https:\\/\\/keshavarz20.com\\/#organization\"},\"alternateName\":\"فروشگاه اینترنتی کشاورز بیست\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/keshavarz20.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"fa-IR\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/keshavarz20.com\\/#organization\",\"name\":\"فروشگاه اینترنتی کشاورز بیست\",\"alternateName\":\"فروشگاه اینترنتی کشاورز بیست\",\"url\":\"https:\\/\\/keshavarz20.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"fa-IR\",\"@id\":\"https:\\/\\/keshavarz20.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/keshavarz20.com\\/wp-content\\/uploads\\/2024\\/05\\/logo-deks22-keshavarz20.png\",\"contentUrl\":\"https:\\/\\/keshavarz20.com\\/wp-content\\/uploads\\/2024\\/05\\/logo-deks22-keshavarz20.png\",\"width\":150,\"height\":150,\"caption\":\"فروشگاه اینترنتی کشاورز بیست\"},\"image\":{\"@id\":\"https:\\/\\/keshavarz20.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.instagram.com\\/keshavarz__20\\/\"],\"description\":\"فروشگاه اینترنتی کشاورز بیست، بررسی، انتخاب و خرید آنلاین کشاورز بیست: مرکز جامع خرید آنلاین تجهیزات و نهاده‌های کشاورزی کشاورز بیست ارائه‌دهنده انواع کود، بذر، سم، لوازم آبیاری، و تجهیزات گلخانه‌ای با کیفیت بالا و قیمت مناسب است. فروش انواع نهاده‌های کشاورزی و لوازم آبیاری پخش لوله و اتصالات کشاورزی تولید و عرضه نشاء و محصولات گلخانه‌ای طراحی و تولید تجهیزات گلخانه‌ای داروخانه گیاهپزشکی رویال کشاورز بیست، فروشگاه کشاورزی، خرید آنلاین کود، بذر، سم، لوازم آبیاری، تجهیزات گلخانه‌ای، و داروخانه گیاهپزشکی. برای خرید بهترین تجهیزات و نهاده‌های کشاورزی، به کشاورز بیست سر بزنید و از تخفیف‌های ویژه بهره‌مند شوید.\",\"email\":\"keshavarz20.com@gmail.com\",\"telephone\":\"07136303146\",\"legalName\":\"گروه توسعه تجارت الکترونیک به جا خرید ایرانیان\",\"foundingDate\":\"2022-02-09\",\"vatID\":\"14009801520\",\"taxID\":\"14009801520\",\"numberOfEmployees\":{\"@type\":\"QuantitativeValue\",\"minValue\":\"1\",\"maxValue\":\"10\"},\"publishingPrinciples\":\"https:\\/\\/keshavarz20.com\\/%d8%aa%d9%85%d8%a7%d8%b3-%d8%a8%d8%a7-%d9%85%d8%a7\\/\",\"ownershipFundingInfo\":\"https:\\/\\/keshavarz20.com\\/%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%85%d8%a7\\/\",\"actionableFeedbackPolicy\":\"https:\\/\\/keshavarz20.com\\/send-message\\/\",\"hasShippingService\":{\"@type\":\"ShippingService\",\"@id\":\"https:\\/\\/keshavarz20.com\\/#shipping-service\",\"name\":\"سرویس ارسال سفارشات کشاورز بیست\",\"description\":\"آماده سازی سفارش های کشاورز بیست معمولاً 1 تا 3 روز زمان می برد. پس از تحویل سفارش به شرکت حمل، زمان حمل بسته به مقصد و مسیر معمولاً بین 1 تا 5 روز است. در مسیرهای مستقیم باربری، حمل معمولاً حداکثر حدود 48 ساعت زمان می برد. در مقصدهایی که نیاز به انتقال بار بین چند باربری وجود دارد، زمان حمل ممکن است تا حدود 5 روز افزایش پیدا کند. هزینه حمل ثابت نیست و بر اساس نوع کالا، وزن، حجم، مقصد، روش حمل و تعداد مراحل باربری محاسبه شده و بر عهده مشتری است.\",\"fulfillmentType\":\"https:\\/\\/schema.org\\/FulfillmentTypeDelivery\",\"handlingTime\":{\"@type\":\"ServicePeriod\",\"duration\":{\"@type\":\"QuantitativeValue\",\"minValue\":1,\"maxValue\":3,\"unitCode\":\"DAY\"}},\"shippingConditions\":{\"@type\":\"ShippingConditions\",\"shippingDestination\":{\"@type\":\"DefinedRegion\",\"addressCountry\":\"IR\"},\"shippingOrigin\":{\"@type\":\"DefinedRegion\",\"addressCountry\":\"IR\"},\"transitTime\":{\"@type\":\"ServicePeriod\",\"duration\":{\"@type\":\"QuantitativeValue\",\"minValue\":1,\"maxValue\":5,\"unitCode\":\"DAY\"}}}},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"میدان معلم\",\"addressLocality\":\"شیراز\",\"addressRegion\":\"فارس\",\"postalCode\":\"7185915694\",\"addressCountry\":\"IR\"}}]}</script>\n<meta name=\"msvalidate.01\" content=\"66E260393BD559FEF7659A57E7DAEB3A\" />\n<meta name=\"google-site-verification\" content=\"kpKG_B5ISyM-24EdyeMO4AaZQwrozpFr-JiHjk5URmg\" />\n<meta name=\"p:domain_verify\" content=\"1b9e7f18721705d336bc42555b5cca0c\" />\n<meta name=\"yandex-verification\" content=\"e1fd188657ec4f53\" />\n<!-- / Yoast SEO Premium plugin. -->",
+      "yoast_head_json": {
+        "title": "کشاورز بیست - تأمین معتبر، راهنمای انتخاب و خرید مطمئن کشاورزی",
+        "description": "تأمین معتبر، راهنمای انتخاب و خرید مطمئن کشاورزی",
+        "robots": {
+          "index": "index",
+          "follow": "follow",
+          "max-snippet": "max-snippet:-1",
+          "max-image-preview": "max-image-preview:large",
+          "max-video-preview": "max-video-preview:-1"
+        },
+        "canonical": "https://keshavarz20.com/",
+        "og_locale": "fa_IR",
+        "og_type": "website",
+        "og_title": "کشاورز بیست",
+        "og_description": "تأمین معتبر، راهنمای انتخاب و خرید مطمئن کشاورزی",
+        "og_url": "https://keshavarz20.com/",
+        "og_site_name": "کشاورز بیست",
+        "og_image": [
+          {
+            "width": 1672,
+            "height": 899,
+            "url": "https://keshavarz20.com/wp-content/uploads/2024/08/keshavarz20.jpg",
+            "type": "image/jpeg"
+          }
+        ],
+        "twitter_card": "summary_large_image",
+        "schema": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "CollectionPage",
+              "@id": "https://keshavarz20.com/",
+              "url": "https://keshavarz20.com/",
+              "name": "کشاورز بیست - تأمین معتبر، راهنمای انتخاب و خرید مطمئن کشاورزی",
+              "isPartOf": {
+                "@id": "https://keshavarz20.com/#website"
+              },
+              "description": "تأمین معتبر، راهنمای انتخاب و خرید مطمئن کشاورزی",
+              "breadcrumb": {
+                "@id": "https://keshavarz20.com/#breadcrumb"
+              },
+              "inLanguage": "fa-IR"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://keshavarz20.com/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://keshavarz20.com/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Home"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://keshavarz20.com/#website",
+              "url": "https://keshavarz20.com/",
+              "name": "فروشگاه اینترنتی کشاورز بیست",
+              "description": "تأمین معتبر، راهنمای انتخاب و خرید مطمئن کشاورزی",
+              "publisher": {
+                "@id": "https://keshavarz20.com/#organization"
+              },
+              "alternateName": "فروشگاه اینترنتی کشاورز بیست",
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://keshavarz20.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "fa-IR"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://keshavarz20.com/#organization",
+              "name": "فروشگاه اینترنتی کشاورز بیست",
+              "alternateName": "فروشگاه اینترنتی کشاورز بیست",
+              "url": "https://keshavarz20.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "fa-IR",
+                "@id": "https://keshavarz20.com/#/schema/logo/image/",
+                "url": "https://keshavarz20.com/wp-content/uploads/2024/05/logo-deks22-keshavarz20.png",
+                "contentUrl": "https://keshavarz20.com/wp-content/uploads/2024/05/logo-deks22-keshavarz20.png",
+                "width": 150,
+                "height": 150,
+                "caption": "فروشگاه اینترنتی کشاورز بیست"
+              },
+              "image": {
+                "@id": "https://keshavarz20.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.instagram.com/keshavarz__20/"
+              ],
+              "description": "فروشگاه اینترنتی کشاورز بیست، بررسی، انتخاب و خرید آنلاین کشاورز بیست: مرکز جامع خرید آنلاین تجهیزات و نهاده‌های کشاورزی کشاورز بیست ارائه‌دهنده انواع کود، بذر، سم، لوازم آبیاری، و تجهیزات گلخانه‌ای با کیفیت بالا و قیمت مناسب است. فروش انواع نهاده‌های کشاورزی و لوازم آبیاری پخش لوله و اتصالات کشاورزی تولید و عرضه نشاء و محصولات گلخانه‌ای طراحی و تولید تجهیزات گلخانه‌ای داروخانه گیاهپزشکی رویال کشاورز بیست، فروشگاه کشاورزی، خرید آنلاین کود، بذر، سم، لوازم آبیاری، تجهیزات گلخانه‌ای، و داروخانه گیاهپزشکی. برای خرید بهترین تجهیزات و نهاده‌های کشاورزی، به کشاورز بیست سر بزنید و از تخفیف‌های ویژه بهره‌مند شوید.",
+              "email": "keshavarz20.com@gmail.com",
+              "telephone": "07136303146",
+              "legalName": "گروه توسعه تجارت الکترونیک به جا خرید ایرانیان",
+              "foundingDate": "2022-02-09",
+              "vatID": "14009801520",
+              "taxID": "14009801520",
+              "numberOfEmployees": {
+                "@type": "QuantitativeValue",
+                "minValue": "1",
+                "maxValue": "10"
+              },
+              "publishingPrinciples": "https://keshavarz20.com/%d8%aa%d9%85%d8%a7%d8%b3-%d8%a8%d8%a7-%d9%85%d8%a7/",
+              "ownershipFundingInfo": "https://keshavarz20.com/%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%85%d8%a7/",
+              "actionableFeedbackPolicy": "https://keshavarz20.com/send-message/",
+              "hasShippingService": {
+                "@type": "ShippingService",
+                "@id": "https://keshavarz20.com/#shipping-service",
+                "name": "سرویس ارسال سفارشات کشاورز بیست",
+                "description": "آماده سازی سفارش های کشاورز بیست معمولاً 1 تا 3 روز زمان می برد. پس از تحویل سفارش به شرکت حمل، زمان حمل بسته به مقصد و مسیر معمولاً بین 1 تا 5 روز است. در مسیرهای مستقیم باربری، حمل معمولاً حداکثر حدود 48 ساعت زمان می برد. در مقصدهایی که نیاز به انتقال بار بین چند باربری وجود دارد، زمان حمل ممکن است تا حدود 5 روز افزایش پیدا کند. هزینه حمل ثابت نیست و بر اساس نوع کالا، وزن، حجم، مقصد، روش حمل و تعداد مراحل باربری محاسبه شده و بر عهده مشتری است.",
+                "fulfillmentType": "https://schema.org/FulfillmentTypeDelivery",
+                "handlingTime": {
+                  "@type": "ServicePeriod",
+                  "duration": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 1,
+                    "maxValue": 3,
+                    "unitCode": "DAY"
+                  }
+                },
+                "shippingConditions": {
+                  "@type": "ShippingConditions",
+                  "shippingDestination": {
+                    "@type": "DefinedRegion",
+                    "addressCountry": "IR"
+                  },
+                  "shippingOrigin": {
+                    "@type": "DefinedRegion",
+                    "addressCountry": "IR"
+                  },
+                  "transitTime": {
+                    "@type": "ServicePeriod",
+                    "duration": {
+                      "@type": "QuantitativeValue",
+                      "minValue": 1,
+                      "maxValue": 5,
+                      "unitCode": "DAY"
+                    }
+                  }
+                }
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "میدان معلم",
+                "addressLocality": "شیراز",
+                "addressRegion": "فارس",
+                "postalCode": "7185915694",
+                "addressCountry": "IR"
+              }
+            }
+          ]
+        },
+        "msvalidate.01": "66E260393BD559FEF7659A57E7DAEB3A",
+        "google_site_verification": "kpKG_B5ISyM-24EdyeMO4AaZQwrozpFr-JiHjk5URmg",
+        "p_domain_verify": "1b9e7f18721705d336bc42555b5cca0c",
+        "yandex_verification": "e1fd188657ec4f53"
+      },
+      "_links": {
+        "collection": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/posts"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "page": {
+      "description": "",
+      "hierarchical": true,
+      "has_archive": false,
+      "name": "برگه‌ها",
+      "slug": "page",
+      "icon": "dashicons-admin-page",
+      "taxonomies": [],
+      "rest_base": "pages",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "yoast_head": null,
+      "yoast_head_json": null,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/pages"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "attachment": {
+      "description": "",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "رسانه",
+      "slug": "attachment",
+      "icon": "dashicons-admin-media",
+      "taxonomies": [],
+      "rest_base": "media",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "yoast_head": null,
+      "yoast_head_json": null,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/media"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "nav_menu_item": {
+      "description": "",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "گزینه‌های فهرست راهبری",
+      "slug": "nav_menu_item",
+      "icon": null,
+      "taxonomies": [
+        "nav_menu"
+      ],
+      "rest_base": "menu-items",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "yoast_head": null,
+      "yoast_head_json": null,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/menu-items"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "wp_block": {
+      "description": "",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "الگوها",
+      "slug": "wp_block",
+      "icon": null,
+      "taxonomies": [
+        "wp_pattern_category"
+      ],
+      "rest_base": "blocks",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "yoast_head": null,
+      "yoast_head_json": null,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/blocks"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "wp_template": {
+      "description": "قالب‌هایی که پوستهٔ شما در بر خواهد گرفت.",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "قالب‌ها",
+      "slug": "wp_template",
+      "icon": null,
+      "taxonomies": [],
+      "rest_base": "templates",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "yoast_head": null,
+      "yoast_head_json": null,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/templates"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "wp_template_part": {
+      "description": "بخش‌های قالب برای قرارگیری در پوسته",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "بخش‌های قالب",
+      "slug": "wp_template_part",
+      "icon": null,
+      "taxonomies": [],
+      "rest_base": "template-parts",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "yoast_head": null,
+      "yoast_head_json": null,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/template-parts"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "wp_global_styles": {
+      "description": "زیباسازی‌های سراسری شامل پوسته‌ها می‌شوند.",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "شیوه‌نامه‌های عمومی",
+      "slug": "wp_global_styles",
+      "icon": null,
+      "taxonomies": [],
+      "rest_base": "global-styles",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "yoast_head": null,
+      "yoast_head_json": null,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/global-styles"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "wp_navigation": {
+      "description": "فهرست‌های راهبری که می توانند درون سایت‌تان درج شوند.",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "فهرست‌های راهبری",
+      "slug": "wp_navigation",
+      "icon": null,
+      "taxonomies": [],
+      "rest_base": "navigation",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "yoast_head": null,
+      "yoast_head_json": null,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/navigation"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "wp_font_family": {
+      "description": "",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "نوع فونت",
+      "slug": "wp_font_family",
+      "icon": null,
+      "taxonomies": [],
+      "rest_base": "font-families",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "yoast_head": null,
+      "yoast_head_json": null,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/font-families"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "wp_font_face": {
+      "description": "",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "نام فونت",
+      "slug": "wp_font_face",
+      "icon": null,
+      "taxonomies": [],
+      "rest_base": "font-families/(?P<font_family_id>[\\d]+)/font-faces",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "yoast_head": null,
+      "yoast_head_json": null,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/font-families/(?P<font_family_id>[\\d]+)/font-faces"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "elementor_library": {
+      "description": "",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "قالب‌های من",
+      "slug": "elementor_library",
+      "icon": "dashicons-admin-page",
+      "taxonomies": [],
+      "rest_base": "elementor_library",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "yoast_head": null,
+      "yoast_head_json": null,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/elementor_library"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "elementor_snippet": {
+      "description": "",
+      "hierarchical": false,
+      "has_archive": false,
+      "name": "کد سفارشی",
+      "slug": "elementor_snippet",
+      "icon": null,
+      "taxonomies": [],
+      "rest_base": "elementor_snippet",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "yoast_head": null,
+      "yoast_head_json": null,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/elementor_snippet"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "product": {
+      "description": "در اینجا می توانید محصولات این فروشگاه را مشاهده کنید.",
+      "hierarchical": false,
+      "has_archive": "shop",
+      "name": "محصولات",
+      "slug": "product",
+      "icon": "dashicons-archive",
+      "taxonomies": [
+        "product_cat",
+        "product_tag",
+        "product_brand"
+      ],
+      "rest_base": "product",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "yoast_head": "<!-- This site is optimized with the Yoast SEO Premium plugin v28.2 (Yoast SEO v28.3) - https://yoast.com/product/yoast-seo-premium-wordpress/ -->\n<title>محصولات Archive - کشاورز بیست</title>\n<meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\" />\n<link rel=\"canonical\" href=\"https://keshavarz20.com/shop/\" />\n<meta property=\"og:locale\" content=\"fa_IR\" />\n<meta property=\"og:type\" content=\"website\" />\n<meta property=\"og:title\" content=\"بایگانی محصولات\" />\n<meta property=\"og:url\" content=\"https://keshavarz20.com/shop/\" />\n<meta property=\"og:site_name\" content=\"کشاورز بیست\" />\n<meta property=\"og:image\" content=\"https://keshavarz20.com/wp-content/uploads/2024/08/keshavarz20.jpg\" />\n\t<meta property=\"og:image:width\" content=\"1672\" />\n\t<meta property=\"og:image:height\" content=\"899\" />\n\t<meta property=\"og:image:type\" content=\"image/jpeg\" />\n<meta name=\"twitter:card\" content=\"summary_large_image\" />\n<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"CollectionPage\",\"@id\":\"https:\\/\\/keshavarz20.com\\/shop\\/\",\"url\":\"https:\\/\\/keshavarz20.com\\/shop\\/\",\"name\":\"محصولات Archive - کشاورز بیست\",\"isPartOf\":{\"@id\":\"https:\\/\\/keshavarz20.com\\/#website\"},\"breadcrumb\":{\"@id\":\"https:\\/\\/keshavarz20.com\\/shop\\/#breadcrumb\"},\"inLanguage\":\"fa-IR\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/keshavarz20.com\\/shop\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/keshavarz20.com\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"فروشگاه کشاورز بیست\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/keshavarz20.com\\/#website\",\"url\":\"https:\\/\\/keshavarz20.com\\/\",\"name\":\"فروشگاه اینترنتی کشاورز بیست\",\"description\":\"تأمین معتبر، راهنمای انتخاب و خرید مطمئن کشاورزی\",\"publisher\":{\"@id\":\"https:\\/\\/keshavarz20.com\\/#organization\"},\"alternateName\":\"فروشگاه اینترنتی کشاورز بیست\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/keshavarz20.com\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"fa-IR\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/keshavarz20.com\\/#organization\",\"name\":\"فروشگاه اینترنتی کشاورز بیست\",\"alternateName\":\"فروشگاه اینترنتی کشاورز بیست\",\"url\":\"https:\\/\\/keshavarz20.com\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"fa-IR\",\"@id\":\"https:\\/\\/keshavarz20.com\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/keshavarz20.com\\/wp-content\\/uploads\\/2024\\/05\\/logo-deks22-keshavarz20.png\",\"contentUrl\":\"https:\\/\\/keshavarz20.com\\/wp-content\\/uploads\\/2024\\/05\\/logo-deks22-keshavarz20.png\",\"width\":150,\"height\":150,\"caption\":\"فروشگاه اینترنتی کشاورز بیست\"},\"image\":{\"@id\":\"https:\\/\\/keshavarz20.com\\/#\\/schema\\/logo\\/image\\/\"},\"sameAs\":[\"https:\\/\\/www.instagram.com\\/keshavarz__20\\/\"],\"description\":\"فروشگاه اینترنتی کشاورز بیست، بررسی، انتخاب و خرید آنلاین کشاورز بیست: مرکز جامع خرید آنلاین تجهیزات و نهاده‌های کشاورزی کشاورز بیست ارائه‌دهنده انواع کود، بذر، سم، لوازم آبیاری، و تجهیزات گلخانه‌ای با کیفیت بالا و قیمت مناسب است. فروش انواع نهاده‌های کشاورزی و لوازم آبیاری پخش لوله و اتصالات کشاورزی تولید و عرضه نشاء و محصولات گلخانه‌ای طراحی و تولید تجهیزات گلخانه‌ای داروخانه گیاهپزشکی رویال کشاورز بیست، فروشگاه کشاورزی، خرید آنلاین کود، بذر، سم، لوازم آبیاری، تجهیزات گلخانه‌ای، و داروخانه گیاهپزشکی. برای خرید بهترین تجهیزات و نهاده‌های کشاورزی، به کشاورز بیست سر بزنید و از تخفیف‌های ویژه بهره‌مند شوید.\",\"email\":\"keshavarz20.com@gmail.com\",\"telephone\":\"07136303146\",\"legalName\":\"گروه توسعه تجارت الکترونیک به جا خرید ایرانیان\",\"foundingDate\":\"2022-02-09\",\"vatID\":\"14009801520\",\"taxID\":\"14009801520\",\"numberOfEmployees\":{\"@type\":\"QuantitativeValue\",\"minValue\":\"1\",\"maxValue\":\"10\"},\"publishingPrinciples\":\"https:\\/\\/keshavarz20.com\\/%d8%aa%d9%85%d8%a7%d8%b3-%d8%a8%d8%a7-%d9%85%d8%a7\\/\",\"ownershipFundingInfo\":\"https:\\/\\/keshavarz20.com\\/%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%85%d8%a7\\/\",\"actionableFeedbackPolicy\":\"https:\\/\\/keshavarz20.com\\/send-message\\/\",\"hasShippingService\":{\"@type\":\"ShippingService\",\"@id\":\"https:\\/\\/keshavarz20.com\\/#shipping-service\",\"name\":\"سرویس ارسال سفارشات کشاورز بیست\",\"description\":\"آماده سازی سفارش های کشاورز بیست معمولاً 1 تا 3 روز زمان می برد. پس از تحویل سفارش به شرکت حمل، زمان حمل بسته به مقصد و مسیر معمولاً بین 1 تا 5 روز است. در مسیرهای مستقیم باربری، حمل معمولاً حداکثر حدود 48 ساعت زمان می برد. در مقصدهایی که نیاز به انتقال بار بین چند باربری وجود دارد، زمان حمل ممکن است تا حدود 5 روز افزایش پیدا کند. هزینه حمل ثابت نیست و بر اساس نوع کالا، وزن، حجم، مقصد، روش حمل و تعداد مراحل باربری محاسبه شده و بر عهده مشتری است.\",\"fulfillmentType\":\"https:\\/\\/schema.org\\/FulfillmentTypeDelivery\",\"handlingTime\":{\"@type\":\"ServicePeriod\",\"duration\":{\"@type\":\"QuantitativeValue\",\"minValue\":1,\"maxValue\":3,\"unitCode\":\"DAY\"}},\"shippingConditions\":{\"@type\":\"ShippingConditions\",\"shippingDestination\":{\"@type\":\"DefinedRegion\",\"addressCountry\":\"IR\"},\"shippingOrigin\":{\"@type\":\"DefinedRegion\",\"addressCountry\":\"IR\"},\"transitTime\":{\"@type\":\"ServicePeriod\",\"duration\":{\"@type\":\"QuantitativeValue\",\"minValue\":1,\"maxValue\":5,\"unitCode\":\"DAY\"}}}},\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"میدان معلم\",\"addressLocality\":\"شیراز\",\"addressRegion\":\"فارس\",\"postalCode\":\"7185915694\",\"addressCountry\":\"IR\"}}]}</script>\n<!-- / Yoast SEO Premium plugin. -->",
+      "yoast_head_json": {
+        "title": "محصولات Archive - کشاورز بیست",
+        "robots": {
+          "index": "index",
+          "follow": "follow",
+          "max-snippet": "max-snippet:-1",
+          "max-image-preview": "max-image-preview:large",
+          "max-video-preview": "max-video-preview:-1"
+        },
+        "canonical": "https://keshavarz20.com/shop/",
+        "og_locale": "fa_IR",
+        "og_type": "website",
+        "og_title": "بایگانی محصولات",
+        "og_url": "https://keshavarz20.com/shop/",
+        "og_site_name": "کشاورز بیست",
+        "og_image": [
+          {
+            "width": 1672,
+            "height": 899,
+            "url": "https://keshavarz20.com/wp-content/uploads/2024/08/keshavarz20.jpg",
+            "type": "image/jpeg"
+          }
+        ],
+        "twitter_card": "summary_large_image",
+        "schema": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "CollectionPage",
+              "@id": "https://keshavarz20.com/shop/",
+              "url": "https://keshavarz20.com/shop/",
+              "name": "محصولات Archive - کشاورز بیست",
+              "isPartOf": {
+                "@id": "https://keshavarz20.com/#website"
+              },
+              "breadcrumb": {
+                "@id": "https://keshavarz20.com/shop/#breadcrumb"
+              },
+              "inLanguage": "fa-IR"
+            },
+            {
+              "@type": "BreadcrumbList",
+              "@id": "https://keshavarz20.com/shop/#breadcrumb",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Home",
+                  "item": "https://keshavarz20.com/"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "فروشگاه کشاورز بیست"
+                }
+              ]
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://keshavarz20.com/#website",
+              "url": "https://keshavarz20.com/",
+              "name": "فروشگاه اینترنتی کشاورز بیست",
+              "description": "تأمین معتبر، راهنمای انتخاب و خرید مطمئن کشاورزی",
+              "publisher": {
+                "@id": "https://keshavarz20.com/#organization"
+              },
+              "alternateName": "فروشگاه اینترنتی کشاورز بیست",
+              "potentialAction": [
+                {
+                  "@type": "SearchAction",
+                  "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://keshavarz20.com/?s={search_term_string}"
+                  },
+                  "query-input": {
+                    "@type": "PropertyValueSpecification",
+                    "valueRequired": true,
+                    "valueName": "search_term_string"
+                  }
+                }
+              ],
+              "inLanguage": "fa-IR"
+            },
+            {
+              "@type": "Organization",
+              "@id": "https://keshavarz20.com/#organization",
+              "name": "فروشگاه اینترنتی کشاورز بیست",
+              "alternateName": "فروشگاه اینترنتی کشاورز بیست",
+              "url": "https://keshavarz20.com/",
+              "logo": {
+                "@type": "ImageObject",
+                "inLanguage": "fa-IR",
+                "@id": "https://keshavarz20.com/#/schema/logo/image/",
+                "url": "https://keshavarz20.com/wp-content/uploads/2024/05/logo-deks22-keshavarz20.png",
+                "contentUrl": "https://keshavarz20.com/wp-content/uploads/2024/05/logo-deks22-keshavarz20.png",
+                "width": 150,
+                "height": 150,
+                "caption": "فروشگاه اینترنتی کشاورز بیست"
+              },
+              "image": {
+                "@id": "https://keshavarz20.com/#/schema/logo/image/"
+              },
+              "sameAs": [
+                "https://www.instagram.com/keshavarz__20/"
+              ],
+              "description": "فروشگاه اینترنتی کشاورز بیست، بررسی، انتخاب و خرید آنلاین کشاورز بیست: مرکز جامع خرید آنلاین تجهیزات و نهاده‌های کشاورزی کشاورز بیست ارائه‌دهنده انواع کود، بذر، سم، لوازم آبیاری، و تجهیزات گلخانه‌ای با کیفیت بالا و قیمت مناسب است. فروش انواع نهاده‌های کشاورزی و لوازم آبیاری پخش لوله و اتصالات کشاورزی تولید و عرضه نشاء و محصولات گلخانه‌ای طراحی و تولید تجهیزات گلخانه‌ای داروخانه گیاهپزشکی رویال کشاورز بیست، فروشگاه کشاورزی، خرید آنلاین کود، بذر، سم، لوازم آبیاری، تجهیزات گلخانه‌ای، و داروخانه گیاهپزشکی. برای خرید بهترین تجهیزات و نهاده‌های کشاورزی، به کشاورز بیست سر بزنید و از تخفیف‌های ویژه بهره‌مند شوید.",
+              "email": "keshavarz20.com@gmail.com",
+              "telephone": "07136303146",
+              "legalName": "گروه توسعه تجارت الکترونیک به جا خرید ایرانیان",
+              "foundingDate": "2022-02-09",
+              "vatID": "14009801520",
+              "taxID": "14009801520",
+              "numberOfEmployees": {
+                "@type": "QuantitativeValue",
+                "minValue": "1",
+                "maxValue": "10"
+              },
+              "publishingPrinciples": "https://keshavarz20.com/%d8%aa%d9%85%d8%a7%d8%b3-%d8%a8%d8%a7-%d9%85%d8%a7/",
+              "ownershipFundingInfo": "https://keshavarz20.com/%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%85%d8%a7/",
+              "actionableFeedbackPolicy": "https://keshavarz20.com/send-message/",
+              "hasShippingService": {
+                "@type": "ShippingService",
+                "@id": "https://keshavarz20.com/#shipping-service",
+                "name": "سرویس ارسال سفارشات کشاورز بیست",
+                "description": "آماده سازی سفارش های کشاورز بیست معمولاً 1 تا 3 روز زمان می برد. پس از تحویل سفارش به شرکت حمل، زمان حمل بسته به مقصد و مسیر معمولاً بین 1 تا 5 روز است. در مسیرهای مستقیم باربری، حمل معمولاً حداکثر حدود 48 ساعت زمان می برد. در مقصدهایی که نیاز به انتقال بار بین چند باربری وجود دارد، زمان حمل ممکن است تا حدود 5 روز افزایش پیدا کند. هزینه حمل ثابت نیست و بر اساس نوع کالا، وزن، حجم، مقصد، روش حمل و تعداد مراحل باربری محاسبه شده و بر عهده مشتری است.",
+                "fulfillmentType": "https://schema.org/FulfillmentTypeDelivery",
+                "handlingTime": {
+                  "@type": "ServicePeriod",
+                  "duration": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 1,
+                    "maxValue": 3,
+                    "unitCode": "DAY"
+                  }
+                },
+                "shippingConditions": {
+                  "@type": "ShippingConditions",
+                  "shippingDestination": {
+                    "@type": "DefinedRegion",
+                    "addressCountry": "IR"
+                  },
+                  "shippingOrigin": {
+                    "@type": "DefinedRegion",
+                    "addressCountry": "IR"
+                  },
+                  "transitTime": {
+                    "@type": "ServicePeriod",
+                    "duration": {
+                      "@type": "QuantitativeValue",
+                      "minValue": 1,
+                      "maxValue": 5,
+                      "unitCode": "DAY"
+                    }
+                  }
+                }
+              },
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "میدان معلم",
+                "addressLocality": "شیراز",
+                "addressRegion": "فارس",
+                "postalCode": "7185915694",
+                "addressCountry": "IR"
+              }
+            }
+          ]
+        }
+      },
+      "_links": {
+        "collection": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/product"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    },
+    "whatsapp-accounts": {
+      "description": "مدیریت حساب ها",
+      "hierarchical": false,
+      "has_archive": true,
+      "name": "WhatsApp Accounts",
+      "slug": "whatsapp-accounts",
+      "icon": null,
+      "taxonomies": [],
+      "rest_base": "whatsapp-accounts",
+      "rest_namespace": "wp/v2",
+      "template": [],
+      "template_lock": false,
+      "yoast_head": null,
+      "yoast_head_json": null,
+      "_links": {
+        "collection": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/types"
+          }
+        ],
+        "wp:items": [
+          {
+            "href": "https://keshavarz20.com/wp-json/wp/v2/whatsapp-accounts"
+          }
+        ],
+        "curies": [
+          {
+            "name": "wp",
+            "href": "https://api.w.org/{rel}",
+            "templated": true
+          }
+        ]
+      }
+    }
+  }
+}
