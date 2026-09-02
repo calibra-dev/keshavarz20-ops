@@ -28,6 +28,7 @@ jobs:
           base64 -d tools/keshavarz20_product_builder.py.gz.b64 | gzip -d > /tmp/keshavarz20_product_builder.py
           python3 tools/patch_product_builder.py /tmp/keshavarz20_product_builder.py
           python3 -m py_compile /tmp/keshavarz20_product_builder.py
+          python3 -m py_compile tools/preflight_product_batches.py
 
       - name: Find changed batches
         shell: bash
@@ -41,6 +42,17 @@ jobs:
             git diff --name-only "$BEFORE" "$AFTER" -- 'product-batches/*.json' > /tmp/batches.txt
           fi
           cat /tmp/batches.txt
+
+      - name: Preflight batch schemas
+        shell: bash
+        run: |
+          set -euo pipefail
+          mapfile -t batches < /tmp/batches.txt
+          if [[ ${#batches[@]} -eq 0 ]]; then
+            echo 'No product batches changed.'
+            exit 0
+          fi
+          python3 tools/preflight_product_batches.py /tmp/keshavarz20_product_builder.py "${batches[@]}"
 
       - name: Build, apply and validate products
         shell: bash
