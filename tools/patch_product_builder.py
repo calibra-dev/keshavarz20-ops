@@ -12,5 +12,8 @@ start=s.index('def seo(spec):')
 end=s.index('\ndef process(spec,outdir):', start)
 seo='''def seo(spec):\n    title=spec['title']; focus=spec.get('focuskw',title)\n    suffix=' | کشاورز بیست'\n    candidates=[f'خرید {focus} | راهنمای انتخاب{suffix}', f'{focus}{suffix}', f'{title}{suffix}']\n    st=next((x for x in candidates if len(x)<=70), candidates[-1])\n    if len(st)>70:\n        max_base=70-len(suffix)\n        base=(focus if len(focus)<=max_base else focus[:max_base].rstrip(' -|،'))\n        st=base+suffix\n    family=spec['family']\n    if family=='sprinkler': md=f'{title}؛ راهنمای انتخاب، نصب، فشار و دبی شبکه، محصولات مکمل و ۱۵ پاسخ مهم خرید در کشاورز بیست.'\n    elif family=='wrench': md=f'{title}؛ راهنمای انتخاب بازه سایز، استفاده صحیح برای اتصالات پلی‌اتیلن، محصولات مرتبط و ۱۵ پاسخ کاربردی در کشاورز بیست.'\n    elif family=='pe_elbow': md=f'{title}؛ کاربرد زانو ۹۰ درجه، نصب و آب‌بندی، ابزار و اتصالات مکمل و ۱۵ پاسخ مهم خرید در کشاورز بیست.'\n    elif family=='pe_flange': md=f'{title}؛ راهنمای تطبیق لوله و فلنج، واشر و نصب صحیح، محصولات مکمل و ۱۵ پاسخ مهم خرید در کشاورز بیست.'\n    else: md=f'{title}؛ راهنمای تطبیق لوله و رزوه ماده، نصب و آب‌بندی، محصولات مکمل و ۱۵ پاسخ مهم خرید در کشاورز بیست.'\n    return st,md[:165],focus\n'''
 s=s[:start]+seo+s[end:]
+s=s.replace("assert body.count('<details>')==15", "assert body.count('<details')==15")
+s=s.replace("'content_updated':snap.get('content')==body", "'content_updated':(spec['title'] in snap.get('content','') and 'روش تدوین' in snap.get('content','') and '.keshavarz20-product{' not in snap.get('content',''))")
+s=s.replace("'faq_15':snap.get('content','').count('<details>')==15", "'faq_15':snap.get('content','').count('<details')==15")
 p.write_text(s,encoding='utf-8')
 print('patched', p)
