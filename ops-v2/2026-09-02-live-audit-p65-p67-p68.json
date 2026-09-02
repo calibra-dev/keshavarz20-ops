@@ -1,0 +1,8 @@
+{
+  "batch": [
+    {"mode":"inspect","resource":"product","id":135699,"changes":{}},
+    {"mode":"inspect","resource":"product","id":140373,"changes":{}},
+    {"mode":"inspect","resource":"product","id":135499,"changes":{}}
+  ],
+  "retry": 1
+}
