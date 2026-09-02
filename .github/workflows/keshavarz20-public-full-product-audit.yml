@@ -1,0 +1,94 @@
+name: Keshavarz20 Public Full Product Audit
+
+on:
+  push:
+    paths:
+      - 'public-catalog-audit/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Collect all published products from public WP REST
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p public-catalog-audit-results
+          for request in $(git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'public-catalog-audit/*.json'); do
+            name=$(basename "$request" .json)
+            jsonl="/tmp/${name}.jsonl"
+            : > "$jsonl"
+            page=1
+            while :; do
+              tmp="/tmp/page-${page}.json"
+              code=$(curl -sS --connect-timeout 15 --max-time 45 -G \
+                -o "$tmp" -w '%{http_code}' \
+                'https://keshavarz20.com/wp-json/wp/v2/product' \
+                --data-urlencode 'status=publish' \
+                --data-urlencode 'per_page=100' \
+                --data-urlencode "page=${page}" \
+                --data-urlencode '_fields=id,slug,link,title,content,excerpt,featured_media,product_cat,product_tag,yoast_head_json') || true
+              if [[ "$code" == "400" ]] && jq -e '.code=="rest_post_invalid_page_number"' "$tmp" >/dev/null 2>&1; then break; fi
+              [[ "$code" == "200" ]] || { echo "page $page http $code"; cat "$tmp"; exit 1; }
+              count=$(jq 'length' "$tmp")
+              [[ "$count" -gt 0 ]] || break
+              jq -c '.[]' "$tmp" >> "$jsonl"
+              page=$((page+1))
+            done
+            jq -s '
+              map({
+                id, slug, url:.link, title:(.title.rendered // ""), featured_media,
+                category_ids:(.product_cat // []), tag_ids:(.product_tag // []),
+                content:(.content.rendered // ""), excerpt:(.excerpt.rendered // ""),
+                yoast_title:(.yoast_head_json.title // ""),
+                yoast_metadesc:(.yoast_head_json.description // "")
+              } | . + {
+                content_chars:(.content|length), excerpt_chars:(.excerpt|length),
+                yoast_title_chars:(.yoast_title|length), yoast_meta_chars:(.yoast_metadesc|length),
+                h2_count:([.content|scan("<h2(?:\\s|>)";"i")]|length),
+                h3_count:([.content|scan("<h3(?:\\s|>)";"i")]|length),
+                faq_details_count:([.content|scan("<details(?:\\s|>)";"i")]|length),
+                internal_link_mentions:([.content|scan("https://keshavarz20\\.com/";"i")]|length),
+                legacy_mentions:([(.content + " " + .excerpt)|scan("baran\\.keshavarz20\\.com|irankesht\\.keshavarz20\\.com|فروشگاه باران|فروشگاه ایران کشت";"i")]|length),
+                normalized_text:(.content | gsub("<[^>]+>";" ") | gsub("&[A-Za-z#0-9]+;";" ") | gsub("\\s+";" ") | ltrimstr(" ") | rtrimstr(" "))
+              } | . + {text_chars:(.normalized_text|length)} | del(.normalized_text)) as $p
+              | {
+                  ok:true,
+                  generated_at:(now|todate),
+                  total:($p|length),
+                  summary:{
+                    empty_content:($p|map(select(.text_chars < 80))|length),
+                    thin_under_500:($p|map(select(.text_chars < 500))|length),
+                    thin_under_1000:($p|map(select(.text_chars < 1000))|length),
+                    missing_excerpt:($p|map(select(.excerpt_chars == 0))|length),
+                    missing_yoast_title:($p|map(select(.yoast_title_chars == 0))|length),
+                    missing_yoast_meta:($p|map(select(.yoast_meta_chars == 0))|length),
+                    meta_over_180:($p|map(select(.yoast_meta_chars > 180))|length),
+                    no_internal_links:($p|map(select(.internal_link_mentions == 0))|length),
+                    legacy_brand_mentions:($p|map(select(.legacy_mentions > 0))|length),
+                    no_h2:($p|map(select(.h2_count == 0))|length),
+                    no_faq_details:($p|map(select(.faq_details_count == 0))|length)
+                  },
+                  products:$p
+                }
+            ' "$jsonl" > "public-catalog-audit-results/${name}.json"
+          done
+      - name: Commit audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-public-audit-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          if [[ -z "$(git status --porcelain -- public-catalog-audit-results/)" ]]; then exit 0; fi
+          git add public-catalog-audit-results/
+          git commit -m "audit: record public full product catalog baseline"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
