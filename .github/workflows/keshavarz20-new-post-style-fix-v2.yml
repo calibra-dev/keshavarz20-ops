@@ -1,0 +1,86 @@
+name: Keshavarz20 New Post Style Fix V2
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'new-post-style-fix-v2-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Robustly remove visible CSS text and keep clean inline layout
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p new-post-style-fix-v2-results
+          python3 - <<'PY'
+          import os,json,re,base64,urllib.request,time
+          from pathlib import Path
+          base=os.environ['WP_BASE_URL'].rstrip('/'); ep=base+'/wp-json/keshavarz20-ops/v2/execute'
+          auth=base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          def call(p,retries=2):
+              d=json.dumps(p,ensure_ascii=False,separators=(',',':')).encode(); req=urllib.request.Request(ep,data=d,headers={'Content-Type':'application/json','Authorization':'Basic '+auth})
+              for a in range(retries+1):
+                  try:
+                      with urllib.request.urlopen(req,timeout=180) as r:return json.loads(r.read().decode())
+                  except Exception:
+                      if a>=retries: raise
+                      time.sleep(3+a*2)
+          out=[]
+          for pid in [143913,143916]:
+              before=call({'mode':'inspect','resource':'post','id':pid,'changes':{}})['before']; c=before.get('content') or ''; old=c
+              # WordPress KSES removed <style> but kept its CSS as a paragraph; delete that paragraph broadly.
+              c=re.sub(r'<p>\s*\.k20-trend-article,.*?</p>\s*','',c,count=1,flags=re.I|re.S)
+              c=re.sub(r'<style\b[^>]*>.*?</style>','',c,flags=re.I|re.S)
+              # Add visible editorial byline if missing; do not depend on custom data attributes surviving KSES.
+              if 'تحلیل و بازبینی: کشاورز بیست' not in c:
+                  by='<p style="font-size:14px;color:#637067;margin:0 0 16px;padding:10px 13px;background:#f7faf8;border-radius:9px">تحلیل و بازبینی: کشاورز بیست | آخرین بررسی منابع: ۱۲ شهریور ۱۴۰۵</p>'
+                  c=re.sub(r'(<article\b[^>]*>)',r'\1'+by,c,count=1,flags=re.I)
+              # Inline styling is retained by WordPress and does not require unfiltered_html capability.
+              c=re.sub(r'<article class="k20-article k20-trend-article"([^>]*)>','<article class="k20-article k20-trend-article"\1 style="direction:rtl;text-align:right;max-width:1000px;margin:0 auto;color:#28352e;font-size:17px;line-height:2">',c,count=1,flags=re.I)
+              c=re.sub(r'<h2(?![^>]*style=)([^>]*)>',r'<h2\1 style="font-size:27px;line-height:1.65;color:#145a36;margin:42px 0 14px">',c,flags=re.I)
+              c=re.sub(r'<h3(?![^>]*style=)([^>]*)>',r'<h3\1 style="font-size:20px;line-height:1.75;color:#187145;margin:26px 0 9px">',c,flags=re.I)
+              mapping={
+                'k20-hero':'padding:22px;margin:10px 0 28px;border:1px solid #d2e5d9;border-right:6px solid #17643a;border-radius:17px;background:#eef8f2',
+                'k20-trend-news':'padding:20px;margin:20px 0 30px;border:1px solid #d8e4ee;border-right:5px solid #2f7ea8;border-radius:14px;background:#f2f8fc',
+                'k20-analysis':'padding:20px;margin:20px 0 30px;border:1px solid #eadcc8;border-right:5px solid #c77824;border-radius:14px;background:#fff8ef',
+                'k20-product':'padding:22px;margin:28px 0;border:1px solid #cfe3d6;border-radius:16px;background:#f2faf5',
+                'k20-warning':'padding:18px;margin:20px 0;border:1px solid #eadcc8;border-right:5px solid #c77824;border-radius:13px;background:#fff8ef',
+                'k20-check':'padding:18px;margin:20px 0;border:1px solid #dce6e0;border-radius:13px;background:#f7faf8',
+                'k20-trend-sources':'padding:18px;margin-top:32px;border:1px dashed #cfdad4;border-radius:12px;background:#fafafa;font-size:14px;color:#526058',
+                'k20-cta':'padding:22px;margin:32px 0;border-radius:16px;background:#10472b;color:#fff'
+              }
+              for cls,sty in mapping.items():
+                  c=re.sub(r'<(div|section) class="'+re.escape(cls)+r'"[^>]*>',lambda m:'<'+m.group(1)+' class="'+cls+'" style="'+sty+'">',c,flags=re.I)
+              c=re.sub(r'<details(?![^>]*style=)([^>]*)>',r'<details\1 style="padding:14px 16px;margin:10px 0;border:1px solid #dce6e0;border-radius:11px;background:#fff">',c,flags=re.I)
+              c=re.sub(r'<summary(?![^>]*style=)([^>]*)>',r'<summary\1 style="cursor:pointer;color:#145a36;font-weight:700">',c,flags=re.I)
+              after=call({'mode':'apply','resource':'post','id':pid,'changes':{'content':c}})['after'] if c!=old else before
+              stored=after.get('content') or ''
+              row={'id':pid,'url':after.get('url'),'changed':c!=old,'css_text_left':'.k20-trend-article,.k20-trend-article *{' in stored,'byline_visible':'تحلیل و بازبینی: کشاورز بیست' in stored,'inline_style_visible':'max-width:1000px' in stored}
+              out.append(row)
+          Path('new-post-style-fix-v2-results/2026-09-03.json').write_text(json.dumps({'posts':out},ensure_ascii=False,indent=2),encoding='utf-8')
+          if any(x['css_text_left'] or not x['byline_visible'] for x in out): raise SystemExit('V2 style cleanup failed')
+          PY
+      - name: Commit report
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add new-post-style-fix-v2-results/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'fix: robustly clean visible CSS from trend articles'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
