@@ -1,0 +1,155 @@
+name: Keshavarz20 Full Catalog Audit Parallel
+
+on:
+  push:
+    paths:
+      - 'catalog-audit-fast/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-full-catalog-audit-parallel
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Find changed audit requests
+        shell: bash
+        run: |
+          set -euo pipefail
+          BEFORE='${{ github.event.before }}'
+          AFTER='${{ github.sha }}'
+          if [[ "$BEFORE" == "0000000000000000000000000000000000000000" ]]; then
+            git ls-tree -r --name-only "$AFTER" -- 'catalog-audit-fast/*.json' > /tmp/audits.txt
+          else
+            git diff --name-only "$BEFORE" "$AFTER" -- 'catalog-audit-fast/*.json' > /tmp/audits.txt
+          fi
+          cat /tmp/audits.txt
+
+      - name: Audit all published products in parallel
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p catalog-audit-results /tmp/catalog-rows
+
+          inspect_one() {
+            id="$1"
+            payload=$(jq -nc --argjson id "$id" '{mode:"inspect",resource:"product",id:$id,changes:{}}')
+            tmp="/tmp/inspect-${id}.json"
+            row="/tmp/catalog-rows/${id}.json"
+            code=$(curl -sS --connect-timeout 15 --max-time 45 \
+              -o "$tmp" -w '%{http_code}' \
+              --user "${WP_USERNAME}:${WP_APP_PASSWORD}" \
+              -H 'Content-Type: application/json' \
+              --data-binary "$payload" \
+              "${WP_BASE_URL%/}/wp-json/keshavarz20-ops/v1/execute" || true)
+            if [[ "$code" != "200" ]] || ! jq -e '.ok == true and .mode == "inspect" and .resource == "product"' "$tmp" >/dev/null 2>&1; then
+              jq -nc --argjson id "$id" --arg code "${code:-0}" '{id:$id,audit_ok:false,http_code:($code|tonumber)}' > "$row"
+              rm -f "$tmp"
+              return 0
+            fi
+            jq -r '.before.content // ""' "$tmp" > "/tmp/content-${id}.txt"
+            jq -r '.before.excerpt // ""' "$tmp" > "/tmp/excerpt-${id}.txt"
+            content=$(cat "/tmp/content-${id}.txt")
+            excerpt=$(cat "/tmp/excerpt-${id}.txt")
+            title=$(jq -r '.before.title // ""' "$tmp")
+            url=$(jq -r '.before.url // ""' "$tmp")
+            ytitle=$(jq -r '.before.yoast_title // ""' "$tmp")
+            ymeta=$(jq -r '.before.yoast_metadesc // ""' "$tmp")
+            yfocus=$(jq -r '.before.yoast_focuskw // ""' "$tmp")
+            categories=$(jq -c '.before.category_ids // []' "$tmp")
+            norm=$(printf '%s' "$content" | sed -E 's/<[^>]+>/ /g' | sed -E 's/&[A-Za-z#0-9]+;/ /g' | tr '\r\n\t' '   ' | tr -s ' ' | sed -E 's/^ +| +$//g')
+            h2=$(printf '%s' "$content" | grep -Eio '<h2([ >])' | wc -l | tr -d ' ' || true)
+            h3=$(printf '%s' "$content" | grep -Eio '<h3([ >])' | wc -l | tr -d ' ' || true)
+            faq=$(printf '%s' "$content" | grep -Eio '<details([ >])' | wc -l | tr -d ' ' || true)
+            ilinks=$(printf '%s' "$content" | grep -Eo 'https://keshavarz20\.com/' | wc -l | tr -d ' ' || true)
+            legacy=$(printf '%s' "$content $excerpt $ymeta $yfocus" | grep -Eio '(baran\.keshavarz20\.com|irankesht\.keshavarz20\.com|فروشگاه باران|فروشگاه ایران کشت)' | wc -l | tr -d ' ' || true)
+            commas=$(printf '%s' "$yfocus" | awk -F',' '{print NF-1}')
+            hash=$(printf '%s' "$norm" | sha256sum | awk '{print $1}')
+            jq -nc \
+              --argjson id "$id" --arg title "$title" --arg url "$url" --argjson categories "$categories" \
+              --argjson content_chars "${#content}" --argjson text_chars "${#norm}" --argjson excerpt_chars "${#excerpt}" \
+              --argjson h2 "${h2:-0}" --argjson h3 "${h3:-0}" --argjson faq "${faq:-0}" --argjson ilinks "${ilinks:-0}" --argjson legacy "${legacy:-0}" \
+              --arg ytitle "$ytitle" --argjson ytchars "${#ytitle}" --arg ymeta "$ymeta" --argjson ymchars "${#ymeta}" \
+              --arg yfocus "$yfocus" --argjson yfchars "${#yfocus}" --argjson commas "${commas:-0}" --arg hash "$hash" \
+              '{id:$id,title:$title,url:$url,category_ids:$categories,audit_ok:true,content_chars:$content_chars,text_chars:$text_chars,excerpt_chars:$excerpt_chars,h2_count:$h2,h3_count:$h3,faq_details_count:$faq,internal_link_mentions:$ilinks,legacy_mentions:$legacy,yoast_title:$ytitle,yoast_title_chars:$ytchars,yoast_metadesc:$ymeta,yoast_meta_chars:$ymchars,yoast_focuskw:$yfocus,yoast_focus_chars:$yfchars,focus_comma_count:$commas,text_hash:$hash}' > "$row"
+            rm -f "$tmp" "/tmp/content-${id}.txt" "/tmp/excerpt-${id}.txt"
+          }
+          export -f inspect_one
+          export WP_BASE_URL WP_USERNAME WP_APP_PASSWORD
+
+          while IFS= read -r request; do
+            [[ -z "$request" ]] && continue
+            name="$(basename "$request" .json)"
+            ids="/tmp/${name}.ids"
+            : > "$ids"
+            page=1
+            while :; do
+              tmp="/tmp/products-${name}-${page}.json"
+              code=$(curl -sS --connect-timeout 15 --max-time 45 -G -o "$tmp" -w '%{http_code}' \
+                "${WP_BASE_URL%/}/wp-json/wp/v2/product" \
+                --data-urlencode 'status=publish' --data-urlencode 'per_page=100' --data-urlencode "page=${page}" --data-urlencode '_fields=id' || true)
+              if [[ "$code" == "400" ]] && jq -e '.code=="rest_post_invalid_page_number"' "$tmp" >/dev/null 2>&1; then break; fi
+              [[ "$code" == "200" ]] || { cat "$tmp"; exit 1; }
+              [[ "$(jq 'length' "$tmp")" -gt 0 ]] || break
+              jq -r '.[].id' "$tmp" >> "$ids"
+              page=$((page+1))
+            done
+            sort -n -u "$ids" -o "$ids"
+            echo "Auditing $(wc -l < "$ids") published products with 8 parallel workers"
+            cat "$ids" | xargs -n1 -P8 -I{} bash -c 'inspect_one "$1"' _ {}
+            jq -s 'sort_by(.id)' /tmp/catalog-rows/*.json > "/tmp/${name}.all.json"
+            jq --arg request_file "$request" --arg generated_at "$(date -u +'%Y-%m-%dT%H:%M:%SZ')" '
+              def ok: map(select(.audit_ok == true));
+              def dg: ok | sort_by(.text_hash) | group_by(.text_hash) | map(select(length > 1 and .[0].text_chars > 250) | {hash:.[0].text_hash,count:length,ids:map(.id),titles:map(.title)});
+              {
+                ok:true,request_file:$request_file,generated_at:$generated_at,total:length,
+                audited_ok:(map(select(.audit_ok==true))|length),failed:(map(select(.audit_ok!=true))|length),
+                summary:{
+                  empty_content:(ok|map(select(.text_chars<80))|length),
+                  thin_under_500:(ok|map(select(.text_chars<500))|length),
+                  thin_under_1000:(ok|map(select(.text_chars<1000))|length),
+                  missing_excerpt:(ok|map(select(.excerpt_chars==0))|length),
+                  missing_yoast_title:(ok|map(select(.yoast_title_chars==0))|length),
+                  missing_yoast_meta:(ok|map(select(.yoast_meta_chars==0))|length),
+                  missing_focuskw:(ok|map(select(.yoast_focus_chars==0))|length),
+                  meta_over_180:(ok|map(select(.yoast_meta_chars>180))|length),
+                  focus_keyword_stuffing:(ok|map(select(.yoast_focus_chars>120 or .focus_comma_count>=5))|length),
+                  no_internal_links:(ok|map(select(.internal_link_mentions==0))|length),
+                  legacy_brand_mentions:(ok|map(select(.legacy_mentions>0))|length),
+                  no_h2:(ok|map(select(.h2_count==0))|length),
+                  no_faq_details:(ok|map(select(.faq_details_count==0))|length),
+                  duplicate_content_groups:(dg|length)
+                },
+                duplicate_content_groups:dg,
+                products:.
+              }' "/tmp/${name}.all.json" > "catalog-audit-results/${name}.json"
+            rm -rf /tmp/catalog-rows
+            mkdir -p /tmp/catalog-rows
+          done < /tmp/audits.txt
+
+      - name: Commit catalog audit results
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-audit-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          if [[ -z "$(git status --porcelain -- catalog-audit-results/)" ]]; then exit 0; fi
+          git add catalog-audit-results/
+          git commit -m "audit: record parallel full catalog review for ${{ github.sha }}"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
