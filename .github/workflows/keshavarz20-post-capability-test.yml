@@ -1,0 +1,55 @@
+name: Keshavarz20 Post Capability Test
+
+on:
+  push:
+    paths:
+      - 'post-capability-test/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-post-capability-test
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Test authenticated post edit context
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p post-capability-results
+          for request in post-capability-test/*.json; do
+            [ -e "$request" ] || continue
+            id=$(jq -r '.id' "$request")
+            name=$(basename "$request")
+            tmp=$(mktemp)
+            code=$(curl -sS --connect-timeout 20 --max-time 90 -o "$tmp" -w '%{http_code}' \
+              --user "${WP_USERNAME}:${WP_APP_PASSWORD}" \
+              "${WP_BASE_URL%/}/wp-json/wp/v2/posts/${id}?context=edit&_fields=id,status,slug,link,title,content,excerpt,featured_media,categories,tags" || true)
+            if jq -e . "$tmp" >/dev/null 2>&1; then
+              jq --arg code "$code" '{http_code:($code|tonumber),response:.}' "$tmp" > "post-capability-results/$name"
+            else
+              jq -Rs --arg code "$code" '{http_code:($code|tonumber),response_raw:.}' < "$tmp" > "post-capability-results/$name"
+            fi
+            rm -f "$tmp"
+          done
+      - name: Commit result
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- post-capability-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add post-capability-results/
+          git commit -m "audit: record direct WordPress post capability"
+          git push
