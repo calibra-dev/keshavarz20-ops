@@ -35,79 +35,39 @@ jobs:
           cat /tmp/ops.txt
 
       - name: Execute against WordPress
+        shell: bash
         env:
           WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
           WP_USERNAME: ${{ secrets.WP_USERNAME }}
           WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
-        shell: bash
         run: |
           set -euo pipefail
           mkdir -p ops-v2-results
-          python3 - <<'PY'
-          import base64, json, os, pathlib, urllib.parse, urllib.request, urllib.error
-
-          base = os.environ['WP_BASE_URL'].rstrip('/')
-          user = os.environ['WP_USERNAME']
-          password = os.environ['WP_APP_PASSWORD']
-          auth = base64.b64encode(f'{user}:{password}'.encode()).decode()
-          request_files = [x.strip() for x in pathlib.Path('/tmp/ops.txt').read_text().splitlines() if x.strip()]
-
-          def http(method, url, payload=None):
-              data = None if payload is None else json.dumps(payload, ensure_ascii=False).encode('utf-8')
-              headers = {'Authorization':'Basic '+auth,'Accept':'application/json','User-Agent':'Keshavarz20-Ops-V2/2.1'}
-              if data is not None: headers['Content-Type']='application/json; charset=utf-8'
-              req = urllib.request.Request(url, data=data, headers=headers, method=method)
-              try:
-                  with urllib.request.urlopen(req, timeout=90) as r:
-                      raw = r.read().decode('utf-8')
-                      try: body = json.loads(raw)
-                      except Exception: body = raw
-                      return r.status, body
-              except urllib.error.HTTPError as e:
-                  raw = e.read().decode('utf-8','replace')
-                  try: body = json.loads(raw)
-                  except Exception: body = raw[:8000]
-                  return e.code, body
-
-          allowed_post_fields = {'title','content','excerpt','status','categories','tags','featured_media','slug'}
-          allowed_status = {'draft','publish','pending','private'}
-
-          for path_s in request_files:
-              path = pathlib.Path(path_s)
-              r = json.loads(path.read_text(encoding='utf-8'))
-              if r.get('resource') == 'post':
-                  mode = r.get('mode')
-                  if mode == 'list':
-                      per_page = int(r.get('per_page',100)); page = int(r.get('page',1))
-                      if not (1 <= per_page <= 100 and page >= 1): raise SystemExit('Invalid pagination')
-                      q = urllib.parse.urlencode({'context':'edit','per_page':per_page,'page':page,'orderby':'date','order':'desc'})
-                      code, body = http('GET', base + '/wp-json/wp/v2/posts?' + q)
-                  elif mode == 'inspect':
-                      post_id = int(r['id'])
-                      code, body = http('GET', base + f'/wp-json/wp/v2/posts/{post_id}?context=edit')
-                  elif mode in {'update','create'}:
-                      changes = r.get('changes') or {}
-                      if not isinstance(changes, dict): raise SystemExit('changes must be object')
-                      bad = set(changes) - allowed_post_fields
-                      if bad: raise SystemExit('Unsupported post fields: '+','.join(sorted(bad)))
-                      if 'status' in changes and changes['status'] not in allowed_status: raise SystemExit('Unsupported status')
-                      for k in ('categories','tags'):
-                          if k in changes and (not isinstance(changes[k],list) or not all(isinstance(x,int) for x in changes[k])):
-                              raise SystemExit(k+' must be integer list')
-                      if 'featured_media' in changes and not isinstance(changes['featured_media'],int): raise SystemExit('featured_media must be integer')
-                      if mode == 'update':
-                          post_id = int(r['id']); url = base + f'/wp-json/wp/v2/posts/{post_id}'
-                      else:
-                          url = base + '/wp-json/wp/v2/posts'
-                      code, body = http('POST', url, changes)
-                  else:
-                      raise SystemExit('Unsupported post mode')
-              else:
-                  code, body = http('POST', base + '/wp-json/keshavarz20-ops/v1/execute', r)
-
-              out = pathlib.Path('ops-v2-results')/(path.stem+'.json')
-              out.write_text(json.dumps({'http_code':code,'request_file':path_s,'response':body}, ensure_ascii=False, indent=2), encoding='utf-8')
-          PY
+          while IFS= read -r request; do
+            [[ -z "$request" ]] && continue
+            name="$(basename "$request" .json)"
+            tmp="ops-v2-results/${name}.tmp.json"
+            out="ops-v2-results/${name}.json"
+            code=$(curl -sS \
+              --connect-timeout 20 \
+              --max-time 90 \
+              -o "$tmp" \
+              -w '%{http_code}' \
+              --user "${WP_USERNAME}:${WP_APP_PASSWORD}" \
+              -H 'Content-Type: application/json' \
+              --data-binary "@${request}" \
+              "${WP_BASE_URL%/}/wp-json/keshavarz20-ops/v1/execute" || true)
+            if jq -e . "$tmp" >/dev/null 2>&1; then
+              jq --arg http_code "${code:-0}" --arg request "$request" \
+                '{http_code: ($http_code|tonumber), request_file: $request, response: .}' \
+                "$tmp" > "$out"
+            else
+              jq -Rs --arg http_code "${code:-0}" --arg request "$request" \
+                '{http_code: ($http_code|tonumber), request_file: $request, response_raw: .}' \
+                < "$tmp" > "$out"
+            fi
+            rm -f "$tmp"
+          done < /tmp/ops.txt
 
       - name: Commit audit results
         shell: bash
