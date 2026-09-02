@@ -1,0 +1,70 @@
+{
+  "id": 135020,
+  "priority": 90,
+  "title": "درپوش انتهایی پیچی آبلوله ۱۱۰ میلیمتر پلی اتیلن",
+  "family": "pe_endcap",
+  "checks": {
+    "http_200": true,
+    "seller_copy": true,
+    "content_updated": true,
+    "excerpt_updated": true,
+    "yoast_title": true,
+    "yoast_meta": true,
+    "focuskw": true,
+    "faq_15": true,
+    "faq_final": true,
+    "related_links": true,
+    "url_preserved": true,
+    "slug_preserved": true,
+    "price_preserved": true,
+    "stock_preserved": true
+  },
+  "seo_title": "خرید درپوش انتهایی پیچی پلی اتیلن ۱۱۰ میلیمتر آبلوله | کشاورز بیست",
+  "meta": "درپوش انتهایی پیچی پلی اتیلن ۱۱۰ میلیمتر آبلوله؛ درپوش انتهایی پیچی برای بستن لوله پلی‌اتیلن، همراه راهنمای نصب، محصولات مرتبط و ۱۵ پاسخ مهم خرید در کشاورز بیست",
+  "focuskw": "درپوش انتهایی پیچی پلی اتیلن ۱۱۰ میلیمتر آبلوله",
+  "faq_count": 15,
+  "related_products": [
+    {
+      "id": 135157,
+      "name": "درپوش انتهایی پیچی آبلوله 20 میلیمتر پلی اتیلن",
+      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%a7%d9%86%d8%aa%d9%87%d8%a7%db%8c%db%8c-%d9%be%db%8c%da%86%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-20-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/"
+    },
+    {
+      "id": 135519,
+      "name": "درپوش انتهایی پیچی آبلوله 25 میلیمتر پلی اتیلن",
+      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%a7%d9%86%d8%aa%d9%87%d8%a7%db%8c%db%8c-%d9%be%db%8c%da%86%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-25-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/"
+    },
+    {
+      "id": 135699,
+      "name": "اتصال فلنچدار پلی اتیلن آبلوله 2 × 63 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%81%d9%84%d9%86%da%86%d8%af%d8%a7%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-2-x-63-%d9%85%db%8c%d9%84%db%8c/"
+    },
+    {
+      "id": 135856,
+      "name": "آچار اتصالات (125-50)",
+      "url": "https://keshavarz20.com/product/%d8%a2%da%86%d8%a7%d8%b1-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-125-50-2/"
+    }
+  ],
+  "alt_result": {
+    "skipped": true,
+    "reason": "shared-or-prevalidated-image"
+  },
+  "preserved": {
+    "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%a7%d9%86%d8%aa%d9%87%d8%a7%db%8c%db%8c-%d9%be%db%8c%da%86%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+    "slug": "%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%a7%d9%86%d8%aa%d9%87%d8%a7%db%8c%db%8c-%d9%be%db%8c%da%86%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1",
+    "prices": {
+      "price": "1558900",
+      "regular_price": "1558900",
+      "sale_price": "1558900",
+      "price_range": null,
+      "currency_code": "IRT",
+      "currency_symbol": "تومان",
+      "currency_minor_unit": 0,
+      "currency_decimal_separator": ",",
+      "currency_thousand_separator": ",",
+      "currency_prefix": "",
+      "currency_suffix": " تومان"
+    },
+    "is_in_stock": true
+  }
+}

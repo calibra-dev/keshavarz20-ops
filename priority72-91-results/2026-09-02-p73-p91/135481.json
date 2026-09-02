@@ -1,0 +1,70 @@
+{
+  "id": 135481,
+  "priority": 73,
+  "title": "اتصال ماده آبلوله ۶۳ میلیمتر",
+  "family": "pe_female",
+  "checks": {
+    "http_200": true,
+    "seller_copy": true,
+    "content_updated": true,
+    "excerpt_updated": true,
+    "yoast_title": true,
+    "yoast_meta": true,
+    "focuskw": true,
+    "faq_15": true,
+    "faq_final": true,
+    "related_links": true,
+    "url_preserved": true,
+    "slug_preserved": true,
+    "price_preserved": true,
+    "stock_preserved": true
+  },
+  "seo_title": "خرید اتصال ماده پلی اتیلن ۶۳ میلیمتر آبلوله | کشاورز بیست",
+  "meta": "اتصال ماده پلی اتیلن ۶۳ میلیمتر آبلوله؛ راهنمای انتخاب قطر لوله و رزوه ماده، نصب، آب‌بندی، محصولات مرتبط و ۱۵ پاسخ مهم خرید در کشاورز بیست.",
+  "focuskw": "اتصال ماده پلی اتیلن ۶۳ میلیمتر آبلوله",
+  "faq_count": 15,
+  "related_products": [
+    {
+      "id": 140376,
+      "name": "اتصال ماده 50 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-50-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/"
+    },
+    {
+      "id": 135479,
+      "name": "اتصال ماده  آبلوله 20 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-40-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/"
+    },
+    {
+      "id": 140371,
+      "name": "اتصال ماده پلی رود 1/2 × 32",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-1-2-x-32/"
+    },
+    {
+      "id": 135856,
+      "name": "آچار اتصالات (125-50)",
+      "url": "https://keshavarz20.com/product/%d8%a2%da%86%d8%a7%d8%b1-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-125-50-2/"
+    }
+  ],
+  "alt_result": {
+    "skipped": true,
+    "reason": "shared-or-prevalidated-image"
+  },
+  "preserved": {
+    "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+    "slug": "%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1",
+    "prices": {
+      "price": "406900",
+      "regular_price": "406900",
+      "sale_price": "406900",
+      "price_range": null,
+      "currency_code": "IRT",
+      "currency_symbol": "تومان",
+      "currency_minor_unit": 0,
+      "currency_decimal_separator": ",",
+      "currency_thousand_separator": ",",
+      "currency_prefix": "",
+      "currency_suffix": " تومان"
+    },
+    "is_in_stock": true
+  }
+}

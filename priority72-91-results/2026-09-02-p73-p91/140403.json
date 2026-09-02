@@ -1,0 +1,70 @@
+{
+  "id": 140403,
+  "priority": 84,
+  "title": "بوشن رزوه ای U-PVC ویسپار ۱ ۱/۲ اینچ",
+  "family": "upvc_bushing",
+  "checks": {
+    "http_200": true,
+    "seller_copy": true,
+    "content_updated": true,
+    "excerpt_updated": true,
+    "yoast_title": true,
+    "yoast_meta": true,
+    "focuskw": true,
+    "faq_15": true,
+    "faq_final": true,
+    "related_links": true,
+    "url_preserved": true,
+    "slug_preserved": true,
+    "price_preserved": true,
+    "stock_preserved": true
+  },
+  "seo_title": "خرید بوشن رزوه ای U-PVC ویسپار ۱ ۱/۲ اینچ | کشاورز بیست",
+  "meta": "بوشن رزوه ای U-PVC ویسپار ۱ ۱/۲ اینچ؛ بوشن رزوه‌ای U-PVC ویسپار، راهنمای انتخاب سایز، نصب، آب‌بندی، محصولات مرتبط و ۱۵ پاسخ مهم در کشاورز بیست.",
+  "focuskw": "بوشن رزوه ای U-PVC ویسپار ۱ ۱/۲ اینچ",
+  "faq_count": 15,
+  "related_products": [
+    {
+      "id": 140405,
+      "name": "بوشن رزوه ای پليمري 1/2 ویسپار (پايا) u-pvc",
+      "url": "https://keshavarz20.com/product/%d8%a8%d9%88%d8%b4%d9%86-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%d9%8a%d9%85%d8%b1%d9%8a-1-2-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%d9%8a%d8%a7-u-pvc/"
+    },
+    {
+      "id": 140399,
+      "name": "بوشن رزوه ای پليمري 1 اینچ ویسپار (پايا) u-pvc",
+      "url": "https://keshavarz20.com/product/%d8%a8%d9%88%d8%b4%d9%86-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%d9%8a%d9%85%d8%b1%d9%8a-1-%d8%a7%db%8c%d9%86%da%86-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%d9%8a%d8%a7-u-pvc/"
+    },
+    {
+      "id": 140398,
+      "name": "بوشن رزوه ای پليمري 3/4 ویسپار (پايا) u-pvc",
+      "url": "https://keshavarz20.com/product/%d8%a8%d9%88%d8%b4%d9%86-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%d9%8a%d9%85%d8%b1%d9%8a-3-4-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%d9%8a%d8%a7-u-pvc/"
+    },
+    {
+      "id": 142480,
+      "name": "تبدیل گلدانی پلیمری ویسپار 1.1/2*2 اینچ (50*63 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%da%af%d9%84%d8%af%d8%a7%d9%86%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-5063/"
+    }
+  ],
+  "alt_result": {
+    "skipped": true,
+    "reason": "shared-or-prevalidated-image"
+  },
+  "preserved": {
+    "url": "https://keshavarz20.com/product/%d8%a8%d9%88%d8%b4%d9%86-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%d9%8a%d9%85%d8%b1%d9%8a-1-1-2-%d8%a7%db%8c%d9%86%da%86-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%d9%8a%d8%a7-u-pvc/",
+    "slug": "%d8%a8%d9%88%d8%b4%d9%86-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%d9%8a%d9%85%d8%b1%d9%8a-1-1-2-%d8%a7%db%8c%d9%86%da%86-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%d9%8a%d8%a7-u-pvc",
+    "prices": {
+      "price": "98784",
+      "regular_price": "100800",
+      "sale_price": "98784",
+      "price_range": null,
+      "currency_code": "IRT",
+      "currency_symbol": "تومان",
+      "currency_minor_unit": 0,
+      "currency_decimal_separator": ",",
+      "currency_thousand_separator": ",",
+      "currency_prefix": "",
+      "currency_suffix": " تومان"
+    },
+    "is_in_stock": true
+  }
+}
