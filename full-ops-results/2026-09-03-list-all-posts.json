@@ -1,0 +1,805 @@
+{
+  "http_code": 200,
+  "request_file": "full-ops/2026-09-03-list-all-posts.json",
+  "response": {
+    "ok": true,
+    "mode": "list",
+    "resource": "post",
+    "page": 1,
+    "per_page": 50,
+    "total": 35,
+    "total_pages": 1,
+    "items": [
+      {
+        "id": 143871,
+        "post_type": "post",
+        "title": "علت افت فشار، نشتی و ترکیدن لوله پلی‌اتیلن چیست؟ راهنمای عیب‌یابی مرحله‌به‌مرحله",
+        "slug": "polyethylene-pipe-pressure-loss-leak-burst-troubleshooting",
+        "status": "publish",
+        "date_gmt": "2026-08-08 11:26:37",
+        "modified_gmt": "2026-08-08 12:00:17",
+        "url": "https://keshavarz20.com/polyethylene-pipe-pressure-loss-leak-burst-troubleshooting/",
+        "excerpt": "",
+        "featured_media": 143872,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "افت فشار لوله پلی اتیلن",
+        "categories": [
+          1030,
+          829,
+          544
+        ],
+        "tags": []
+      },
+      {
+        "id": 143870,
+        "post_type": "post",
+        "title": "PN، SDR، PE80 و PE100 در لوله پلی‌اتیلن یعنی چه؟ راهنمای فشار و ضخامت",
+        "slug": "polyethylene-pipe-pn-sdr-pe80-pe100-guide",
+        "status": "publish",
+        "date_gmt": "2026-08-08 11:26:34",
+        "modified_gmt": "2026-08-08 12:00:14",
+        "url": "https://keshavarz20.com/polyethylene-pipe-pn-sdr-pe80-pe100-guide/",
+        "excerpt": "",
+        "featured_media": 143873,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "PN و SDR لوله پلی اتیلن",
+        "categories": [
+          1030,
+          829,
+          544
+        ],
+        "tags": []
+      },
+      {
+        "id": 143869,
+        "post_type": "post",
+        "title": "سایزهای اسمی لوله نخدار از ۲ تا ۸ اینچ؛ قطر و فشار واقعی هر محصول باید با مشخصات همان مدل کنترل شود.",
+        "slug": "polyethylene-pipe-size-flow-pressure-guide",
+        "status": "publish",
+        "date_gmt": "2026-08-08 11:26:31",
+        "modified_gmt": "2026-08-08 12:00:10",
+        "url": "https://keshavarz20.com/polyethylene-pipe-size-flow-pressure-guide/",
+        "excerpt": "",
+        "featured_media": 143874,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "سایز لوله پلی اتیلن آبیاری",
+        "categories": [
+          1030,
+          829,
+          544
+        ],
+        "tags": [
+          2089,
+          2088,
+          2091,
+          2086,
+          2087,
+          2090
+        ]
+      },
+      {
+        "id": 143859,
+        "post_type": "post",
+        "title": "چرا لوله نخدار نشتی می‌دهد یا می‌ترکد؟ راهنمای عیب‌یابی فشار، اتصال و تاخوردگی",
+        "slug": "layflat-hose-leak-burst-troubleshooting",
+        "status": "publish",
+        "date_gmt": "2026-08-08 10:58:59",
+        "modified_gmt": "2026-08-08 11:09:22",
+        "url": "https://keshavarz20.com/layflat-hose-leak-burst-troubleshooting/",
+        "excerpt": "",
+        "featured_media": 143860,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "نشتی لوله نخدار",
+        "categories": [
+          17
+        ],
+        "tags": []
+      },
+      {
+        "id": 143858,
+        "post_type": "post",
+        "title": "اتصالات لوله نخدار و لی‌فلت؛ راهنمای انشعاب‌گیری، سوراخ‌کاری و نصب بدون نشتی",
+        "slug": "layflat-hose-fittings-installation-guide",
+        "status": "publish",
+        "date_gmt": "2026-08-08 10:58:55",
+        "modified_gmt": "2026-08-08 11:09:27",
+        "url": "https://keshavarz20.com/layflat-hose-fittings-installation-guide/",
+        "excerpt": "",
+        "featured_media": 143861,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "اتصالات لوله نخدار",
+        "categories": [
+          1030,
+          829,
+          544
+        ],
+        "tags": []
+      },
+      {
+        "id": 143857,
+        "post_type": "post",
+        "title": "راهنمای سایز لوله نخدار؛ جدول اینچ و میلی‌متر و روش انتخاب قطر مناسب",
+        "slug": "layflat-hose-size-inch-mm-guide",
+        "status": "publish",
+        "date_gmt": "2026-08-08 10:58:51",
+        "modified_gmt": "2026-08-08 11:09:32",
+        "url": "https://keshavarz20.com/layflat-hose-size-inch-mm-guide/",
+        "excerpt": "",
+        "featured_media": 143862,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "سایز لوله نخدار",
+        "categories": [
+          1030,
+          829,
+          544
+        ],
+        "tags": [
+          2070,
+          2065,
+          2067,
+          2069,
+          2068,
+          2071,
+          2066
+        ]
+      },
+      {
+        "id": 143850,
+        "post_type": "post",
+        "title": "نوار تیپ در زمین شیب‌دار؛ راهنمای فشار، جهت ردیف، زون‌بندی و طراحی",
+        "slug": "drip-tape-sloped-field-design-guide",
+        "status": "publish",
+        "date_gmt": "2026-08-08 10:26:59",
+        "modified_gmt": "2026-08-08 10:28:17",
+        "url": "https://keshavarz20.com/drip-tape-sloped-field-design-guide/",
+        "excerpt": "",
+        "featured_media": 143851,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "نوار تیپ در زمین شیب دار",
+        "categories": [
+          1030,
+          829,
+          544
+        ],
+        "tags": [
+          2061,
+          2062,
+          2064,
+          2056,
+          2055,
+          2063
+        ]
+      },
+      {
+        "id": 143849,
+        "post_type": "post",
+        "title": "چرا انتهای نوار تیپ آب کم می‌دهد؟ راهنمای افت فشار، طول خط و عیب‌یابی",
+        "slug": "drip-tape-low-flow-pressure-troubleshooting",
+        "status": "publish",
+        "date_gmt": "2026-08-08 10:26:54",
+        "modified_gmt": "2026-08-08 10:28:21",
+        "url": "https://keshavarz20.com/drip-tape-low-flow-pressure-troubleshooting/",
+        "excerpt": "",
+        "featured_media": 143852,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "کم شدن آب انتهای نوار تیپ",
+        "categories": [
+          1030,
+          829,
+          544
+        ],
+        "tags": [
+          2060,
+          2057,
+          2058,
+          2056,
+          2059,
+          2055
+        ]
+      },
+      {
+        "id": 143848,
+        "post_type": "post",
+        "title": "علت گرفتگی نوار تیپ چیست؟ راهنمای پیشگیری، شست‌وشو و عیب‌یابی",
+        "slug": "drip-tape-clogging-flushing-guide",
+        "status": "publish",
+        "date_gmt": "2026-08-08 10:26:50",
+        "modified_gmt": "2026-08-08 10:28:28",
+        "url": "https://keshavarz20.com/drip-tape-clogging-flushing-guide/",
+        "excerpt": "",
+        "featured_media": 143853,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "گرفتگی نوار تیپ",
+        "categories": [
+          1030,
+          829,
+          544
+        ],
+        "tags": [
+          2053,
+          2054,
+          2052
+        ]
+      },
+      {
+        "id": 143790,
+        "post_type": "post",
+        "title": "کود سه بیست چیست؟ راهنمای کامل مصرف کود 20-20-20 برای باغ، مزرعه و گلخانه",
+        "slug": "kood-se-bist-20-20-20",
+        "status": "publish",
+        "date_gmt": "2026-07-25 08:25:51",
+        "modified_gmt": "2026-07-25 08:25:55",
+        "url": "https://keshavarz20.com/kood-se-bist-20-20-20/",
+        "excerpt": "",
+        "featured_media": 143791,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "کود سه بیست",
+        "categories": [
+          1031,
+          544
+        ],
+        "tags": []
+      },
+      {
+        "id": 143782,
+        "post_type": "post",
+        "title": "قیمت لوله بارانی کشاورزی؛ راهنمای خرید سایز ۵۰ و ۶۳، مه‌پاش و تاشو",
+        "slug": "rain-pipe-price-guide",
+        "status": "publish",
+        "date_gmt": "2026-07-22 10:43:04",
+        "modified_gmt": "2026-07-22 10:43:07",
+        "url": "https://keshavarz20.com/rain-pipe-price-guide/",
+        "excerpt": "",
+        "featured_media": 143783,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "قیمت لوله بارانی",
+        "categories": [
+          17
+        ],
+        "tags": []
+      },
+      {
+        "id": 143779,
+        "post_type": "post",
+        "title": "لیست قیمت لوله نخدار آسایش آذربایجان؛ کاتالوگ، سایزبندی و خرید در شیراز",
+        "slug": "asayesh-azarbaijan-layflat-pipe-price",
+        "status": "publish",
+        "date_gmt": "2026-07-22 10:07:01",
+        "modified_gmt": "2026-07-22 10:59:05",
+        "url": "https://keshavarz20.com/asayesh-azarbaijan-layflat-pipe-price/",
+        "excerpt": "",
+        "featured_media": 143780,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "لیست قیمت لوله نخدار آسایش آذربایجان",
+        "categories": [
+          1030,
+          829,
+          544
+        ],
+        "tags": []
+      },
+      {
+        "id": 143700,
+        "post_type": "post",
+        "title": "راهنمای خرید شیرآلات آبیاری کشاورزی؛ انتخاب شیر توپی، پروانه‌ای و کنترلی",
+        "slug": "irrigation-valves-buying-guide",
+        "status": "publish",
+        "date_gmt": "2026-07-18 18:51:53",
+        "modified_gmt": "2026-07-18 18:51:56",
+        "url": "https://keshavarz20.com/irrigation-valves-buying-guide/",
+        "excerpt": "",
+        "featured_media": 143706,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "راهنمای خرید شیرآلات آبیاری",
+        "categories": [
+          1030,
+          829,
+          544
+        ],
+        "tags": []
+      },
+      {
+        "id": 143699,
+        "post_type": "post",
+        "title": "راهنمای طراحی و خرید تجهیزات آبیاری قطره‌ای؛ سبد کامل از منبع آب تا نوار تیپ",
+        "slug": "complete-drip-irrigation-system-guide",
+        "status": "publish",
+        "date_gmt": "2026-07-18 18:49:04",
+        "modified_gmt": "2026-07-18 18:49:10",
+        "url": "https://keshavarz20.com/complete-drip-irrigation-system-guide/",
+        "excerpt": "",
+        "featured_media": 143704,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "تجهیزات آبیاری قطره ای",
+        "categories": [
+          1030,
+          829,
+          544
+        ],
+        "tags": []
+      },
+      {
+        "id": 143698,
+        "post_type": "post",
+        "title": "محاسبه متراژ نوار تیپ و تعداد اتصالات؛ فرمول و محاسبه‌گر آنلاین",
+        "slug": "drip-tape-length-fittings-calculator",
+        "status": "publish",
+        "date_gmt": "2026-07-18 18:44:40",
+        "modified_gmt": "2026-07-18 18:44:45",
+        "url": "https://keshavarz20.com/drip-tape-length-fittings-calculator/",
+        "excerpt": "",
+        "featured_media": 143702,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "محاسبه متراژ نوار تیپ",
+        "categories": [
+          1030,
+          829,
+          544
+        ],
+        "tags": []
+      },
+      {
+        "id": 143694,
+        "post_type": "post",
+        "title": "راهنمای خرید اتصالات پلی‌اتیلن پیچی؛ رابط، زانو، سه‌راهی و کمربند",
+        "slug": "polyethylene-compression-fittings-guide",
+        "status": "publish",
+        "date_gmt": "2026-07-18 11:44:08",
+        "modified_gmt": "2026-07-18 11:44:11",
+        "url": "https://keshavarz20.com/polyethylene-compression-fittings-guide/",
+        "excerpt": "",
+        "featured_media": 143696,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "اتصالات پلی اتیلن پیچی",
+        "categories": [
+          1030,
+          829,
+          544
+        ],
+        "tags": []
+      },
+      {
+        "id": 143691,
+        "post_type": "post",
+        "title": "راهنمای خرید لوله پلی‌اتیلن کشاورزی؛ انتخاب سایز، فشار و اتصالات",
+        "slug": "polyethylene-irrigation-pipe-buying-guide",
+        "status": "publish",
+        "date_gmt": "2026-07-18 11:35:03",
+        "modified_gmt": "2026-07-18 11:35:39",
+        "url": "https://keshavarz20.com/polyethylene-irrigation-pipe-buying-guide/",
+        "excerpt": "",
+        "featured_media": 143692,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "راهنمای خرید لوله پلی اتیلن کشاورزی",
+        "categories": [
+          1030,
+          829,
+          544
+        ],
+        "tags": []
+      },
+      {
+        "id": 143688,
+        "post_type": "post",
+        "title": "برای نصب نوار تیپ چه اتصالاتی لازم است؟ راهنمای کامل لوازم نصب",
+        "slug": "drip-tape-fittings-installation-guide",
+        "status": "publish",
+        "date_gmt": "2026-07-18 11:25:59",
+        "modified_gmt": "2026-07-18 11:26:02",
+        "url": "https://keshavarz20.com/drip-tape-fittings-installation-guide/",
+        "excerpt": "",
+        "featured_media": 143689,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "اتصالات نوار تیپ",
+        "categories": [
+          1030,
+          829,
+          544
+        ],
+        "tags": []
+      },
+      {
+        "id": 143680,
+        "post_type": "post",
+        "title": "راهنمای انتخاب فیلتر آبیاری کشاورزی؛ دیسکی، توری یا هیدروسیکلون؟",
+        "slug": "irrigation-filter-selection-guide",
+        "status": "publish",
+        "date_gmt": "2026-07-18 11:09:45",
+        "modified_gmt": "2026-07-18 11:09:48",
+        "url": "https://keshavarz20.com/irrigation-filter-selection-guide/",
+        "excerpt": "",
+        "featured_media": 143681,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "راهنمای انتخاب فیلتر آبیاری",
+        "categories": [
+          17,
+          1030,
+          829
+        ],
+        "tags": []
+      },
+      {
+        "id": 143677,
+        "post_type": "post",
+        "title": "راهنمای خرید لوله نخدار و لی‌فلت کشاورزی؛ بررسی سایز، فشار، مسیر و اتصالات",
+        "slug": "%d8%b1%d8%a7%d9%87%d9%86%d9%85%d8%a7%db%8c-%d8%ae%d8%b1%db%8c%d8%af-%d9%84%d9%88%d9%84%d9%87-%d9%86%d8%ae%d8%af%d8%a7%d8%b1-%d9%88-%d9%84%db%8c%d9%81%d9%84%d8%aa-%da%a9%d8%b4%d8%a7%d9%88",
+        "status": "publish",
+        "date_gmt": "2026-07-18 10:51:52",
+        "modified_gmt": "2026-07-18 10:51:54",
+        "url": "https://keshavarz20.com/%d8%b1%d8%a7%d9%87%d9%86%d9%85%d8%a7%db%8c-%d8%ae%d8%b1%db%8c%d8%af-%d9%84%d9%88%d9%84%d9%87-%d9%86%d8%ae%d8%af%d8%a7%d8%b1-%d9%88-%d9%84%db%8c%d9%81%d9%84%d8%aa-%da%a9%d8%b4%d8%a7%d9%88/",
+        "excerpt": "",
+        "featured_media": 143676,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "راهنمای خرید لوله نخدار",
+        "categories": [
+          1030,
+          829,
+          544
+        ],
+        "tags": []
+      },
+      {
+        "id": 143666,
+        "post_type": "post",
+        "title": "راهنمای خرید نوار تیپ آبیاری؛ قبل از سفارش چه چیزهایی را بررسی کنیم؟",
+        "slug": "drip-tape-buying-guide",
+        "status": "publish",
+        "date_gmt": "2026-07-18 09:46:15",
+        "modified_gmt": "2026-07-18 10:18:50",
+        "url": "https://keshavarz20.com/drip-tape-buying-guide/",
+        "excerpt": "",
+        "featured_media": 143672,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "راهنمای خرید نوار تیپ آبیاری",
+        "categories": [
+          1030,
+          829,
+          544
+        ],
+        "tags": []
+      },
+      {
+        "id": 143190,
+        "post_type": "post",
+        "title": "چگونه کیفیت محصولات کشاورزی را بهبود دهیم؟ راهنمای مزرعه تا بازار",
+        "slug": "%da%86%da%af%d9%88%d9%86%d9%87-%d9%85%db%8c%d8%aa%d9%88%d8%a7%d9%86-%d8%a8%d9%87%d8%a8%d9%88%d8%af-%da%a9%db%8c%d9%81%db%8c%d8%aa-%d9%85%d8%ad%d8%b5%d9%88%d9%84-%d8%b1%d8%a7-%d8%aa%d8%b6",
+        "status": "publish",
+        "date_gmt": "2025-09-03 10:56:26",
+        "modified_gmt": "2026-08-08 09:39:18",
+        "url": "https://keshavarz20.com/%da%86%da%af%d9%88%d9%86%d9%87-%d9%85%db%8c%d8%aa%d9%88%d8%a7%d9%86-%d8%a8%d9%87%d8%a8%d9%88%d8%af-%da%a9%db%8c%d9%81%db%8c%d8%aa-%d9%85%d8%ad%d8%b5%d9%88%d9%84-%d8%b1%d8%a7-%d8%aa%d8%b6/",
+        "excerpt": "",
+        "featured_media": 143846,
+        "yoast_title": "چگونه کیفیت محصول را تضمین کنیم؟ | راهکارهای بهبود کیفیت محصولات کشاورزی",
+        "yoast_metadesc": "راهنمای جامع تضمین و بهبود کیفیت محصولات کشاورزی؛ از انتخاب بذر و مدیریت خاک تا IPM، بسته‌بندی، انبارداری و استانداردهای بین‌المللی. مناسب تولیدکنندگان و فعالان صنعت کشاورزی",
+        "yoast_focuskw": "بهبود کیفیت محصولات کشاورزی",
+        "categories": [
+          544
+        ],
+        "tags": [
+          2051,
+          2050,
+          2049
+        ]
+      },
+      {
+        "id": 142956,
+        "post_type": "post",
+        "title": "بهترین کود آهن برای درختان میوه: بررسی جامع و معرفی کود های آهن",
+        "slug": "%d8%a8%d9%87%d8%aa%d8%b1%db%8c%d9%86-%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86-%d8%a8%d8%b1%d8%a7%db%8c-%d8%af%d8%b1%d8%ae%d8%aa%d8%a7%d9%86-%d9%85%db%8c%d9%88%d9%87-%d8%a8%d8%b1%d8%b1%d8%b3%db%8c-%d8%ac",
+        "status": "publish",
+        "date_gmt": "2025-05-06 10:06:57",
+        "modified_gmt": "2026-07-30 07:46:35",
+        "url": "https://keshavarz20.com/%d8%a8%d9%87%d8%aa%d8%b1%db%8c%d9%86-%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86-%d8%a8%d8%b1%d8%a7%db%8c-%d8%af%d8%b1%d8%ae%d8%aa%d8%a7%d9%86-%d9%85%db%8c%d9%88%d9%87-%d8%a8%d8%b1%d8%b1%d8%b3%db%8c-%d8%ac/",
+        "excerpt": "",
+        "featured_media": 143809,
+        "yoast_title": "بهترین کود آهن برای درختان میوه: بررسی جامع و معرفی کود های آهن",
+        "yoast_metadesc": "کود آهن برای درختان میوه: معرفی کامل انواع کود آهن شامل کلات آهن، سولفات آهن، محلول‌پاشی و تزریق به تنه. بررسی نقش آهن در سلامت درختان، مزایای کودهای مختلف و نحوه مصرف صحیح. انتخاب بهترین کود آهن برای افزایش رشد، سبزینگی و کیفیت میوه‌ها.",
+        "yoast_focuskw": "بهترین کود آهن برای درختان میوه",
+        "categories": [
+          992,
+          983
+        ],
+        "tags": []
+      },
+      {
+        "id": 142954,
+        "post_type": "post",
+        "title": "راهنمای جامع اختلاط کود آهن با سایر کودها: اصول ترکیب، مزایا و نکات کلیدی کاربرد",
+        "slug": "%d8%b1%d8%a7%d9%87%d9%86%d9%85%d8%a7%db%8c-%d8%ac%d8%a7%d9%85%d8%b9-%d8%a7%d8%ae%d8%aa%d9%84%d8%a7%d8%b7-%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86-%d8%a8%d8%a7-%d8%b3%d8%a7%db%8c%d8%b1-%da%a9%d9%88%d8%af",
+        "status": "publish",
+        "date_gmt": "2025-05-06 09:48:38",
+        "modified_gmt": "2026-07-30 07:46:50",
+        "url": "https://keshavarz20.com/%d8%b1%d8%a7%d9%87%d9%86%d9%85%d8%a7%db%8c-%d8%ac%d8%a7%d9%85%d8%b9-%d8%a7%d8%ae%d8%aa%d9%84%d8%a7%d8%b7-%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86-%d8%a8%d8%a7-%d8%b3%d8%a7%db%8c%d8%b1-%da%a9%d9%88%d8%af/",
+        "excerpt": "",
+        "featured_media": 143806,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "اختلاط کود آهن با سایر کودها",
+        "categories": [
+          992,
+          983
+        ],
+        "tags": []
+      },
+      {
+        "id": 142952,
+        "post_type": "post",
+        "title": "خواص کود آهن برای گیاهان؛ مزایا، معایب و واقعیت‌هایی که قبل از مصرف باید بدانید",
+        "slug": "%d8%ae%d9%88%d8%a7%d8%b5-%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86-%d9%85%d8%b2%d8%a7%db%8c%d8%a7-%d9%88-%d9%85%d8%b9%d8%a7%db%8c%d8%a8",
+        "status": "publish",
+        "date_gmt": "2025-05-06 09:34:14",
+        "modified_gmt": "2026-08-01 06:42:43",
+        "url": "https://keshavarz20.com/%d8%ae%d9%88%d8%a7%d8%b5-%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86-%d9%85%d8%b2%d8%a7%db%8c%d8%a7-%d9%88-%d9%85%d8%b9%d8%a7%db%8c%d8%a8/",
+        "excerpt": "",
+        "featured_media": 143817,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "خواص کود آهن",
+        "categories": [
+          992,
+          983
+        ],
+        "tags": [
+          1004
+        ]
+      },
+      {
+        "id": 142938,
+        "post_type": "post",
+        "title": "علائم کمبود آهن در گیاهان و روش های تشخیص آن",
+        "slug": "%d8%b9%d9%84%d8%a7%d8%a6%d9%85-%da%a9%d9%85%d8%a8%d9%88%d8%af-%d8%a2%d9%87%d9%86-%d8%af%d8%b1-%da%af%db%8c%d8%a7%d9%87%d8%a7%d9%86-%d9%88-%d8%b1%d9%88%d8%b4-%d9%87%d8%a7%db%8c-%d8%aa%d8%b4%d8%ae%db%8c",
+        "status": "publish",
+        "date_gmt": "2025-05-06 09:18:58",
+        "modified_gmt": "2026-07-30 07:49:49",
+        "url": "https://keshavarz20.com/%d8%b9%d9%84%d8%a7%d8%a6%d9%85-%da%a9%d9%85%d8%a8%d9%88%d8%af-%d8%a2%d9%87%d9%86-%d8%af%d8%b1-%da%af%db%8c%d8%a7%d9%87%d8%a7%d9%86-%d9%88-%d8%b1%d9%88%d8%b4-%d9%87%d8%a7%db%8c-%d8%aa%d8%b4%d8%ae%db%8c/",
+        "excerpt": "",
+        "featured_media": 143814,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "علائم کمبود آهن در گیاهان",
+        "categories": [
+          992,
+          983
+        ],
+        "tags": [
+          1003,
+          1004
+        ]
+      },
+      {
+        "id": 142587,
+        "post_type": "post",
+        "title": "اتفون چیست؟ کاربرد، زمان مصرف، عوارض و مصرف در گوجه‌فرنگی",
+        "slug": "%d8%a8%d8%b1%d8%b1%d8%b3%db%8c-%d9%88-%d8%aa%d8%ad%d9%84%db%8c%d9%84-%d9%87%d9%88%d8%b1%d9%85%d9%88%d9%86-%d8%a7%d8%aa%d9%81%d9%88%d9%86-%d8%af%d8%b1-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2",
+        "status": "publish",
+        "date_gmt": "2024-12-18 07:24:02",
+        "modified_gmt": "2026-07-21 08:58:44",
+        "url": "https://keshavarz20.com/%d8%a8%d8%b1%d8%b1%d8%b3%db%8c-%d9%88-%d8%aa%d8%ad%d9%84%db%8c%d9%84-%d9%87%d9%88%d8%b1%d9%85%d9%88%d9%86-%d8%a7%d8%aa%d9%81%d9%88%d9%86-%d8%af%d8%b1-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2/",
+        "excerpt": "",
+        "featured_media": 142589,
+        "yoast_title": "اتفون چیست؟ کاربرد، عوارض و مصرف در گوجه‌فرنگی | کشاورز بیست",
+        "yoast_metadesc": "اتفون چیست و چه کاربردی دارد؟ بررسی مصرف اتفون در گوجه‌فرنگی، زمان استفاده، عوارض، خطرات، نکات ایمنی و تفاوت اتفون با اتیلن.",
+        "yoast_focuskw": "اتفون چیست",
+        "categories": [
+          17
+        ],
+        "tags": [
+          613
+        ]
+      },
+      {
+        "id": 132461,
+        "post_type": "post",
+        "title": "راهنمای سموم کشاورزی؛ انواع آفت‌کش، ماده مؤثره، کارنس و مصرف ایمن",
+        "slug": "%d8%b3%d9%85%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+        "status": "publish",
+        "date_gmt": "2024-03-14 07:23:41",
+        "modified_gmt": "2026-08-08 09:29:46",
+        "url": "https://keshavarz20.com/%d8%b3%d9%85%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/",
+        "excerpt": "",
+        "featured_media": 143840,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "سموم کشاورزی",
+        "categories": [
+          544
+        ],
+        "tags": [
+          2043,
+          2045,
+          2047,
+          2042,
+          2048,
+          2046,
+          2044
+        ]
+      },
+      {
+        "id": 132458,
+        "post_type": "post",
+        "title": "راهنمای کودهای کشاورزی؛ انواع کود، NPK، آزمون خاک و انتخاب صحیح",
+        "slug": "%da%a9%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+        "status": "publish",
+        "date_gmt": "2024-03-14 07:04:47",
+        "modified_gmt": "2026-08-08 09:17:29",
+        "url": "https://keshavarz20.com/%da%a9%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/",
+        "excerpt": "",
+        "featured_media": 143836,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "کودهای کشاورزی",
+        "categories": [
+          544
+        ],
+        "tags": [
+          2035,
+          2040,
+          2038,
+          2041,
+          2037,
+          2036,
+          2039
+        ]
+      },
+      {
+        "id": 132452,
+        "post_type": "post",
+        "title": "راهنمای انتخاب بذر کشاورزی؛ انواع بذر، کیفیت، قوه نامیه و نکات خرید",
+        "slug": "%d8%a8%d8%b0%d8%b1%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+        "status": "publish",
+        "date_gmt": "2024-03-14 06:33:20",
+        "modified_gmt": "2026-08-08 09:09:06",
+        "url": "https://keshavarz20.com/%d8%a8%d8%b0%d8%b1%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/",
+        "excerpt": "",
+        "featured_media": 143833,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "بذر کشاورزی",
+        "categories": [
+          544
+        ],
+        "tags": [
+          2033,
+          2030,
+          2029,
+          2034,
+          2032,
+          2031,
+          2028
+        ]
+      },
+      {
+        "id": 132441,
+        "post_type": "post",
+        "title": "راهنمای انتخاب اتصالات آبیاری کشاورزی؛ انواع، کاربرد و تفاوت‌ها",
+        "slug": "%d8%a7%d9%86%d9%88%d8%a7%d8%b9-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d9%88-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+        "status": "publish",
+        "date_gmt": "2024-03-14 06:18:33",
+        "modified_gmt": "2026-08-08 09:00:03",
+        "url": "https://keshavarz20.com/%d8%a7%d9%86%d9%88%d8%a7%d8%b9-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d9%88-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/",
+        "excerpt": "",
+        "featured_media": 143829,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "اتصالات آبیاری کشاورزی",
+        "categories": [
+          544
+        ],
+        "tags": [
+          2027,
+          2024,
+          2025,
+          2026,
+          2022,
+          2023,
+          2021
+        ]
+      },
+      {
+        "id": 128690,
+        "post_type": "post",
+        "title": "ویسپار",
+        "slug": "%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1",
+        "status": "publish",
+        "date_gmt": "2024-01-02 05:15:09",
+        "modified_gmt": "2026-07-27 06:56:58",
+        "url": "https://keshavarz20.com/%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1/",
+        "excerpt": "",
+        "featured_media": 128691,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "اتصالات ،زانو،لوله،لوازم کشاورزی،کشاورز بیست،فروشگاه باران،شیرالات،آبیاری بارانی،ابیاری قطره ای،سه راهی،اتصالات پلی اتیلن،پلی اتیلن جوشی،اتصالات چدنی،کشاورزی،باغبانی،لوازم کشاورزی،انواع فلنج'",
+        "categories": [
+          17
+        ],
+        "tags": [
+          613
+        ]
+      },
+      {
+        "id": 128687,
+        "post_type": "post",
+        "title": "زلال رود",
+        "slug": "%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af",
+        "status": "publish",
+        "date_gmt": "2024-01-02 05:13:43",
+        "modified_gmt": "2026-07-27 06:56:55",
+        "url": "https://keshavarz20.com/%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
+        "excerpt": "",
+        "featured_media": 128688,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "اتصالات ،زانو،لوله،لوازم کشاورزی،کشاورز بیست،فروشگاه باران،شیرالات،آبیاری بارانی،ابیاری قطره ای،سه راهی،اتصالات پلی اتیلن،پلی اتیلن جوشی،اتصالات چدنی،کشاورزی،باغبانی،لوازم کشاورزی،انواع فلنج",
+        "categories": [
+          17
+        ],
+        "tags": [
+          613
+        ]
+      },
+      {
+        "id": 128684,
+        "post_type": "post",
+        "title": "آبافرین سیستم",
+        "slug": "%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-%d8%b3%db%8c%d8%b3%d8%aa%d9%85",
+        "status": "publish",
+        "date_gmt": "2024-01-02 05:12:05",
+        "modified_gmt": "2026-07-27 06:56:53",
+        "url": "https://keshavarz20.com/%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-%d8%b3%db%8c%d8%b3%d8%aa%d9%85/",
+        "excerpt": "",
+        "featured_media": 128685,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "#کشاورزی بیست،#فروشگاه ایران کشت،#انواع بذر،#انواع سم،#انواع کود،#لوازم ابیاری،#انواع نهاده های کشاورزی،#کود تقویتی،#کود ریشه زا،#کود مخصوص گلدهی،#سم قارچ کش،#سم حشره کش،#گرین هاس،#ایکس گرین",
+        "categories": [
+          17
+        ],
+        "tags": [
+          613
+        ]
+      },
+      {
+        "id": 128681,
+        "post_type": "post",
+        "title": "آب لوله بسپار",
+        "slug": "%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1",
+        "status": "publish",
+        "date_gmt": "2024-01-02 05:09:39",
+        "modified_gmt": "2026-07-27 06:56:50",
+        "url": "https://keshavarz20.com/%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1/",
+        "excerpt": "",
+        "featured_media": 128682,
+        "yoast_title": "",
+        "yoast_metadesc": "",
+        "yoast_focuskw": "#کشاورزی بیست،#فروشگاه ایران کشت،#انواع بذر،#انواع سم،#انواع کود،#لوازم ابیاری،#انواع نهاده های کشاورزی،#کود تقویتی،#کود ریشه زا،#کود مخصوص گلدهی،#سم قارچ کش،#سم حشره کش،#گرین هاس،#ایکس گرین",
+        "categories": [
+          17
+        ],
+        "tags": [
+          613
+        ]
+      }
+    ]
+  }
+}
