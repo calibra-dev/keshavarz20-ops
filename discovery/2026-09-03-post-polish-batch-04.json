@@ -1,0 +1,3 @@
+{
+  "path": "/wp-json/wp/v2/posts?per_page=7&include=143190,142956,142954,142952,142938,142587,132461&orderby=include&_fields=id,modified,slug,link,title,content,excerpt,featured_media,categories,tags,yoast_head_json"
+}
