@@ -1,0 +1,8 @@
+{
+  "mode": "apply",
+  "resource": "product",
+  "id": 142767,
+  "changes": {
+    "category_ids": [802, 874]
+  }
+}
