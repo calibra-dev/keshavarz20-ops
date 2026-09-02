@@ -1,0 +1,72 @@
+name: Keshavarz20 Post Polish Sanitize V2
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'post-polish-sanitize-v2-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  sanitize:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remove raw CSS fragments created by KSES
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p post-polish-sanitize-v2-results
+          python3 - <<'PY'
+          import os,json,re,base64,urllib.request,time
+          from pathlib import Path
+          base=os.environ['WP_BASE_URL'].rstrip('/'); ep=base+'/wp-json/keshavarz20-ops/v2/execute'
+          auth=base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          def call(p,retries=2):
+              d=json.dumps(p,ensure_ascii=False,separators=(',',':')).encode(); req=urllib.request.Request(ep,data=d,headers={'Content-Type':'application/json','Authorization':'Basic '+auth})
+              for a in range(retries+1):
+                  try:
+                      with urllib.request.urlopen(req,timeout=180) as r:return json.loads(r.read().decode())
+                  except Exception:
+                      if a>=retries: raise
+                      time.sleep(3+a*2)
+          listing=call({'mode':'list','resource':'post','changes':{}}); ids=[int(x['id']) for x in listing.get('items',[]) if x.get('status')=='publish']
+          rows=[]
+          for pid in ids:
+              before=call({'mode':'inspect','resource':'post','id':pid,'changes':{}})['before']; c=before.get('content') or ''; old=c
+              sec=c.find('<section class="k20-quick-summary"')
+              if sec!=-1:
+                  css=c.rfind('.k20-quick-summary',0,sec)
+                  if css!=-1: c=c[:css]+c[sec:]
+                  c=re.sub(r'<section class="k20-quick-summary"([^>]*)>',r'<section class="k20-quick-summary"\1 style="direction:rtl;text-align:right;margin:22px 0 30px;padding:20px;border:1px solid #cfe3d6;border-right:5px solid #17643a;border-radius:14px;background:#eef8f2;color:#27352e;line-height:2">',c,count=1,flags=re.I)
+                  c=re.sub(r'(<section class="k20-quick-summary"[^>]*>\s*<h2)(?![^>]*style=)([^>]*)>',r'\1\2 style="margin:0 0 10px;color:#10472b;font-size:24px">',c,count=1,flags=re.I)
+              art=c.find('<article class="k20-brand-polish"')
+              if art!=-1:
+                  css=c.rfind('.k20-brand-polish',0,art)
+                  if css!=-1: c=c[:css]+c[art:]
+              if c!=old: after=call({'mode':'apply','resource':'post','id':pid,'changes':{'content':c}})['after']; changed=True
+              else: after=before; changed=False
+              raw=after.get('content') or ''
+              rows.append({'id':pid,'changed':changed,'quick_css_left':('.k20-quick-summary{' in raw),'brand_css_left':('.k20-brand-polish{' in raw)})
+          Path('post-polish-sanitize-v2-results/2026-09-03.json').write_text(json.dumps({'checked':len(rows),'posts':rows},ensure_ascii=False,indent=2),encoding='utf-8')
+          if any(x['quick_css_left'] or x['brand_css_left'] for x in rows): raise SystemExit('Raw CSS fragments remain')
+          PY
+      - name: Commit report
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add post-polish-sanitize-v2-results/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'fix: remove raw CSS fragments after post polish'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
