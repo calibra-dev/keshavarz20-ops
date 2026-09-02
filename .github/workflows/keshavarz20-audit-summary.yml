@@ -67,13 +67,14 @@ jobs:
                     if $focus_chars == 0 then "missing_focus_keyword" else empty end,
                     if $focus_chars > 100 then "focus_keyword_stuffed" else empty end
                   ],
-                  decision:
+                  decision: (
                     if (($h2 + $h3) == 0 or $mentions > 10 or $content_chars < 900)
                     then "rebuild_content_and_seo"
                     elif ($title_chars == 0 or $meta_chars == 0 or $meta_chars > 180 or $focus_chars == 0 or $focus_chars > 100)
                     then "fix_seo_fields_only"
                     else "keep_content_review_claims"
                     end
+                  )
                 }
               ' "$result_file" >> "$tmp"
             done < <(jq -r '.result_files[]' "$request")
