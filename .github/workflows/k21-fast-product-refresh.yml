@@ -1,0 +1,197 @@
+name: K21 Parallel Product Refresh
+
+on:
+  push:
+    paths:
+      - 'k21-fast-requests/*.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: k21-fast-product-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Resolve request
+        id: request
+        shell: bash
+        run: |
+          set -euo pipefail
+          req=''
+          if [[ '${{ github.event_name }}' == 'push' ]]; then
+            req=$(git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'k21-fast-requests/*.json' | tail -n 1 || true)
+          fi
+          if [[ -z "$req" ]]; then
+            req=$(find k21-fast-requests -maxdepth 1 -type f -name '*.json' | sort | tail -n 1)
+          fi
+          test -n "$req"
+          batch=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1],encoding="utf-8"))["batch_path"])' "$req")
+          test -f "$batch"
+          name=$(basename "$batch" .json)
+          echo "request=$req" >> "$GITHUB_OUTPUT"
+          echo "batch=$batch" >> "$GITHUB_OUTPUT"
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+          echo "request=$req"
+          echo "batch=$batch"
+
+      - name: Validate K21 runner
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m py_compile tools/k21_parallel_batch_refresh.py tools/priority72_121_refresh_builder.py tools/resolve_priority_product_catalog.py
+
+      - name: Refresh chunk and run live QA
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          K20_AUDIT: catalog-audit-results/2026-09-02-full-published-products-fast.json
+        run: |
+          set -euo pipefail
+          out="k21-fast-results/${{ steps.request.outputs.name }}/chunk-${{ matrix.chunk }}"
+          rm -rf "$out" && mkdir -p "$out"
+          python3 tools/k21_parallel_batch_refresh.py '${{ steps.request.outputs.batch }}' "$out" '${{ matrix.chunk }}' 5
+
+      - name: Upload chunk evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: k21-chunk-${{ matrix.chunk }}-${{ github.run_id }}
+          path: k21-fast-results/${{ steps.request.outputs.name }}/chunk-${{ matrix.chunk }}/
+          if-no-files-found: warn
+          retention-days: 7
+
+  aggregate:
+    if: always()
+    needs: refresh
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Resolve request
+        id: request
+        shell: bash
+        run: |
+          set -euo pipefail
+          req=''
+          if [[ '${{ github.event_name }}' == 'push' ]]; then
+            req=$(git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'k21-fast-requests/*.json' | tail -n 1 || true)
+          fi
+          if [[ -z "$req" ]]; then
+            req=$(find k21-fast-requests -maxdepth 1 -type f -name '*.json' | sort | tail -n 1)
+          fi
+          batch=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1],encoding="utf-8"))["batch_path"])' "$req")
+          name=$(basename "$batch" .json)
+          echo "batch=$batch" >> "$GITHUB_OUTPUT"
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+
+      - name: Download chunk evidence
+        uses: actions/download-artifact@v4
+        with:
+          pattern: k21-chunk-*-${{ github.run_id }}
+          path: /tmp/k21-chunks
+
+      - name: Build 50-product health summary
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="k21-fast-results/${{ steps.request.outputs.name }}"
+          rm -rf "$out" && mkdir -p "$out"
+          python3 - '${{ steps.request.outputs.batch }}' /tmp/k21-chunks "$out" <<'PY'
+          import glob,json,os,re,shutil,sys
+          batch_path,root,out=sys.argv[1:4]
+          expected=json.load(open(batch_path,encoding='utf-8')).get('products',[])
+          expected_priorities={int(x['priority']) for x in expected}
+          product_files=[]; chunk_summaries=[]
+          for path in glob.glob(root+'/**/*.json',recursive=True):
+              base=os.path.basename(path)
+              if base=='chunk-summary.json':
+                  try: chunk_summaries.append(json.load(open(path,encoding='utf-8')))
+                  except Exception: pass
+              elif re.fullmatch(r'\d+-\d+\.json',base):
+                  product_files.append(path)
+          products=[]; seen=set()
+          for path in product_files:
+              d=json.load(open(path,encoding='utf-8'))
+              p=int(d['priority'])
+              if p in seen: continue
+              seen.add(p); products.append(d)
+              shutil.copy2(path,os.path.join(out,os.path.basename(path)))
+          products.sort(key=lambda x:int(x['priority']))
+          errors=[]
+          for s in chunk_summaries:
+              errors.extend(s.get('errors') or [])
+          missing=sorted(expected_priorities-seen)
+          unexpected=sorted(seen-expected_priorities)
+          passed=sum(1 for x in products if x.get('validation_passed'))
+          summary={
+            'ok': len(expected)==50 and len(products)==50 and passed==50 and not errors and not missing and not unexpected,
+            'batch':os.path.basename(batch_path),
+            'requested':len(expected),'processed':len(products),'passed':passed,
+            'errors':errors,'missing_priorities':missing,'unexpected_priorities':unexpected,
+            'image_alt_ok':sum(1 for x in products if x.get('media',{}).get('ok')),
+            'extended_media_metadata_ok':sum(1 for x in products if x.get('media',{}).get('extended') and x.get('media',{}).get('ok')),
+            'public_http_200':sum(1 for x in products if x.get('public_health',{}).get('http_200')),
+            'public_indexable':sum(1 for x in products if x.get('public_health',{}).get('indexable_meta')),
+            'public_canonical_ok':sum(1 for x in products if x.get('public_health',{}).get('canonical_ok')),
+            'product_schema_detected':sum(1 for x in products if x.get('public_health',{}).get('product_schema')),
+            'title_preserved':sum(1 for x in products if x.get('checks',{}).get('title_preserved')),
+            'url_preserved':sum(1 for x in products if x.get('checks',{}).get('url_preserved')),
+            'price_preserved':sum(1 for x in products if x.get('checks',{}).get('price_preserved')),
+            'stock_preserved':sum(1 for x in products if x.get('checks',{}).get('stock_preserved')),
+            'status_preserved':sum(1 for x in products if x.get('checks',{}).get('status_preserved')),
+            'faq_8':sum(1 for x in products if x.get('checks',{}).get('faq_8')),
+            'internal_links_ok':sum(1 for x in products if x.get('checks',{}).get('internal_links')),
+            'yoast_title_ok':sum(1 for x in products if x.get('checks',{}).get('yoast_title')),
+            'yoast_meta_ok':sum(1 for x in products if x.get('checks',{}).get('yoast_meta')),
+            'focuskw_ok':sum(1 for x in products if x.get('checks',{}).get('focuskw')),
+            'warnings':{str(x['priority']):x.get('warnings',[]) for x in products if x.get('warnings')},
+            'products':products,
+          }
+          json.dump(summary,open(os.path.join(out,'summary.json'),'w',encoding='utf-8'),ensure_ascii=False,indent=2)
+          print(json.dumps({k:v for k,v in summary.items() if k not in ('products','warnings')},ensure_ascii=False,indent=2))
+          PY
+
+      - name: Commit health evidence
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- k21-fast-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add k21-fast-results/
+          git commit -m 'seo: record K21 parallel product refresh health evidence'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
+
+      - name: Enforce 50 of 50 pass
+        shell: bash
+        run: |
+          set -euo pipefail
+          summary="k21-fast-results/${{ steps.request.outputs.name }}/summary.json"
+          python3 - "$summary" <<'PY'
+          import json,sys
+          s=json.load(open(sys.argv[1],encoding='utf-8'))
+          print(json.dumps({k:v for k,v in s.items() if k not in ('products','warnings')},ensure_ascii=False,indent=2))
+          if not s.get('ok'): raise SystemExit(3)
+          PY
