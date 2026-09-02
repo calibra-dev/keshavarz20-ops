@@ -1,0 +1,37 @@
+name: Keshavarz20 Sitemap QA
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'sitemap-qa-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify both new posts are in post sitemap
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p sitemap-qa-results
+          curl -fsSL --connect-timeout 20 --max-time 90 https://keshavarz20.com/post-sitemap.xml -o /tmp/post-sitemap.xml
+          a='https://keshavarz20.com/iran-drought-heat-smart-irrigation-guide/'
+          b='https://keshavarz20.com/smart-fertilizer-use-efficiency-iran-1405/'
+          grep -Fq "$a" /tmp/post-sitemap.xml
+          grep -Fq "$b" /tmp/post-sitemap.xml
+          printf '{"sitemap":"https://keshavarz20.com/post-sitemap.xml","irrigation":true,"fertilizer":true}\n' > sitemap-qa-results/2026-09-03.json
+      - name: Commit result
+        shell: bash
+        run: |
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add sitemap-qa-results/
+          git commit -m 'qa: verify new posts in sitemap' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
