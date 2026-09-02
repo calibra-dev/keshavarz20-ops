@@ -22,7 +22,6 @@ jobs:
           fetch-depth: 0
 
       - name: Find changed requests
-        id: changed
         shell: bash
         run: |
           set -euo pipefail
@@ -44,29 +43,64 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p results
-          while IFS= read -r request; do
-            [[ -z "$request" ]] && continue
-            name="$(basename "$request" .json)"
-            tmp="results/${name}.tmp.json"
-            out="results/${name}.json"
+
+          execute_item() {
+            local item_file="$1"
+            local raw_file="$2"
+            local entry_file="$3"
+            local item_json="$4"
+            local code
+
             code=$(curl -sS \
               --connect-timeout 20 \
               --max-time 90 \
-              -o "$tmp" \
+              -o "$raw_file" \
               -w '%{http_code}' \
               --user "${WP_USERNAME}:${WP_APP_PASSWORD}" \
               -H 'Content-Type: application/json' \
-              --data-binary "@${request}" \
+              --data-binary "@${item_file}" \
               "${WP_BASE_URL%/}/wp-json/keshavarz20-ops/v1/execute" || true)
-            if command -v jq >/dev/null 2>&1 && jq -e . "$tmp" >/dev/null 2>&1; then
-              jq --arg http_code "$code" --arg request "$request" \
-                '{http_code: ($http_code|tonumber), request_file: $request, response: .}' \
-                "$tmp" > "$out"
+
+            if jq -e . "$raw_file" >/dev/null 2>&1; then
+              jq --arg http_code "${code:-0}" --argjson request "$item_json" \
+                '{http_code: ($http_code|tonumber), request: $request, response: .}' \
+                "$raw_file" > "$entry_file"
             else
-              printf '{"http_code":%s,"request_file":"%s","response_raw":%s}\n' \
-                "${code:-0}" "$request" "$(python3 -c 'import json,sys; print(json.dumps(open(sys.argv[1], errors="replace").read()))' "$tmp")" > "$out"
+              jq -Rs --arg http_code "${code:-0}" --argjson request "$item_json" \
+                '{http_code: ($http_code|tonumber), request: $request, response_raw: .}' \
+                < "$raw_file" > "$entry_file"
             fi
-            rm -f "$tmp"
+          }
+
+          while IFS= read -r request; do
+            [[ -z "$request" ]] && continue
+            name="$(basename "$request" .json)"
+            out="results/${name}.json"
+
+            if jq -e '.batch | type == "array" and length > 0' "$request" >/dev/null 2>&1; then
+              batch_dir="$(mktemp -d)"
+              idx=0
+              while IFS= read -r item; do
+                item_file="${batch_dir}/item-${idx}.json"
+                raw_file="${batch_dir}/raw-${idx}.json"
+                entry_file="${batch_dir}/entry-${idx}.json"
+                printf '%s\n' "$item" > "$item_file"
+                execute_item "$item_file" "$raw_file" "$entry_file" "$item"
+                idx=$((idx + 1))
+              done < <(jq -c '.batch[]' "$request")
+
+              jq -s --arg request_file "$request" \
+                '{request_file: $request_file, batch_count: length, batch_results: .}' \
+                "${batch_dir}"/entry-*.json > "$out"
+              rm -rf "$batch_dir"
+            else
+              tmp="results/${name}.tmp.json"
+              item_json="$(jq -c . "$request")"
+              execute_item "$request" "$tmp" "$out" "$item_json"
+              jq --arg request_file "$request" '. + {request_file: $request_file}' "$out" > "${out}.tmp"
+              mv "${out}.tmp" "$out"
+              rm -f "$tmp"
+            fi
           done < /tmp/requests.txt
 
       - name: Commit audit results
