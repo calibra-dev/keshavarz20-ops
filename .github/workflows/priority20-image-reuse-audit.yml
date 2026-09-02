@@ -1,0 +1,42 @@
+name: Priority20 Image Reuse Audit
+
+on:
+  push:
+    paths:
+      - 'priority20-image-reuse-audit/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Audit image reuse
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p priority20-image-reuse-audit-results
+          for spec in $(git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'priority20-image-reuse-audit/*.json'); do
+            name=$(basename "$spec" .json)
+            source=$(jq -r '.source' "$spec")
+            jq '[.[] | {id,name,image_id:(.image.id//0),image_name:(.image.name//""),image_alt:(.image.alt//"")}]
+                | group_by(.image_id)
+                | map({image_id:.[0].image_id,count:length,products:map({id,name,image_name,image_alt})})
+                | sort_by(-.count,.image_id)' "$source" > "priority20-image-reuse-audit-results/${name}.json"
+          done
+      - name: Commit audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- priority20-image-reuse-audit-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-audit-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add priority20-image-reuse-audit-results/
+          git commit -m 'audit: record priority20 image reuse groups'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
