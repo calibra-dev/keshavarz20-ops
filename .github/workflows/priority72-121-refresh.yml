@@ -4,6 +4,9 @@ on:
   push:
     paths:
       - 'priority72-121-batches/*.json'
+      - 'tools/resolve_priority_product_catalog.py'
+      - 'tools/priority72_121_refresh_builder.py'
+      - '.github/workflows/priority72-121-refresh.yml'
   workflow_dispatch:
 
 permissions:
@@ -28,14 +31,16 @@ jobs:
           set -euo pipefail
           python3 -m py_compile tools/priority72_121_refresh_builder.py tools/resolve_priority_product_catalog.py
 
-      - name: Find changed batches
+      - name: Find target batch
         shell: bash
         run: |
           set -euo pipefail
-          if [[ '${{ github.event_name }}' == 'workflow_dispatch' ]]; then
+          : > /tmp/batches.txt
+          if [[ '${{ github.event_name }}' == 'push' ]]; then
+            git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'priority72-121-batches/*.json' > /tmp/batches.txt || true
+          fi
+          if [[ ! -s /tmp/batches.txt ]]; then
             find priority72-121-batches -maxdepth 1 -type f -name '*.json' | sort | tail -n 1 > /tmp/batches.txt
-          else
-            git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'priority72-121-batches/*.json' > /tmp/batches.txt
           fi
           test -s /tmp/batches.txt
           cat /tmp/batches.txt
@@ -46,6 +51,7 @@ jobs:
           WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
           WP_USERNAME: ${{ secrets.WP_USERNAME }}
           WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          K20_AUDIT: catalog-audit-results/2026-09-02-full-published-products-fast.json
         run: |
           set -euo pipefail
           mkdir -p priority72-121-results
