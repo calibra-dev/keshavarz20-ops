@@ -5,8 +5,10 @@ import sys
 import time
 from pathlib import Path
 
-import tools.priority72_121_refresh_builder as b
-import tools.resolve_priority_product_catalog as r
+# When this file is executed as `python3 tools/k21_parallel_batch_refresh.py`,
+# Python places `tools/` itself on sys.path. Import sibling helpers directly.
+import priority72_121_refresh_builder as b
+import resolve_priority_product_catalog as r
 
 AUDIT = os.environ.get('K20_AUDIT', 'catalog-audit-results/2026-09-02-full-published-products-fast.json')
 
