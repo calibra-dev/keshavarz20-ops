@@ -1,0 +1,48 @@
+name: Next Priority Compact
+
+on:
+  push:
+    paths:
+      - 'next-priority-compact/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  compact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Compact discovered products and Store API fields
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p next-priority-compact-results
+          for spec in $(git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'next-priority-compact/*.json'); do
+            name=$(basename "$spec" .json)
+            source=$(jq -r '.source' "$spec")
+            ids=$(jq -r '[.items[]|select(.found==true)|.id|tostring]|join(",")' "$source")
+            curl -fsS --connect-timeout 20 --max-time 90 -G -o /tmp/store.json \
+              'https://keshavarz20.com/wp-json/wc/store/v1/products' \
+              --data-urlencode "include=${ids}" --data-urlencode 'per_page=100'
+            jq --slurpfile store /tmp/store.json '
+              .items | map(. as $d | ($store[0] | map(select(.id==$d.id)) | first) as $s |
+                {priority:$d.priority,id:$d.id,title:$d.title,url:$d.url,featured_media:$d.featured_media,
+                 content_chars:$d.content_chars,excerpt_chars:$d.excerpt_chars,h2_count:$d.h2_count,faq_count:$d.faq_count,product_links:$d.product_links,
+                 store:(if $s then {name:$s.name,sku:$s.sku,type:$s.type,categories:($s.categories//[]|map({id,name,slug})),tags:($s.tags//[]|map({id,name,slug})),brands:($s.brands//[]|map({id,name,slug})),attributes:($s.attributes//[]),image:(if (($s.images//[])|length)>0 then {id:$s.images[0].id,name:$s.images[0].name,alt:$s.images[0].alt} else null end)} else null end)})' "$source" > "next-priority-compact-results/${name}.json"
+          done
+      - name: Commit compact result
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- next-priority-compact-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-discovery-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add next-priority-compact-results/
+          git commit -m 'discovery: record next-priority compact product fields'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
