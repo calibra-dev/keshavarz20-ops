@@ -1,0 +1,63 @@
+{
+  "id": 135483,
+  "title": "اتصال ماده آبلوله 25 میلیمتر",
+  "family": "pe_female",
+  "before_summary": {
+    "content_chars": 8885,
+    "excerpt_chars": 216,
+    "yoast_title": "خرید اتصال ماده پلی اتیلن ۲۵ میلیمتر آبلوله | کشاورز بیست",
+    "yoast_metadesc_chars": 129
+  },
+  "after_summary": {
+    "content_chars": 8934,
+    "excerpt_chars": 216,
+    "yoast_title": "خرید اتصال ماده پلی اتیلن ۲۵ میلیمتر آبلوله | کشاورز بیست",
+    "yoast_metadesc": "اتصال ماده آبلوله 25 میلیمتر؛ اتصال لوله پلی‌اتیلن به رزوه نر، راهنمای انتخاب سایز، نصب و آب‌بندی و محصولات مرتبط در کشاورز بیست.",
+    "focuskw": "اتصال ماده پلی اتیلن ۲۵ میلیمتر آبلوله",
+    "faq_count": 15,
+    "related_count": 4
+  },
+  "checks": {
+    "http_200": true,
+    "content_updated": true,
+    "excerpt_updated": true,
+    "yoast_title": true,
+    "yoast_meta": true,
+    "focuskw": true,
+    "faq_15": true,
+    "related_links": true
+  },
+  "alt_result": {
+    "http_code": 200,
+    "response": {
+      "ok": true,
+      "mode": "apply",
+      "resource": "attachment",
+      "before": {
+        "id": 139861,
+        "url": "https://keshavarz20.com/wp-content/uploads/2023/03/10109030000-1.jpg",
+        "alt": "اتصال ماده آبلوله 25 میلیمتر؛ تصویر محصول"
+      },
+      "after": {
+        "id": 139861,
+        "url": "https://keshavarz20.com/wp-content/uploads/2023/03/10109030000-1.jpg",
+        "alt": "اتصال ماده آبلوله 25 میلیمتر؛ تصویر محصول"
+      }
+    },
+    "attachment_id": 139861,
+    "alt": "اتصال ماده آبلوله 25 میلیمتر؛ تصویر محصول"
+  },
+  "preserved_by_bridge": [
+    "url",
+    "slug",
+    "price",
+    "regular_price",
+    "sale_price",
+    "stock",
+    "stock_status",
+    "canonical",
+    "robots",
+    "schema",
+    "sku"
+  ]
+}

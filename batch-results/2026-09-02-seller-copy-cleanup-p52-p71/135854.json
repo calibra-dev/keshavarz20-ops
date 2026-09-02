@@ -1,0 +1,63 @@
+{
+  "id": 135854,
+  "title": "آچار اتصالات (50-20)",
+  "family": "wrench",
+  "before_summary": {
+    "content_chars": 9385,
+    "excerpt_chars": 219,
+    "yoast_title": "خرید آچار اتصالات پلی اتیلن ۲۰ تا ۵۰ | کشاورز بیست",
+    "yoast_metadesc_chars": 134
+  },
+  "after_summary": {
+    "content_chars": 9434,
+    "excerpt_chars": 219,
+    "yoast_title": "خرید آچار اتصالات پلی اتیلن ۲۰ تا ۵۰ | کشاورز بیست",
+    "yoast_metadesc": "آچار اتصالات (50-20)؛ راهنمای انتخاب بازه سایز و استفاده برای اتصالات پیچی پلی‌اتیلن، محصولات مرتبط و پاسخ سوالات خرید در کشاورز بیست.",
+    "focuskw": "آچار اتصالات پلی اتیلن ۲۰ تا ۵۰",
+    "faq_count": 15,
+    "related_count": 4
+  },
+  "checks": {
+    "http_200": true,
+    "content_updated": true,
+    "excerpt_updated": true,
+    "yoast_title": true,
+    "yoast_meta": true,
+    "focuskw": true,
+    "faq_15": true,
+    "related_links": true
+  },
+  "alt_result": {
+    "http_code": 200,
+    "response": {
+      "ok": true,
+      "mode": "apply",
+      "resource": "attachment",
+      "before": {
+        "id": 139934,
+        "url": "https://keshavarz20.com/wp-content/uploads/2024/04/k20_135854.jpg",
+        "alt": "آچار اتصالات (50-20)؛ تصویر محصول"
+      },
+      "after": {
+        "id": 139934,
+        "url": "https://keshavarz20.com/wp-content/uploads/2024/04/k20_135854.jpg",
+        "alt": "آچار اتصالات (50-20)؛ تصویر محصول"
+      }
+    },
+    "attachment_id": 139934,
+    "alt": "آچار اتصالات (50-20)؛ تصویر محصول"
+  },
+  "preserved_by_bridge": [
+    "url",
+    "slug",
+    "price",
+    "regular_price",
+    "sale_price",
+    "stock",
+    "stock_status",
+    "canonical",
+    "robots",
+    "schema",
+    "sku"
+  ]
+}

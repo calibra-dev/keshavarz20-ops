@@ -1,0 +1,63 @@
+{
+  "id": 141517,
+  "title": "آبپاش پلیمری تمام دور ویسپار ۳/۴ اینچ",
+  "family": "sprinkler",
+  "before_summary": {
+    "content_chars": 11454,
+    "excerpt_chars": 209,
+    "yoast_title": "خرید آبپاش پلیمری تمام دور ویسپار ۳/۴ اینچ | کشاورز بیست",
+    "yoast_metadesc_chars": 144
+  },
+  "after_summary": {
+    "content_chars": 11533,
+    "excerpt_chars": 209,
+    "yoast_title": "خرید آبپاش پلیمری تمام دور ویسپار ۳/۴ اینچ | کشاورز بیست",
+    "yoast_metadesc": "آبپاش پلیمری تمام دور ویسپار ۳/۴ اینچ؛ راهنمای انتخاب و نصب آبپاش، سایز اتصال، فشار و دبی شبکه، محصولات مرتبط و پاسخ سوالات خرید در کشاورز بیست.",
+    "focuskw": "آبپاش پلیمری تمام دور ویسپار ۳/۴ اینچ",
+    "faq_count": 15,
+    "related_count": 4
+  },
+  "checks": {
+    "http_200": true,
+    "content_updated": true,
+    "excerpt_updated": true,
+    "yoast_title": true,
+    "yoast_meta": true,
+    "focuskw": true,
+    "faq_15": true,
+    "related_links": true
+  },
+  "alt_result": {
+    "http_code": 200,
+    "response": {
+      "ok": true,
+      "mode": "apply",
+      "resource": "attachment",
+      "before": {
+        "id": 141520,
+        "url": "https://keshavarz20.com/wp-content/uploads/2024/07/abpash-3.4.keshavarz20.jpg",
+        "alt": "آبپاش پلیمری تمام دور ویسپار ۳/۴ اینچ؛ تصویر محصول"
+      },
+      "after": {
+        "id": 141520,
+        "url": "https://keshavarz20.com/wp-content/uploads/2024/07/abpash-3.4.keshavarz20.jpg",
+        "alt": "آبپاش پلیمری تمام دور ویسپار ۳/۴ اینچ؛ تصویر محصول"
+      }
+    },
+    "attachment_id": 141520,
+    "alt": "آبپاش پلیمری تمام دور ویسپار ۳/۴ اینچ؛ تصویر محصول"
+  },
+  "preserved_by_bridge": [
+    "url",
+    "slug",
+    "price",
+    "regular_price",
+    "sale_price",
+    "stock",
+    "stock_status",
+    "canonical",
+    "robots",
+    "schema",
+    "sku"
+  ]
+}
