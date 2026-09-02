@@ -58,23 +58,15 @@ jobs:
             tmp="discovery-results/${name}.tmp"
             out="discovery-results/${name}.json"
             code=$(curl -sS --connect-timeout 20 --max-time 90 -o "$tmp" -w '%{http_code}' "https://keshavarz20.com${path}" || true)
-            python3 - "$request" "$path" "$code" "$tmp" "$out" <<'PY'
-import json,sys
-req,path,code,tmp,out=sys.argv[1:]
-raw=open(tmp,'r',encoding='utf-8',errors='replace').read()
-try:
-    response=json.loads(raw)
-except Exception:
-    response_raw=raw
-    response=None
-obj={"http_code": int(code or 0), "request_file": req, "path": path}
-if response is not None:
-    obj["response"]=response
-else:
-    obj["response_raw"]=response_raw
-with open(out,'w',encoding='utf-8') as f:
-    json.dump(obj,f,ensure_ascii=False,indent=2)
-PY
+            if jq -e . "$tmp" >/dev/null 2>&1; then
+              jq --arg http_code "${code:-0}" --arg request_file "$request" --arg path "$path" \
+                '{http_code: ($http_code|tonumber), request_file: $request_file, path: $path, response: .}' \
+                "$tmp" > "$out"
+            else
+              jq -Rs --arg http_code "${code:-0}" --arg request_file "$request" --arg path "$path" \
+                '{http_code: ($http_code|tonumber), request_file: $request_file, path: $path, response_raw: .}' \
+                < "$tmp" > "$out"
+            fi
             rm -f "$tmp"
           done < /tmp/discovery.txt
 
