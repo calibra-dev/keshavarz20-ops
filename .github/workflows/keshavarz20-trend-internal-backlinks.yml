@@ -1,0 +1,71 @@
+name: Keshavarz20 Trend Internal Backlinks
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'trend-backlinks-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  link:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add reciprocal internal links from pillar content
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p trend-backlinks-results
+          python3 - <<'PY'
+          import os,json,base64,urllib.request,time
+          from pathlib import Path
+          base=os.environ['WP_BASE_URL'].rstrip('/'); ep=base+'/wp-json/keshavarz20-ops/v2/execute'
+          auth=base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          def call(p,retries=2):
+              d=json.dumps(p,ensure_ascii=False,separators=(',',':')).encode(); req=urllib.request.Request(ep,data=d,headers={'Content-Type':'application/json','Authorization':'Basic '+auth})
+              for a in range(retries+1):
+                  try:
+                      with urllib.request.urlopen(req,timeout=180) as r:return json.loads(r.read().decode())
+                  except Exception:
+                      if a>=retries: raise
+                      time.sleep(3+a*2)
+          targets={
+            143699:('خشکسالی و موج گرما؛ مدیریت آبیاری در ۱۴۰۵','https://keshavarz20.com/iran-drought-heat-smart-irrigation-guide/','اگر طراحی سیستم را انجام داده‌اید، مرحله بعد مدیریت آن در تنش هم‌زمان گرما و کم‌آبی است.'),
+            143849:('مدیریت آبیاری در خشکسالی و موج گرما','https://keshavarz20.com/iran-drought-heat-smart-irrigation-guide/','افت فشار فقط یک مسئله هیدرولیکی نیست؛ در روزهای بسیار گرم می‌تواند به تنش آبی انتهای ردیف تبدیل شود.'),
+            132458:('بازار کود ۱۴۰۵ و مصرف هوشمند','https://keshavarz20.com/smart-fertilizer-use-efficiency-iran-1405/','برای تبدیل اصول انتخاب کود به برنامه کم‌ریسک‌تر در بازار پرنوسان ۱۴۰۵، این تحلیل به‌روز را ببینید.'),
+            143790:('مصرف هوشمند کود در ۱۴۰۵','https://keshavarz20.com/smart-fertilizer-use-efficiency-iran-1405/','کود 20-20-20 فقط زمانی انتخاب خوبی است که واقعاً با نیاز مرحله رشد و برنامه تغذیه هماهنگ باشد؛ تحلیل جدید را بخوانید.')
+          }
+          out=[]
+          for pid,(title,url,desc) in targets.items():
+              before=call({'mode':'inspect','resource':'post','id':pid,'changes':{}})['before']; c=before.get('content') or ''
+              if url not in c:
+                  block=f'''<aside style="direction:rtl;text-align:right;margin:28px 0;padding:18px;border:1px solid #cfe3d6;border-right:5px solid #17643a;border-radius:13px;background:#f2faf5"><strong>به‌روزرسانی ۱۴۰۵:</strong> {desc}<br><a href="{url}" style="display:inline-block;margin-top:7px;font-weight:700;color:#126ca3">{title}</a></aside>'''
+                  pos=c.lower().rfind('</article>')
+                  c=c[:pos]+block+c[pos:] if pos!=-1 else c+block
+                  after=call({'mode':'apply','resource':'post','id':pid,'changes':{'content':c}})['after']; changed=True
+              else:
+                  after=before; changed=False
+              out.append({'id':pid,'url':after.get('url'),'changed':changed,'target':url,'link_present':url in (after.get('content') or '')})
+          Path('trend-backlinks-results/2026-09-03.json').write_text(json.dumps({'posts':out},ensure_ascii=False,indent=2),encoding='utf-8')
+          if any(not x['link_present'] for x in out): raise SystemExit('Backlink verification failed')
+          PY
+      - name: Commit report
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add trend-backlinks-results/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'seo: link pillar content to two new trend articles'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
