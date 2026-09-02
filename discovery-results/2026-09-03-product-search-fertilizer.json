@@ -1,0 +1,6 @@
+{
+  "http_code": 200,
+  "request_file": "discovery/2026-09-03-product-search-fertilizer.json",
+  "path": "/wp-json/wc/store/v1/products?search=%DA%A9%D9%88%D8%AF%20%D8%B3%D9%87%20%D8%A8%DB%8C%D8%B3%D8%AA&per_page=12",
+  "response": []
+}
