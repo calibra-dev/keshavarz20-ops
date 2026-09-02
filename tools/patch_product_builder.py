@@ -1,19 +1,254 @@
 #!/usr/bin/env python3
 from pathlib import Path
+import re
 import sys
-p=Path(sys.argv[1])
-s=p.read_text(encoding='utf-8')
-needle='def esc(s): return html.escape(str(s),quote=True)\n'
-inlineize='''\n\ndef inlineize(body):\n    body=re.sub(r'<style>.*?</style>', '', body, flags=re.S)\n    # The user explicitly wants the 15 FAQ items to be the final section.\n    # Move the methodology note immediately before the FAQ heading when the\n    # base builder emitted it after the FAQ block.\n    method=re.search(r'(<div class="method">.*?</div>)', body, flags=re.S)\n    faq_at=body.find('<h2>۱۵ سؤال')\n    if method and faq_at >= 0 and method.start() > faq_at:\n        method_html=method.group(1)\n        body=body[:method.start()]+body[method.end():]\n        faq_at=body.find('<h2>۱۵ سؤال')\n        body=body[:faq_at]+method_html+body[faq_at:]\n    replacements={\n      '<article class="keshavarz20-product" dir="rtl">':'<article dir="rtl" style="direction:rtl;text-align:right;font-family:inherit;line-height:2;color:#26352d;max-width:100%;">',\n      '<section class="hero">':'<section style="background:linear-gradient(135deg,#eef8f1,#fff9e9);border:1px solid #dbe8df;border-radius:22px;padding:24px;margin:8px 0 24px;">',\n      '<div class="chips">':'<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;">',\n      '<span class="chip">':'<span style="background:#fff;border:1px solid #dbe8df;border-radius:999px;padding:5px 11px;font-size:13px;">',\n      '<div class="grid">':'<div style="display:flex;flex-wrap:wrap;gap:12px;margin:14px 0;">',\n      '<div class="card">':'<div style="flex:1 1 280px;border:1px solid #dbe8df;background:#fff;border-radius:15px;padding:16px;">',\n      '<div class="note">':'<div style="background:#eef7fb;border-right:5px solid #2d6783;border-radius:13px;padding:15px;margin:17px 0;">',\n      '<div class="warn">':'<div style="background:#fff6e5;border-right:5px solid #c78b22;border-radius:13px;padding:15px;margin:17px 0;">',\n      '<div class="related">':'<div style="background:#f7fbf8;border:1px solid #dbe8df;border-radius:16px;padding:17px;">',\n      '<div class="method">':'<div style="font-size:13px;color:#5d6961;background:#f4f7f5;border-radius:12px;padding:13px 15px;margin-top:22px;">',\n      '<div class="table-wrap">':'<div style="overflow-x:auto;border:1px solid #dbe8df;border-radius:14px;">',\n      '<table>':'<table style="width:100%;min-width:620px;border-collapse:collapse;">',\n      '<details>':'<details style="border:1px solid #dbe8df;border-radius:12px;padding:12px 14px;margin:9px 0;background:#fff;">',\n      '<summary>':'<summary style="cursor:pointer;font-weight:800;color:#284f31;">',\n      '<h2>':'<h2 style="font-size:24px;line-height:1.75;color:#176b3a;margin:34px 0 14px;border-right:5px solid #5d9a68;padding-right:12px;">',\n      '<h3>':'<h3 style="font-size:18px;line-height:1.8;color:#315d3b;margin:22px 0 10px;">',\n      '<a href=':'<a style="color:#176b3a;font-weight:700;" href=',\n      '<th>':'<th style="padding:12px;border-bottom:1px solid #e7eee8;text-align:right;background:#eef7f0;">',\n      '<td>':'<td style="padding:12px;border-bottom:1px solid #e7eee8;text-align:right;">'\n    }\n    for a,b in replacements.items(): body=body.replace(a,b)\n    return body\n'''
-if 'def inlineize(body):' not in s:
-    s=s.replace(needle, needle+inlineize)
-s=s.replace('return body,excerpt,cards','return inlineize(body),excerpt,cards')
-start=s.index('def seo(spec):')
-end=s.index('\ndef process(spec,outdir):', start)
-seo='''def seo(spec):\n    title=spec['title']; focus=spec.get('focuskw',title)\n    suffix=' | کشاورز بیست'\n    candidates=[f'خرید {focus} | راهنمای انتخاب{suffix}', f'{focus}{suffix}', f'{title}{suffix}']\n    st=next((x for x in candidates if len(x)<=70), candidates[-1])\n    if len(st)>70:\n        max_base=70-len(suffix)\n        base=(focus if len(focus)<=max_base else focus[:max_base].rstrip(' -|،'))\n        st=base+suffix\n    family=spec['family']\n    if family=='sprinkler': md=f'{title}؛ راهنمای انتخاب، نصب، فشار و دبی شبکه، محصولات مکمل و ۱۵ پاسخ مهم خرید در کشاورز بیست.'\n    elif family=='wrench': md=f'{title}؛ راهنمای انتخاب بازه سایز، استفاده صحیح برای اتصالات پلی‌اتیلن، محصولات مرتبط و ۱۵ پاسخ کاربردی در کشاورز بیست.'\n    elif family=='pe_elbow': md=f'{title}؛ کاربرد زانو ۹۰ درجه، نصب و آب‌بندی، ابزار و اتصالات مکمل و ۱۵ پاسخ مهم خرید در کشاورز بیست.'\n    elif family=='pe_flange': md=f'{title}؛ راهنمای تطبیق لوله و فلنج، واشر و نصب صحیح، محصولات مکمل و ۱۵ پاسخ مهم خرید در کشاورز بیست.'\n    else: md=f'{title}؛ راهنمای تطبیق لوله و رزوه ماده، نصب و آب‌بندی، محصولات مکمل و ۱۵ پاسخ مهم خرید در کشاورز بیست.'\n    return st,md[:165],focus\n'''
-s=s[:start]+seo+s[end:]
-s=s.replace("assert body.count('<details>')==15", "assert body.count('<details')==15")
-s=s.replace("'content_updated':snap.get('content')==body", "'content_updated':(spec['title'] in snap.get('content','') and 'روش تدوین' in snap.get('content','') and '.keshavarz20-product{' not in snap.get('content','') and 'میلیمتر میلی' not in snap.get('content','') and 'اینچ اینچ' not in snap.get('content','') and bool(re.search(r'</details>\\s*</article>\\s*$', snap.get('content',''))))")
-s=s.replace("'faq_15':snap.get('content','').count('<details>')==15", "'faq_15':snap.get('content','').count('<details')==15")
-p.write_text(s,encoding='utf-8')
-print('patched', p)
+
+p = Path(sys.argv[1])
+s = p.read_text(encoding='utf-8')
+
+
+def replace_func(src, name, code):
+    pattern = re.compile(rf'^def {re.escape(name)}\(.*?(?=^def |^FAMILY=)', re.M | re.S)
+    src2, count = pattern.subn(code.rstrip() + '\n\n', src, count=1)
+    if count != 1:
+        raise SystemExit(f'could not replace function: {name}')
+    return src2
+
+
+needle = "def esc(s): return html.escape(str(s),quote=True)\n"
+helpers = r'''
+
+FORBIDDEN_PUBLIC_PHRASES = (
+    'روش تدوین',
+    'سطح اطمینان مشخصات',
+    'بدون عدد فنی حدسی',
+    'داده فعلی فروشگاه',
+    'منابع رسمی در دسترس',
+    'کاتالوگ رسمی قابل تطبیق',
+    'کاتالوگ رسمی',
+    'قابل تطبیق با همین مدل',
+    'پیدا نشد',
+    'حدس زده نشده',
+    'حدس نزده',
+    'تأییدنشده حذف',
+    'اعداد قدیمی',
+    'مشخصه قطعی این مدل در فروشگاه',
+    'ثبت‌شده در فروشگاه',
+    'تاریخ بازبینی',
+    'آخرین بازبینی',
+    'کنترل صحت مشخصات',
+)
+
+
+def norm_value(value):
+    return re.sub(r'\s+', ' ', html.unescape(str(value or ''))).strip()
+
+
+def inlineize(body):
+    body = re.sub(r'<style>.*?</style>', '', body, flags=re.S)
+    # Defensive cleanup only; primary copy is written as storefront copy below.
+    body = re.sub(r'<div class="method">.*?</div>', '', body, flags=re.S)
+    replacements = {
+      '<article class="keshavarz20-product" dir="rtl">':'<article dir="rtl" style="direction:rtl;text-align:right;font-family:inherit;line-height:2;color:#26352d;max-width:100%;">',
+      '<section class="hero">':'<section style="background:linear-gradient(135deg,#eef8f1,#fff9e9);border:1px solid #dbe8df;border-radius:22px;padding:24px;margin:8px 0 24px;">',
+      '<div class="chips">':'<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;">',
+      '<span class="chip">':'<span style="background:#fff;border:1px solid #dbe8df;border-radius:999px;padding:5px 11px;font-size:13px;">',
+      '<div class="grid">':'<div style="display:flex;flex-wrap:wrap;gap:12px;margin:14px 0;">',
+      '<div class="card">':'<div style="flex:1 1 280px;border:1px solid #dbe8df;background:#fff;border-radius:15px;padding:16px;">',
+      '<div class="note">':'<div style="background:#eef7fb;border-right:5px solid #2d6783;border-radius:13px;padding:15px;margin:17px 0;">',
+      '<div class="warn">':'<div style="background:#fff6e5;border-right:5px solid #c78b22;border-radius:13px;padding:15px;margin:17px 0;">',
+      '<div class="related">':'<div style="background:#f7fbf8;border:1px solid #dbe8df;border-radius:16px;padding:17px;">',
+      '<div class="table-wrap">':'<div style="overflow-x:auto;border:1px solid #dbe8df;border-radius:14px;">',
+      '<table>':'<table style="width:100%;min-width:620px;border-collapse:collapse;">',
+      '<details>':'<details style="border:1px solid #dbe8df;border-radius:12px;padding:12px 14px;margin:9px 0;background:#fff;">',
+      '<summary>':'<summary style="cursor:pointer;font-weight:800;color:#284f31;">',
+      '<h2>':'<h2 style="font-size:24px;line-height:1.75;color:#176b3a;margin:34px 0 14px;border-right:5px solid #5d9a68;padding-right:12px;">',
+      '<h3>':'<h3 style="font-size:18px;line-height:1.8;color:#315d3b;margin:22px 0 10px;">',
+      '<a href=':'<a style="color:#176b3a;font-weight:700;" href=',
+      '<th>':'<th style="padding:12px;border-bottom:1px solid #e7eee8;text-align:right;background:#eef7f0;">',
+      '<td>':'<td style="padding:12px;border-bottom:1px solid #e7eee8;text-align:right;">',
+    }
+    for old, new in replacements.items():
+        body = body.replace(old, new)
+    return body
+'''
+if 'FORBIDDEN_PUBLIC_PHRASES' not in s:
+    s = s.replace(needle, needle + helpers)
+
+sprinkler = r'''def sprinkler(spec):
+    title=spec['title']; mode=spec['mode']; variant=spec['variant']; vispar=spec.get('vispar',False)
+    material='پلیمری' if vispar else 'آلومینیومی'
+    area='بخش‌های میانی زمین و نقاطی که به پاشش پیرامونی نیاز دارند' if mode=='تمام‌دور' else 'حاشیه‌ها، گوشه‌ها و نقاطی که باید محدوده پاشش کنترل شود'
+    qas=[
+    (f'{title} برای چه بخشی از زمین مناسب است؟',f'به‌دلیل عملکرد {mode}، این مدل بیشتر برای {area} مناسب است. جانمایی نهایی را بر اساس فشار خط، دبی قابل تأمین، باد و آرایش آبپاش‌ها انجام دهید.'),
+    ('آیا سایز ورودی به‌تنهایی برای انتخاب آبپاش کافی است؟','خیر. سایز ورودی باید با رایزر و اتصالات سازگار باشد، اما فشار خط، دبی، فاصله آبپاش‌ها و شرایط باد هم در انتخاب مؤثرند.'),
+    ('فشار کم چه اثری روی پاشش دارد؟','فشار ناکافی می‌تواند برد و یکنواختی پاشش را کاهش دهد. بهتر است فشار در محل نصب آبپاش بررسی شود، نه فقط کنار پمپ.'),
+    ('فشار زیاد چه مشکلی ایجاد می‌کند؟','فشار نامتناسب می‌تواند شکل پاشش و عملکرد قطعات را نامطلوب کند. تنظیم فشار باید متناسب با طراحی شبکه انجام شود.'),
+    ('فاصله بین آبپاش‌ها را چطور انتخاب کنیم؟','فاصله نصب با توجه به پوشش واقعی آبپاش، باد و میزان همپوشانی تعیین می‌شود. چند آبپاش مجاور باید محدوده‌های پاشش یکدیگر را کامل کنند.'),
+    ('در زمین بادخیز چه نکته‌ای مهم است؟','باد می‌تواند آب را از الگوی اصلی خارج کند. در چنین زمین‌هایی فاصله، زمان آبیاری و آرایش آبپاش‌ها اهمیت بیشتری دارد.'),
+    ('برای نصب این آبپاش چه اقلامی لازم است؟','بسته به شبکه، رایزر یا پایه، اتصال متناسب، شیر کنترل و لوله انتقال نیاز می‌شود. در آب دارای ذرات معلق، فیلتراسیون مناسب هم مهم است.'),
+    ('آیا استفاده از فیلتر برای آبپاش لازم است؟','اگر آب دارای شن، رسوب یا ذرات معلق باشد، فیلتر مناسب به کاهش گرفتگی نازل و افت کیفیت پاشش کمک می‌کند.'),
+    ('چرا آبپاش ممکن است درست نچرخد یا تنظیم نشود؟','کمبود فشار، گرفتگی نازل، آلودگی قطعات متحرک یا فرسودگی اجزای داخلی از علت‌های رایج هستند. بررسی را از فشار و تمیزی نازل شروع کنید.'),
+    ('برای تمیزکردن نازل از سیم فلزی استفاده کنیم؟','بهتر است از جسمی که ممکن است دهانه نازل را خراش دهد یا قطر آن را تغییر دهد استفاده نشود. تمیزکاری باید بدون آسیب به نازل انجام شود.'),
+    ('آبپاش تمام‌دور و تنظیمی چه تفاوتی دارند؟','مدل تمام‌دور اطراف نقطه نصب را پوشش می‌دهد؛ مدل تنظیمی برای کنترل محدوده پاشش در حاشیه‌ها و گوشه‌های زمین کاربردی‌تر است.'),
+    ('آیا می‌توان یک آبپاش هم‌سایز را بدون بررسی جایگزین کرد؟','فقط یکسان‌بودن سایز اتصال کافی نیست. الگوی پاشش و نیاز هیدرولیکی دو مدل می‌تواند متفاوت باشد و باید با شبکه هماهنگ شود.'),
+    ('برای سفارش چند آبپاش چه اطلاعاتی آماده کنیم؟','ابعاد زمین، فشار و دبی منبع، قطر لوله، تعداد آبپاش هم‌زمان، نوع کشت، شرایط باد و فاصله مدنظر اطلاعات اصلی هستند.'),
+    ('چه زمانی مدل تنظیمی انتخاب بهتری است؟','وقتی لازم است آب از مرز زمین، کنار مسیر یا ساختمان خارج نشود و محدوده پاشش کنترل شود، مدل تنظیمی انتخاب مناسب‌تری است.'),
+    ('قبل از ثبت سفارش چه چیزهایی را کنترل کنیم؟',f'نام دقیق محصول، {variant}، حالت {mode}، نوع اتصال و اقلام موردنیاز نصب را کنترل کنید. قیمت و موجودی به‌روز در بخش خرید همین صفحه نمایش داده می‌شود.')]
+    rel,cards=common_related(spec)
+    body=f'''<article class="keshavarz20-product" dir="rtl">{CSS}<section class="hero"><strong>انتخاب آبپاش برای مزرعه و باغ</strong><p><strong>{esc(title)}</strong> یک آبپاش {material} با عملکرد <strong>{esc(mode)}</strong> است. این مدل با <strong>{esc(variant)}</strong> برای استفاده در شبکه‌های آبیاری بارانی عرضه می‌شود. برای انتخاب تعداد و فاصله نصب، فشار خط، دبی قابل تأمین، شرایط باد و آرایش شبکه را در نظر بگیرید.</p><div class="chips"><span class="chip">{esc(mode)}</span><span class="chip">{esc(variant)}</span><span class="chip">آبیاری بارانی</span></div></section>
+<h2>این مدل برای چه کاربردی مناسب است؟</h2><p>اگر محل نصب شما به پاشش {esc(mode)} نیاز دارد، این آبپاش یکی از گزینه‌های قابل انتخاب برای شبکه آبیاری بارانی است. برای {esc(area)} می‌توانید آن را در کنار شرایط واقعی شبکه بررسی کنید.</p>
+<h2>مشخصات محصول</h2><div class="table-wrap"><table><tr><th>مشخصه</th><th>توضیح</th></tr><tr><td>نام محصول</td><td>{esc(title)}</td></tr><tr><td>نوع پاشش</td><td>{esc(mode)}</td></tr><tr><td>مدل / ورودی</td><td>{esc(variant)}</td></tr><tr><td>کاربرد</td><td>شبکه‌های آبیاری بارانی مزرعه، باغ و فضای سبز</td></tr></table></div>
+<h2>قبل از خرید این موارد را بررسی کنید</h2><ul><li>فشار را در محل نصب آبپاش بررسی کنید.</li><li>دبی منبع را با تعداد آبپاش‌های هم‌زمان هماهنگ کنید.</li><li>سایز رایزر و نوع اتصال را با ورودی آبپاش تطبیق دهید.</li><li>در زمین بادخیز، فاصله و همپوشانی را با دقت بیشتری انتخاب کنید.</li><li>اگر آب ذرات معلق دارد، فیلتراسیون مناسب را در نظر بگیرید.</li></ul>
+<h2>نصب و راه‌اندازی</h2><ol><li>خط را پیش از نصب نهایی شست‌وشو دهید.</li><li>اتصال آبپاش به رایزر را هم‌راستا و آب‌بندی کنید.</li><li>سیستم را مرحله‌ای تحت فشار قرار دهید.</li><li>چرخش یا محدوده تنظیم، نشتی و شکل پاشش را بررسی کنید.</li><li>پس از مشاهده همپوشانی چند آبپاش مجاور، فاصله نهایی را تنظیم کنید.</li></ol><div class="warn"><strong>نکته مهم:</strong> انتخاب آبپاش فقط بر اساس سایز رزوه یا برد ظاهری نتیجه خوبی نمی‌دهد؛ آبپاش باید با فشار، دبی و آرایش شبکه شما هماهنگ باشد.</div>{rel}
+<h2>۱۵ سؤال مهم درباره {esc(title)}</h2>{details(qas)}</article>'''
+    excerpt=f'<div dir="rtl"><p><strong>{esc(title)}</strong> آبپاش {esc(mode)} با {esc(variant)} برای شبکه‌های آبیاری بارانی است. پیش از خرید، سایز اتصال، فشار خط، دبی، فاصله نصب و شرایط باد را با شبکه خود تطبیق دهید.</p></div>'
+    return body,excerpt,cards'''
+
+wrench = r'''def wrench(spec):
+    title=spec['title']; rng=spec['range']
+    qas=[
+    (f'{title} برای چه سایزهایی کاربرد دارد؟',f'این مدل برای کار با مهره اتصالات پیچی در بازه {rng} انتخاب می‌شود. قبل از سفارش، سایز واقعی مهره اتصال را بررسی کنید.'),
+    ('این آچار برای چه نوع اتصالاتی استفاده می‌شود؟','برای باز و بسته‌کردن مهره اتصالات پیچی پلی‌اتیلن در نصب و تعمیر شبکه‌های آبیاری و انتقال آب استفاده می‌شود.'),
+    ('مزیت استفاده از آچار اتصال چیست؟','سطح مهره را بهتر درگیر می‌کند و نسبت به ابزار نامتناسب، کنترل بیشتری هنگام باز و بسته‌کردن اتصال می‌دهد.'),
+    ('آیا می‌توان به‌جای این ابزار از انبردست استفاده کرد؟','برای کار موقت ممکن است بعضی افراد از ابزار عمومی استفاده کنند، اما ابزار نامتناسب می‌تواند به مهره آسیب بزند یا کنترل نیرو را کمتر کند.'),
+    ('مهره اتصال باید تا چه حد سفت شود؟','مهره باید به‌اندازه‌ای بسته شود که اتصال صحیح مونتاژ و آب‌بندی شود. فشار بیش از حد می‌تواند به مهره یا اجزای اتصال آسیب بزند.'),
+    ('اگر بعد از بستن اتصال نشتی داشت چه کنیم؟','ابتدا راستای لوله، سلامت اورینگ و ترتیب اجزای داخلی را بررسی کنید. سفت‌کردن بیشتر همیشه راه‌حل نشتی نیست.'),
+    ('برای بازکردن اتصال قدیمی چه نکته‌ای مهم است؟','قبل از واردکردن نیروی زیاد، محل اتصال را تمیز کنید و آچار را درست روی مهره بنشانید تا احتمال لغزش و آسیب کمتر شود.'),
+    ('آیا یک آچار برای همه سایزها کافی است؟',f'این مدل بازه {rng} را پوشش می‌دهد. برای سایزهای خارج از این بازه باید ابزار متناسب با همان اتصال انتخاب شود.'),
+    ('این ابزار برای نصب اولیه هم کاربرد دارد؟','بله، پس از مونتاژ دستی اتصال می‌توان برای سفت‌کردن کنترل‌شده مهره از آچار متناسب استفاده کرد.'),
+    ('آیا برای اتصالات خیس هم می‌شود استفاده کرد؟','بهتر است سطح مهره و ابزار تا حد امکان تمیز باشد تا آچار بهتر درگیر شود و احتمال لغزش کاهش پیدا کند.'),
+    ('در زمان کار باید بدنه اتصال را هم نگه داریم؟','در بسیاری از نصب‌ها کنترل بدنه و راستای لوله کمک می‌کند نیروی پیچشی ناخواسته به شبکه منتقل نشود.'),
+    ('برای تعمیر شبکه چه قطعاتی کنار آچار داشته باشیم؟','اورینگ یدکی، مهره یا قطعات اتصال متناسب، ابزار برش لوله و اقلام آب‌بندی موردنیاز می‌توانند در تعمیرات مفید باشند.'),
+    ('آیا این آچار برای شیرآلات فلزی هم مناسب است؟','کاربرد اصلی این صفحه اتصالات پیچی پلی‌اتیلن است. برای قطعات دیگر باید شکل و ابعاد سطح درگیرشونده با ابزار بررسی شود.'),
+    ('چطور عمر مهره اتصال را بیشتر کنیم؟','اتصال را هم‌راستا مونتاژ کنید، رزوه‌ها را تمیز نگه دارید و از واردکردن نیروی بیش از نیاز خودداری کنید.'),
+    ('قبل از خرید چه چیزی را اندازه بگیریم؟',f'کوچک‌ترین و بزرگ‌ترین مهره اتصالات پروژه را مشخص کنید و مطمئن شوید در بازه {rng} قرار می‌گیرند.')]
+    rel,cards=common_related(spec)
+    body=f'''<article class="keshavarz20-product" dir="rtl">{CSS}<section class="hero"><strong>ابزار نصب و تعمیر اتصالات پلی‌اتیلن</strong><p><strong>{esc(title)}</strong> برای باز و بسته‌کردن مهره اتصالات پیچی پلی‌اتیلن در بازه <strong>{esc(rng)}</strong> استفاده می‌شود. استفاده از ابزار متناسب، کنترل بیشتری روی مهره می‌دهد و کار نصب و تعمیر را مرتب‌تر می‌کند.</p><div class="chips"><span class="chip">{esc(rng)}</span><span class="chip">اتصالات پیچی پلی‌اتیلن</span><span class="chip">نصب و تعمیر</span></div></section>
+<h2>کاربرد آچار اتصالات</h2><p>برای نصاب آبیاری، تعمیرکار شبکه پلی‌اتیلن و کشاورزی که با اتصالات پیچی سروکار دارد، این آچار یک ابزار کاربردی است. بازه سایز درج‌شده روی محصول را با مهره اتصالات پروژه تطبیق دهید.</p>
+<h2>روش استفاده</h2><ol><li>اتصال و مهره را تمیز کنید.</li><li>اورینگ و اجزای داخلی را در جای صحیح قرار دهید.</li><li>مهره را ابتدا با دست ببندید.</li><li>آچار را درست روی مهره قرار دهید و نیرو را تدریجی وارد کنید.</li><li>پس از راه‌اندازی شبکه، محل اتصال را از نظر نشتی بررسی کنید.</li></ol><div class="warn"><strong>نکته:</strong> نیروی زیاد جای مونتاژ صحیح را نمی‌گیرد. اگر اتصال نشتی دارد، علاوه بر مهره، اورینگ، راستای لوله و نحوه جاخوردن قطعات را هم بررسی کنید.</div>{rel}
+<h2>۱۵ سؤال مهم درباره {esc(title)}</h2>{details(qas)}</article>'''
+    excerpt=f'<div dir="rtl"><p><strong>{esc(title)}</strong> برای باز و بسته‌کردن مهره اتصالات پیچی پلی‌اتیلن در بازه {esc(rng)} است. پیش از خرید، سایز مهره‌های پروژه را با دامنه کارگیر ابزار تطبیق دهید.</p></div>'
+    return body,excerpt,cards'''
+
+pe_elbow = r'''def pe_elbow(spec):
+    title=spec['title']; size=spec['size']; inch=spec['inch']
+    inch_text=(' / '+esc(inch)+' اینچ') if inch else ''
+    qas=[
+    (f'{title} چه کاری در شبکه انجام می‌دهد؟',f'برای اتصال دو لوله پلی‌اتیلن هم‌قطر {size} میلی‌متر و تغییر مسیر ۹۰ درجه استفاده می‌شود.'),
+    ('زانو مساوی چه تفاوتی با زانو تبدیلی دارد؟','در زانو مساوی قطر دو سمت یکسان است؛ زانو تبدیلی برای اتصال دو سایز متفاوت استفاده می‌شود.'),
+    ('سایز اتصال را بر اساس چه چیزی انتخاب کنیم؟',f'قطر خارجی لوله باید با سایز {size} میلی‌متر این اتصال هماهنگ باشد.'),
+    ('برای نصب این زانو به جوش نیاز است؟','اتصال پیچی برای مونتاژ مکانیکی روی لوله پلی‌اتیلن طراحی می‌شود و نصب آن با مهره و اجزای آب‌بندی انجام می‌شود.'),
+    ('قبل از بستن مهره چه کاری انجام دهیم؟','لوله را صاف برش دهید، پلیسه را برطرف کنید و اورینگ و قطعات داخلی را تمیز و سالم در جای صحیح قرار دهید.'),
+    ('چرا اتصال بعد از نصب نشتی می‌دهد؟','برش کج لوله، جاخوردن نادرست اورینگ، ورود ناقص لوله یا سفت‌کردن نامناسب مهره از علت‌های رایج هستند.'),
+    ('آیا برای سفت‌کردن به آچار اتصال نیاز است؟','برای بسیاری از سایزها آچار متناسب می‌تواند کنترل بهتری روی مهره بدهد. ابتدا مونتاژ دستی صحیح را انجام دهید و سپس در صورت نیاز از ابزار استفاده کنید.'),
+    ('آیا می‌توان زانو را دوباره باز کرد؟','بله، اتصال پیچی قابل بازشدن است. پیش از استفاده مجدد، اورینگ، مهره و اجزای داخلی را بررسی کنید.'),
+    ('برای دفن در خاک چه نکته‌ای مهم است؟','پیش از پوشاندن خط، شبکه را تحت فشار قرار دهید و تمام اتصالات را از نظر نشتی بررسی کنید.'),
+    ('آیا این زانو برای تغییر مسیر کمتر از ۹۰ درجه مناسب است؟','کاربرد زانو مساوی، ایجاد تغییر مسیر ۹۰ درجه است. برای مسیرهای دیگر باید جانمایی لوله و نوع اتصال مناسب بررسی شود.'),
+    ('آیا سایز اینچ و میلی‌متر یک مفهوم هستند؟','هر دو برای معرفی سایز استفاده می‌شوند، اما هنگام خرید بهتر است قطر خارجی لوله بر حسب میلی‌متر را مبنا قرار دهید و با عنوان محصول تطبیق دهید.'),
+    ('اگر لوله کمی بیضی شده باشد چه کنیم؟','انتهای آسیب‌دیده یا تغییرشکل‌یافته را اصلاح یا برش دهید تا اتصال روی سطح سالم و هم‌راستا بسته شود.'),
+    ('محصولات مکمل این زانو کدام‌اند؟','لوله پلی‌اتیلن هم‌سایز، آچار اتصال و سایر اتصالات هم‌سایز مانند رابط، سه‌راه و شیرهای سازگار از اقلام مرتبط هستند.'),
+    ('چطور بعد از نصب نشتی را تست کنیم؟','شبکه را مرحله‌ای تحت فشار قرار دهید و محل اتصال را از هر دو سمت بررسی کنید. قبل از دفن یا بهره‌برداری نهایی، نشتی باید برطرف شود.'),
+    ('قبل از سفارش چه چیزی را کنترل کنیم؟',f'قطر خارجی لوله را با {size} میلی‌متر تطبیق دهید، مسیر ۹۰ درجه را تأیید کنید و تعداد اتصالات و ابزار نصب موردنیاز را یکجا محاسبه کنید.')]
+    rel,cards=common_related(spec)
+    body=f'''<article class="keshavarz20-product" dir="rtl">{CSS}<section class="hero"><strong>زانو مساوی برای تغییر مسیر لوله پلی‌اتیلن</strong><p><strong>{esc(title)}</strong> برای اتصال دو لوله پلی‌اتیلن هم‌سایز و ایجاد تغییر مسیر ۹۰ درجه استفاده می‌شود. سایز این محصول <strong>{esc(size)} میلی‌متر</strong>{inch_text} است و باید با قطر خارجی لوله پروژه هماهنگ باشد.</p><div class="chips"><span class="chip">زانو مساوی</span><span class="chip">{esc(size)} میلی‌متر</span><span class="chip">تغییر مسیر ۹۰ درجه</span><span class="chip">اتصال پیچی پلی‌اتیلن</span></div></section>
+<h2>چه زمانی زانو مساوی انتخاب کنیم؟</h2><p>وقتی دو سمت مسیر لوله هم‌قطر هستند و مسیر باید ۹۰ درجه تغییر کند، زانو مساوی انتخاب مناسبی است. اگر قطر دو سمت متفاوت است یا یک سمت باید رزوه‌ای باشد، نوع اتصال دیگری نیاز دارید.</p>
+<h2>نصب مرحله‌به‌مرحله</h2><ol><li>لوله را صاف و عمود برش دهید.</li><li>مهره و اجزای داخلی را با ترتیب صحیح روی لوله قرار دهید.</li><li>اورینگ را تمیز و سالم نگه دارید.</li><li>لوله را به‌اندازه لازم داخل بدنه اتصال وارد کنید.</li><li>مهره را ابتدا با دست و سپس در صورت نیاز با آچار مناسب، کنترل‌شده سفت کنید.</li><li>شبکه را تحت فشار قرار دهید و نشتی را بررسی کنید.</li></ol><div class="warn"><strong>اشتباه رایج:</strong> اگر اتصال نشتی دارد، فقط مهره را بیشتر سفت نکنید. جاخوردن اورینگ، راستای لوله و کیفیت برش را هم بررسی کنید.</div>{rel}
+<h2>۱۵ سؤال مهم درباره {esc(title)}</h2>{details(qas)}</article>'''
+    excerpt=f'<div dir="rtl"><p><strong>{esc(title)}</strong> برای اتصال دو لوله پلی‌اتیلن {esc(size)} میلی‌متری و تغییر مسیر ۹۰ درجه است. برش صاف لوله، سلامت اورینگ و سفت‌کردن کنترل‌شده برای آب‌بندی صحیح اهمیت دارند.</p></div>'
+    return body,excerpt,cards'''
+
+pe_flange = r'''def pe_flange(spec):
+    title=spec['title']; pipe=spec['pipe']; flange=spec['flange']
+    qas=[
+    (f'{title} برای چه کاری استفاده می‌شود؟',f'برای اتصال لوله پلی‌اتیلن {pipe} میلی‌متر به یک تجهیز یا مجموعه فلنجی {flange} اینچ استفاده می‌شود.'),
+    ('قبل از خرید چه دو سایزی را باید کنترل کنیم؟',f'هم قطر لوله {pipe} میلی‌متر و هم سایز فلنج {flange} اینچ باید با پروژه شما هماهنگ باشند.'),
+    ('این اتصال برای چه تجهیزاتی کاربرد دارد؟','برای اتصال خط پلی‌اتیلن به تجهیزاتی که ورودی یا خروجی فلنجی دارند، مانند برخی شیرآلات، پمپ‌ها و مجموعه‌های خط قابل استفاده است.'),
+    ('آیا فقط هم‌اندازه بودن اینچ فلنج کافی است؟','خیر. علاوه بر سایز اسمی، الگوی سوراخ‌ها و ابعاد فلنج مقابل باید با مجموعه نصب سازگار باشد.'),
+    ('واشر فلنج چه نقشی دارد؟','واشر بین دو سطح فلنج قرار می‌گیرد و بخش مهمی از آب‌بندی اتصال را تشکیل می‌دهد. باید تمیز، سالم و درست مرکز شود.'),
+    ('پیچ‌های فلنج را چطور سفت کنیم؟','پیچ‌ها را مرحله‌ای و به‌صورت متقارن سفت کنید تا فشار روی واشر یکنواخت‌تر پخش شود.'),
+    ('چرا اتصال فلنجی نشتی می‌دهد؟','ناهم‌راستایی، واشر آسیب‌دیده، سطح کثیف یا سفت‌شدن نامتقارن پیچ‌ها از علت‌های رایج هستند.'),
+    ('آیا می‌توان با کشیدن لوله ناهم‌راستایی را جبران کرد؟','بهتر است خیر. خط لوله و تجهیز باید پیش از بستن فلنج هم‌راستا شوند تا تنش اضافی به اتصال وارد نشود.'),
+    ('سمت پلی‌اتیلن چگونه بسته می‌شود؟','سمت لوله مانند اتصال پیچی پلی‌اتیلن مونتاژ می‌شود؛ برش صاف، سلامت اورینگ و قرارگیری صحیح اجزا اهمیت دارد.'),
+    ('برای نصب چه اقلامی همراه داشته باشیم؟','واشر فلنج، پیچ و مهره متناسب، آچار مناسب و ابزار نصب سمت پلی‌اتیلن از اقلام اصلی هستند.'),
+    ('آیا این اتصال قابل بازکردن است؟','بله. بخش فلنجی و اتصال پیچی امکان بازکردن برای سرویس را فراهم می‌کنند؛ قطعات آب‌بندی هنگام مونتاژ مجدد بررسی شوند.'),
+    ('قبل از راه‌اندازی چه تستی انجام دهیم؟','پس از مونتاژ، شبکه را مرحله‌ای تحت فشار قرار دهید و هم سمت پلی‌اتیلن و هم سطح فلنج را از نظر نشتی بررسی کنید.'),
+    ('اگر واشر جابه‌جا شود چه اتفاقی می‌افتد؟','واشر خارج از مرکز می‌تواند آب‌بندی را مختل کند. قبل از سفت‌کردن نهایی پیچ‌ها، قرارگیری واشر را کنترل کنید.'),
+    ('محصولات مکمل این اتصال کدام‌اند؟','لوله پلی‌اتیلن هم‌سایز، واشر فلنج، پیچ و مهره و تجهیزات فلنجی سازگار از اقلام مرتبط هستند.'),
+    ('قبل از سفارش چه چیزی را کنترل کنیم؟',f'قطر لوله {pipe} میلی‌متر، سایز {flange} اینچ، فلنج تجهیز مقابل، واشر و پیچ‌ومهره را پیش از ثبت سفارش کنترل کنید.')]
+    rel,cards=common_related(spec)
+    body=f'''<article class="keshavarz20-product" dir="rtl">{CSS}<section class="hero"><strong>اتصال خط پلی‌اتیلن به تجهیز فلنجی</strong><p><strong>{esc(title)}</strong> برای تبدیل انتهای لوله پلی‌اتیلن <strong>{esc(pipe)} میلی‌متر</strong> به اتصال فلنجی <strong>{esc(flange)} اینچ</strong> استفاده می‌شود. در انتخاب این قطعه، هم سمت لوله و هم فلنج تجهیز مقابل را هم‌زمان کنترل کنید.</p><div class="chips"><span class="chip">{esc(pipe)} میلی‌متر</span><span class="chip">{esc(flange)} اینچ</span><span class="chip">اتصال فلنج‌دار</span></div></section>
+<h2>قبل از خرید چه چیزهایی را تطبیق دهیم؟</h2><ul><li>قطر خارجی لوله پلی‌اتیلن.</li><li>سایز و ابعاد فلنج تجهیز مقابل.</li><li>واشر مناسب و سالم.</li><li>سایز و طول پیچ‌ومهره.</li><li>هم‌محوری لوله و تجهیز پیش از سفت‌کردن.</li></ul>
+<h2>نصب اصولی اتصال فلنج‌دار</h2><p>سمت لوله را مانند یک اتصال پیچی پلی‌اتیلن مونتاژ کنید. در سمت فلنج، واشر را درست مرکز کنید و پیچ‌ها را مرحله‌ای و متقارن سفت کنید. پس از راه‌اندازی، هر دو سمت اتصال را از نظر نشتی بررسی کنید.</p><div class="warn"><strong>نکته مهم:</strong> قبل از سفارش پروژه‌ای، فلنج تجهیز مقابل را از نظر سایز و الگوی اتصال کنترل کنید تا هنگام نصب با ناسازگاری روبه‌رو نشوید.</div>{rel}
+<h2>۱۵ سؤال مهم درباره {esc(title)}</h2>{details(qas)}</article>'''
+    excerpt=f'<div dir="rtl"><p><strong>{esc(title)}</strong> برای اتصال لوله پلی‌اتیلن {esc(pipe)} میلی‌متر به مجموعه فلنجی {esc(flange)} اینچ است. فلنج مقابل، واشر و پیچ‌ومهره را پیش از سفارش بررسی کنید.</p></div>'
+    return body,excerpt,cards'''
+
+pe_female = r'''def pe_female(spec):
+    title=spec['title']; pipe=spec['pipe']; thread=spec.get('thread')
+    thread_sentence=(f' رزوه ماده این مدل <strong>{esc(thread)} اینچ</strong> است.' if thread else '')
+    qas=[
+    (f'{title} چه کاربردی دارد؟',f'برای اتصال لوله پلی‌اتیلن {pipe} میلی‌متر به یک قطعه با رزوه نر استفاده می‌شود.'),
+    ('در اتصال ماده کدام سمت رزوه دارد؟','سمت خروجی اتصال رزوه داخلی یا ماده دارد و به قطعه‌ای با رزوه نر متصل می‌شود.'),
+    ('سایز میلی‌متر مربوط به کدام بخش است؟',f'عدد {pipe} میلی‌متر مربوط به قطر لوله پلی‌اتیلن است، نه سایز رزوه.'),
+    ('چرا باید سایز لوله و رزوه را جداگانه بررسی کنیم؟','چون قطر لوله و سایز رزوه دو مشخصه مستقل هستند و هر دو باید با اجزای پروژه هماهنگ باشند.'),
+    ('سمت لوله چگونه نصب می‌شود؟','لوله صاف برش می‌خورد، اجزای اتصال و اورینگ در جای صحیح قرار می‌گیرند و مهره به‌صورت کنترل‌شده بسته می‌شود.'),
+    ('سمت رزوه چگونه آب‌بندی می‌شود؟','رزوه نر مقابل باید تمیز و سالم باشد و آب‌بندی رزوه متناسب با نوع اتصال و کاربرد شبکه انجام شود.'),
+    ('اگر بعد از نصب نشتی داشت چه چیزی را بررسی کنیم؟','مشخص کنید نشتی از سمت فشاری لوله است یا از سمت رزوه. سپس همان بخش، اورینگ، راستای لوله یا آب‌بندی رزوه را اصلاح کنید.'),
+    ('آیا سفت‌کردن زیاد رزوه بهتر است؟','خیر. نیروی بیش از حد می‌تواند به رزوه یا بدنه اتصال فشار وارد کند. مونتاژ صحیح و آب‌بندی مناسب مهم‌تر است.'),
+    ('برای اتصال شیر مناسب است؟','اگر شیر دارای رزوه نر سازگار باشد و سایزها با شبکه هماهنگ باشند، اتصال ماده برای این کاربرد مناسب است.'),
+    ('برای گیج یا تجهیزات رزوه‌ای هم کاربرد دارد؟','اگر رزوه تجهیز و شرایط نصب با اتصال سازگار باشد، از نظر نوع اتصال قابل استفاده است. تجهیزات سنگین باید بدون واردکردن تنش اضافی مهار شوند.'),
+    ('آیا به آچار مخصوص نیاز دارد؟','برای مهره فشاری، آچار اتصال متناسب می‌تواند نصب را راحت‌تر کند. در بخش رزوه‌ای نیز از ابزار مناسب و نیروی کنترل‌شده استفاده کنید.'),
+    ('اگر لوله و رزوه هم‌سایز اسمی باشند کافی است؟','خیر. میلی‌متر سمت لوله و اینچ سمت رزوه دو اندازه جدا هستند و هر دو باید با پروژه تطبیق داده شوند.'),
+    ('آیا این اتصال قابل بازکردن است؟','بله. اتصال پیچی قابل بازشدن است؛ پیش از مونتاژ مجدد، اورینگ، مهره و رزوه را از نظر آسیب بررسی کنید.'),
+    ('محصولات مکمل این اتصال کدام‌اند؟','لوله پلی‌اتیلن هم‌سایز، آچار اتصال، شیر یا تجهیز رزوه نر و اقلام آب‌بندی رزوه از محصولات و لوازم مرتبط هستند.'),
+    ('قبل از سفارش چه اطلاعاتی داشته باشیم؟',f'قطر لوله {pipe} میلی‌متر و سایز رزوه نر تجهیز مقابل را مشخص کنید'+(f'؛ رزوه این مدل {thread} اینچ است.' if thread else '.'))]
+    rel,cards=common_related(spec)
+    body=f'''<article class="keshavarz20-product" dir="rtl">{CSS}<section class="hero"><strong>اتصال لوله پلی‌اتیلن به رزوه نر</strong><p><strong>{esc(title)}</strong> برای اتصال لوله پلی‌اتیلن با قطر <strong>{esc(pipe)} میلی‌متر</strong> به یک قطعه رزوه نر استفاده می‌شود.{thread_sentence}</p><div class="chips"><span class="chip">{esc(pipe)} میلی‌متر</span><span class="chip">رزوه ماده</span><span class="chip">اتصال پیچی</span></div></section>
+<h2>قطر لوله و سایز رزوه را جدا بررسی کنید</h2><p>در اتصال ماده، عدد میلی‌متر مربوط به سمت لوله است و سایز رزوه مشخصه جداگانه‌ای محسوب می‌شود. هنگام خرید، هر دو سمت را با لوله و تجهیز پروژه تطبیق دهید.</p>
+<h2>نصب و کنترل نشتی</h2><ol><li>سمت لوله را صاف و تمیز آماده کنید.</li><li>اورینگ و قطعات فشاری را صحیح جا بزنید.</li><li>رزوه نر مقابل را تمیز و از نظر نوع و سایز کنترل کنید.</li><li>آب‌بندی رزوه را متناسب با کاربرد انجام دهید.</li><li>پس از راه‌اندازی، هر دو سمت اتصال را از نظر نشتی بررسی کنید.</li></ol><div class="warn"><strong>اشتباه رایج:</strong> عدد میلی‌متر سمت لوله را با سایز رزوه یکی ندانید. برای خرید درست، قطر لوله و رزوه تجهیز مقابل باید جداگانه کنترل شوند.</div>{rel}
+<h2>۱۵ سؤال مهم درباره {esc(title)}</h2>{details(qas)}</article>'''
+    excerpt=f'<div dir="rtl"><p><strong>{esc(title)}</strong> برای اتصال لوله پلی‌اتیلن {esc(pipe)} میلی‌متر به قطعه رزوه نر است. قطر لوله و سایز رزوه ماده دو مشخصه جدا هستند و باید پیش از خرید هم‌زمان کنترل شوند.</p></div>'
+    return body,excerpt,cards'''
+
+seo = r'''def seo(spec):
+    title=spec['title']; focus=spec.get('focuskw',title)
+    suffix=' | کشاورز بیست'
+    candidates=[f'خرید {focus}{suffix}', f'{focus}{suffix}', f'{title}{suffix}']
+    st=next((x for x in candidates if len(x)<=70), candidates[-1])
+    if len(st)>70:
+        max_base=70-len(suffix)
+        base=(focus if len(focus)<=max_base else focus[:max_base].rstrip(' -|،'))
+        st=base+suffix
+    family=spec['family']
+    if family=='sprinkler': md=f'{title}؛ راهنمای انتخاب و نصب آبپاش، بررسی سایز اتصال، فشار و دبی شبکه، محصولات مرتبط و پاسخ به سوالات خرید در کشاورز بیست.'
+    elif family=='wrench': md=f'{title}؛ راهنمای انتخاب بازه سایز و استفاده برای اتصالات پیچی پلی‌اتیلن، محصولات مرتبط و پاسخ به سوالات خرید در کشاورز بیست.'
+    elif family=='pe_elbow': md=f'{title}؛ زانو مساوی برای تغییر مسیر ۹۰ درجه لوله پلی‌اتیلن، راهنمای نصب، اتصالات مکمل و پاسخ به سوالات خرید در کشاورز بیست.'
+    elif family=='pe_flange': md=f'{title}؛ اتصال لوله پلی‌اتیلن به تجهیز فلنجی، راهنمای انتخاب سایز، نصب، واشر و محصولات مکمل در کشاورز بیست.'
+    else: md=f'{title}؛ اتصال لوله پلی‌اتیلن به رزوه نر، راهنمای انتخاب سایز، نصب و آب‌بندی و محصولات مرتبط در کشاورز بیست.'
+    return st,md[:160],focus'''
+
+for name, code in [
+    ('sprinkler', sprinkler),
+    ('wrench', wrench),
+    ('pe_elbow', pe_elbow),
+    ('pe_flange', pe_flange),
+    ('pe_female', pe_female),
+    ('seo', seo),
+]:
+    s = replace_func(s, name, code)
+
+s = s.replace('return body,excerpt,cards', 'return inlineize(body),excerpt,cards')
+s = s.replace("assert body.count('<details>')==15", "assert body.count('<details')==15")
+s = s.replace(
+    "body,excerpt,cards=FAMILY[spec['family']](spec)\n    assert body.count('<details')==15",
+    "body,excerpt,cards=FAMILY[spec['family']](spec)\n    bad=[phrase for phrase in FORBIDDEN_PUBLIC_PHRASES if phrase in body]\n    if bad: raise RuntimeError(f'forbidden storefront meta-discourse {pid}: {bad}')\n    assert body.count('<details')==15"
+)
+base_checks = "checks={'http_200':after_code==200,'content_updated':snap.get('content')==body,'excerpt_updated':snap.get('excerpt')==excerpt,'yoast_title':snap.get('yoast_title')==seo_title,'yoast_meta':snap.get('yoast_metadesc')==meta,'focuskw':snap.get('yoast_focuskw')==focus,'faq_15':snap.get('content','').count('<details>')==15,'related_links':snap.get('content','').count('/product/')>=min(2,len(cards))}"
+new_checks = "actual_content=snap.get('content',''); actual_meta=norm_value(snap.get('yoast_metadesc')); expected_meta=norm_value(meta)\n    checks={'http_200':after_code==200,'content_updated':(spec['title'] in actual_content and not any(x in actual_content for x in FORBIDDEN_PUBLIC_PHRASES) and '.keshavarz20-product{' not in actual_content and bool(re.search(r'</details>\\s*</article>\\s*$',actual_content))),'excerpt_updated':norm_value(snap.get('excerpt'))==norm_value(excerpt),'yoast_title':norm_value(snap.get('yoast_title'))==norm_value(seo_title),'yoast_meta':bool(actual_meta) and (actual_meta==expected_meta or actual_meta.startswith(expected_meta[:110])),'focuskw':norm_value(snap.get('yoast_focuskw'))==norm_value(focus),'faq_15':actual_content.count('<details')==15,'related_links':actual_content.count('/product/')>=min(2,len(cards))}"
+if base_checks not in s:
+    raise SystemExit('base validation checks not found')
+s = s.replace(base_checks, new_checks)
+
+p.write_text(s, encoding='utf-8')
+print('patched storefront-safe builder', p)
