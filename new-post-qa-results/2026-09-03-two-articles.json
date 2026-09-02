@@ -1,0 +1,50 @@
+{
+  "count": 2,
+  "all_pass": true,
+  "posts": [
+    {
+      "id": 143913,
+      "status": "publish",
+      "slug": "iran-drought-heat-smart-irrigation-guide",
+      "url": "https://keshavarz20.com/iran-drought-heat-smart-irrigation-guide/",
+      "title": "خشکسالی و موج گرما در کشاورزی ایران؛ راهنمای مدیریت آبیاری در ۱۴۰۵",
+      "words": 1239,
+      "h2": 14,
+      "h3": 3,
+      "internal_links": 6,
+      "external_links": 6,
+      "has_summary": true,
+      "has_analysis": true,
+      "has_sources": true,
+      "has_faq": true,
+      "has_product_link": true,
+      "featured_media": 143902,
+      "yoast_title": "مدیریت آبیاری در خشکسالی و موج گرما | کشاورز بیست",
+      "yoast_description": "راهنمای مدیریت آبیاری در خشکسالی و موج گرمای ۱۴۰۵؛ کنترل فشار و دبی، زون‌بندی، فیلتراسیون، زمان آبیاری و انتخاب تجهیزات برای کاهش ریسک تنش.",
+      "og_image": "https://keshavarz20.com/wp-content/uploads/2026/09/keshavarz20-irrigation-drought-heat-1405-scaled.webp",
+      "pass": true
+    },
+    {
+      "id": 143916,
+      "status": "publish",
+      "slug": "smart-fertilizer-use-efficiency-iran-1405",
+      "url": "https://keshavarz20.com/smart-fertilizer-use-efficiency-iran-1405/",
+      "title": "بازار کود ۱۴۰۵ و مصرف هوشمند؛ چگونه خرید و تغذیه را کم‌ریسک‌تر کنیم؟",
+      "words": 1208,
+      "h2": 14,
+      "h3": 3,
+      "internal_links": 5,
+      "external_links": 7,
+      "has_summary": true,
+      "has_analysis": true,
+      "has_sources": true,
+      "has_faq": true,
+      "has_product_link": true,
+      "featured_media": 143903,
+      "yoast_title": "مصرف هوشمند کود در ۱۴۰۵؛ کاهش هدررفت | کشاورز بیست",
+      "yoast_description": "راهنمای مصرف هوشمند کود در ۱۴۰۵؛ آزمون خاک و آب، انتخاب NPK، زمان‌بندی، تقسیم مصرف و تصمیم کم‌ریسک‌تر در بازار پرنوسان کود.",
+      "og_image": "https://keshavarz20.com/wp-content/uploads/2026/09/keshavarz20-smart-fertilizer-efficiency-1405-scaled.webp",
+      "pass": true
+    }
+  ]
+}
