@@ -1,0 +1,84 @@
+name: Keshavarz20 WordPress Ops
+
+on:
+  push:
+    paths:
+      - 'requests/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-wordpress-ops
+  cancel-in-progress: false
+
+jobs:
+  execute:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Find changed requests
+        id: changed
+        shell: bash
+        run: |
+          set -euo pipefail
+          BEFORE='${{ github.event.before }}'
+          AFTER='${{ github.sha }}'
+          if [[ "$BEFORE" == "0000000000000000000000000000000000000000" ]]; then
+            git ls-tree -r --name-only "$AFTER" -- 'requests/*.json' > /tmp/requests.txt
+          else
+            git diff --name-only "$BEFORE" "$AFTER" -- 'requests/*.json' > /tmp/requests.txt
+          fi
+          cat /tmp/requests.txt
+
+      - name: Execute requests against WordPress
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p results
+          while IFS= read -r request; do
+            [[ -z "$request" ]] && continue
+            name="$(basename "$request" .json)"
+            tmp="results/${name}.tmp.json"
+            out="results/${name}.json"
+            code=$(curl -sS \
+              --connect-timeout 20 \
+              --max-time 90 \
+              -o "$tmp" \
+              -w '%{http_code}' \
+              --user "${WP_USERNAME}:${WP_APP_PASSWORD}" \
+              -H 'Content-Type: application/json' \
+              --data-binary "@${request}" \
+              "${WP_BASE_URL%/}/wp-json/keshavarz20-ops/v1/execute" || true)
+            if command -v jq >/dev/null 2>&1 && jq -e . "$tmp" >/dev/null 2>&1; then
+              jq --arg http_code "$code" --arg request "$request" \
+                '{http_code: ($http_code|tonumber), request_file: $request, response: .}' \
+                "$tmp" > "$out"
+            else
+              printf '{"http_code":%s,"request_file":"%s","response_raw":%s}\n' \
+                "${code:-0}" "$request" "$(python3 -c 'import json,sys; print(json.dumps(open(sys.argv[1], errors="replace").read()))' "$tmp")" > "$out"
+            fi
+            rm -f "$tmp"
+          done < /tmp/requests.txt
+
+      - name: Commit audit results
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- results/)" ]]; then
+            echo 'No result files changed.'
+            exit 0
+          fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add results/
+          git commit -m "ops: record WordPress execution results for ${{ github.sha }}"
+          git push
