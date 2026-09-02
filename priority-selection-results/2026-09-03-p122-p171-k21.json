@@ -1,0 +1,834 @@
+{
+  "ok": true,
+  "start_priority": 122,
+  "end_priority": 171,
+  "count": 50,
+  "excluded_urls": 50,
+  "eligible_candidates": 200,
+  "selection": [
+    {
+      "priority": 122,
+      "id": 141590,
+      "title": "تبدیل آهنی فلنچدار سایز 3*4 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%a2%d9%87%d9%86%db%8c-%d9%81%d9%84%d9%86%da%86%d8%af%d8%a7%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-4-3-%d8%a7%db%8c%d9%86%da%86/",
+      "family": "تبدیل",
+      "impact_score": 230,
+      "reasons": [
+        "thin_under_500",
+        "missing_excerpt",
+        "missing_yoast_title",
+        "missing_yoast_meta",
+        "missing_focuskw",
+        "no_h2",
+        "no_faq",
+        "no_internal_links"
+      ]
+    },
+    {
+      "priority": 123,
+      "id": 141592,
+      "title": "تبدیل آهنی فلنچدار سایز 4*5 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%a2%d9%87%d9%86%db%8c-%d9%81%d9%84%d9%86%da%86%d8%af%d8%a7%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-5-%d8%a7%db%8c%d9%86%da%86/",
+      "family": "تبدیل",
+      "impact_score": 230,
+      "reasons": [
+        "thin_under_500",
+        "missing_excerpt",
+        "missing_yoast_title",
+        "missing_yoast_meta",
+        "missing_focuskw",
+        "no_h2",
+        "no_faq",
+        "no_internal_links"
+      ]
+    },
+    {
+      "priority": 124,
+      "id": 141591,
+      "title": "تبدیل آهنی فلنچدار سایز 5*6 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%a2%d9%87%d9%86%db%8c-%d9%81%d9%84%d9%86%da%86%d8%af%d8%a7%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-5-6-%d8%a7%db%8c%d9%86%da%86/",
+      "family": "تبدیل",
+      "impact_score": 230,
+      "reasons": [
+        "thin_under_500",
+        "missing_excerpt",
+        "missing_yoast_title",
+        "missing_yoast_meta",
+        "missing_focuskw",
+        "no_h2",
+        "no_faq",
+        "no_internal_links"
+      ]
+    },
+    {
+      "priority": 125,
+      "id": 135852,
+      "title": "پانچر لی فلت 16",
+      "url": "https://keshavarz20.com/product/%d9%be%d8%a7%d9%86%da%86%d8%b1-%d9%84%db%8c-%d9%81%d9%84%d8%aa-16-2/",
+      "family": "لی‌فلت",
+      "impact_score": 195,
+      "reasons": [
+        "thin_under_500",
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 126,
+      "id": 141504,
+      "title": "فیلتر دیسکی پایه بلند هیلیکس 2 اینچ فرات پلیمر",
+      "url": "https://keshavarz20.com/product/%d9%81%db%8c%d9%84%d8%aa%d8%b1-%d8%af%db%8c%d8%b3%da%a9%db%8c-%d9%be%d8%a7%db%8c%d9%87-%d8%a8%d9%84%d9%86%d8%af-%d9%87%db%8c%d9%84%db%8c%da%a9%d8%b3-2-%d8%a7%db%8c%d9%86%da%86-%d9%81%d8%b1%d8%a7%d8%aa/",
+      "family": "فیلتراسیون",
+      "impact_score": 160,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "missing_yoast_meta",
+        "missing_focuskw",
+        "no_h2",
+        "no_faq",
+        "no_internal_links"
+      ]
+    },
+    {
+      "priority": 127,
+      "id": 141505,
+      "title": "فیلتر دیسکی پایه بلند هیلیکس 3 اینچ فرات پلیمر",
+      "url": "https://keshavarz20.com/product/%d9%81%db%8c%d9%84%d8%aa%d8%b1-%d8%af%db%8c%d8%b3%da%a9%db%8c-%d9%be%d8%a7%db%8c%d9%87-%d8%a8%d9%84%d9%86%d8%af-%d9%87%db%8c%d9%84%db%8c%da%a9%d8%b3-3-%d8%a7%db%8c%d9%86%da%86-%d9%81%d8%b1%d8%a7%d8%aa/",
+      "family": "فیلتراسیون",
+      "impact_score": 160,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "missing_yoast_meta",
+        "missing_focuskw",
+        "no_h2",
+        "no_faq",
+        "no_internal_links"
+      ]
+    },
+    {
+      "priority": 128,
+      "id": 141502,
+      "title": "مینی فیلتر دیسکی 1 اینچ فرات پلیمر",
+      "url": "https://keshavarz20.com/product/%d9%85%db%8c%d9%86%db%8c-%d9%81%db%8c%d9%84%d8%aa%d8%b1-%d8%af%db%8c%d8%b3%da%a9%db%8c-1-%d8%a7%db%8c%d9%86%da%86-%d9%81%d8%b1%d8%a7%d8%aa-%d9%be%d9%84%db%8c%d9%85%d8%b1/",
+      "family": "فیلتراسیون",
+      "impact_score": 160,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "missing_yoast_meta",
+        "missing_focuskw",
+        "no_h2",
+        "no_faq",
+        "no_internal_links"
+      ]
+    },
+    {
+      "priority": 129,
+      "id": 141503,
+      "title": "مینی فیلتر دیسکی 2 اینچ فرات پلیمر",
+      "url": "https://keshavarz20.com/product/%d9%85%db%8c%d9%86%db%8c-%d9%81%db%8c%d9%84%d8%aa%d8%b1-%d8%af%db%8c%d8%b3%da%a9%db%8c-2-%d8%a7%db%8c%d9%86%da%86-%d9%81%d8%b1%d8%a7%d8%aa-%d9%be%d9%84%db%8c%d9%85%d8%b1/",
+      "family": "فیلتراسیون",
+      "impact_score": 160,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "missing_yoast_meta",
+        "missing_focuskw",
+        "no_h2",
+        "no_faq",
+        "no_internal_links"
+      ]
+    },
+    {
+      "priority": 130,
+      "id": 141506,
+      "title": "مینی فیلتر دیسکی 3/4 اینچ فرات پلیمر",
+      "url": "https://keshavarz20.com/product/%d9%85%db%8c%d9%86%db%8c-%d9%81%db%8c%d9%84%d8%aa%d8%b1-%d8%af%db%8c%d8%b3%da%a9%db%8c-3-4-%d8%a7%db%8c%d9%86%da%86-%d9%81%d8%b1%d8%a7%d8%aa-%d9%be%d9%84%db%8c%d9%85%d8%b1/",
+      "family": "فیلتراسیون",
+      "impact_score": 160,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "missing_yoast_meta",
+        "missing_focuskw",
+        "no_h2",
+        "no_faq",
+        "no_internal_links"
+      ]
+    },
+    {
+      "priority": 131,
+      "id": 135177,
+      "title": "رابط مساوی 1.1/2 اینچ (50 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-50-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "family": "رابط و کوپلینگ",
+      "impact_score": 145,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "no_internal_links",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 132,
+      "id": 140465,
+      "title": "رابط مساوی 1.1/4 اینچ (40 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-40-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "family": "رابط و کوپلینگ",
+      "impact_score": 145,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "no_internal_links",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 133,
+      "id": 140462,
+      "title": "رابط مساوی 1/2 اینچ (20 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-20-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "family": "رابط و کوپلینگ",
+      "impact_score": 145,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "no_internal_links",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 134,
+      "id": 135179,
+      "title": "رابط مساوی 2.1/2 اینچ (75میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "family": "رابط و کوپلینگ",
+      "impact_score": 145,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "no_internal_links",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 135,
+      "id": 140463,
+      "title": "رابط مساوی 3/4 اینچ (25 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-25-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "family": "رابط و کوپلینگ",
+      "impact_score": 145,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "no_internal_links",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 136,
+      "id": 135175,
+      "title": "رابط مساوی 4 اینچ (110 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-2/",
+      "family": "رابط و کوپلینگ",
+      "impact_score": 145,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "no_internal_links",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 137,
+      "id": 135383,
+      "title": "رابط مساوی 4 اینچ (110 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "family": "رابط و کوپلینگ",
+      "impact_score": 145,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "no_internal_links",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 138,
+      "id": 135173,
+      "title": "رابط مساوی 5 اینچ (125 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "family": "رابط و کوپلینگ",
+      "impact_score": 145,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "no_internal_links",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 139,
+      "id": 135391,
+      "title": "رابط مساوی آبلوله 1 اینچ (32 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-32-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-2/",
+      "family": "رابط و کوپلینگ",
+      "impact_score": 145,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "no_internal_links",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 140,
+      "id": 135389,
+      "title": "رابط مساوی آبلوله 1.1/2 اینچ (50 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-50-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-2/",
+      "family": "رابط و کوپلینگ",
+      "impact_score": 145,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "no_internal_links",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 141,
+      "id": 135387,
+      "title": "رابط مساوی آبلوله 2 اینچ (63 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-2/",
+      "family": "رابط و کوپلینگ",
+      "impact_score": 145,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "no_internal_links",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 142,
+      "id": 135385,
+      "title": "رابط مساوی آبلوله 3 اینچ (90 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-2/",
+      "family": "رابط و کوپلینگ",
+      "impact_score": 145,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "no_internal_links",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 143,
+      "id": 135595,
+      "title": "سه راه مساوی 125 میلیمتر پلی اتیلن (5 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "family": "سه‌راه و انشعاب",
+      "impact_score": 130,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_faq",
+        "no_internal_links",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 144,
+      "id": 140527,
+      "title": "سه راه مساوی 20 میلیمتر پلی اتیلن",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-20-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "family": "سه‌راه و انشعاب",
+      "impact_score": 130,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_faq",
+        "no_internal_links",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 145,
+      "id": 135597,
+      "title": "سه راه مساوی 20 میلیمتر پلی اتیلن (1/2 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-20-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "family": "سه‌راه و انشعاب",
+      "impact_score": 130,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_faq",
+        "no_internal_links",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 146,
+      "id": 135583,
+      "title": "سه راه مساوی 32 میلیمتر پلی اتیلن (1 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-32-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "family": "سه‌راه و انشعاب",
+      "impact_score": 130,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_faq",
+        "no_internal_links",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 147,
+      "id": 140532,
+      "title": "سه راه مساوی 40 میلیمتر پلی اتیلن",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-40-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "family": "سه‌راه و انشعاب",
+      "impact_score": 130,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_faq",
+        "no_internal_links",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 148,
+      "id": 135593,
+      "title": "سه راه مساوی آبلوله 110 میلیمتر پلی اتیلن (4 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "family": "سه‌راه و انشعاب",
+      "impact_score": 130,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_faq",
+        "no_internal_links",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 149,
+      "id": 135581,
+      "title": "سه راه مساوی آبلوله 25 میلیمتر پلی اتیلن (3/4 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-25-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "family": "سه‌راه و انشعاب",
+      "impact_score": 130,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_faq",
+        "no_internal_links",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 150,
+      "id": 135587,
+      "title": "سه راه مساوی آبلوله 50 میلیمتر پلی اتیلن (1.1/2 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-50-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "family": "سه‌راه و انشعاب",
+      "impact_score": 130,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_faq",
+        "no_internal_links",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 151,
+      "id": 135585,
+      "title": "سه راه مساوی آبلوله 63 میلیمتر پلی اتیلن (2 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "family": "سه‌راه و انشعاب",
+      "impact_score": 130,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_faq",
+        "no_internal_links",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 152,
+      "id": 135589,
+      "title": "سه راه مساوی آبلوله 75 میلیمتر پلی اتیلن (2.1/2 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "family": "سه‌راه و انشعاب",
+      "impact_score": 130,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_faq",
+        "no_internal_links",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 153,
+      "id": 135591,
+      "title": "سه راه مساوی آبلوله 90 میلیمتر پلی اتیلن (3 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "family": "سه‌راه و انشعاب",
+      "impact_score": 130,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_faq",
+        "no_internal_links",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 154,
+      "id": 135848,
+      "title": "مته گردبر دستی قطر 16 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d9%85%d8%aa%d9%87-%d8%af%d8%b3%d8%aa%db%8c-%d9%82%d8%b7%d8%b1-16-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-2/",
+      "family": "ابزار نصب",
+      "impact_score": 125,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 155,
+      "id": 140373,
+      "title": "اتصال ماده آبلوله 110 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "family": "اتصال رزوه‌ای",
+      "impact_score": 125,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 156,
+      "id": 135499,
+      "title": "اتصال ماده آبلوله 2 × 75",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-2-75/",
+      "family": "اتصال رزوه‌ای",
+      "impact_score": 125,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 157,
+      "id": 135483,
+      "title": "اتصال ماده آبلوله 25 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-25-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-2/",
+      "family": "اتصال رزوه‌ای",
+      "impact_score": 125,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 158,
+      "id": 134980,
+      "title": "اتصال ماده آبلوله 32 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-32-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "family": "اتصال رزوه‌ای",
+      "impact_score": 125,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 159,
+      "id": 140374,
+      "title": "اتصال ماده آبلوله 3× 90",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-3-x-90/",
+      "family": "اتصال رزوه‌ای",
+      "impact_score": 125,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 160,
+      "id": 134982,
+      "title": "اتصال ماده آبلوله 75 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "family": "اتصال رزوه‌ای",
+      "impact_score": 125,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 161,
+      "id": 140385,
+      "title": "اتصال نر 32 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%86%d8%b1-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-32-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "family": "اتصال رزوه‌ای",
+      "impact_score": 125,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 162,
+      "id": 140400,
+      "title": "بوشن رزوه ای پلیمری 2 اینچ ویسپار (پایا) u-pvc",
+      "url": "https://keshavarz20.com/product/%d8%a8%d9%88%d8%b4%d9%86-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%d9%8a%d9%85%d8%b1%d9%8a-2-%d8%a7%db%8c%d9%86%da%86-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%d9%8a%d8%a7-u-pvc/",
+      "family": "اتصال رزوه‌ای",
+      "impact_score": 125,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 163,
+      "id": 135130,
+      "title": "کمربند انشعاب نخ دار (لی فلت) سایز 2 اینچ",
+      "url": "https://keshavarz20.com/product/%d9%83%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%84%d9%8a-%d9%81%d9%84%d8%aa-2-%d8%a7%db%8c%d9%86%da%86/",
+      "family": "بست کمربندی",
+      "impact_score": 125,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 164,
+      "id": 140589,
+      "title": "کمربند پلیمری پلی رود \"1/2*40mm",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-1-240mm/",
+      "family": "بست کمربندی",
+      "impact_score": 125,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 165,
+      "id": 140005,
+      "title": "تبدیل دنده ای پلیمری 1 * 1.1/2 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-1-1-2-%d8%a7%db%8c%d9%86%da%86/",
+      "family": "تبدیل",
+      "impact_score": 125,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 166,
+      "id": 135138,
+      "title": "تبدیل دنده ای پلیمری 1 * 2 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-2-%d8%a7%db%8c%d9%86%da%86/",
+      "family": "تبدیل",
+      "impact_score": 125,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 167,
+      "id": 140418,
+      "title": "تبدیل دنده ای پلیمری 1.1/2*2 اینچ (50*63 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-1-2-38/",
+      "family": "تبدیل",
+      "impact_score": 125,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 168,
+      "id": 140415,
+      "title": "تبدیل دنده ای پلیمری 1/2 * 3/4 اینچ (20*25 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-2-3-4-%d8%a7%db%8c%d9%86%da%86/",
+      "family": "تبدیل",
+      "impact_score": 125,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 169,
+      "id": 140417,
+      "title": "تبدیل دنده ای پلیمری 1/2*1 اینچ (20*32 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-2-1-%d8%a7%db%8c%d9%86%da%86/",
+      "family": "تبدیل",
+      "impact_score": 125,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 170,
+      "id": 140419,
+      "title": "تبدیل دنده ای پلیمری 2 * 3 اینچ (63*90 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2-3-%d8%a7%db%8c%d9%86%da%86/",
+      "family": "تبدیل",
+      "impact_score": 125,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    },
+    {
+      "priority": 171,
+      "id": 140416,
+      "title": "تبدیل دنده ای پلیمری 2.1/2 * 3 اینچ (75*90 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2-1-2-3-%d8%a7%db%8c%d9%86%da%86/",
+      "family": "تبدیل",
+      "impact_score": 125,
+      "reasons": [
+        "missing_excerpt",
+        "missing_yoast_title",
+        "no_h2",
+        "no_faq",
+        "legacy_mentions",
+        "meta_over_180"
+      ]
+    }
+  ]
+}
