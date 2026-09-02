@@ -1,0 +1,65 @@
+name: Keshavarz20 New Post Style Fix V3
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'new-post-style-fix-v3-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Drop raw CSS prefix before article
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p new-post-style-fix-v3-results
+          python3 - <<'PY'
+          import os,json,base64,urllib.request,time
+          from pathlib import Path
+          base=os.environ['WP_BASE_URL'].rstrip('/'); ep=base+'/wp-json/keshavarz20-ops/v2/execute'
+          auth=base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          def call(p,retries=2):
+              d=json.dumps(p,ensure_ascii=False,separators=(',',':')).encode(); req=urllib.request.Request(ep,data=d,headers={'Content-Type':'application/json','Authorization':'Basic '+auth})
+              for a in range(retries+1):
+                  try:
+                      with urllib.request.urlopen(req,timeout=180) as r:return json.loads(r.read().decode())
+                  except Exception:
+                      if a>=retries: raise
+                      time.sleep(3+a*2)
+          out=[]
+          for pid in [143913,143916]:
+              before=call({'mode':'inspect','resource':'post','id':pid,'changes':{}})['before']; c=before.get('content') or ''; old=c
+              pos=c.lower().find('<article')
+              if pos>0 and '.k20-trend-article' in c[:pos]: c=c[pos:]
+              if 'تحلیل و بازبینی: کشاورز بیست' not in c:
+                  p=c.lower().find('>')
+                  if p!=-1: c=c[:p+1]+'<p style="font-size:14px;color:#637067;margin:0 0 16px;padding:10px 13px;background:#f7faf8;border-radius:9px">تحلیل و بازبینی: کشاورز بیست | آخرین بررسی منابع: ۱۲ شهریور ۱۴۰۵</p>'+c[p+1:]
+              after=call({'mode':'apply','resource':'post','id':pid,'changes':{'content':c}})['after'] if c!=old else before
+              stored=after.get('content') or ''
+              out.append({'id':pid,'url':after.get('url'),'changed':c!=old,'css_prefix_removed':'.k20-trend-article,' not in stored,'byline_visible':'تحلیل و بازبینی: کشاورز بیست' in stored,'inline_style_retained':'style="' in stored})
+          Path('new-post-style-fix-v3-results/2026-09-03.json').write_text(json.dumps({'posts':out},ensure_ascii=False,indent=2),encoding='utf-8')
+          if any(not x['css_prefix_removed'] or not x['byline_visible'] for x in out): raise SystemExit('V3 cleanup failed')
+          PY
+      - name: Commit report
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add new-post-style-fix-v3-results/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'fix: remove raw CSS prefix from trend articles'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
