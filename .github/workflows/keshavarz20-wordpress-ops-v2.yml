@@ -48,15 +48,67 @@ jobs:
             name="$(basename "$request" .json)"
             tmp="ops-v2-results/${name}.tmp.json"
             out="ops-v2-results/${name}.json"
-            code=$(curl -sS \
-              --connect-timeout 20 \
-              --max-time 90 \
-              -o "$tmp" \
-              -w '%{http_code}' \
-              --user "${WP_USERNAME}:${WP_APP_PASSWORD}" \
-              -H 'Content-Type: application/json' \
-              --data-binary "@${request}" \
-              "${WP_BASE_URL%/}/wp-json/keshavarz20-ops/v1/execute" || true)
+
+            if jq -e '.resource == "post"' "$request" >/dev/null 2>&1; then
+              mode=$(jq -r '.mode // empty' "$request")
+              case "$mode" in
+                inspect)
+                  id=$(jq -r '.id | tonumber' "$request")
+                  endpoint="${WP_BASE_URL%/}/wp-json/wp/v2/posts/${id}?context=edit"
+                  code=$(curl -sS --connect-timeout 20 --max-time 90 -o "$tmp" -w '%{http_code}' \
+                    --user "${WP_USERNAME}:${WP_APP_PASSWORD}" \
+                    -H 'Accept: application/json' \
+                    "$endpoint" || true)
+                  ;;
+                list)
+                  per_page=$(jq -r '.per_page // 100' "$request")
+                  page=$(jq -r '.page // 1' "$request")
+                  [[ "$per_page" =~ ^[0-9]+$ ]] && (( per_page >= 1 && per_page <= 100 )) || { echo 'Invalid per_page' >&2; exit 2; }
+                  [[ "$page" =~ ^[0-9]+$ ]] && (( page >= 1 )) || { echo 'Invalid page' >&2; exit 2; }
+                  endpoint="${WP_BASE_URL%/}/wp-json/wp/v2/posts?context=edit&per_page=${per_page}&page=${page}&orderby=date&order=desc"
+                  code=$(curl -sS --connect-timeout 20 --max-time 90 -o "$tmp" -w '%{http_code}' \
+                    --user "${WP_USERNAME}:${WP_APP_PASSWORD}" \
+                    -H 'Accept: application/json' \
+                    "$endpoint" || true)
+                  ;;
+                update|create)
+                  changes=$(jq -c '.changes // {}' "$request")
+                  bad=$(jq -r '(.changes // {}) | keys[] | select(. != "title" and . != "content" and . != "excerpt" and . != "status" and . != "categories" and . != "tags" and . != "featured_media" and . != "slug")' "$request" | head -n 1)
+                  [[ -z "$bad" ]] || { echo "Unsupported post field: $bad" >&2; exit 2; }
+                  status=$(jq -r '.changes.status // empty' "$request")
+                  if [[ -n "$status" ]]; then
+                    case "$status" in draft|publish|pending|private) ;; *) echo 'Unsupported post status' >&2; exit 2 ;; esac
+                  fi
+                  if [[ "$mode" == "update" ]]; then
+                    id=$(jq -r '.id | tonumber' "$request")
+                    endpoint="${WP_BASE_URL%/}/wp-json/wp/v2/posts/${id}"
+                  else
+                    endpoint="${WP_BASE_URL%/}/wp-json/wp/v2/posts"
+                  fi
+                  printf '%s' "$changes" > /tmp/post-changes.json
+                  code=$(curl -sS --connect-timeout 20 --max-time 90 -o "$tmp" -w '%{http_code}' \
+                    --user "${WP_USERNAME}:${WP_APP_PASSWORD}" \
+                    -H 'Content-Type: application/json; charset=utf-8' \
+                    --data-binary @/tmp/post-changes.json \
+                    "$endpoint" || true)
+                  ;;
+                *)
+                  echo "Unsupported post mode: $mode" >&2
+                  exit 2
+                  ;;
+              esac
+            else
+              code=$(curl -sS \
+                --connect-timeout 20 \
+                --max-time 90 \
+                -o "$tmp" \
+                -w '%{http_code}' \
+                --user "${WP_USERNAME}:${WP_APP_PASSWORD}" \
+                -H 'Content-Type: application/json' \
+                --data-binary "@${request}" \
+                "${WP_BASE_URL%/}/wp-json/keshavarz20-ops/v1/execute" || true)
+            fi
+
             if jq -e . "$tmp" >/dev/null 2>&1; then
               jq --arg http_code "${code:-0}" --arg request "$request" \
                 '{http_code: ($http_code|tonumber), request_file: $request, response: .}' \
