@@ -1,0 +1,70 @@
+name: Keshavarz20 Targeted Style Repair
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'targeted-style-repair-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Repair seven content-updated posts
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p targeted-style-repair-results
+          : > /tmp/report.ndjson
+          for id in 142956 142954 142952 142938 143782 132461 142587; do
+            printf '{"mode":"inspect","resource":"post","id":%s,"changes":{}}' "$id" > /tmp/inspect.json
+            curl -fsS --user "${WP_USERNAME}:${WP_APP_PASSWORD}" -H 'Content-Type: application/json' --data-binary @/tmp/inspect.json "${WP_BASE_URL%/}/wp-json/keshavarz20-ops/v2/execute" > /tmp/inspect-response.json
+            jq -r '.before.content' /tmp/inspect-response.json > /tmp/content.html
+            python3 - "$id" /tmp/content.html /tmp/clean.html <<'PY'
+          import sys,re
+          pid,src,dst=sys.argv[1:]
+          c=open(src,encoding='utf-8').read()
+          # Remove raw CSS exposed by KSES before the first article, preserving a leading wrapper div when present.
+          art=c.lower().find('<article')
+          if art>0 and re.search(r'\.[A-Za-z][A-Za-z0-9_-]*\s*\{',c[:art]):
+              m=re.match(r'\s*(<div\b[^>]*>)',c,flags=re.I|re.S)
+              c=(m.group(1) if m else '')+c[art:]
+          # Remove the small summary CSS fragment inserted during polish.
+          sec=c.find('<section class="k20-quick-summary"')
+          if sec!=-1:
+              css=c.rfind('.k20-quick-summary',0,sec)
+              if css!=-1:c=c[:css]+c[sec:]
+          c=re.sub(r'<!--.*?-->','',c,flags=re.S)
+          # KSES-safe inline presentation.
+          c=re.sub(r'<article(?![^>]*style=)([^>]*)>',r'<article\1 style="direction:rtl;text-align:right;max-width:1000px;margin:0 auto;color:#28352e;font-size:16.5px;line-height:2">',c,count=1,flags=re.I)
+          c=re.sub(r'<h2(?![^>]*style=)([^>]*)>',r'<h2\1 style="font-size:25px;line-height:1.7;color:#145a36;margin:38px 0 14px">',c,flags=re.I)
+          c=re.sub(r'<h3(?![^>]*style=)([^>]*)>',r'<h3\1 style="font-size:20px;line-height:1.75;color:#187145;margin:24px 0 9px">',c,flags=re.I)
+          c=re.sub(r'<section class="k20-quick-summary"([^>]*)>',r'<section class="k20-quick-summary"\1 style="direction:rtl;text-align:right;margin:22px 0 30px;padding:20px;border:1px solid #cfe3d6;border-right:5px solid #17643a;border-radius:14px;background:#eef8f2">',c,count=1,flags=re.I)
+          c=re.sub(r'<details(?![^>]*style=)([^>]*)>',r'<details\1 style="padding:14px 16px;margin:9px 0;border:1px solid #dce6e0;border-radius:11px;background:#fff">',c,flags=re.I)
+          c=re.sub(r'<summary(?![^>]*style=)([^>]*)>',r'<summary\1 style="cursor:pointer;font-weight:700;color:#145a36">',c,flags=re.I)
+          c=re.sub(r'<table(?![^>]*style=)([^>]*)>',r'<table\1 style="width:100%;border-collapse:collapse;margin:18px 0;background:#fff">',c,flags=re.I)
+          open(dst,'w',encoding='utf-8').write(c)
+          PY
+            jq -n --argjson id "$id" --rawfile content /tmp/clean.html '{mode:"apply",resource:"post",id:$id,changes:{content:$content}}' > /tmp/apply.json
+            curl -fsS --user "${WP_USERNAME}:${WP_APP_PASSWORD}" -H 'Content-Type: application/json' --data-binary @/tmp/apply.json "${WP_BASE_URL%/}/wp-json/keshavarz20-ops/v2/execute" > /tmp/apply-response.json
+            jq -c '{id:.after.id,url:.after.url,content_length:(.after.content|length)}' /tmp/apply-response.json >> /tmp/report.ndjson
+          done
+          jq -s '{posts:.}' /tmp/report.ndjson > targeted-style-repair-results/2026-09-03.json
+      - name: Commit report
+        shell: bash
+        run: |
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add targeted-style-repair-results/
+          git commit -m 'fix: repair styling on seven updated posts' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
