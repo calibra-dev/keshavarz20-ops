@@ -1,0 +1,180 @@
+name: K21 P72-P121 Guarded Failover
+
+on:
+  push:
+    paths:
+      - 'k21-retry-requests/*.json'
+
+permissions:
+  contents: write
+
+# Share the legacy batch lock: this run cannot overlap the original P72-P121 writer.
+concurrency:
+  group: keshavarz20-product-priority72-121
+  cancel-in-progress: false
+
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    outputs:
+      should_run: ${{ steps.guard.outputs.should_run }}
+      batch: ${{ steps.guard.outputs.batch }}
+      name: ${{ steps.guard.outputs.name }}
+      old_summary: ${{ steps.guard.outputs.old_summary }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Decide whether failover is needed
+        id: guard
+        shell: bash
+        run: |
+          set -euo pipefail
+          req=$(git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'k21-retry-requests/*.json' | tail -n 1 || true)
+          if [[ -z "$req" ]]; then req=$(find k21-retry-requests -maxdepth 1 -type f -name '*.json' | sort | tail -n 1); fi
+          batch=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1],encoding="utf-8"))["batch_path"])' "$req")
+          old_summary=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1],encoding="utf-8")).get("success_summary_path",""))' "$req")
+          name=$(basename "$batch" .json)
+          should=true
+          if [[ -n "$old_summary" && -f "$old_summary" ]]; then
+            if python3 - "$old_summary" <<'PY'
+          import json,sys
+          s=json.load(open(sys.argv[1],encoding='utf-8'))
+          ok=bool(s.get('ok')) and int(s.get('requested',0))==50 and int(s.get('processed',0))==50 and int(s.get('passed',0))==50 and not s.get('errors')
+          raise SystemExit(0 if ok else 1)
+          PY
+            then
+              should=false
+            fi
+          fi
+          echo "should_run=$should" >> "$GITHUB_OUTPUT"
+          echo "batch=$batch" >> "$GITHUB_OUTPUT"
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+          echo "old_summary=$old_summary" >> "$GITHUB_OUTPUT"
+          echo "should_run=$should batch=$batch old_summary=$old_summary"
+
+  refresh:
+    needs: preflight
+    if: needs.preflight.outputs.should_run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Validate runner
+        run: python3 -m py_compile tools/k21_parallel_batch_refresh.py tools/priority72_121_refresh_builder.py tools/resolve_priority_product_catalog.py
+      - name: Refresh chunk and run live QA
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          K20_AUDIT: catalog-audit-results/2026-09-02-full-published-products-fast.json
+        run: |
+          set -euo pipefail
+          out="k21-retry-results/${{ needs.preflight.outputs.name }}/chunk-${{ matrix.chunk }}"
+          rm -rf "$out" && mkdir -p "$out"
+          python3 tools/k21_parallel_batch_refresh.py '${{ needs.preflight.outputs.batch }}' "$out" '${{ matrix.chunk }}' 5
+      - name: Upload chunk evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: k21-p72-retry-${{ matrix.chunk }}-${{ github.run_id }}
+          path: k21-retry-results/${{ needs.preflight.outputs.name }}/chunk-${{ matrix.chunk }}/
+          if-no-files-found: warn
+          retention-days: 7
+
+  aggregate:
+    needs: [preflight, refresh]
+    if: always() && needs.preflight.outputs.should_run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: k21-p72-retry-*-${{ github.run_id }}
+          path: /tmp/k21-retry
+      - name: Build failover summary
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="k21-retry-results/${{ needs.preflight.outputs.name }}"
+          rm -rf "$out" && mkdir -p "$out"
+          python3 - '${{ needs.preflight.outputs.batch }}' /tmp/k21-retry "$out" <<'PY'
+          import glob,json,os,re,shutil,sys
+          batch_path,root,out=sys.argv[1:4]
+          expected=json.load(open(batch_path,encoding='utf-8')).get('products',[])
+          expected_priorities={int(x['priority']) for x in expected}
+          products=[]; seen=set(); errors=[]
+          for path in glob.glob(root+'/**/chunk-summary.json',recursive=True):
+              try: errors.extend(json.load(open(path,encoding='utf-8')).get('errors') or [])
+              except Exception: pass
+          for path in glob.glob(root+'/**/*.json',recursive=True):
+              if not re.fullmatch(r'\d+-\d+\.json',os.path.basename(path)): continue
+              d=json.load(open(path,encoding='utf-8')); p=int(d['priority'])
+              if p in seen: continue
+              seen.add(p); products.append(d); shutil.copy2(path,os.path.join(out,os.path.basename(path)))
+          products.sort(key=lambda x:int(x['priority']))
+          passed=sum(1 for x in products if x.get('validation_passed'))
+          summary={
+            'ok':len(expected)==50 and len(products)==50 and passed==50 and not errors and seen==expected_priorities,
+            'batch':os.path.basename(batch_path),'requested':len(expected),'processed':len(products),'passed':passed,
+            'errors':errors,'missing_priorities':sorted(expected_priorities-seen),'unexpected_priorities':sorted(seen-expected_priorities),
+            'image_alt_ok':sum(1 for x in products if x.get('media',{}).get('ok')),
+            'extended_media_metadata_ok':sum(1 for x in products if x.get('media',{}).get('extended') and x.get('media',{}).get('ok')),
+            'public_http_200':sum(1 for x in products if x.get('public_health',{}).get('http_200')),
+            'public_indexable':sum(1 for x in products if x.get('public_health',{}).get('indexable_meta')),
+            'public_canonical_ok':sum(1 for x in products if x.get('public_health',{}).get('canonical_ok')),
+            'product_schema_detected':sum(1 for x in products if x.get('public_health',{}).get('product_schema')),
+            'title_preserved':sum(1 for x in products if x.get('checks',{}).get('title_preserved')),
+            'url_preserved':sum(1 for x in products if x.get('checks',{}).get('url_preserved')),
+            'price_preserved':sum(1 for x in products if x.get('checks',{}).get('price_preserved')),
+            'stock_preserved':sum(1 for x in products if x.get('checks',{}).get('stock_preserved')),
+            'status_preserved':sum(1 for x in products if x.get('checks',{}).get('status_preserved')),
+            'faq_8':sum(1 for x in products if x.get('checks',{}).get('faq_8')),
+            'internal_links_ok':sum(1 for x in products if x.get('checks',{}).get('internal_links')),
+            'yoast_title_ok':sum(1 for x in products if x.get('checks',{}).get('yoast_title')),
+            'yoast_meta_ok':sum(1 for x in products if x.get('checks',{}).get('yoast_meta')),
+            'focuskw_ok':sum(1 for x in products if x.get('checks',{}).get('focuskw')),
+            'warnings':{str(x['priority']):x.get('warnings',[]) for x in products if x.get('warnings')},'products':products,
+          }
+          json.dump(summary,open(os.path.join(out,'summary.json'),'w',encoding='utf-8'),ensure_ascii=False,indent=2)
+          print(json.dumps({k:v for k,v in summary.items() if k not in ('products','warnings')},ensure_ascii=False,indent=2))
+          PY
+      - name: Commit failover evidence
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- k21-retry-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add k21-retry-results/
+          git commit -m 'seo: record guarded P72-P121 failover evidence'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
+      - name: Enforce 50 of 50 pass
+        shell: bash
+        run: |
+          python3 - "k21-retry-results/${{ needs.preflight.outputs.name }}/summary.json" <<'PY'
+          import json,sys
+          s=json.load(open(sys.argv[1],encoding='utf-8'))
+          print(json.dumps({k:v for k,v in s.items() if k not in ('products','warnings')},ensure_ascii=False,indent=2))
+          if not s.get('ok'): raise SystemExit(3)
+          PY
+
+  already-complete:
+    needs: preflight
+    if: needs.preflight.outputs.should_run == 'false'
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo 'Original P72-P121 summary is already 50/50 PASS; failover skipped safely.'
