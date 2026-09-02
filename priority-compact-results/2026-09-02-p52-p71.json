@@ -1,0 +1,1686 @@
+[
+  {
+    "id": 134980,
+    "name": "اتصال ماده  آبلوله 32 میلیمتر",
+    "sku": "42023232",
+    "permalink": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-32-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+    "type": "simple",
+    "image": {
+      "id": 139862,
+      "src": "https://keshavarz20.com/wp-content/uploads/2023/03/10103210000-1.jpg",
+      "name": "اتصال ماده  آبلوله 32 میلیمتر",
+      "alt": "کشاورز بیست (keshavarz20.com) - اتصال ماده  آبلوله 32 میلیمتر"
+    },
+    "categories": [
+      {
+        "id": 769,
+        "name": "اتصال یکسر ماده پلی اتیلن",
+        "slug": "polyethylene-female-adapter",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/other-polyethylene-compression-fittings/polyethylene-female-adapter/"
+      },
+      {
+        "id": 790,
+        "name": "اتصالات پلی اتیلن",
+        "slug": "polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/"
+      },
+      {
+        "id": 791,
+        "name": "پلی اتیلن پیچی",
+        "slug": "compression-polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/"
+      },
+      {
+        "id": 789,
+        "name": "تجهیزات و لوازم کشاورزی",
+        "slug": "agricultural-equipment-supplies",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/"
+      },
+      {
+        "id": 767,
+        "name": "سایر اتصالات پلی اتیلن پیچی",
+        "slug": "other-polyethylene-compression-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/other-polyethylene-compression-fittings/"
+      },
+      {
+        "id": 724,
+        "name": "محصولات کشاورزی",
+        "slug": "%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+        "link": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+      }
+    ],
+    "tags": [
+      {
+        "id": 657,
+        "name": "پلی رود،شیر توپی،انشعاب،قطره ای،قطره چکان،رابط،کمربند،شیر دو سر نر، شیر دو سر ماده،رایزر،لوازم آبیاری،تیپ،لوله",
+        "slug": "%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1",
+        "link": "https://keshavarz20.com/product-tag/%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1/"
+      }
+    ],
+    "brands": [
+      {
+        "id": 660,
+        "name": "آب لوله بسپار (Ablooleh baspar)",
+        "slug": "%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1",
+        "link": "https://keshavarz20.com/product_brand/%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1/"
+      },
+      {
+        "id": 658,
+        "name": "پلی رود اتصال( Poliroodetesal)",
+        "slug": "%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84",
+        "link": "https://keshavarz20.com/product_brand/%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84/"
+      }
+    ],
+    "attributes": [],
+    "related_endpoint": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=134980&per_page=10"
+  },
+  {
+    "id": 135483,
+    "name": "اتصال ماده آبلوله 25 میلیمتر",
+    "sku": "42022525",
+    "permalink": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-25-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-2/",
+    "type": "simple",
+    "image": {
+      "id": 139861,
+      "src": "https://keshavarz20.com/wp-content/uploads/2023/03/10109030000-1.jpg",
+      "name": "اتصال ماده آبلوله 25 میلیمتر",
+      "alt": "کشاورز بیست (keshavarz20.com) - اتصال ماده آبلوله 25 میلیمتر"
+    },
+    "categories": [
+      {
+        "id": 769,
+        "name": "اتصال یکسر ماده پلی اتیلن",
+        "slug": "polyethylene-female-adapter",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/other-polyethylene-compression-fittings/polyethylene-female-adapter/"
+      },
+      {
+        "id": 790,
+        "name": "اتصالات پلی اتیلن",
+        "slug": "polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/"
+      },
+      {
+        "id": 791,
+        "name": "پلی اتیلن پیچی",
+        "slug": "compression-polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/"
+      },
+      {
+        "id": 789,
+        "name": "تجهیزات و لوازم کشاورزی",
+        "slug": "agricultural-equipment-supplies",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/"
+      },
+      {
+        "id": 767,
+        "name": "سایر اتصالات پلی اتیلن پیچی",
+        "slug": "other-polyethylene-compression-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/other-polyethylene-compression-fittings/"
+      },
+      {
+        "id": 724,
+        "name": "محصولات کشاورزی",
+        "slug": "%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+        "link": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+      }
+    ],
+    "tags": [
+      {
+        "id": 657,
+        "name": "پلی رود،شیر توپی،انشعاب،قطره ای،قطره چکان،رابط،کمربند،شیر دو سر نر، شیر دو سر ماده،رایزر،لوازم آبیاری،تیپ،لوله",
+        "slug": "%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1",
+        "link": "https://keshavarz20.com/product-tag/%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1/"
+      }
+    ],
+    "brands": [
+      {
+        "id": 660,
+        "name": "آب لوله بسپار (Ablooleh baspar)",
+        "slug": "%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1",
+        "link": "https://keshavarz20.com/product_brand/%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1/"
+      },
+      {
+        "id": 658,
+        "name": "پلی رود اتصال( Poliroodetesal)",
+        "slug": "%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84",
+        "link": "https://keshavarz20.com/product_brand/%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84/"
+      }
+    ],
+    "attributes": [],
+    "related_endpoint": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=135483&per_page=10"
+  },
+  {
+    "id": 135499,
+    "name": "اتصال ماده آبلوله 2 × 75",
+    "sku": "42027575",
+    "permalink": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-2-75/",
+    "type": "simple",
+    "image": {
+      "id": 139865,
+      "src": "https://keshavarz20.com/wp-content/uploads/2023/03/10111040000-1.jpg",
+      "name": "اتصال ماده آبلوله 2 × 75",
+      "alt": "کشاورز بیست (keshavarz20.com) - اتصال ماده آبلوله 2 × 75"
+    },
+    "categories": [
+      {
+        "id": 769,
+        "name": "اتصال یکسر ماده پلی اتیلن",
+        "slug": "polyethylene-female-adapter",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/other-polyethylene-compression-fittings/polyethylene-female-adapter/"
+      },
+      {
+        "id": 790,
+        "name": "اتصالات پلی اتیلن",
+        "slug": "polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/"
+      },
+      {
+        "id": 791,
+        "name": "پلی اتیلن پیچی",
+        "slug": "compression-polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/"
+      },
+      {
+        "id": 789,
+        "name": "تجهیزات و لوازم کشاورزی",
+        "slug": "agricultural-equipment-supplies",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/"
+      },
+      {
+        "id": 767,
+        "name": "سایر اتصالات پلی اتیلن پیچی",
+        "slug": "other-polyethylene-compression-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/other-polyethylene-compression-fittings/"
+      },
+      {
+        "id": 724,
+        "name": "محصولات کشاورزی",
+        "slug": "%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+        "link": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+      }
+    ],
+    "tags": [
+      {
+        "id": 657,
+        "name": "پلی رود،شیر توپی،انشعاب،قطره ای،قطره چکان،رابط،کمربند،شیر دو سر نر، شیر دو سر ماده،رایزر،لوازم آبیاری،تیپ،لوله",
+        "slug": "%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1",
+        "link": "https://keshavarz20.com/product-tag/%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1/"
+      }
+    ],
+    "brands": [
+      {
+        "id": 660,
+        "name": "آب لوله بسپار (Ablooleh baspar)",
+        "slug": "%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1",
+        "link": "https://keshavarz20.com/product_brand/%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1/"
+      },
+      {
+        "id": 658,
+        "name": "پلی رود اتصال( Poliroodetesal)",
+        "slug": "%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84",
+        "link": "https://keshavarz20.com/product_brand/%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84/"
+      }
+    ],
+    "attributes": [],
+    "related_endpoint": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=135499&per_page=10"
+  },
+  {
+    "id": 135523,
+    "name": "اتصال زانو مساوی آبلوله پلی اتیلن 20 میلیمتر (1/2 اینچ)",
+    "sku": "42032020",
+    "permalink": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d8%b2%d8%a7%d9%86%d9%88-%d9%85%d8%b3%d8%a7%d9%88%db%8c-90-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-20/",
+    "type": "simple",
+    "image": {
+      "id": 139267,
+      "src": "https://keshavarz20.com/wp-content/uploads/2024/04/42032020-1.jpg",
+      "name": "اتصال زانو مساوی درجه 90 آبلوله پلی اتیلن 20 میلیمتر",
+      "alt": "کشاورز بیست (keshavarz20.com) - اتصال زانو مساوی درجه 90 آبلوله پلی اتیلن 20 میلیمتر"
+    },
+    "categories": [
+      {
+        "id": 790,
+        "name": "اتصالات پلی اتیلن",
+        "slug": "polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/"
+      },
+      {
+        "id": 791,
+        "name": "پلی اتیلن پیچی",
+        "slug": "compression-polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/"
+      },
+      {
+        "id": 789,
+        "name": "تجهیزات و لوازم کشاورزی",
+        "slug": "agricultural-equipment-supplies",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/"
+      },
+      {
+        "id": 745,
+        "name": "زانو پلی اتیلن پیچی",
+        "slug": "polyethylene-compression-elbow",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/polyethylene-compression-elbow/"
+      },
+      {
+        "id": 771,
+        "name": "زانو پیچی پلی اتیلن",
+        "slug": "polyethylene-compression-elbow-fitting",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/polyethylene-compression-elbow/polyethylene-compression-elbow-fitting/"
+      },
+      {
+        "id": 724,
+        "name": "محصولات کشاورزی",
+        "slug": "%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+        "link": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+      }
+    ],
+    "tags": [
+      {
+        "id": 659,
+        "name": "آبلوله،شیر توپی،انشعاب،قطره ای،قطره چکان،رابط،کمربند،شیر دو سر نر، شیر دو سر ماده،رایزر،لوازم آبیاری،تیپ،لوله",
+        "slug": "%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1%d9%87",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1%d9%87/"
+      }
+    ],
+    "brands": [
+      {
+        "id": 660,
+        "name": "آب لوله بسپار (Ablooleh baspar)",
+        "slug": "%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1",
+        "link": "https://keshavarz20.com/product_brand/%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1/"
+      }
+    ],
+    "attributes": [],
+    "related_endpoint": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=135523&per_page=10"
+  },
+  {
+    "id": 135525,
+    "name": "اتصال زانو مساوی آبلوله پلی اتیلن 25 میلیمتر (3/4 اینچ)",
+    "sku": "42032525",
+    "permalink": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d8%b2%d8%a7%d9%86%d9%88-%d9%85%d8%b3%d8%a7%d9%88%db%8c-90-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-25/",
+    "type": "simple",
+    "image": {
+      "id": 139268,
+      "src": "https://keshavarz20.com/wp-content/uploads/2024/04/42032525-1.jpg",
+      "name": "اتصال زانو مساوی 90 درجه آبلوله پلی اتیلن 25 میلیمتر",
+      "alt": "کشاورز بیست (keshavarz20.com) - اتصال زانو مساوی 90 درجه آبلوله پلی اتیلن 25 میلیمتر"
+    },
+    "categories": [
+      {
+        "id": 790,
+        "name": "اتصالات پلی اتیلن",
+        "slug": "polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/"
+      },
+      {
+        "id": 791,
+        "name": "پلی اتیلن پیچی",
+        "slug": "compression-polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/"
+      },
+      {
+        "id": 789,
+        "name": "تجهیزات و لوازم کشاورزی",
+        "slug": "agricultural-equipment-supplies",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/"
+      },
+      {
+        "id": 745,
+        "name": "زانو پلی اتیلن پیچی",
+        "slug": "polyethylene-compression-elbow",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/polyethylene-compression-elbow/"
+      },
+      {
+        "id": 771,
+        "name": "زانو پیچی پلی اتیلن",
+        "slug": "polyethylene-compression-elbow-fitting",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/polyethylene-compression-elbow/polyethylene-compression-elbow-fitting/"
+      },
+      {
+        "id": 724,
+        "name": "محصولات کشاورزی",
+        "slug": "%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+        "link": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+      }
+    ],
+    "tags": [
+      {
+        "id": 659,
+        "name": "آبلوله،شیر توپی،انشعاب،قطره ای،قطره چکان،رابط،کمربند،شیر دو سر نر، شیر دو سر ماده،رایزر،لوازم آبیاری،تیپ،لوله",
+        "slug": "%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1%d9%87",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1%d9%87/"
+      }
+    ],
+    "brands": [
+      {
+        "id": 660,
+        "name": "آب لوله بسپار (Ablooleh baspar)",
+        "slug": "%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1",
+        "link": "https://keshavarz20.com/product_brand/%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1/"
+      }
+    ],
+    "attributes": [],
+    "related_endpoint": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=135525&per_page=10"
+  },
+  {
+    "id": 135527,
+    "name": "اتصال زانو مساوی پلی اتیلن سایز 32 میلیمتر (1 اینچ)",
+    "sku": "42033232",
+    "permalink": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d8%b2%d8%a7%d9%86%d9%88-%d9%85%d8%b3%d8%a7%d9%88%db%8c-90-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-32/",
+    "type": "simple",
+    "image": {
+      "id": 139269,
+      "src": "https://keshavarz20.com/wp-content/uploads/2024/04/42033232-1.jpg",
+      "name": "اتصال زانو مساوی 90 آبلوله پلی اتیلن سایز 32 میلیمتر",
+      "alt": "کشاورز بیست (keshavarz20.com) - اتصال زانو مساوی 90 آبلوله پلی اتیلن سایز 32 میلیمتر"
+    },
+    "categories": [
+      {
+        "id": 790,
+        "name": "اتصالات پلی اتیلن",
+        "slug": "polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/"
+      },
+      {
+        "id": 791,
+        "name": "پلی اتیلن پیچی",
+        "slug": "compression-polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/"
+      },
+      {
+        "id": 789,
+        "name": "تجهیزات و لوازم کشاورزی",
+        "slug": "agricultural-equipment-supplies",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/"
+      },
+      {
+        "id": 745,
+        "name": "زانو پلی اتیلن پیچی",
+        "slug": "polyethylene-compression-elbow",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/polyethylene-compression-elbow/"
+      },
+      {
+        "id": 771,
+        "name": "زانو پیچی پلی اتیلن",
+        "slug": "polyethylene-compression-elbow-fitting",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/polyethylene-compression-elbow/polyethylene-compression-elbow-fitting/"
+      },
+      {
+        "id": 724,
+        "name": "محصولات کشاورزی",
+        "slug": "%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+        "link": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+      }
+    ],
+    "tags": [
+      {
+        "id": 659,
+        "name": "آبلوله،شیر توپی،انشعاب،قطره ای،قطره چکان،رابط،کمربند،شیر دو سر نر، شیر دو سر ماده،رایزر،لوازم آبیاری،تیپ،لوله",
+        "slug": "%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1%d9%87",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1%d9%87/"
+      }
+    ],
+    "brands": [
+      {
+        "id": 660,
+        "name": "آب لوله بسپار (Ablooleh baspar)",
+        "slug": "%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1",
+        "link": "https://keshavarz20.com/product_brand/%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1/"
+      }
+    ],
+    "attributes": [],
+    "related_endpoint": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=135527&per_page=10"
+  },
+  {
+    "id": 135529,
+    "name": "اتصال زانو مساوی پلی اتیلن 50 میلیمتر (1.1/2 اینچ)",
+    "sku": "42035050",
+    "permalink": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d8%b2%d8%a7%d9%86%d9%88-%d9%85%d8%b3%d8%a7%d9%88%db%8c-90-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-50/",
+    "type": "simple",
+    "image": {
+      "id": 139272,
+      "src": "https://keshavarz20.com/wp-content/uploads/2024/04/42035050-1.jpg",
+      "name": "اتصال زانو مساوی 90 درجه آبلوله پلی اتیلن 50 میلیمتر",
+      "alt": "کشاورز بیست (keshavarz20.com) - اتصال زانو مساوی 90 درجه آبلوله پلی اتیلن 50 میلیمتر"
+    },
+    "categories": [
+      {
+        "id": 790,
+        "name": "اتصالات پلی اتیلن",
+        "slug": "polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/"
+      },
+      {
+        "id": 791,
+        "name": "پلی اتیلن پیچی",
+        "slug": "compression-polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/"
+      },
+      {
+        "id": 789,
+        "name": "تجهیزات و لوازم کشاورزی",
+        "slug": "agricultural-equipment-supplies",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/"
+      },
+      {
+        "id": 745,
+        "name": "زانو پلی اتیلن پیچی",
+        "slug": "polyethylene-compression-elbow",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/polyethylene-compression-elbow/"
+      },
+      {
+        "id": 771,
+        "name": "زانو پیچی پلی اتیلن",
+        "slug": "polyethylene-compression-elbow-fitting",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/polyethylene-compression-elbow/polyethylene-compression-elbow-fitting/"
+      },
+      {
+        "id": 724,
+        "name": "محصولات کشاورزی",
+        "slug": "%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+        "link": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+      }
+    ],
+    "tags": [
+      {
+        "id": 659,
+        "name": "آبلوله،شیر توپی،انشعاب،قطره ای،قطره چکان،رابط،کمربند،شیر دو سر نر، شیر دو سر ماده،رایزر،لوازم آبیاری،تیپ،لوله",
+        "slug": "%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1%d9%87",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1%d9%87/"
+      }
+    ],
+    "brands": [
+      {
+        "id": 660,
+        "name": "آب لوله بسپار (Ablooleh baspar)",
+        "slug": "%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1",
+        "link": "https://keshavarz20.com/product_brand/%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1/"
+      }
+    ],
+    "attributes": [],
+    "related_endpoint": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=135529&per_page=10"
+  },
+  {
+    "id": 135531,
+    "name": "اتصال زانو مساوی آبلوله پلی اتیلن 63 میلیمتر (2 اینچ)",
+    "sku": "42036363",
+    "permalink": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d8%b2%d8%a7%d9%86%d9%88-%d9%85%d8%b3%d8%a7%d9%88%db%8c-90-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-63/",
+    "type": "simple",
+    "image": {
+      "id": 139271,
+      "src": "https://keshavarz20.com/wp-content/uploads/2024/04/42036363-1.jpg",
+      "name": "اتصال زانو مساوی 90 درجه آبلوله پلی اتیلن 63 میلیمتر",
+      "alt": "کشاورز بیست (keshavarz20.com) - اتصال زانو مساوی 90 درجه آبلوله پلی اتیلن 63 میلیمتر"
+    },
+    "categories": [
+      {
+        "id": 790,
+        "name": "اتصالات پلی اتیلن",
+        "slug": "polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/"
+      },
+      {
+        "id": 791,
+        "name": "پلی اتیلن پیچی",
+        "slug": "compression-polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/"
+      },
+      {
+        "id": 789,
+        "name": "تجهیزات و لوازم کشاورزی",
+        "slug": "agricultural-equipment-supplies",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/"
+      },
+      {
+        "id": 745,
+        "name": "زانو پلی اتیلن پیچی",
+        "slug": "polyethylene-compression-elbow",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/polyethylene-compression-elbow/"
+      },
+      {
+        "id": 771,
+        "name": "زانو پیچی پلی اتیلن",
+        "slug": "polyethylene-compression-elbow-fitting",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/polyethylene-compression-elbow/polyethylene-compression-elbow-fitting/"
+      },
+      {
+        "id": 724,
+        "name": "محصولات کشاورزی",
+        "slug": "%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+        "link": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+      }
+    ],
+    "tags": [
+      {
+        "id": 659,
+        "name": "آبلوله،شیر توپی،انشعاب،قطره ای،قطره چکان،رابط،کمربند،شیر دو سر نر، شیر دو سر ماده،رایزر،لوازم آبیاری،تیپ،لوله",
+        "slug": "%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1%d9%87",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1%d9%87/"
+      }
+    ],
+    "brands": [
+      {
+        "id": 660,
+        "name": "آب لوله بسپار (Ablooleh baspar)",
+        "slug": "%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1",
+        "link": "https://keshavarz20.com/product_brand/%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1/"
+      }
+    ],
+    "attributes": [],
+    "related_endpoint": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=135531&per_page=10"
+  },
+  {
+    "id": 135533,
+    "name": "اتصال زانو مساوی پلی اتیلن 90 میلیمتر (3 اینچ)",
+    "sku": "42039090",
+    "permalink": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d8%b2%d8%a7%d9%86%d9%88-%d9%85%d8%b3%d8%a7%d9%88%db%8c-90-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-90/",
+    "type": "simple",
+    "image": {
+      "id": 139270,
+      "src": "https://keshavarz20.com/wp-content/uploads/2024/04/42039090-1.jpg",
+      "name": "اتصال زانو مساوی 90 درجه آبلوله پلی اتیلن 90 میلیمتر",
+      "alt": "کشاورز بیست (keshavarz20.com) - اتصال زانو مساوی 90 درجه آبلوله پلی اتیلن 90 میلیمتر"
+    },
+    "categories": [
+      {
+        "id": 790,
+        "name": "اتصالات پلی اتیلن",
+        "slug": "polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/"
+      },
+      {
+        "id": 791,
+        "name": "پلی اتیلن پیچی",
+        "slug": "compression-polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/"
+      },
+      {
+        "id": 789,
+        "name": "تجهیزات و لوازم کشاورزی",
+        "slug": "agricultural-equipment-supplies",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/"
+      },
+      {
+        "id": 745,
+        "name": "زانو پلی اتیلن پیچی",
+        "slug": "polyethylene-compression-elbow",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/polyethylene-compression-elbow/"
+      },
+      {
+        "id": 771,
+        "name": "زانو پیچی پلی اتیلن",
+        "slug": "polyethylene-compression-elbow-fitting",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/polyethylene-compression-elbow/polyethylene-compression-elbow-fitting/"
+      },
+      {
+        "id": 724,
+        "name": "محصولات کشاورزی",
+        "slug": "%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+        "link": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+      }
+    ],
+    "tags": [
+      {
+        "id": 659,
+        "name": "آبلوله،شیر توپی،انشعاب،قطره ای،قطره چکان،رابط،کمربند،شیر دو سر نر، شیر دو سر ماده،رایزر،لوازم آبیاری،تیپ،لوله",
+        "slug": "%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1%d9%87",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1%d9%87/"
+      }
+    ],
+    "brands": [
+      {
+        "id": 660,
+        "name": "آب لوله بسپار (Ablooleh baspar)",
+        "slug": "%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1",
+        "link": "https://keshavarz20.com/product_brand/%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1/"
+      }
+    ],
+    "attributes": [],
+    "related_endpoint": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=135533&per_page=10"
+  },
+  {
+    "id": 135699,
+    "name": "اتصال فلنچدار پلی اتیلن آبلوله 2 × 63 میلیمتر",
+    "sku": "42110063",
+    "permalink": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%81%d9%84%d9%86%da%86%d8%af%d8%a7%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-2-x-63-%d9%85%db%8c%d9%84%db%8c/",
+    "type": "simple",
+    "image": {
+      "id": 139387,
+      "src": "https://keshavarz20.com/wp-content/uploads/2024/02/42110063-1.jpg",
+      "name": "اتصال فلنچدار پلی اتیلن آبلوله 2 × 63 میلیمتر",
+      "alt": "کشاورز بیست (keshavarz20.com) - اتصال فلنچدار پلی اتیلن آبلوله 2 × 63 میلیمتر"
+    },
+    "categories": [
+      {
+        "id": 790,
+        "name": "اتصالات پلی اتیلن",
+        "slug": "polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/"
+      },
+      {
+        "id": 782,
+        "name": "اتصالات فلنچدار",
+        "slug": "flanged-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/other-polyethylene-compression-fittings/flanged-fittings/"
+      },
+      {
+        "id": 791,
+        "name": "پلی اتیلن پیچی",
+        "slug": "compression-polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/"
+      },
+      {
+        "id": 789,
+        "name": "تجهیزات و لوازم کشاورزی",
+        "slug": "agricultural-equipment-supplies",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/"
+      },
+      {
+        "id": 767,
+        "name": "سایر اتصالات پلی اتیلن پیچی",
+        "slug": "other-polyethylene-compression-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/other-polyethylene-compression-fittings/"
+      },
+      {
+        "id": 724,
+        "name": "محصولات کشاورزی",
+        "slug": "%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+        "link": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+      }
+    ],
+    "tags": [
+      {
+        "id": 659,
+        "name": "آبلوله،شیر توپی،انشعاب،قطره ای،قطره چکان،رابط،کمربند،شیر دو سر نر، شیر دو سر ماده،رایزر،لوازم آبیاری،تیپ،لوله",
+        "slug": "%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1%d9%87",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1%d9%87/"
+      }
+    ],
+    "brands": [
+      {
+        "id": 660,
+        "name": "آب لوله بسپار (Ablooleh baspar)",
+        "slug": "%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1",
+        "link": "https://keshavarz20.com/product_brand/%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1/"
+      }
+    ],
+    "attributes": [],
+    "related_endpoint": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=135699&per_page=10"
+  },
+  {
+    "id": 135701,
+    "name": "اتصال فلنچدار پلی اتیلن آبلوله 3 × 90 میلیمتر",
+    "sku": "42110090",
+    "permalink": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%81%d9%84%d9%86%da%86%d8%af%d8%a7%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-3-x-90-%d9%85%db%8c%d9%84%db%8c/",
+    "type": "simple",
+    "image": {
+      "id": 139386,
+      "src": "https://keshavarz20.com/wp-content/uploads/2024/02/42110090-1.jpg",
+      "name": "اتصال فلنچدار پلی اتیلن آبلوله 3 × 90 میلیمتر",
+      "alt": "کشاورز بیست (keshavarz20.com) - اتصال فلنچدار پلی اتیلن آبلوله 3 × 90 میلیمتر"
+    },
+    "categories": [
+      {
+        "id": 790,
+        "name": "اتصالات پلی اتیلن",
+        "slug": "polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/"
+      },
+      {
+        "id": 782,
+        "name": "اتصالات فلنچدار",
+        "slug": "flanged-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/other-polyethylene-compression-fittings/flanged-fittings/"
+      },
+      {
+        "id": 791,
+        "name": "پلی اتیلن پیچی",
+        "slug": "compression-polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/"
+      },
+      {
+        "id": 789,
+        "name": "تجهیزات و لوازم کشاورزی",
+        "slug": "agricultural-equipment-supplies",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/"
+      },
+      {
+        "id": 767,
+        "name": "سایر اتصالات پلی اتیلن پیچی",
+        "slug": "other-polyethylene-compression-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/other-polyethylene-compression-fittings/"
+      },
+      {
+        "id": 724,
+        "name": "محصولات کشاورزی",
+        "slug": "%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+        "link": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+      }
+    ],
+    "tags": [
+      {
+        "id": 659,
+        "name": "آبلوله،شیر توپی،انشعاب،قطره ای،قطره چکان،رابط،کمربند،شیر دو سر نر، شیر دو سر ماده،رایزر،لوازم آبیاری،تیپ،لوله",
+        "slug": "%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1%d9%87",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1%d9%87/"
+      }
+    ],
+    "brands": [
+      {
+        "id": 660,
+        "name": "آب لوله بسپار (Ablooleh baspar)",
+        "slug": "%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1",
+        "link": "https://keshavarz20.com/product_brand/%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1/"
+      }
+    ],
+    "attributes": [],
+    "related_endpoint": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=135701&per_page=10"
+  },
+  {
+    "id": 135854,
+    "name": "آچار اتصالات (50-20)",
+    "sku": "k20_135854",
+    "permalink": "https://keshavarz20.com/product/%d8%a2%da%86%d8%a7%d8%b1-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-50-20-2/",
+    "type": "simple",
+    "image": {
+      "id": 139934,
+      "src": "https://keshavarz20.com/wp-content/uploads/2024/04/k20_135854.jpg",
+      "name": "آچار اتصالات (50-20)",
+      "alt": "کشاورز بیست (keshavarz20.com) - آچار اتصالات (50-20)"
+    },
+    "categories": [
+      {
+        "id": 828,
+        "name": "آچار اتصالات پلی اتیلن",
+        "slug": "%d8%a2%da%86%d8%a7%d8%b1-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/%d9%84%d9%88%d8%a7%d8%b2%d9%85-%d8%ac%d8%a7%d9%86%d8%a8%db%8c/%d8%a2%da%86%d8%a7%d8%b1-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/"
+      },
+      {
+        "id": 789,
+        "name": "تجهیزات و لوازم کشاورزی",
+        "slug": "agricultural-equipment-supplies",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/"
+      },
+      {
+        "id": 727,
+        "name": "لوازم جانبی",
+        "slug": "%d9%84%d9%88%d8%a7%d8%b2%d9%85-%d8%ac%d8%a7%d9%86%d8%a8%db%8c",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/%d9%84%d9%88%d8%a7%d8%b2%d9%85-%d8%ac%d8%a7%d9%86%d8%a8%db%8c/"
+      }
+    ],
+    "tags": [],
+    "brands": [
+      {
+        "id": 584,
+        "name": "زلال رود اتصال(zolalrodetesal)",
+        "slug": "%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84",
+        "link": "https://keshavarz20.com/product_brand/%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84/"
+      }
+    ],
+    "attributes": [],
+    "related_endpoint": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=135854&per_page=10"
+  },
+  {
+    "id": 135856,
+    "name": "آچار اتصالات (125-50)",
+    "sku": "k20_135856",
+    "permalink": "https://keshavarz20.com/product/%d8%a2%da%86%d8%a7%d8%b1-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-125-50-2/",
+    "type": "simple",
+    "image": {
+      "id": 142112,
+      "src": "https://keshavarz20.com/wp-content/uploads/2024/04/آچار.jpg",
+      "name": "آچار",
+      "alt": ""
+    },
+    "categories": [
+      {
+        "id": 828,
+        "name": "آچار اتصالات پلی اتیلن",
+        "slug": "%d8%a2%da%86%d8%a7%d8%b1-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/%d9%84%d9%88%d8%a7%d8%b2%d9%85-%d8%ac%d8%a7%d9%86%d8%a8%db%8c/%d8%a2%da%86%d8%a7%d8%b1-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/"
+      },
+      {
+        "id": 789,
+        "name": "تجهیزات و لوازم کشاورزی",
+        "slug": "agricultural-equipment-supplies",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/"
+      },
+      {
+        "id": 727,
+        "name": "لوازم جانبی",
+        "slug": "%d9%84%d9%88%d8%a7%d8%b2%d9%85-%d8%ac%d8%a7%d9%86%d8%a8%db%8c",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/%d9%84%d9%88%d8%a7%d8%b2%d9%85-%d8%ac%d8%a7%d9%86%d8%a8%db%8c/"
+      }
+    ],
+    "tags": [],
+    "brands": [
+      {
+        "id": 584,
+        "name": "زلال رود اتصال(zolalrodetesal)",
+        "slug": "%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84",
+        "link": "https://keshavarz20.com/product_brand/%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84/"
+      }
+    ],
+    "attributes": [],
+    "related_endpoint": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=135856&per_page=10"
+  },
+  {
+    "id": 140373,
+    "name": "اتصال ماده آبلوله 110 میلیمتر",
+    "sku": "42021100",
+    "permalink": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+    "type": "simple",
+    "image": {
+      "id": 139860,
+      "src": "https://keshavarz20.com/wp-content/uploads/2023/03/10106320000-1.jpg",
+      "name": "اتصال ماده آبلوله 63 میلیمتر",
+      "alt": "کشاورز بیست (keshavarz20.com) - اتصال ماده آبلوله 63 میلیمتر"
+    },
+    "categories": [
+      {
+        "id": 769,
+        "name": "اتصال یکسر ماده پلی اتیلن",
+        "slug": "polyethylene-female-adapter",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/other-polyethylene-compression-fittings/polyethylene-female-adapter/"
+      },
+      {
+        "id": 790,
+        "name": "اتصالات پلی اتیلن",
+        "slug": "polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/"
+      },
+      {
+        "id": 791,
+        "name": "پلی اتیلن پیچی",
+        "slug": "compression-polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/"
+      },
+      {
+        "id": 789,
+        "name": "تجهیزات و لوازم کشاورزی",
+        "slug": "agricultural-equipment-supplies",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/"
+      },
+      {
+        "id": 767,
+        "name": "سایر اتصالات پلی اتیلن پیچی",
+        "slug": "other-polyethylene-compression-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/other-polyethylene-compression-fittings/"
+      },
+      {
+        "id": 724,
+        "name": "محصولات کشاورزی",
+        "slug": "%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+        "link": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+      }
+    ],
+    "tags": [
+      {
+        "id": 657,
+        "name": "پلی رود،شیر توپی،انشعاب،قطره ای،قطره چکان،رابط،کمربند،شیر دو سر نر، شیر دو سر ماده،رایزر،لوازم آبیاری،تیپ،لوله",
+        "slug": "%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1",
+        "link": "https://keshavarz20.com/product-tag/%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1/"
+      }
+    ],
+    "brands": [
+      {
+        "id": 660,
+        "name": "آب لوله بسپار (Ablooleh baspar)",
+        "slug": "%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1",
+        "link": "https://keshavarz20.com/product_brand/%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1/"
+      }
+    ],
+    "attributes": [],
+    "related_endpoint": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=140373&per_page=10"
+  },
+  {
+    "id": 140374,
+    "name": "اتصال ماده آبلوله 3× 90",
+    "sku": "10109020000",
+    "permalink": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-3-x-90/",
+    "type": "simple",
+    "image": {
+      "id": 139865,
+      "src": "https://keshavarz20.com/wp-content/uploads/2023/03/10111040000-1.jpg",
+      "name": "اتصال ماده آبلوله 2 × 75",
+      "alt": "کشاورز بیست (keshavarz20.com) - اتصال ماده آبلوله 2 × 75"
+    },
+    "categories": [
+      {
+        "id": 769,
+        "name": "اتصال یکسر ماده پلی اتیلن",
+        "slug": "polyethylene-female-adapter",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/other-polyethylene-compression-fittings/polyethylene-female-adapter/"
+      },
+      {
+        "id": 790,
+        "name": "اتصالات پلی اتیلن",
+        "slug": "polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/"
+      },
+      {
+        "id": 791,
+        "name": "پلی اتیلن پیچی",
+        "slug": "compression-polyethylene-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/"
+      },
+      {
+        "id": 789,
+        "name": "تجهیزات و لوازم کشاورزی",
+        "slug": "agricultural-equipment-supplies",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/"
+      },
+      {
+        "id": 767,
+        "name": "سایر اتصالات پلی اتیلن پیچی",
+        "slug": "other-polyethylene-compression-fittings",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/other-polyethylene-compression-fittings/"
+      },
+      {
+        "id": 724,
+        "name": "محصولات کشاورزی",
+        "slug": "%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+        "link": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+      }
+    ],
+    "tags": [
+      {
+        "id": 657,
+        "name": "پلی رود،شیر توپی،انشعاب،قطره ای،قطره چکان،رابط،کمربند،شیر دو سر نر، شیر دو سر ماده،رایزر،لوازم آبیاری،تیپ،لوله",
+        "slug": "%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1",
+        "link": "https://keshavarz20.com/product-tag/%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af%d8%8c%d8%b4%db%8c%d8%b1-%d8%aa%d9%88%d9%be%db%8c%d8%8c%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8%d8%8c%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c%d8%8c%d9%82%d8%b7%d8%b1/"
+      }
+    ],
+    "brands": [
+      {
+        "id": 660,
+        "name": "آب لوله بسپار (Ablooleh baspar)",
+        "slug": "%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1",
+        "link": "https://keshavarz20.com/product_brand/%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1/"
+      },
+      {
+        "id": 658,
+        "name": "پلی رود اتصال( Poliroodetesal)",
+        "slug": "%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84",
+        "link": "https://keshavarz20.com/product_brand/%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84/"
+      }
+    ],
+    "attributes": [],
+    "related_endpoint": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=140374&per_page=10"
+  },
+  {
+    "id": 141515,
+    "name": "آبپاش پلیمری تنظیمی ویسپار ۳/۴ اینچ",
+    "sku": "140010140",
+    "permalink": "https://keshavarz20.com/product/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%aa%d9%86%d8%b8%db%8c%d9%85%db%8c-3-4-%d8%a7%db%8c%d9%86%da%86-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1/",
+    "type": "simple",
+    "image": {
+      "id": 141522,
+      "src": "https://keshavarz20.com/wp-content/uploads/2024/07/abpash-tanzimi-3.4.keshavarz20.jpg",
+      "name": "آبپاش تنظیمی ویسپار ۳/۴ اینچ",
+      "alt": "آبپاش پلیمری تنظیمی ویسپار ۳/۴ اینچ"
+    },
+    "categories": [
+      {
+        "id": 826,
+        "name": "آبیاری بارانی و آبپاش",
+        "slug": "sprinkler-irrigation",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/irrigation-equipment/sprinkler-irrigation/"
+      },
+      {
+        "id": 789,
+        "name": "تجهیزات و لوازم کشاورزی",
+        "slug": "agricultural-equipment-supplies",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/"
+      },
+      {
+        "id": 730,
+        "name": "لوازم آبیاری",
+        "slug": "irrigation-equipment",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/irrigation-equipment/"
+      }
+    ],
+    "tags": [
+      {
+        "id": 1287,
+        "name": "آبپاش ۳/۴ اینچ",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%db%b3-%db%b4-%d8%a7%db%8c%d9%86%da%86",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%db%b3-%db%b4-%d8%a7%db%8c%d9%86%da%86/"
+      },
+      {
+        "id": 1273,
+        "name": "آبپاش آبیاری بارانی",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c/"
+      },
+      {
+        "id": 1275,
+        "name": "آبپاش باغ",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a8%d8%a7%d8%ba",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a8%d8%a7%d8%ba/"
+      },
+      {
+        "id": 1285,
+        "name": "آبپاش پلیمری",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c/"
+      },
+      {
+        "id": 1284,
+        "name": "آبپاش پلیمری تنظیمی ویسپار",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%aa%d9%86%d8%b8%db%8c%d9%85%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%aa%d9%86%d8%b8%db%8c%d9%85%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1/"
+      },
+      {
+        "id": 1286,
+        "name": "آبپاش تنظیمی",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%aa%d9%86%d8%b8%db%8c%d9%85%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%aa%d9%86%d8%b8%db%8c%d9%85%db%8c/"
+      },
+      {
+        "id": 1289,
+        "name": "آبپاش شعاع ۱۵ متر",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%b4%d8%b9%d8%a7%d8%b9-%db%b1%db%b5-%d9%85%d8%aa%d8%b1",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%b4%d8%b9%d8%a7%d8%b9-%db%b1%db%b5-%d9%85%d8%aa%d8%b1/"
+      },
+      {
+        "id": 1288,
+        "name": "آبپاش ضربه‌ای",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%b6%d8%b1%d8%a8%d9%87%d8%a7%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%b6%d8%b1%d8%a8%d9%87%d8%a7%db%8c/"
+      },
+      {
+        "id": 1277,
+        "name": "آبپاش فضای سبز",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%81%d8%b6%d8%a7%db%8c-%d8%b3%d8%a8%d8%b2",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%81%d8%b6%d8%a7%db%8c-%d8%b3%d8%a8%d8%b2/"
+      },
+      {
+        "id": 1274,
+        "name": "آبپاش کشاورزی",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+      },
+      {
+        "id": 1276,
+        "name": "آبپاش مزرعه",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%85%d8%b2%d8%b1%d8%b9%d9%87",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%85%d8%b2%d8%b1%d8%b9%d9%87/"
+      },
+      {
+        "id": 1282,
+        "name": "تجهیزات آبیاری بارانی",
+        "slug": "%d8%aa%d8%ac%d9%87%db%8c%d8%b2%d8%a7%d8%aa-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%aa%d8%ac%d9%87%db%8c%d8%b2%d8%a7%d8%aa-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c/"
+      },
+      {
+        "id": 1290,
+        "name": "خرید آبپاش پلیمری",
+        "slug": "%d8%ae%d8%b1%db%8c%d8%af-%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%ae%d8%b1%db%8c%d8%af-%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c/"
+      },
+      {
+        "id": 1283,
+        "name": "سیستم آبیاری بارانی",
+        "slug": "%d8%b3%db%8c%d8%b3%d8%aa%d9%85-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%b3%db%8c%d8%b3%d8%aa%d9%85-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c/"
+      },
+      {
+        "id": 1291,
+        "name": "قیمت آبپاش تنظیمی",
+        "slug": "%d9%82%db%8c%d9%85%d8%aa-%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%aa%d9%86%d8%b8%db%8c%d9%85%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d9%82%db%8c%d9%85%d8%aa-%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%aa%d9%86%d8%b8%db%8c%d9%85%db%8c/"
+      }
+    ],
+    "brands": [
+      {
+        "id": 660,
+        "name": "آب لوله بسپار (Ablooleh baspar)",
+        "slug": "%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1",
+        "link": "https://keshavarz20.com/product_brand/%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1/"
+      }
+    ],
+    "attributes": [],
+    "related_endpoint": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=141515&per_page=10"
+  },
+  {
+    "id": 141516,
+    "name": "آبپاش پلیمری تنظیمی ویسپار ۱ اینچ",
+    "sku": "140010142",
+    "permalink": "https://keshavarz20.com/product/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%aa%d9%86%d8%b8%db%8c%d9%85%db%8c-1-%d8%a7%db%8c%d9%86%da%86-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1/",
+    "type": "simple",
+    "image": {
+      "id": 141521,
+      "src": "https://keshavarz20.com/wp-content/uploads/2024/07/abpash-tanzimi-1.keshavarz20.jpg",
+      "name": "آبپاش تنظیمی ویسپار ۱ اینچ",
+      "alt": "آبپاش پلیمری تنظیمی ویسپار ۱ اینچ"
+    },
+    "categories": [
+      {
+        "id": 826,
+        "name": "آبیاری بارانی و آبپاش",
+        "slug": "sprinkler-irrigation",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/irrigation-equipment/sprinkler-irrigation/"
+      },
+      {
+        "id": 789,
+        "name": "تجهیزات و لوازم کشاورزی",
+        "slug": "agricultural-equipment-supplies",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/"
+      },
+      {
+        "id": 730,
+        "name": "لوازم آبیاری",
+        "slug": "irrigation-equipment",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/irrigation-equipment/"
+      }
+    ],
+    "tags": [
+      {
+        "id": 1294,
+        "name": "آبپاش ۱ اینچ",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%db%b1-%d8%a7%db%8c%d9%86%da%86",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%db%b1-%d8%a7%db%8c%d9%86%da%86/"
+      },
+      {
+        "id": 1273,
+        "name": "آبپاش آبیاری بارانی",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c/"
+      },
+      {
+        "id": 1275,
+        "name": "آبپاش باغ",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a8%d8%a7%d8%ba",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a8%d8%a7%d8%ba/"
+      },
+      {
+        "id": 1292,
+        "name": "آبپاش پلیمری ۱ اینچ",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%db%b1-%d8%a7%db%8c%d9%86%da%86",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%db%b1-%d8%a7%db%8c%d9%86%da%86/"
+      },
+      {
+        "id": 1284,
+        "name": "آبپاش پلیمری تنظیمی ویسپار",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%aa%d9%86%d8%b8%db%8c%d9%85%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%aa%d9%86%d8%b8%db%8c%d9%85%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1/"
+      },
+      {
+        "id": 1293,
+        "name": "آبپاش تنظیمی ۱ اینچ",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%aa%d9%86%d8%b8%db%8c%d9%85%db%8c-%db%b1-%d8%a7%db%8c%d9%86%da%86",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%aa%d9%86%d8%b8%db%8c%d9%85%db%8c-%db%b1-%d8%a7%db%8c%d9%86%da%86/"
+      },
+      {
+        "id": 1289,
+        "name": "آبپاش شعاع ۱۵ متر",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%b4%d8%b9%d8%a7%d8%b9-%db%b1%db%b5-%d9%85%d8%aa%d8%b1",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%b4%d8%b9%d8%a7%d8%b9-%db%b1%db%b5-%d9%85%d8%aa%d8%b1/"
+      },
+      {
+        "id": 1288,
+        "name": "آبپاش ضربه‌ای",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%b6%d8%b1%d8%a8%d9%87%d8%a7%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%b6%d8%b1%d8%a8%d9%87%d8%a7%db%8c/"
+      },
+      {
+        "id": 1277,
+        "name": "آبپاش فضای سبز",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%81%d8%b6%d8%a7%db%8c-%d8%b3%d8%a8%d8%b2",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%81%d8%b6%d8%a7%db%8c-%d8%b3%d8%a8%d8%b2/"
+      },
+      {
+        "id": 1274,
+        "name": "آبپاش کشاورزی",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+      },
+      {
+        "id": 1276,
+        "name": "آبپاش مزرعه",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%85%d8%b2%d8%b1%d8%b9%d9%87",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%85%d8%b2%d8%b1%d8%b9%d9%87/"
+      },
+      {
+        "id": 1282,
+        "name": "تجهیزات آبیاری بارانی",
+        "slug": "%d8%aa%d8%ac%d9%87%db%8c%d8%b2%d8%a7%d8%aa-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%aa%d8%ac%d9%87%db%8c%d8%b2%d8%a7%d8%aa-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c/"
+      },
+      {
+        "id": 1290,
+        "name": "خرید آبپاش پلیمری",
+        "slug": "%d8%ae%d8%b1%db%8c%d8%af-%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%ae%d8%b1%db%8c%d8%af-%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c/"
+      },
+      {
+        "id": 1283,
+        "name": "سیستم آبیاری بارانی",
+        "slug": "%d8%b3%db%8c%d8%b3%d8%aa%d9%85-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%b3%db%8c%d8%b3%d8%aa%d9%85-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c/"
+      },
+      {
+        "id": 1291,
+        "name": "قیمت آبپاش تنظیمی",
+        "slug": "%d9%82%db%8c%d9%85%d8%aa-%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%aa%d9%86%d8%b8%db%8c%d9%85%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d9%82%db%8c%d9%85%d8%aa-%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%aa%d9%86%d8%b8%db%8c%d9%85%db%8c/"
+      }
+    ],
+    "brands": [
+      {
+        "id": 660,
+        "name": "آب لوله بسپار (Ablooleh baspar)",
+        "slug": "%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1",
+        "link": "https://keshavarz20.com/product_brand/%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1/"
+      }
+    ],
+    "attributes": [],
+    "related_endpoint": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=141516&per_page=10"
+  },
+  {
+    "id": 141517,
+    "name": "آبپاش پلیمری تمام دور ویسپار ۳/۴ اینچ",
+    "sku": "140010139",
+    "permalink": "https://keshavarz20.com/product/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%aa%d9%85%d8%a7%d9%85-%d8%af%d9%88%d8%b1-3-4-%d8%a7%db%8c%d9%86%da%86-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1/",
+    "type": "simple",
+    "image": {
+      "id": 141520,
+      "src": "https://keshavarz20.com/wp-content/uploads/2024/07/abpash-3.4.keshavarz20.jpg",
+      "name": "آبپاش تمام دور ویسپار ۳/۴ اینچ",
+      "alt": "آبپاش پلیمری تمام دور ویسپار ۳/۴ اینچ"
+    },
+    "categories": [
+      {
+        "id": 826,
+        "name": "آبیاری بارانی و آبپاش",
+        "slug": "sprinkler-irrigation",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/irrigation-equipment/sprinkler-irrigation/"
+      },
+      {
+        "id": 789,
+        "name": "تجهیزات و لوازم کشاورزی",
+        "slug": "agricultural-equipment-supplies",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/"
+      },
+      {
+        "id": 730,
+        "name": "لوازم آبیاری",
+        "slug": "irrigation-equipment",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/irrigation-equipment/"
+      }
+    ],
+    "tags": [
+      {
+        "id": 1287,
+        "name": "آبپاش ۳/۴ اینچ",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%db%b3-%db%b4-%d8%a7%db%8c%d9%86%da%86",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%db%b3-%db%b4-%d8%a7%db%8c%d9%86%da%86/"
+      },
+      {
+        "id": 1272,
+        "name": "آبپاش ۳۶۰ درجه",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%db%b3%db%b6%db%b0-%d8%af%d8%b1%d8%ac%d9%87",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%db%b3%db%b6%db%b0-%d8%af%d8%b1%d8%ac%d9%87/"
+      },
+      {
+        "id": 1273,
+        "name": "آبپاش آبیاری بارانی",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c/"
+      },
+      {
+        "id": 1275,
+        "name": "آبپاش باغ",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a8%d8%a7%d8%ba",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a8%d8%a7%d8%ba/"
+      },
+      {
+        "id": 1296,
+        "name": "آبپاش پلیمری ۳/۴ اینچ",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%db%b3-%db%b4-%d8%a7%db%8c%d9%86%da%86",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%db%b3-%db%b4-%d8%a7%db%8c%d9%86%da%86/"
+      },
+      {
+        "id": 1295,
+        "name": "آبپاش پلیمری تمام دور ویسپار",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%aa%d9%85%d8%a7%d9%85-%d8%af%d9%88%d8%b1-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%aa%d9%85%d8%a7%d9%85-%d8%af%d9%88%d8%b1-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1/"
+      },
+      {
+        "id": 1271,
+        "name": "آبپاش تمام دور",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%aa%d9%85%d8%a7%d9%85-%d8%af%d9%88%d8%b1",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%aa%d9%85%d8%a7%d9%85-%d8%af%d9%88%d8%b1/"
+      },
+      {
+        "id": 1289,
+        "name": "آبپاش شعاع ۱۵ متر",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%b4%d8%b9%d8%a7%d8%b9-%db%b1%db%b5-%d9%85%d8%aa%d8%b1",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%b4%d8%b9%d8%a7%d8%b9-%db%b1%db%b5-%d9%85%d8%aa%d8%b1/"
+      },
+      {
+        "id": 1288,
+        "name": "آبپاش ضربه‌ای",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%b6%d8%b1%d8%a8%d9%87%d8%a7%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%b6%d8%b1%d8%a8%d9%87%d8%a7%db%8c/"
+      },
+      {
+        "id": 1277,
+        "name": "آبپاش فضای سبز",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%81%d8%b6%d8%a7%db%8c-%d8%b3%d8%a8%d8%b2",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%81%d8%b6%d8%a7%db%8c-%d8%b3%d8%a8%d8%b2/"
+      },
+      {
+        "id": 1274,
+        "name": "آبپاش کشاورزی",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+      },
+      {
+        "id": 1276,
+        "name": "آبپاش مزرعه",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%85%d8%b2%d8%b1%d8%b9%d9%87",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%85%d8%b2%d8%b1%d8%b9%d9%87/"
+      },
+      {
+        "id": 1282,
+        "name": "تجهیزات آبیاری بارانی",
+        "slug": "%d8%aa%d8%ac%d9%87%db%8c%d8%b2%d8%a7%d8%aa-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%aa%d8%ac%d9%87%db%8c%d8%b2%d8%a7%d8%aa-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c/"
+      },
+      {
+        "id": 1290,
+        "name": "خرید آبپاش پلیمری",
+        "slug": "%d8%ae%d8%b1%db%8c%d8%af-%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%ae%d8%b1%db%8c%d8%af-%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c/"
+      },
+      {
+        "id": 1281,
+        "name": "قیمت آبپاش تمام دور",
+        "slug": "%d9%82%db%8c%d9%85%d8%aa-%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%aa%d9%85%d8%a7%d9%85-%d8%af%d9%88%d8%b1",
+        "link": "https://keshavarz20.com/product-tag/%d9%82%db%8c%d9%85%d8%aa-%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%aa%d9%85%d8%a7%d9%85-%d8%af%d9%88%d8%b1/"
+      }
+    ],
+    "brands": [
+      {
+        "id": 660,
+        "name": "آب لوله بسپار (Ablooleh baspar)",
+        "slug": "%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1",
+        "link": "https://keshavarz20.com/product_brand/%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1/"
+      }
+    ],
+    "attributes": [],
+    "related_endpoint": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=141517&per_page=10"
+  },
+  {
+    "id": 141518,
+    "name": "آبپاش پلیمری تمام دور ویسپار ۱ اینچ",
+    "sku": "140010141",
+    "permalink": "https://keshavarz20.com/product/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%aa%d9%85%d8%a7%d9%85-%d8%af%d9%88%d8%b1-1-%d8%a7%db%8c%d9%86%da%86-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1/",
+    "type": "simple",
+    "image": {
+      "id": 141519,
+      "src": "https://keshavarz20.com/wp-content/uploads/2024/07/abpash-1.keshavarz20.jpg",
+      "name": "آبپاش تمام دور ویسپار ۱ اینچ",
+      "alt": "آبپاش پلیمری تمام دور ویسپار ۱ اینچ"
+    },
+    "categories": [
+      {
+        "id": 826,
+        "name": "آبیاری بارانی و آبپاش",
+        "slug": "sprinkler-irrigation",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/irrigation-equipment/sprinkler-irrigation/"
+      },
+      {
+        "id": 789,
+        "name": "تجهیزات و لوازم کشاورزی",
+        "slug": "agricultural-equipment-supplies",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/"
+      },
+      {
+        "id": 730,
+        "name": "لوازم آبیاری",
+        "slug": "irrigation-equipment",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/irrigation-equipment/"
+      }
+    ],
+    "tags": [
+      {
+        "id": 1294,
+        "name": "آبپاش ۱ اینچ",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%db%b1-%d8%a7%db%8c%d9%86%da%86",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%db%b1-%d8%a7%db%8c%d9%86%da%86/"
+      },
+      {
+        "id": 1272,
+        "name": "آبپاش ۳۶۰ درجه",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%db%b3%db%b6%db%b0-%d8%af%d8%b1%d8%ac%d9%87",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%db%b3%db%b6%db%b0-%d8%af%d8%b1%d8%ac%d9%87/"
+      },
+      {
+        "id": 1273,
+        "name": "آبپاش آبیاری بارانی",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c/"
+      },
+      {
+        "id": 1275,
+        "name": "آبپاش باغ",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a8%d8%a7%d8%ba",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a8%d8%a7%d8%ba/"
+      },
+      {
+        "id": 1292,
+        "name": "آبپاش پلیمری ۱ اینچ",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%db%b1-%d8%a7%db%8c%d9%86%da%86",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%db%b1-%d8%a7%db%8c%d9%86%da%86/"
+      },
+      {
+        "id": 1295,
+        "name": "آبپاش پلیمری تمام دور ویسپار",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%aa%d9%85%d8%a7%d9%85-%d8%af%d9%88%d8%b1-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%aa%d9%85%d8%a7%d9%85-%d8%af%d9%88%d8%b1-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1/"
+      },
+      {
+        "id": 1271,
+        "name": "آبپاش تمام دور",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%aa%d9%85%d8%a7%d9%85-%d8%af%d9%88%d8%b1",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%aa%d9%85%d8%a7%d9%85-%d8%af%d9%88%d8%b1/"
+      },
+      {
+        "id": 1289,
+        "name": "آبپاش شعاع ۱۵ متر",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%b4%d8%b9%d8%a7%d8%b9-%db%b1%db%b5-%d9%85%d8%aa%d8%b1",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%b4%d8%b9%d8%a7%d8%b9-%db%b1%db%b5-%d9%85%d8%aa%d8%b1/"
+      },
+      {
+        "id": 1288,
+        "name": "آبپاش ضربه‌ای",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%b6%d8%b1%d8%a8%d9%87%d8%a7%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%b6%d8%b1%d8%a8%d9%87%d8%a7%db%8c/"
+      },
+      {
+        "id": 1277,
+        "name": "آبپاش فضای سبز",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%81%d8%b6%d8%a7%db%8c-%d8%b3%d8%a8%d8%b2",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%81%d8%b6%d8%a7%db%8c-%d8%b3%d8%a8%d8%b2/"
+      },
+      {
+        "id": 1274,
+        "name": "آبپاش کشاورزی",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+      },
+      {
+        "id": 1276,
+        "name": "آبپاش مزرعه",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%85%d8%b2%d8%b1%d8%b9%d9%87",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%85%d8%b2%d8%b1%d8%b9%d9%87/"
+      },
+      {
+        "id": 1282,
+        "name": "تجهیزات آبیاری بارانی",
+        "slug": "%d8%aa%d8%ac%d9%87%db%8c%d8%b2%d8%a7%d8%aa-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%aa%d8%ac%d9%87%db%8c%d8%b2%d8%a7%d8%aa-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c/"
+      },
+      {
+        "id": 1290,
+        "name": "خرید آبپاش پلیمری",
+        "slug": "%d8%ae%d8%b1%db%8c%d8%af-%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%ae%d8%b1%db%8c%d8%af-%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c/"
+      },
+      {
+        "id": 1281,
+        "name": "قیمت آبپاش تمام دور",
+        "slug": "%d9%82%db%8c%d9%85%d8%aa-%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%aa%d9%85%d8%a7%d9%85-%d8%af%d9%88%d8%b1",
+        "link": "https://keshavarz20.com/product-tag/%d9%82%db%8c%d9%85%d8%aa-%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%aa%d9%85%d8%a7%d9%85-%d8%af%d9%88%d8%b1/"
+      }
+    ],
+    "brands": [
+      {
+        "id": 660,
+        "name": "آب لوله بسپار (Ablooleh baspar)",
+        "slug": "%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1",
+        "link": "https://keshavarz20.com/product_brand/%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1/"
+      }
+    ],
+    "attributes": [],
+    "related_endpoint": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=141518&per_page=10"
+  },
+  {
+    "id": 141523,
+    "name": "آبپاش آلومینیوم تمام دور پایا ۳۶۰ درجه",
+    "sku": "140010107",
+    "permalink": "https://keshavarz20.com/product/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a2%d9%84%d9%88%d9%85%db%8c%d9%86%db%8c%d9%88%d9%85-%d8%aa%d9%85%d8%a7%d9%85-%d8%af%d9%88%d8%b1-%d9%be%d8%a7%db%8c%d8%a7/",
+    "type": "simple",
+    "image": {
+      "id": 141524,
+      "src": "https://keshavarz20.com/wp-content/uploads/2024/07/abpash-felezi-.keshavarz20.jpg",
+      "name": "آبپاش آلومینیومی تمام دور پایا",
+      "alt": "آبپاش آلومینیوم تمام دور پایا ۳۶۰ درجه"
+    },
+    "categories": [
+      {
+        "id": 826,
+        "name": "آبیاری بارانی و آبپاش",
+        "slug": "sprinkler-irrigation",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/irrigation-equipment/sprinkler-irrigation/"
+      },
+      {
+        "id": 789,
+        "name": "تجهیزات و لوازم کشاورزی",
+        "slug": "agricultural-equipment-supplies",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/"
+      },
+      {
+        "id": 730,
+        "name": "لوازم آبیاری",
+        "slug": "irrigation-equipment",
+        "link": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/irrigation-equipment/"
+      }
+    ],
+    "tags": [
+      {
+        "id": 1272,
+        "name": "آبپاش ۳۶۰ درجه",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%db%b3%db%b6%db%b0-%d8%af%d8%b1%d8%ac%d9%87",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%db%b3%db%b6%db%b0-%d8%af%d8%b1%d8%ac%d9%87/"
+      },
+      {
+        "id": 1278,
+        "name": "آبپاش ۵ اتمسفر",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%db%b5-%d8%a7%d8%aa%d9%85%d8%b3%d9%81%d8%b1",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%db%b5-%d8%a7%d8%aa%d9%85%d8%b3%d9%81%d8%b1/"
+      },
+      {
+        "id": 1273,
+        "name": "آبپاش آبیاری بارانی",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c/"
+      },
+      {
+        "id": 1269,
+        "name": "آبپاش آلومینیوم تمام دور پایا",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a2%d9%84%d9%88%d9%85%db%8c%d9%86%db%8c%d9%88%d9%85-%d8%aa%d9%85%d8%a7%d9%85-%d8%af%d9%88%d8%b1-%d9%be%d8%a7%db%8c%d8%a7",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a2%d9%84%d9%88%d9%85%db%8c%d9%86%db%8c%d9%88%d9%85-%d8%aa%d9%85%d8%a7%d9%85-%d8%af%d9%88%d8%b1-%d9%be%d8%a7%db%8c%d8%a7/"
+      },
+      {
+        "id": 1270,
+        "name": "آبپاش آلومینیومی",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a2%d9%84%d9%88%d9%85%db%8c%d9%86%db%8c%d9%88%d9%85%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a2%d9%84%d9%88%d9%85%db%8c%d9%86%db%8c%d9%88%d9%85%db%8c/"
+      },
+      {
+        "id": 1275,
+        "name": "آبپاش باغ",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a8%d8%a7%d8%ba",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a8%d8%a7%d8%ba/"
+      },
+      {
+        "id": 1271,
+        "name": "آبپاش تمام دور",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%aa%d9%85%d8%a7%d9%85-%d8%af%d9%88%d8%b1",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%aa%d9%85%d8%a7%d9%85-%d8%af%d9%88%d8%b1/"
+      },
+      {
+        "id": 1279,
+        "name": "آبپاش شعاع ۲۵ متر",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%b4%d8%b9%d8%a7%d8%b9-%db%b2%db%b5-%d9%85%d8%aa%d8%b1",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%b4%d8%b9%d8%a7%d8%b9-%db%b2%db%b5-%d9%85%d8%aa%d8%b1/"
+      },
+      {
+        "id": 1277,
+        "name": "آبپاش فضای سبز",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%81%d8%b6%d8%a7%db%8c-%d8%b3%d8%a8%d8%b2",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%81%d8%b6%d8%a7%db%8c-%d8%b3%d8%a8%d8%b2/"
+      },
+      {
+        "id": 1274,
+        "name": "آبپاش کشاورزی",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/"
+      },
+      {
+        "id": 1276,
+        "name": "آبپاش مزرعه",
+        "slug": "%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%85%d8%b2%d8%b1%d8%b9%d9%87",
+        "link": "https://keshavarz20.com/product-tag/%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d9%85%d8%b2%d8%b1%d8%b9%d9%87/"
+      },
+      {
+        "id": 1282,
+        "name": "تجهیزات آبیاری بارانی",
+        "slug": "%d8%aa%d8%ac%d9%87%db%8c%d8%b2%d8%a7%d8%aa-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%aa%d8%ac%d9%87%db%8c%d8%b2%d8%a7%d8%aa-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c/"
+      },
+      {
+        "id": 1280,
+        "name": "خرید آبپاش آلومینیومی",
+        "slug": "%d8%ae%d8%b1%db%8c%d8%af-%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a2%d9%84%d9%88%d9%85%db%8c%d9%86%db%8c%d9%88%d9%85%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%ae%d8%b1%db%8c%d8%af-%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%a2%d9%84%d9%88%d9%85%db%8c%d9%86%db%8c%d9%88%d9%85%db%8c/"
+      },
+      {
+        "id": 1283,
+        "name": "سیستم آبیاری بارانی",
+        "slug": "%d8%b3%db%8c%d8%b3%d8%aa%d9%85-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c",
+        "link": "https://keshavarz20.com/product-tag/%d8%b3%db%8c%d8%b3%d8%aa%d9%85-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c/"
+      },
+      {
+        "id": 1281,
+        "name": "قیمت آبپاش تمام دور",
+        "slug": "%d9%82%db%8c%d9%85%d8%aa-%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%aa%d9%85%d8%a7%d9%85-%d8%af%d9%88%d8%b1",
+        "link": "https://keshavarz20.com/product-tag/%d9%82%db%8c%d9%85%d8%aa-%d8%a2%d8%a8%d9%be%d8%a7%d8%b4-%d8%aa%d9%85%d8%a7%d9%85-%d8%af%d9%88%d8%b1/"
+      }
+    ],
+    "brands": [
+      {
+        "id": 660,
+        "name": "آب لوله بسپار (Ablooleh baspar)",
+        "slug": "%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1",
+        "link": "https://keshavarz20.com/product_brand/%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1/"
+      }
+    ],
+    "attributes": [],
+    "related_endpoint": "https://keshavarz20.com/wp-json/wc/store/v1/products?related=141523&per_page=10"
+  }
+]
