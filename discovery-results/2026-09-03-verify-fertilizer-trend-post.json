@@ -1,0 +1,6 @@
+{
+  "http_code": 200,
+  "request_file": "discovery/2026-09-03-verify-fertilizer-trend-post.json",
+  "path": "/wp-json/wp/v2/posts?slug=smart-fertilizer-use-efficiency-iran-1405&_fields=id,status,slug,link,title,excerpt,featured_media,modified,yoast_head_json",
+  "response": []
+}
