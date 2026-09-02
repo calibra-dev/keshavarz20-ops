@@ -1,0 +1,48 @@
+name: Live Product Related Discovery
+
+on:
+  push:
+    paths:
+      - 'live-product-related-discovery/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Search live store products
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p live-product-related-discovery-results
+          for spec in $(git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'live-product-related-discovery/*.json'); do
+            name=$(basename "$spec" .json)
+            jq -c '.queries[]' "$spec" | while IFS= read -r q; do
+              key=$(jq -r '.key' <<<"$q")
+              term=$(jq -r '.term' <<<"$q")
+              curl -fsS --connect-timeout 20 --max-time 60 -G \
+                'https://keshavarz20.com/wp-json/wc/store/v1/products' \
+                --data-urlencode "search=${term}" --data-urlencode 'per_page=20' \
+                -o "/tmp/${key}.json"
+              jq --arg key "$key" --arg term "$term" '{key:$key,term:$term,items:map({id,name,permalink,sku,categories:(.categories//[]|map({id,name})),brands:(.brands//[]|map({id,name})),image:(if ((.images//[])|length)>0 then {id:.images[0].id,name:.images[0].name,alt:.images[0].alt} else null end)})}' "/tmp/${key}.json" > "/tmp/${key}.out.json"
+            done
+            jq -s '.' /tmp/*.out.json > "live-product-related-discovery-results/${name}.json"
+            rm -f /tmp/*.out.json
+          done
+      - name: Commit discovery
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- live-product-related-discovery-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-discovery-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add live-product-related-discovery-results/
+          git commit -m 'discovery: record live related-product candidates'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
