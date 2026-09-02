@@ -1,0 +1,17 @@
+{
+  "http_code": 200,
+  "request_file": "full-ops/2026-09-03-health-site-settings.json",
+  "response": {
+    "ok": true,
+    "mode": "list",
+    "resource": "site_setting",
+    "before": {
+      "blogname": "کشاورز بیست",
+      "blogdescription": "تأمین معتبر، راهنمای انتخاب و خرید مطمئن کشاورزی",
+      "show_on_front": "page",
+      "page_on_front": "644",
+      "page_for_posts": "0",
+      "posts_per_page": "10"
+    }
+  }
+}
