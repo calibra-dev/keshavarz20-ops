@@ -1,0 +1,21 @@
+{
+  "http_code": 200,
+  "request_file": "media-ops/2026-09-03-fertilizer-efficiency-hero-webp.json",
+  "response": {
+    "ok": true,
+    "mode": "create",
+    "resource": "attachment",
+    "after": {
+      "id": 143903,
+      "url": "https://keshavarz20.com/wp-content/uploads/2026/09/keshavarz20-smart-fertilizer-efficiency-1405-scaled.webp",
+      "mime_type": "image/webp",
+      "title": "مصرف هوشمند کود و افزایش کارایی نهاده",
+      "caption": "انتخاب و مصرف کود بر پایه نیاز واقعی گیاه، آزمون خاک و مدیریت دقیق",
+      "description": "تصویر شاخص اختصاصی کشاورز بیست برای راهنمای مصرف هوشمند کود و افزایش کارایی نهاده؛ صحنه واقعی مزرعه با نمونه خاک و اندازه‌گیری کود، بدون نوشته یا برند روی تصویر.",
+      "alt": "مدیریت هوشمند مصرف کود با بررسی خاک و اندازه‌گیری دقیق نهاده در مزرعه",
+      "parent": 0,
+      "width": 2560,
+      "height": 1429
+    }
+  }
+}
