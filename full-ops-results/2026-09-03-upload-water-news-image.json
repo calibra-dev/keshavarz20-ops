@@ -1,0 +1,21 @@
+{
+  "http_code": 200,
+  "request_file": "full-ops/2026-09-03-upload-water-news-image.json",
+  "response": {
+    "ok": true,
+    "mode": "create",
+    "resource": "attachment",
+    "after": {
+      "id": 143904,
+      "url": "https://keshavarz20.com/wp-content/uploads/2026/09/keshavarz20-smart-irrigation-water-fars-1405.jpg",
+      "mime_type": "image/jpeg",
+      "title": "آبیاری هوشمند و مدیریت آب در کشاورزی ایران",
+      "caption": "تصویر اختصاصی کشاورز بیست برای تحلیل آبیاری هوشمند و مدیریت آب",
+      "description": "تصویر شاخص اختصاصی برای خبر و تحلیل کشاورز بیست درباره کاهش مصرف آب، آبیاری هوشمند و سازگاری کشاورزی با کم‌آبی.",
+      "alt": "مزرعه کشاورزی با سامانه آبیاری هوشمند و پنل خورشیدی برای مدیریت مصرف آب",
+      "parent": 0,
+      "width": null,
+      "height": null
+    }
+  }
+}
