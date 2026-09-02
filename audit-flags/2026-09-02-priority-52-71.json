@@ -1,0 +1,579 @@
+{
+  "request_file": "audit-summary/2026-09-02-priority-52-71.json",
+  "count": 20,
+  "products": [
+    {
+      "result_file": "ops-v2-results/2026-09-02-p52-141523.json",
+      "id": 141523,
+      "title": "آبپاش آلومینیوم تمام دور پایا ۳۶۰ درجه",
+      "category_ids": [
+        789,
+        730,
+        826
+      ],
+      "metrics": {
+        "content_chars": 6463,
+        "excerpt_chars": 718,
+        "h2": 1,
+        "h3": 13,
+        "site_url_mentions": 0,
+        "yoast_title_chars": 60,
+        "meta_chars": 136,
+        "focuskw_chars": 29
+      },
+      "flags": [],
+      "decision": "keep_content_review_claims"
+    },
+    {
+      "result_file": "ops-v2-results/2026-09-02-p53-141518.json",
+      "id": 141518,
+      "title": "آبپاش پلیمری تمام دور ویسپار ۱ اینچ",
+      "category_ids": [
+        789,
+        730,
+        826
+      ],
+      "metrics": {
+        "content_chars": 7843,
+        "excerpt_chars": 787,
+        "h2": 1,
+        "h3": 14,
+        "site_url_mentions": 0,
+        "yoast_title_chars": 49,
+        "meta_chars": 201,
+        "focuskw_chars": 35
+      },
+      "flags": [
+        "meta_too_long_or_stuffed"
+      ],
+      "decision": "fix_seo_fields_only"
+    },
+    {
+      "result_file": "ops-v2-results/2026-09-02-p54-141517.json",
+      "id": 141517,
+      "title": "آبپاش پلیمری تمام دور ویسپار ۳/۴ اینچ",
+      "category_ids": [
+        789,
+        730,
+        826
+      ],
+      "metrics": {
+        "content_chars": 7632,
+        "excerpt_chars": 746,
+        "h2": 1,
+        "h3": 14,
+        "site_url_mentions": 0,
+        "yoast_title_chars": 51,
+        "meta_chars": 141,
+        "focuskw_chars": 28
+      },
+      "flags": [],
+      "decision": "keep_content_review_claims"
+    },
+    {
+      "result_file": "ops-v2-results/2026-09-02-p55-141516.json",
+      "id": 141516,
+      "title": "آبپاش پلیمری تنظیمی ویسپار ۱ اینچ",
+      "category_ids": [
+        789,
+        730,
+        826
+      ],
+      "metrics": {
+        "content_chars": 7747,
+        "excerpt_chars": 813,
+        "h2": 1,
+        "h3": 14,
+        "site_url_mentions": 0,
+        "yoast_title_chars": 47,
+        "meta_chars": 134,
+        "focuskw_chars": 33
+      },
+      "flags": [],
+      "decision": "keep_content_review_claims"
+    },
+    {
+      "result_file": "ops-v2-results/2026-09-02-p56-141515.json",
+      "id": 141515,
+      "title": "آبپاش پلیمری تنظیمی ویسپار ۳/۴ اینچ",
+      "category_ids": [
+        789,
+        730,
+        826
+      ],
+      "metrics": {
+        "content_chars": 6870,
+        "excerpt_chars": 761,
+        "h2": 1,
+        "h3": 13,
+        "site_url_mentions": 0,
+        "yoast_title_chars": 49,
+        "meta_chars": 136,
+        "focuskw_chars": 26
+      },
+      "flags": [],
+      "decision": "keep_content_review_claims"
+    },
+    {
+      "result_file": "ops-v2-results/2026-09-02-p57-135856.json",
+      "id": 135856,
+      "title": "آچار اتصالات (125-50)",
+      "category_ids": [
+        789,
+        727,
+        828
+      ],
+      "metrics": {
+        "content_chars": 3912,
+        "excerpt_chars": 0,
+        "h2": 0,
+        "h3": 0,
+        "site_url_mentions": 44,
+        "yoast_title_chars": 0,
+        "meta_chars": 987,
+        "focuskw_chars": 190
+      },
+      "flags": [
+        "missing_excerpt",
+        "no_heading_structure",
+        "excessive_site_url_repetition",
+        "missing_yoast_title",
+        "meta_too_long_or_stuffed",
+        "focus_keyword_stuffed"
+      ],
+      "decision": "rebuild_content_and_seo"
+    },
+    {
+      "result_file": "ops-v2-results/2026-09-02-p58-135854.json",
+      "id": 135854,
+      "title": "آچار اتصالات (50-20)",
+      "category_ids": [
+        789,
+        727,
+        828
+      ],
+      "metrics": {
+        "content_chars": 3910,
+        "excerpt_chars": 0,
+        "h2": 0,
+        "h3": 0,
+        "site_url_mentions": 44,
+        "yoast_title_chars": 0,
+        "meta_chars": 986,
+        "focuskw_chars": 190
+      },
+      "flags": [
+        "missing_excerpt",
+        "no_heading_structure",
+        "excessive_site_url_repetition",
+        "missing_yoast_title",
+        "meta_too_long_or_stuffed",
+        "focus_keyword_stuffed"
+      ],
+      "decision": "rebuild_content_and_seo"
+    },
+    {
+      "result_file": "ops-v2-results/2026-09-02-p59-135523.json",
+      "id": 135523,
+      "title": "اتصال زانو مساوی آبلوله پلی اتیلن 20 میلیمتر (1/2 اینچ)",
+      "category_ids": [
+        789,
+        790,
+        791,
+        745,
+        771,
+        724
+      ],
+      "metrics": {
+        "content_chars": 5075,
+        "excerpt_chars": 0,
+        "h2": 0,
+        "h3": 1,
+        "site_url_mentions": 46,
+        "yoast_title_chars": 0,
+        "meta_chars": 1023,
+        "focuskw_chars": 190
+      },
+      "flags": [
+        "missing_excerpt",
+        "excessive_site_url_repetition",
+        "missing_yoast_title",
+        "meta_too_long_or_stuffed",
+        "focus_keyword_stuffed"
+      ],
+      "decision": "rebuild_content_and_seo"
+    },
+    {
+      "result_file": "ops-v2-results/2026-09-02-p60-135525.json",
+      "id": 135525,
+      "title": "اتصال زانو مساوی آبلوله پلی اتیلن 25 میلیمتر (3/4 اینچ)",
+      "category_ids": [
+        789,
+        790,
+        791,
+        745,
+        771,
+        724
+      ],
+      "metrics": {
+        "content_chars": 5075,
+        "excerpt_chars": 0,
+        "h2": 0,
+        "h3": 1,
+        "site_url_mentions": 46,
+        "yoast_title_chars": 0,
+        "meta_chars": 1023,
+        "focuskw_chars": 190
+      },
+      "flags": [
+        "missing_excerpt",
+        "excessive_site_url_repetition",
+        "missing_yoast_title",
+        "meta_too_long_or_stuffed",
+        "focus_keyword_stuffed"
+      ],
+      "decision": "rebuild_content_and_seo"
+    },
+    {
+      "result_file": "ops-v2-results/2026-09-02-p61-135527.json",
+      "id": 135527,
+      "title": "اتصال زانو مساوی پلی اتیلن سایز 32 میلیمتر (1 اینچ)",
+      "category_ids": [
+        789,
+        790,
+        791,
+        745,
+        771,
+        724
+      ],
+      "metrics": {
+        "content_chars": 5075,
+        "excerpt_chars": 0,
+        "h2": 0,
+        "h3": 1,
+        "site_url_mentions": 46,
+        "yoast_title_chars": 0,
+        "meta_chars": 1023,
+        "focuskw_chars": 190
+      },
+      "flags": [
+        "missing_excerpt",
+        "excessive_site_url_repetition",
+        "missing_yoast_title",
+        "meta_too_long_or_stuffed",
+        "focus_keyword_stuffed"
+      ],
+      "decision": "rebuild_content_and_seo"
+    },
+    {
+      "result_file": "ops-v2-results/2026-09-02-p62-135529.json",
+      "id": 135529,
+      "title": "اتصال زانو مساوی پلی اتیلن 50 میلیمتر (1.1/2 اینچ)",
+      "category_ids": [
+        789,
+        790,
+        791,
+        745,
+        771,
+        724
+      ],
+      "metrics": {
+        "content_chars": 5075,
+        "excerpt_chars": 0,
+        "h2": 0,
+        "h3": 1,
+        "site_url_mentions": 46,
+        "yoast_title_chars": 0,
+        "meta_chars": 1023,
+        "focuskw_chars": 190
+      },
+      "flags": [
+        "missing_excerpt",
+        "excessive_site_url_repetition",
+        "missing_yoast_title",
+        "meta_too_long_or_stuffed",
+        "focus_keyword_stuffed"
+      ],
+      "decision": "rebuild_content_and_seo"
+    },
+    {
+      "result_file": "ops-v2-results/2026-09-02-p63-135531.json",
+      "id": 135531,
+      "title": "اتصال زانو مساوی آبلوله پلی اتیلن 63 میلیمتر (2 اینچ)",
+      "category_ids": [
+        789,
+        790,
+        791,
+        745,
+        771,
+        724
+      ],
+      "metrics": {
+        "content_chars": 5075,
+        "excerpt_chars": 0,
+        "h2": 0,
+        "h3": 1,
+        "site_url_mentions": 46,
+        "yoast_title_chars": 0,
+        "meta_chars": 1023,
+        "focuskw_chars": 190
+      },
+      "flags": [
+        "missing_excerpt",
+        "excessive_site_url_repetition",
+        "missing_yoast_title",
+        "meta_too_long_or_stuffed",
+        "focus_keyword_stuffed"
+      ],
+      "decision": "rebuild_content_and_seo"
+    },
+    {
+      "result_file": "ops-v2-results/2026-09-02-p64-135533.json",
+      "id": 135533,
+      "title": "اتصال زانو مساوی پلی اتیلن 90 میلیمتر (3 اینچ)",
+      "category_ids": [
+        789,
+        790,
+        791,
+        745,
+        771,
+        724
+      ],
+      "metrics": {
+        "content_chars": 5075,
+        "excerpt_chars": 0,
+        "h2": 0,
+        "h3": 1,
+        "site_url_mentions": 46,
+        "yoast_title_chars": 0,
+        "meta_chars": 1023,
+        "focuskw_chars": 190
+      },
+      "flags": [
+        "missing_excerpt",
+        "excessive_site_url_repetition",
+        "missing_yoast_title",
+        "meta_too_long_or_stuffed",
+        "focus_keyword_stuffed"
+      ],
+      "decision": "rebuild_content_and_seo"
+    },
+    {
+      "result_file": "ops-v2-results/2026-09-02-p65-135699.json",
+      "id": 135699,
+      "title": "اتصال فلنچدار پلی اتیلن آبلوله 2 × 63 میلیمتر",
+      "category_ids": [
+        789,
+        790,
+        791,
+        767,
+        782,
+        724
+      ],
+      "metrics": {
+        "content_chars": 4854,
+        "excerpt_chars": 0,
+        "h2": 0,
+        "h3": 1,
+        "site_url_mentions": 46,
+        "yoast_title_chars": 0,
+        "meta_chars": 1016,
+        "focuskw_chars": 190
+      },
+      "flags": [
+        "missing_excerpt",
+        "excessive_site_url_repetition",
+        "missing_yoast_title",
+        "meta_too_long_or_stuffed",
+        "focus_keyword_stuffed"
+      ],
+      "decision": "rebuild_content_and_seo"
+    },
+    {
+      "result_file": "ops-v2-results/2026-09-02-p66-135701.json",
+      "id": 135701,
+      "title": "اتصال فلنچدار پلی اتیلن آبلوله 3 × 90 میلیمتر",
+      "category_ids": [
+        789,
+        790,
+        791,
+        767,
+        782,
+        724
+      ],
+      "metrics": {
+        "content_chars": 4854,
+        "excerpt_chars": 0,
+        "h2": 0,
+        "h3": 1,
+        "site_url_mentions": 46,
+        "yoast_title_chars": 0,
+        "meta_chars": 1016,
+        "focuskw_chars": 190
+      },
+      "flags": [
+        "missing_excerpt",
+        "excessive_site_url_repetition",
+        "missing_yoast_title",
+        "meta_too_long_or_stuffed",
+        "focus_keyword_stuffed"
+      ],
+      "decision": "rebuild_content_and_seo"
+    },
+    {
+      "result_file": "ops-v2-results/2026-09-02-p67-140373.json",
+      "id": 140373,
+      "title": "اتصال ماده آبلوله 110 میلیمتر",
+      "category_ids": [
+        789,
+        790,
+        791,
+        767,
+        769,
+        724
+      ],
+      "metrics": {
+        "content_chars": 4903,
+        "excerpt_chars": 0,
+        "h2": 0,
+        "h3": 1,
+        "site_url_mentions": 46,
+        "yoast_title_chars": 0,
+        "meta_chars": 1000,
+        "focuskw_chars": 190
+      },
+      "flags": [
+        "missing_excerpt",
+        "excessive_site_url_repetition",
+        "missing_yoast_title",
+        "meta_too_long_or_stuffed",
+        "focus_keyword_stuffed"
+      ],
+      "decision": "rebuild_content_and_seo"
+    },
+    {
+      "result_file": "ops-v2-results/2026-09-02-p68-135499.json",
+      "id": 135499,
+      "title": "اتصال ماده آبلوله 2 × 75",
+      "category_ids": [
+        789,
+        790,
+        791,
+        767,
+        769,
+        724
+      ],
+      "metrics": {
+        "content_chars": 4888,
+        "excerpt_chars": 0,
+        "h2": 0,
+        "h3": 1,
+        "site_url_mentions": 46,
+        "yoast_title_chars": 0,
+        "meta_chars": 995,
+        "focuskw_chars": 190
+      },
+      "flags": [
+        "missing_excerpt",
+        "excessive_site_url_repetition",
+        "missing_yoast_title",
+        "meta_too_long_or_stuffed",
+        "focus_keyword_stuffed"
+      ],
+      "decision": "rebuild_content_and_seo"
+    },
+    {
+      "result_file": "ops-v2-results/2026-09-02-p69-135483.json",
+      "id": 135483,
+      "title": "اتصال ماده آبلوله 25 میلیمتر",
+      "category_ids": [
+        789,
+        790,
+        791,
+        767,
+        769,
+        724
+      ],
+      "metrics": {
+        "content_chars": 4900,
+        "excerpt_chars": 0,
+        "h2": 0,
+        "h3": 1,
+        "site_url_mentions": 46,
+        "yoast_title_chars": 0,
+        "meta_chars": 999,
+        "focuskw_chars": 190
+      },
+      "flags": [
+        "missing_excerpt",
+        "excessive_site_url_repetition",
+        "missing_yoast_title",
+        "meta_too_long_or_stuffed",
+        "focus_keyword_stuffed"
+      ],
+      "decision": "rebuild_content_and_seo"
+    },
+    {
+      "result_file": "ops-v2-results/2026-09-02-p70-140374.json",
+      "id": 140374,
+      "title": "اتصال ماده آبلوله 3× 90",
+      "category_ids": [
+        789,
+        790,
+        791,
+        767,
+        769,
+        724
+      ],
+      "metrics": {
+        "content_chars": 4888,
+        "excerpt_chars": 0,
+        "h2": 0,
+        "h3": 1,
+        "site_url_mentions": 46,
+        "yoast_title_chars": 0,
+        "meta_chars": 995,
+        "focuskw_chars": 190
+      },
+      "flags": [
+        "missing_excerpt",
+        "excessive_site_url_repetition",
+        "missing_yoast_title",
+        "meta_too_long_or_stuffed",
+        "focus_keyword_stuffed"
+      ],
+      "decision": "rebuild_content_and_seo"
+    },
+    {
+      "result_file": "ops-v2-results/2026-09-02-p71-134980.json",
+      "id": 134980,
+      "title": "اتصال ماده  آبلوله 32 میلیمتر",
+      "category_ids": [
+        789,
+        790,
+        791,
+        767,
+        769,
+        724
+      ],
+      "metrics": {
+        "content_chars": 5006,
+        "excerpt_chars": 0,
+        "h2": 0,
+        "h3": 1,
+        "site_url_mentions": 46,
+        "yoast_title_chars": 0,
+        "meta_chars": 999,
+        "focuskw_chars": 190
+      },
+      "flags": [
+        "missing_excerpt",
+        "excessive_site_url_repetition",
+        "missing_yoast_title",
+        "meta_too_long_or_stuffed",
+        "focus_keyword_stuffed"
+      ],
+      "decision": "rebuild_content_and_seo"
+    }
+  ]
+}
