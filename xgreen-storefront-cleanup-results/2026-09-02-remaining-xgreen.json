@@ -1,0 +1,258 @@
+{
+  "ok": true,
+  "count": 8,
+  "products": [
+    {
+      "id": 142737,
+      "title": "محلول تنظیم‌کننده pH و اصلاح‌کننده آب ارنج ایکس گرین ۱ لیتری (Arrange XGreen)",
+      "changed": true,
+      "before_chars": 36715,
+      "after_chars": 33810,
+      "removed_markers": [
+        "روش تدوین",
+        "محدودیت اطلاعات",
+        "آخرین بازبینی"
+      ],
+      "forbidden_after": [],
+      "before_sha256": "b98e414b040768e3d4996cdd15c49cceab29ff38e9955df4389537646ed9f9af",
+      "after_sha256": "8bd1913fea4d705ef304955a25fdf27842bd53c135c67b049e80b983971cdeb8",
+      "preserved_by_request": [
+        "excerpt",
+        "yoast_title",
+        "yoast_metadesc",
+        "yoast_focuskw",
+        "url",
+        "slug",
+        "price",
+        "regular_price",
+        "sale_price",
+        "stock",
+        "stock_status",
+        "canonical",
+        "robots",
+        "schema",
+        "sku"
+      ]
+    },
+    {
+      "id": 142073,
+      "title": "کود کلات کلسیم ۳۴٪ ایکس گرین ۱ کیلوگرمی (Ca 34% XGreen)",
+      "changed": true,
+      "before_chars": 43068,
+      "after_chars": 39799,
+      "removed_markers": [
+        "روش تدوین",
+        "محدودیت اطلاعات",
+        "آخرین بازبینی",
+        "آخرین بازبینی علمی"
+      ],
+      "forbidden_after": [],
+      "before_sha256": "83be6e0a7b7c1950b736745a547386a2f53e7495bc059c7dda9692dc538c217b",
+      "after_sha256": "4effa48c7982611e2c619df5fc994f9bace66b0b292930db2ba3e8ec22f14aa5",
+      "preserved_by_request": [
+        "excerpt",
+        "yoast_title",
+        "yoast_metadesc",
+        "yoast_focuskw",
+        "url",
+        "slug",
+        "price",
+        "regular_price",
+        "sale_price",
+        "stock",
+        "stock_status",
+        "canonical",
+        "robots",
+        "schema",
+        "sku"
+      ]
+    },
+    {
+      "id": 142029,
+      "title": "کود ماهی مایع فیشر ایکس گرین ۲۰ لیتری (Fisher XGreen)",
+      "changed": true,
+      "before_chars": 15182,
+      "after_chars": 14244,
+      "removed_markers": [
+        "روش تدوین",
+        "آخرین بازبینی"
+      ],
+      "forbidden_after": [],
+      "before_sha256": "f9e24f16432e0ced93435977d675a2ce1c9453509d58be435baa98dbd0490912",
+      "after_sha256": "75cd5af5afe0413a413c1a731d24a86f86784c9eb033fb7659467ef921f4c1b6",
+      "preserved_by_request": [
+        "excerpt",
+        "yoast_title",
+        "yoast_metadesc",
+        "yoast_focuskw",
+        "url",
+        "slug",
+        "price",
+        "regular_price",
+        "sale_price",
+        "stock",
+        "stock_status",
+        "canonical",
+        "robots",
+        "schema",
+        "sku"
+      ]
+    },
+    {
+      "id": 142023,
+      "title": "کود مرغی مایع چیکو ایکس گرین ۲۰ لیتری (Chicko XGreen)",
+      "changed": true,
+      "before_chars": 22350,
+      "after_chars": 20748,
+      "removed_markers": [
+        "روش تدوین",
+        "محدودیت اطلاعات",
+        "آخرین بازبینی"
+      ],
+      "forbidden_after": [],
+      "before_sha256": "13ea1c09f3498b38cb5f18bfd4ee39def191a32c09df1e1330b491cf8a09b49d",
+      "after_sha256": "02a2f71843fb66c0a3324c4f3a5a6a538b774a4e96daccdde55acb95ed779080",
+      "preserved_by_request": [
+        "excerpt",
+        "yoast_title",
+        "yoast_metadesc",
+        "yoast_focuskw",
+        "url",
+        "slug",
+        "price",
+        "regular_price",
+        "sale_price",
+        "stock",
+        "stock_status",
+        "canonical",
+        "robots",
+        "schema",
+        "sku"
+      ]
+    },
+    {
+      "id": 141868,
+      "title": "سورفکتانت غیر یونی و خیس‌کننده فیت ایکس گرین ۲۵۰ سی‌سی (Fit XGreen)",
+      "changed": true,
+      "before_chars": 15541,
+      "after_chars": 14622,
+      "removed_markers": [
+        "روش تدوین",
+        "محدودیت اطلاعات",
+        "آخرین بازبینی"
+      ],
+      "forbidden_after": [],
+      "before_sha256": "76c7a51cfdd2822b996aeb5c1c798922d4a081373dcac657b308edb21a635849",
+      "after_sha256": "89c65ed4b4714a895fff9b86e5a0a8e0e98a99af940e4e2305d033ed75bda083",
+      "preserved_by_request": [
+        "excerpt",
+        "yoast_title",
+        "yoast_metadesc",
+        "yoast_focuskw",
+        "url",
+        "slug",
+        "price",
+        "regular_price",
+        "sale_price",
+        "stock",
+        "stock_status",
+        "canonical",
+        "robots",
+        "schema",
+        "sku"
+      ]
+    },
+    {
+      "id": 141804,
+      "title": "کود مایع فسفیت پتاسیم کینگ ایکس گرین ۱ لیتری (King XGreen)",
+      "changed": true,
+      "before_chars": 17361,
+      "after_chars": 16357,
+      "removed_markers": [
+        "روش تدوین",
+        "آخرین بازبینی"
+      ],
+      "forbidden_after": [],
+      "before_sha256": "8461cc7f928fbaa515aa5382e418c83a8b7c5e624c8d0db8eee1355ca743a2fd",
+      "after_sha256": "5554e753365761d6a9b2a1b6287b3acaa8e7765acdecb5bed5fb713ef49e112a",
+      "preserved_by_request": [
+        "excerpt",
+        "yoast_title",
+        "yoast_metadesc",
+        "yoast_focuskw",
+        "url",
+        "slug",
+        "price",
+        "regular_price",
+        "sale_price",
+        "stock",
+        "stock_status",
+        "canonical",
+        "robots",
+        "schema",
+        "sku"
+      ]
+    },
+    {
+      "id": 140792,
+      "title": "کود کامل مایع 20-20-20 فینال ایکس گرین ۱ لیتری حاوی ریزمغذی و عصاره جلبک دریایی (Final XGreen)",
+      "changed": true,
+      "before_chars": 12982,
+      "after_chars": 12392,
+      "removed_markers": [
+        "مبنای اعداد: کاتالوگ رسمی محصول"
+      ],
+      "forbidden_after": [],
+      "before_sha256": "635fc687524d6ec11098148333a81690492429ad5765171fefdf94b8659e7553",
+      "after_sha256": "86bfa03db548060b04f059d45e138452d84c42d0c99fd4b20162726aea77ad91",
+      "preserved_by_request": [
+        "excerpt",
+        "yoast_title",
+        "yoast_metadesc",
+        "yoast_focuskw",
+        "url",
+        "slug",
+        "price",
+        "regular_price",
+        "sale_price",
+        "stock",
+        "stock_status",
+        "canonical",
+        "robots",
+        "schema",
+        "sku"
+      ]
+    },
+    {
+      "id": 140774,
+      "title": "کود پودری نیترات کلسیم 24CaO+ 12-0-0 ده کیلویی (Hyper Calcium Nitrate XGreen)",
+      "changed": true,
+      "before_chars": 29871,
+      "after_chars": 27707,
+      "removed_markers": [
+        "دوز حدسی درج نمی‌شود",
+        "صداقت دوز"
+      ],
+      "forbidden_after": [],
+      "before_sha256": "c58ee04e06db27a9d3f62db315253727b23fe7b70535cfd23c90f753a4c9713d",
+      "after_sha256": "91cfbfd50823709a27cf29c65eb9dd8e9f8ce6c8fb801e57872d5834a2d740f0",
+      "preserved_by_request": [
+        "excerpt",
+        "yoast_title",
+        "yoast_metadesc",
+        "yoast_focuskw",
+        "url",
+        "slug",
+        "price",
+        "regular_price",
+        "sale_price",
+        "stock",
+        "stock_status",
+        "canonical",
+        "robots",
+        "schema",
+        "sku"
+      ]
+    }
+  ]
+}
