@@ -1,0 +1,19 @@
+{
+  "http_code": 200,
+  "request_file": "ops-v2/2026-09-02-fix-shared-image-140401-alt.json",
+  "response": {
+    "ok": true,
+    "mode": "apply",
+    "resource": "attachment",
+    "before": {
+      "id": 140401,
+      "url": "https://keshavarz20.com/wp-content/uploads/2024/05/بوشن-پلیمری.jpg",
+      "alt": "کشاورز بیست (keshavarz20.com) - بوشن رزوه ای پليمري 3/4 ویسپار (پايا) u-pvc"
+    },
+    "after": {
+      "id": 140401,
+      "url": "https://keshavarz20.com/wp-content/uploads/2024/05/بوشن-پلیمری.jpg",
+      "alt": "بوشن رزوه ای پلیمری U-PVC ویسپار؛ تصویر محصول"
+    }
+  }
+}
