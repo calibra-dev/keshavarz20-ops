@@ -1,0 +1,19 @@
+{
+  "http_code": 200,
+  "request_file": "ops-v2/2026-09-02-fix-shared-image-139863-alt.json",
+  "response": {
+    "ok": true,
+    "mode": "apply",
+    "resource": "attachment",
+    "before": {
+      "id": 139863,
+      "url": "https://keshavarz20.com/wp-content/uploads/2023/03/10105011200-1.jpg",
+      "alt": "کشاورز بیست (keshavarz20.com) - اتصال ماده آبلوله 75 میلیمتر"
+    },
+    "after": {
+      "id": 139863,
+      "url": "https://keshavarz20.com/wp-content/uploads/2023/03/10105011200-1.jpg",
+      "alt": "اتصال ماده پلی اتیلن ۷۵ میلی متر؛ تصویر محصول"
+    }
+  }
+}
