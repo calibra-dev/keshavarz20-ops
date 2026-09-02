@@ -22,18 +22,18 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Validate builder
+      - name: Validate builders
         shell: bash
         run: |
           set -euo pipefail
-          python3 -m py_compile tools/priority72_121_refresh_builder.py
+          python3 -m py_compile tools/priority72_121_refresh_builder.py tools/resolve_priority_product_catalog.py
 
       - name: Find changed batches
         shell: bash
         run: |
           set -euo pipefail
           if [[ '${{ github.event_name }}' == 'workflow_dispatch' ]]; then
-            find priority72-121-batches -maxdepth 1 -type f -name '*.json' | sort > /tmp/batches.txt
+            find priority72-121-batches -maxdepth 1 -type f -name '*.json' | sort | tail -n 1 > /tmp/batches.txt
           else
             git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'priority72-121-batches/*.json' > /tmp/batches.txt
           fi
@@ -46,7 +46,6 @@ jobs:
           WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
           WP_USERNAME: ${{ secrets.WP_USERNAME }}
           WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
-          K20_CATALOG: catalog-audit-results/2026-09-02-full-published-products-fast.json
         run: |
           set -euo pipefail
           mkdir -p priority72-121-results
@@ -54,8 +53,10 @@ jobs:
             [[ -z "$batch" ]] && continue
             name=$(basename "$batch" .json)
             out="priority72-121-results/$name"
+            live_catalog="/tmp/${name}-live-catalog.json"
             rm -rf "$out" && mkdir -p "$out"
-            python3 tools/priority72_121_refresh_builder.py "$batch" "$out"
+            python3 tools/resolve_priority_product_catalog.py "$batch" "$live_catalog"
+            K20_CATALOG="$live_catalog" python3 tools/priority72_121_refresh_builder.py "$batch" "$out"
           done < /tmp/batches.txt
 
       - name: Commit product validation results
