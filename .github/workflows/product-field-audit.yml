@@ -1,0 +1,86 @@
+name: Product Field Audit
+
+on:
+  push:
+    paths:
+      - 'field-audit/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Find changed audit specs
+        shell: bash
+        run: |
+          set -euo pipefail
+          BEFORE='${{ github.event.before }}'
+          AFTER='${{ github.sha }}'
+          if [[ "$BEFORE" == "0000000000000000000000000000000000000000" ]]; then
+            git ls-tree -r --name-only "$AFTER" -- 'field-audit/*.json' > /tmp/specs.txt
+          else
+            git diff --name-only "$BEFORE" "$AFTER" -- 'field-audit/*.json' > /tmp/specs.txt
+          fi
+          cat /tmp/specs.txt
+      - name: Audit WordPress and WooCommerce fields read-only
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p field-audit-results
+          while IFS= read -r spec; do
+            [[ -z "$spec" ]] && continue
+            name="$(basename "$spec" .json)"
+            out="field-audit-results/$name.json"
+            tmpdir="$(mktemp -d)"
+            ids=$(jq -r '.ids[]' "$spec")
+            echo '[]' > "$tmpdir/items.json"
+            for id in $ids; do
+              wp_code=$(curl -sS --connect-timeout 20 --max-time 90 -o "$tmpdir/wp.json" -w '%{http_code}' \
+                --user "${WP_USERNAME}:${WP_APP_PASSWORD}" \
+                "${WP_BASE_URL%/}/wp-json/wp/v2/product/${id}?context=edit" || true)
+              wc_code=$(curl -sS --connect-timeout 20 --max-time 90 -o "$tmpdir/wc.json" -w '%{http_code}' \
+                --user "${WP_USERNAME}:${WP_APP_PASSWORD}" \
+                "${WP_BASE_URL%/}/wp-json/wc/v3/products/${id}" || true)
+              media_id=$(jq -r '.featured_media // 0' "$tmpdir/wp.json" 2>/dev/null || echo 0)
+              media_code=0
+              echo '{}' > "$tmpdir/media.json"
+              if [[ "$media_id" =~ ^[0-9]+$ ]] && [[ "$media_id" -gt 0 ]]; then
+                media_code=$(curl -sS --connect-timeout 20 --max-time 90 -o "$tmpdir/media.json" -w '%{http_code}' \
+                  --user "${WP_USERNAME}:${WP_APP_PASSWORD}" \
+                  "${WP_BASE_URL%/}/wp-json/wp/v2/media/${media_id}?context=edit" || true)
+              fi
+              jq -n \
+                --argjson id "$id" \
+                --arg wp_code "$wp_code" --arg wc_code "$wc_code" --arg media_code "$media_code" \
+                --slurpfile wp "$tmpdir/wp.json" --slurpfile wc "$tmpdir/wc.json" --slurpfile media "$tmpdir/media.json" \
+                '{id:$id,http:{wp:($wp_code|tonumber),wc:($wc_code|tonumber),media:($media_code|tonumber)},
+                  wp:(if ($wp|length)>0 then {status:$wp[0].status,featured_media:$wp[0].featured_media,product_cat:$wp[0].product_cat,product_tag:$wp[0].product_tag,product_brand:$wp[0].product_brand,meta_keys:(($wp[0].meta // {})|keys),template:$wp[0].template} else {} end),
+                  wc:(if ($wc|length)>0 and ($wc[0]|type)=="object" then {type:$wc[0].type,sku:$wc[0].sku,categories:$wc[0].categories,tags:$wc[0].tags,brands:($wc[0].brands // []),attributes:$wc[0].attributes,default_attributes:$wc[0].default_attributes,images:$wc[0].images,weight:$wc[0].weight,dimensions:$wc[0].dimensions,shipping_class:$wc[0].shipping_class,tax_status:$wc[0].tax_status,tax_class:$wc[0].tax_class,virtual:$wc[0].virtual,downloadable:$wc[0].downloadable,manage_stock:$wc[0].manage_stock} else {} end),
+                  media:(if ($media|length)>0 and ($media[0]|type)=="object" then {id:$media[0].id,alt_text:$media[0].alt_text,title:$media[0].title.raw,caption:$media[0].caption.raw,description:$media[0].description.raw,media_type:$media[0].media_type,mime_type:$media[0].mime_type} else {} end)}' > "$tmpdir/item.json"
+              jq --slurpfile item "$tmpdir/item.json" '. + $item' "$tmpdir/items.json" > "$tmpdir/items2.json"
+              mv "$tmpdir/items2.json" "$tmpdir/items.json"
+            done
+            jq --arg source "$spec" '{source:$source,items:.}' "$tmpdir/items.json" > "$out"
+            rm -rf "$tmpdir"
+          done < /tmp/specs.txt
+      - name: Commit field audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- field-audit-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add field-audit-results/
+          git commit -m "audit: record product field coverage for ${{ github.sha }}"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
