@@ -1,0 +1,93 @@
+name: Keshavarz20 Public Discovery
+
+on:
+  push:
+    paths:
+      - 'discovery/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-public-discovery
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Find changed discovery requests
+        shell: bash
+        run: |
+          set -euo pipefail
+          BEFORE='${{ github.event.before }}'
+          AFTER='${{ github.sha }}'
+          if [[ "$BEFORE" == "0000000000000000000000000000000000000000" ]]; then
+            git ls-tree -r --name-only "$AFTER" -- 'discovery/*.json' > /tmp/discovery.txt
+          else
+            git diff --name-only "$BEFORE" "$AFTER" -- 'discovery/*.json' > /tmp/discovery.txt
+          fi
+          cat /tmp/discovery.txt
+
+      - name: Read public WordPress endpoints
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p discovery-results
+          while IFS= read -r request; do
+            [[ -z "$request" ]] && continue
+            name="$(basename "$request" .json)"
+            path="$(jq -r '.path // empty' "$request")"
+            if [[ -z "$path" ]]; then
+              printf '{"ok":false,"error":"missing path"}\n' > "discovery-results/${name}.json"
+              continue
+            fi
+            case "$path" in
+              /wp-json/wp/v2/*|/wp-json/wc/store/v1/*)
+                ;;
+              *)
+                printf '{"ok":false,"error":"path not allowed"}\n' > "discovery-results/${name}.json"
+                continue
+                ;;
+            esac
+            tmp="discovery-results/${name}.tmp"
+            out="discovery-results/${name}.json"
+            code=$(curl -sS --connect-timeout 20 --max-time 90 -o "$tmp" -w '%{http_code}' "https://keshavarz20.com${path}" || true)
+            python3 - "$request" "$path" "$code" "$tmp" "$out" <<'PY'
+import json,sys
+req,path,code,tmp,out=sys.argv[1:]
+raw=open(tmp,'r',encoding='utf-8',errors='replace').read()
+try:
+    response=json.loads(raw)
+except Exception:
+    response_raw=raw
+    response=None
+obj={"http_code": int(code or 0), "request_file": req, "path": path}
+if response is not None:
+    obj["response"]=response
+else:
+    obj["response_raw"]=response_raw
+with open(out,'w',encoding='utf-8') as f:
+    json.dump(obj,f,ensure_ascii=False,indent=2)
+PY
+            rm -f "$tmp"
+          done < /tmp/discovery.txt
+
+      - name: Commit discovery results
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- discovery-results/)" ]]; then
+            echo 'No discovery result files changed.'
+            exit 0
+          fi
+          git config user.name 'keshavarz20-discovery-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add discovery-results/
+          git commit -m "ops: record public discovery results for ${{ github.sha }}"
+          git push
