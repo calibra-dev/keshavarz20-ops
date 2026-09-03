@@ -1,0 +1,71 @@
+name: Keshavarz20 Brand Category Collision Summary
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'brand-category-collision-summary-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  summarize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Build compact collision summary
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p brand-category-collision-summary-results
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          src=Path('brand-category-collision-audit-results/2026-09-04.json')
+          obj=json.loads(src.read_text(encoding='utf-8'))
+          out={'potential_collision_count':obj.get('potential_collision_count'),'collisions':[],'non_collision_rows':[]}
+          pc={(x.get('key'),x.get('taxonomy')):x for x in obj.get('potential_collisions',[])}
+          for r in obj.get('rows',[]):
+              c=r.get('category') or {}
+              for a in r.get('archives') or []:
+                  row={
+                    'key':r.get('key'),
+                    'category_id':c.get('id'),
+                    'category_name':c.get('name'),
+                    'category_url':c.get('url'),
+                    'category_count':c.get('count'),
+                    'category_http':c.get('http'),
+                    'category_noindex':c.get('noindex'),
+                    'category_canonical':c.get('canonical'),
+                    'category_product_links_count':c.get('product_links_count'),
+                    'archive_taxonomy':a.get('taxonomy'),
+                    'archive_url':a.get('final_url'),
+                    'archive_http':a.get('http'),
+                    'archive_noindex':a.get('noindex'),
+                    'archive_canonical':a.get('canonical'),
+                    'archive_product_links_count':a.get('product_links_count'),
+                    'overlap_with_category_count':a.get('overlap_with_category_count'),
+                    'overlap_ratio_archive':a.get('overlap_ratio_archive'),
+                    'is_potential_collision':(r.get('key'),a.get('taxonomy')) in pc,
+                  }
+                  (out['collisions'] if row['is_potential_collision'] else out['non_collision_rows']).append(row)
+          Path('brand-category-collision-summary-results/2026-09-04.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+      - name: Commit report
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add brand-category-collision-summary-results/
+          git commit -m 'seo: record compact brand category collision summary' || exit 0
+          for i in 1 2 3; do
+            git fetch origin main
+            if git rebase origin/main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort || true
+            sleep $((i*2))
+          done
+          exit 1
