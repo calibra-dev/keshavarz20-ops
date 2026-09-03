@@ -1,0 +1,103 @@
+name: Keshavarz20 Category Image Helper Finalize
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'category-image-helper-finalize-trigger/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-category-image-helper-finalize
+  cancel-in-progress: false
+
+jobs:
+  finalize:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Apply three approved child category images and verify public Store API
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p category-image-helper-finalize-results
+          python3 - <<'PY'
+          import os,json,base64,urllib.request,urllib.error,time
+          from pathlib import Path
+
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          token=base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          auth='Basic '+token
+          expected={974:142972,1045:143045,874:142852}
+
+          def req(url,method='GET',payload=None,use_auth=True,timeout=90):
+              headers={'User-Agent':'Keshavarz20-Category-Image-Finalize/1.0','Accept':'application/json','Cache-Control':'no-cache','Pragma':'no-cache'}
+              if use_auth: headers['Authorization']=auth
+              data=None
+              if payload is not None:
+                  data=json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode('utf-8')
+                  headers['Content-Type']='application/json'
+              r=urllib.request.Request(url,data=data,method=method,headers=headers)
+              try:
+                  with urllib.request.urlopen(r,timeout=timeout) as x:
+                      return x.getcode(),x.read().decode('utf-8','replace'),dict(x.headers),x.geturl()
+              except urllib.error.HTTPError as e:
+                  return e.code,e.read().decode('utf-8','replace'),dict(e.headers),url
+
+          hcode,hbody,_,_=req(base+'/wp-json/keshavarz20-category-image/v1/health')
+          try: health=json.loads(hbody)
+          except Exception: health={'raw':hbody[:1000]}
+          if hcode!=200 or not health.get('ok') or health.get('version')!='1.0.0':
+              raise SystemExit('category image helper health failed: '+str(hcode)+' '+hbody[:1000])
+
+          acode,abody,_,_=req(base+'/wp-json/keshavarz20-category-image/v1/apply','POST',{})
+          try: applied=json.loads(abody)
+          except Exception: applied={'raw':abody[:2000]}
+
+          time.sleep(3)
+          store=[]
+          for cid,mid in expected.items():
+              scode,sbody,_,_=req(base+f'/wp-json/wc/store/products/categories/{cid}?k20imgfinal=20260903',use_auth=False)
+              try: sj=json.loads(sbody)
+              except Exception: sj={}
+              image=sj.get('image') or None
+              got=int((image or {}).get('id') or 0)
+              store.append({'id':cid,'expected_media_id':mid,'http':scode,'image_id':got,'image':image,'pass':scode==200 and got==mid})
+
+          apply_rows={int(r.get('term_id')):r for r in (applied.get('results') or []) if r.get('term_id') is not None}
+          apply_ok=acode==200 and applied.get('ok') is True and all(int((apply_rows.get(cid) or {}).get('after') or 0)==mid for cid,mid in expected.items())
+          out={
+            'health_http':hcode,
+            'health':health,
+            'apply_http':acode,
+            'apply':applied,
+            'store_checks':store,
+            'pass':apply_ok and all(x['pass'] for x in store)
+          }
+          Path('category-image-helper-finalize-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          if not out['pass']:
+              raise SystemExit('category image helper final verification failed')
+          PY
+      - name: Commit result conflict-safe
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- category-image-helper-finalize-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add category-image-helper-finalize-results/
+          git commit -m 'media: record final category image helper verification' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
