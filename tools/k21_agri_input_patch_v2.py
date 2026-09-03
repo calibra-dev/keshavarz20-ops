@@ -5,6 +5,7 @@ import k21_agri_input_patch as base_patch
 import k21_specialty_input_patch as specialty_patch
 import k21_pesticide_alias_patch as pesticide_alias_patch
 import k21_hardware_patch as hardware_patch
+import k21_plant_material_patch as plant_material_patch
 
 
 def install_patch(b):
@@ -72,13 +73,7 @@ def install_patch(b):
             value = f'{match[0]} {match[1]}'
             if value not in packs:
                 packs.append(value)
-        return {
-            'sizes': '',
-            'analysis': '، '.join(analyses),
-            'package': '، '.join(packs),
-            'brand': '',
-            'material': '',
-        }
+        return {'sizes': '', 'analysis': '، '.join(analyses), 'package': '، '.join(packs), 'brand': '', 'material': ''}
 
     def image_copy(title):
         if not looks_extra(title):
@@ -88,10 +83,8 @@ def install_patch(b):
             alt = alt[:122].rstrip(' -،') + '…'
         media_title = title
         caption = f'تصویر اصلی {title}؛ نام، بسته‌بندی و اطلاعات روی برچسب را پیش از سفارش بررسی کنید.'
-        description = (
-            f'تصویر اصلی محصول {title} در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. '
-            'برای تصمیم نهایی، آنالیز، اندازه بسته، دستور مصرف، هشدارها و سایر اطلاعات را از روی برچسب همان بسته کنترل کنید و از روی ظاهر تصویر درباره مقدار مصرف یا سازگاری نتیجه‌گیری نکنید.'
-        )
+        description = (f'تصویر اصلی محصول {title} در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. '
+                       'برای تصمیم نهایی، آنالیز، اندازه بسته، دستور مصرف، هشدارها و سایر اطلاعات را از روی برچسب همان بسته کنترل کنید و از روی ظاهر تصویر درباره مقدار مصرف یا سازگاری نتیجه‌گیری نکنید.')
         return alt, media_title, caption, description
 
     b.infer_profile = infer_profile
@@ -99,15 +92,7 @@ def install_patch(b):
     b.image_copy = image_copy
     b._k21_agri_patch_v2_installed = True
 
-    # Explicit seed/pesticide title evidence wins over generic category-driven
-    # fertilizer routing. Irrigation equipment such as bubblers therefore stays
-    # on the equipment path even when a source cluster/category is misleading.
     specialty_patch.install_patch(b)
-
-    # Recognize explicit pesticide class names that omit the literal word "سم"
-    # (for example "علف‌کش ...") without inventing any crop/dose/registration facts.
     pesticide_alias_patch.install_patch(b)
-
-    # Finally install title-evidence routes for pumps, pump controls, power equipment
-    # and tool kits so they never inherit irrigation-specific generic copy.
     hardware_patch.install_patch(b)
+    plant_material_patch.install_patch(b)
