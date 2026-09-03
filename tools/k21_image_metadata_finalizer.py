@@ -25,7 +25,7 @@ def auth_header():
     return 'Basic '+base64.b64encode((USER+':'+PASS).encode()).decode()
 
 def req_json(url, method='GET', payload=None, auth=False, timeout=180):
-    data=None; headers={'User-Agent':'K20-K21-Image-Finalizer/1.2'}
+    data=None; headers={'User-Agent':'K20-K21-Image-Finalizer/1.3'}
     if payload is not None:
         data=json.dumps(payload,ensure_ascii=False).encode('utf-8')
         headers['Content-Type']='application/json; charset=utf-8'
@@ -46,11 +46,11 @@ def iri_to_uri(url):
     path=urllib.parse.quote(urllib.parse.unquote(p.path),safe='/%:@-._~!$&\'()*+,;=')
     query=urllib.parse.quote(urllib.parse.unquote(p.query),safe='=&?/:;+,%@-._~')
     fragment=urllib.parse.quote(urllib.parse.unquote(p.fragment),safe='')
-    return urllib.parse.urlunsplit((p.scheme,p.netloc,path,p.query if False else query,fragment))
+    return urllib.parse.urlunsplit((p.scheme,p.netloc,path,query,fragment))
 
 def download(url, timeout=180):
     safe_url=iri_to_uri(url)
-    r=urllib.request.Request(safe_url,headers={'User-Agent':'K20-K21-Image-Finalizer/1.2'})
+    r=urllib.request.Request(safe_url,headers={'User-Agent':'K20-K21-Image-Finalizer/1.3'})
     with urllib.request.urlopen(r,timeout=timeout) as h:
         data=h.read(12582913)
         if len(data)>12582912: raise RuntimeError('image exceeds 12 MiB')
@@ -64,12 +64,14 @@ def store_product(pid):
     c,p=req_json(BASE+f'/wp-json/wc/store/v1/products/{pid}')
     if c!=200 or not isinstance(p,dict): raise RuntimeError(f'Store API product {pid}: HTTP {c}')
     imgs=p.get('images') or []
+    cats=[norm(x.get('name')) for x in (p.get('categories') or []) if isinstance(x,dict) and norm(x.get('name'))]
     return {
       'id':int(p.get('id') or pid),'name':norm(p.get('name')),'url':p.get('permalink',''),
       'prices':p.get('prices'),'is_in_stock':p.get('is_in_stock'),'low_stock_remaining':p.get('low_stock_remaining'),
       'image_id':int(imgs[0].get('id') or 0) if imgs else 0,
       'image_src':imgs[0].get('src','') if imgs else '',
-      'image_alt':norm(imgs[0].get('alt','')) if imgs else ''
+      'image_alt':norm(imgs[0].get('alt','')) if imgs else '',
+      'categories':cats,
     }
 
 def catalog_image_usage():
@@ -90,23 +92,62 @@ def catalog_image_usage():
     return usage,total
 
 def _canon_fa(value):
-    return norm(value).lower().replace('ك','ک').replace('ي','ی').replace('ى','ی')
+    return norm(value).lower().replace('ك','ک').replace('ي','ی').replace('ى','ی').replace('\u200c',' ')
 
-def _looks_agri(title):
+def _image_context(title,categories=None):
     t=_canon_fa(title)
-    tokens=(
+    cats=' '.join(_canon_fa(x) for x in (categories or []))
+    nursery_equipment=any(x in t for x in ('سینی نشاء','سینی نشا','سيني نشاء','سيني نشا'))
+    if nursery_equipment:
+        return 'nursery_equipment'
+    if 'بذر' in t or 'بذر' in cats or bool(re.search(r'(^|[\s\-_/])seed([\s\-_/]|$)',t)):
+        return 'seed'
+    pesticide_title=bool(re.search(r'(^|[\s_/])سم([\s_/]|$)',t.replace('-',' '))) or bool(re.search(r'(?:^|\s)(?:حشره|علف|قارچ|کنه)\s*کش(?:\s|$)',t.replace('-',' ')))
+    if pesticide_title or 'سم های کشاورزی' in cats or 'سموم' in cats:
+        return 'pesticide'
+    if 'نشاء' in cats or 'نشا' in cats:
+        return 'plant_material'
+    agri_tokens=(
       'کود','نهاده','ایکس گرین','xgreen','بلونا','bellona','شنژن','shenzhen','room','روم',
       'هیومیک','آمینو','کلات','نیترات','فسفیت','پتاسیم','جلبک','ریز مغذی','ریزمغذی',
-      'میکرو','منیزیم','فروت ست','فروت‌ست','مگاهومات','بیوفارم','beau farm','گرومور','grow more'
+      'میکرو','منیزیم','فروت ست','فروت‌ست','مگاهومات','بیوفارم','beau farm','گرومور','grow more',
+      'فرتینوکس','صابون محلول پاشی'
     )
-    return any(x in t for x in tokens)
+    if any(x in t for x in agri_tokens) or 'کود' in cats or 'نهاده' in cats:
+        return 'agri_input'
+    return 'equipment'
 
-def image_copy(title):
+def image_copy(title,categories=None):
     title=norm(title)
+    context=_image_context(title,categories)
     alt=f'تصویر محصول {title}'
     if len(alt)>125: alt=alt[:122].rstrip(' ،-')+'…'
     media_title=title
-    if _looks_agri(title):
+    if context=='seed':
+        caption=f'تصویر اصلی {title} در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام، رقم یا تیپ در صورت درج و اطلاعات روی برچسب پیش از سفارش.'
+        description=(
+          f'تصویر اصلی محصول {title} در کشاورز بیست. این تصویر برای شناسایی بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی همان محصول استفاده می‌شود. '
+          'پیش از تصمیم نهایی، نام دقیق محصول و رقم یا تیپ در صورت درج، تولیدکننده، وزن یا تعداد بسته، وضعیت تیمار و اطلاعات رسمی همان بسته را بررسی کنید؛ درصد جوانه‌زنی، تاریخ، شرایط کاشت یا عملکرد از روی تصویر حدس زده نمی‌شود.'
+        )
+    elif context=='pesticide':
+        caption=f'تصویر اصلی {title} در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام، ماده مؤثره یا فرمولاسیون در صورت درج و اطلاعات رسمی برچسب.'
+        description=(
+          f'تصویر اصلی محصول {title} در کشاورز بیست. از تصویر برای شناسایی محصول و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده کنید. '
+          'ماده مؤثره، غلظت، فرمولاسیون، موارد مصرف مجاز، مقدار و زمان مصرف، محدودیت‌ها و وضعیت ثبت فقط وقتی قابل اتکا هستند که روی برچسب رسمی همان محصول یا منبع معتبر جاری تأیید شده باشند؛ از روی ظاهر تصویر نسخه مصرف ساخته نمی‌شود.'
+        )
+    elif context=='plant_material':
+        caption=f'تصویر اصلی {title} در کشاورز بیست؛ برای شناسایی گیاه، شکل عرضه و تطبیق وضعیت ظاهری پیش از سفارش.'
+        description=(
+          f'تصویر اصلی محصول {title} در کشاورز بیست. این تصویر برای شناسایی گیاه و شکل عرضه و بررسی اولیه وضعیت ظاهری استفاده می‌شود. '
+          'رقم، سن یا مرحله نشاء، فاصله کاشت، عملکرد و مقاومت‌ها فقط در صورت تأیید معتبر همان محصول قطعی هستند و از روی تصویر یا نام کوتاه محصول استنباط نمی‌شوند.'
+        )
+    elif context=='nursery_equipment':
+        caption=f'تصویر اصلی {title} در کشاورز بیست؛ برای شناسایی سینی و تطبیق تعداد حفره و شکل واقعی محصول پیش از سفارش.'
+        description=(
+          f'تصویر اصلی محصول {title} در کشاورز بیست. تصویر برای شناسایی ظاهر سینی و تطبیق نام و تعداد حفره استفاده می‌شود. '
+          'ابعاد سلول، جنس، ضخامت، دوام، حجم حفره و سایر مشخصات فقط در صورت درج یا تأیید معتبر همان کالا قطعی هستند و از ظاهر تصویر حدس زده نمی‌شوند.'
+        )
+    elif context=='agri_input':
         caption=f'تصویر اصلی {title} در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.'
         description=(
           f'تصویر اصلی محصول {title} در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. '
@@ -116,33 +157,34 @@ def image_copy(title):
         caption=f'تصویر اصلی {title} در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.'
         description=(
           f'تصویر اصلی محصول {title} در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. '
-          'برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست.'
+          'برای انتخاب نهایی، مشخصات درج‌شده روی همین محصول را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای تعیین سایز، رزوه، ظرفیت یا سایر مشخصات فنی نیست.'
         )
-    return alt,media_title,caption,description
+    return {'alt':alt,'title':media_title,'caption':caption,'description':description,'context':context}
 
 def inspect_attachment(aid):
     c,r=bridge_v2({'mode':'inspect','resource':'attachment','id':int(aid),'changes':{}})
     if c!=200 or not isinstance(r,dict) or not r.get('ok'): raise RuntimeError(f'attachment inspect {aid}: HTTP {c} {r}')
     return r.get('before') or {}
 
-def apply_attachment(aid,title):
-    alt,mt,cap,desc=image_copy(title)
-    c,r=bridge_v2({'mode':'apply','resource':'attachment','id':int(aid),'changes':{'alt':alt,'title':mt,'caption':cap,'description':desc}})
+def apply_attachment(aid,title,categories=None):
+    desired=image_copy(title,categories)
+    c,r=bridge_v2({'mode':'apply','resource':'attachment','id':int(aid),'changes':{k:desired[k] for k in ('alt','title','caption','description')}})
     if c!=200 or not isinstance(r,dict) or not r.get('ok'): raise RuntimeError(f'attachment apply {aid}: HTTP {c} {r}')
-    return {'alt':alt,'title':mt,'caption':cap,'description':desc,'response':r}
+    desired['response']=r
+    return desired
 
-def create_attachment_from_existing(src,title,pid,priority):
+def create_attachment_from_existing(src,title,pid,priority,categories=None):
     data,mime=download(src)
     safe_path=urllib.parse.urlsplit(iri_to_uri(src)).path
     if not mime or mime=='application/octet-stream':
         mime=mimetypes.guess_type(safe_path)[0] or 'image/jpeg'
     ext=mimetypes.guess_extension(mime) or os.path.splitext(safe_path)[1] or '.jpg'
     if ext=='.jpe': ext='.jpg'
-    alt,mt,cap,desc=image_copy(title)
+    desired=image_copy(title,categories)
     filename=f'k20-product-{pid}-p{priority}-featured{ext}'
     payload={'mode':'create','resource':'attachment','changes':{
       'filename':filename,'mime_type':mime,'data_base64':base64.b64encode(data).decode(),
-      'alt':alt,'title':mt,'caption':cap,'description':desc
+      'alt':desired['alt'],'title':desired['title'],'caption':desired['caption'],'description':desired['description']
     }}
     c,r=bridge_v2(payload)
     if c<200 or c>=300 or not isinstance(r,dict) or not r.get('ok'): raise RuntimeError(f'attachment create P{priority}: HTTP {c} {r}')
@@ -153,7 +195,8 @@ def create_attachment_from_existing(src,title,pid,priority):
                 if obj.get(k): candidates.append(obj[k])
     if not candidates: raise RuntimeError(f'attachment create P{priority}: no id in response {r}')
     aid=int(candidates[0])
-    return aid,{'alt':alt,'title':mt,'caption':cap,'description':desc,'filename':filename,'mime_type':mime,'bytes':len(data),'response':r}
+    desired.update({'filename':filename,'mime_type':mime,'bytes':len(data),'response':r})
+    return aid,desired
 
 def set_featured_media(pid,aid):
     c,r=bridge_v2({'mode':'apply','resource':'product','id':int(pid),'changes':{'featured_media':int(aid)}})
@@ -191,11 +234,11 @@ def main():
             global_usage=usage.get(original_attachment,[])
             clone_required=len(global_usage)>1
             if clone_required:
-                final_attachment,desired=create_attachment_from_existing(before['image_src'],title,pid,pr)
+                final_attachment,desired=create_attachment_from_existing(before['image_src'],title,pid,pr,before.get('categories'))
                 set_featured_media(pid,final_attachment)
             else:
                 final_attachment=original_attachment
-                desired=apply_attachment(final_attachment,title)
+                desired=apply_attachment(final_attachment,title,before.get('categories'))
             time.sleep(.15)
             after=store_product(pid)
             meta=inspect_attachment(final_attachment)
@@ -210,7 +253,8 @@ def main():
               'source_image_had_content':bool(before['image_src']),
             }
             ok=all(checks.values())
-            results.append({'priority':pr,'id':pid,'title':title,'url':after['url'],'original_attachment':original_attachment,
+            results.append({'priority':pr,'id':pid,'title':title,'url':after['url'],'categories':before.get('categories',[]),
+                            'image_context':desired.get('context'),'original_attachment':original_attachment,
                             'final_attachment':final_attachment,'original_global_usage_count':len(global_usage),'cloned_for_conflict':clone_required,
                             'metadata':{k:desired[k] for k in ('alt','title','caption','description')},'checks':checks,'ok':ok})
             if not ok: errors.append({'priority':pr,'id':pid,'error':'post-validation failed','checks':checks})
@@ -224,6 +268,7 @@ def main():
              'full_metadata_verified':sum(1 for x in results if x.get('checks',{}).get('metadata_complete')),
              'stable_alt_verified':sum(1 for x in results if x.get('checks',{}).get('alt_visible_store_api')),
              'protected_fields_verified':sum(1 for x in results if all(x.get('checks',{}).get(k) for k in ('title_preserved','url_preserved','price_preserved','stock_preserved'))),
+             'image_context_counts':{ctx:sum(1 for x in results if x.get('image_context')==ctx) for ctx in sorted({x.get('image_context') for x in results if x.get('image_context')})},
              'products':results}
     os.makedirs(os.path.dirname(out) or '.',exist_ok=True)
     json.dump(summary,open(out,'w',encoding='utf-8'),ensure_ascii=False,indent=2)
