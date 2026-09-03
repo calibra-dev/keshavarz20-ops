@@ -1,0 +1,50 @@
+name: Keshavarz20 Category Image Audit Fast
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'category-image-audit-fast-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Build image gap report from latest live category audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p category-image-audit-fast-results
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('category-audit-results/2026-09-03-live-category-audit-v3.json')
+          obj=json.loads(p.read_text(encoding='utf-8'))
+          rows=obj.get('rows',[])
+          missing_children=[]; missing_parents=[]
+          for r in rows:
+              x={'id':r.get('id'),'name':r.get('name'),'parent':int(r.get('parent') or 0),'count':int(r.get('count') or 0),'url':r.get('url'),'store_image':r.get('store_image') or ''}
+              if not x['store_image']:
+                  (missing_parents if x['parent']==0 else missing_children).append(x)
+          out={'source_total':len(rows),'with_image':sum(bool(r.get('store_image')) for r in rows),'missing_child_count':len(missing_children),'missing_children':missing_children,'missing_parent_count':len(missing_parents),'missing_parents':missing_parents}
+          Path('category-image-audit-fast-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+      - name: Commit result
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add category-image-audit-fast-results/
+          git commit -m 'audit: record fast product category image gaps'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
