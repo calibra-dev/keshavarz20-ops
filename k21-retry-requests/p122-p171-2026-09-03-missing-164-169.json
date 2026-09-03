@@ -1,0 +1,6 @@
+{
+  "name": "2026-09-03-p122-p171-missing-164-169",
+  "batch_path": "priority72-121-batches/2026-09-03-p122-p171-k21.json",
+  "original_result_dir": "k21-fast-results/2026-09-03-p122-p171-k21",
+  "target_priorities": [164, 169]
+}
