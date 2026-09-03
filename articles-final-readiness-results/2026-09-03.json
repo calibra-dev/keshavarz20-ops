@@ -10,7 +10,7 @@
   "author_schema": 37,
   "og_image": 37,
   "featured_media": 37,
-  "sitemap": 22,
+  "sitemap": 37,
   "sitemap_http": 200,
   "robots_http": 200,
   "crawlers": {
@@ -27,113 +27,7 @@
       "robots_root_blocked": false
     }
   },
-  "issues": [
-    {
-      "id": 143677,
-      "title": "راهنمای خرید لوله نخدار و لی‌فلت کشاورزی؛ بررسی سایز، فشار، مسیر و اتصالات",
-      "issues": [
-        "sitemap"
-      ]
-    },
-    {
-      "id": 143190,
-      "title": "چگونه کیفیت محصولات کشاورزی را بهبود دهیم؟ راهنمای مزرعه تا بازار",
-      "issues": [
-        "sitemap"
-      ]
-    },
-    {
-      "id": 142956,
-      "title": "بهترین کود آهن برای درختان میوه؛ راهنمای انتخاب نوع کلات و روش مصرف",
-      "issues": [
-        "sitemap"
-      ]
-    },
-    {
-      "id": 142954,
-      "title": "اختلاط کود آهن با سایر کودها؛ سازگاری، تست جار و جلوگیری از رسوب",
-      "issues": [
-        "sitemap"
-      ]
-    },
-    {
-      "id": 142952,
-      "title": "خواص کود آهن برای گیاهان؛ مزایا، معایب و واقعیت‌هایی که قبل از مصرف باید بدانید",
-      "issues": [
-        "sitemap"
-      ]
-    },
-    {
-      "id": 142938,
-      "title": "علائم کمبود آهن در گیاهان؛ روش تشخیص و تفاوت با زردی‌های مشابه",
-      "issues": [
-        "sitemap"
-      ]
-    },
-    {
-      "id": 142587,
-      "title": "اتفون چیست؟ کاربرد، زمان مصرف، عوارض و مصرف در گوجه‌فرنگی",
-      "issues": [
-        "sitemap"
-      ]
-    },
-    {
-      "id": 132461,
-      "title": "راهنمای سموم کشاورزی؛ انواع آفت‌کش، ماده مؤثره، کارنس و مصرف ایمن",
-      "issues": [
-        "sitemap"
-      ]
-    },
-    {
-      "id": 132458,
-      "title": "راهنمای کودهای کشاورزی؛ انواع کود، NPK، آزمون خاک و انتخاب صحیح",
-      "issues": [
-        "sitemap"
-      ]
-    },
-    {
-      "id": 132452,
-      "title": "راهنمای انتخاب بذر کشاورزی؛ انواع بذر، کیفیت، قوه نامیه و نکات خرید",
-      "issues": [
-        "sitemap"
-      ]
-    },
-    {
-      "id": 132441,
-      "title": "راهنمای انتخاب اتصالات آبیاری کشاورزی؛ انواع، کاربرد و تفاوت‌ها",
-      "issues": [
-        "sitemap"
-      ]
-    },
-    {
-      "id": 128690,
-      "title": "ویسپار؛ معرفی محصولات و راهنمای انتخاب تجهیزات آبیاری",
-      "issues": [
-        "sitemap"
-      ]
-    },
-    {
-      "id": 128687,
-      "title": "زلال رود؛ معرفی محصولات و راهنمای انتخاب تجهیزات آبیاری",
-      "issues": [
-        "sitemap"
-      ]
-    },
-    {
-      "id": 128684,
-      "title": "آبافرین سیستم؛ معرفی محصولات و راهنمای انتخاب تجهیزات آبیاری",
-      "issues": [
-        "sitemap"
-      ]
-    },
-    {
-      "id": 128681,
-      "title": "آب لوله بسپار؛ معرفی محصولات و راهنمای انتخاب لوله و تجهیزات آبیاری",
-      "issues": [
-        "sitemap"
-      ]
-    }
-  ],
+  "issues": [],
   "posts": [
     {
       "id": 143916,
@@ -527,11 +421,9 @@
       "author_schema": true,
       "og_image": true,
       "featured_media": true,
-      "sitemap": false,
+      "sitemap": true,
       "visible_len": 25482,
-      "issues": [
-        "sitemap"
-      ]
+      "issues": []
     },
     {
       "id": 143666,
@@ -565,11 +457,9 @@
       "author_schema": true,
       "og_image": true,
       "featured_media": true,
-      "sitemap": false,
+      "sitemap": true,
       "visible_len": 19470,
-      "issues": [
-        "sitemap"
-      ]
+      "issues": []
     },
     {
       "id": 142956,
@@ -585,11 +475,9 @@
       "author_schema": true,
       "og_image": true,
       "featured_media": true,
-      "sitemap": false,
+      "sitemap": true,
       "visible_len": 22758,
-      "issues": [
-        "sitemap"
-      ]
+      "issues": []
     },
     {
       "id": 142954,
@@ -605,11 +493,9 @@
       "author_schema": true,
       "og_image": true,
       "featured_media": true,
-      "sitemap": false,
+      "sitemap": true,
       "visible_len": 21702,
-      "issues": [
-        "sitemap"
-      ]
+      "issues": []
     },
     {
       "id": 142952,
@@ -625,11 +511,9 @@
       "author_schema": true,
       "og_image": true,
       "featured_media": true,
-      "sitemap": false,
+      "sitemap": true,
       "visible_len": 27132,
-      "issues": [
-        "sitemap"
-      ]
+      "issues": []
     },
     {
       "id": 142938,
@@ -645,11 +529,9 @@
       "author_schema": true,
       "og_image": true,
       "featured_media": true,
-      "sitemap": false,
+      "sitemap": true,
       "visible_len": 24429,
-      "issues": [
-        "sitemap"
-      ]
+      "issues": []
     },
     {
       "id": 142587,
@@ -665,11 +547,9 @@
       "author_schema": true,
       "og_image": true,
       "featured_media": true,
-      "sitemap": false,
+      "sitemap": true,
       "visible_len": 27032,
-      "issues": [
-        "sitemap"
-      ]
+      "issues": []
     },
     {
       "id": 132461,
@@ -685,11 +565,9 @@
       "author_schema": true,
       "og_image": true,
       "featured_media": true,
-      "sitemap": false,
+      "sitemap": true,
       "visible_len": 18308,
-      "issues": [
-        "sitemap"
-      ]
+      "issues": []
     },
     {
       "id": 132458,
@@ -705,11 +583,9 @@
       "author_schema": true,
       "og_image": true,
       "featured_media": true,
-      "sitemap": false,
+      "sitemap": true,
       "visible_len": 21044,
-      "issues": [
-        "sitemap"
-      ]
+      "issues": []
     },
     {
       "id": 132452,
@@ -725,11 +601,9 @@
       "author_schema": true,
       "og_image": true,
       "featured_media": true,
-      "sitemap": false,
+      "sitemap": true,
       "visible_len": 21175,
-      "issues": [
-        "sitemap"
-      ]
+      "issues": []
     },
     {
       "id": 132441,
@@ -745,11 +619,9 @@
       "author_schema": true,
       "og_image": true,
       "featured_media": true,
-      "sitemap": false,
+      "sitemap": true,
       "visible_len": 23891,
-      "issues": [
-        "sitemap"
-      ]
+      "issues": []
     },
     {
       "id": 128690,
@@ -765,11 +637,9 @@
       "author_schema": true,
       "og_image": true,
       "featured_media": true,
-      "sitemap": false,
+      "sitemap": true,
       "visible_len": 12480,
-      "issues": [
-        "sitemap"
-      ]
+      "issues": []
     },
     {
       "id": 128687,
@@ -785,11 +655,9 @@
       "author_schema": true,
       "og_image": true,
       "featured_media": true,
-      "sitemap": false,
+      "sitemap": true,
       "visible_len": 12350,
-      "issues": [
-        "sitemap"
-      ]
+      "issues": []
     },
     {
       "id": 128684,
@@ -805,11 +673,9 @@
       "author_schema": true,
       "og_image": true,
       "featured_media": true,
-      "sitemap": false,
+      "sitemap": true,
       "visible_len": 11719,
-      "issues": [
-        "sitemap"
-      ]
+      "issues": []
     },
     {
       "id": 128681,
@@ -825,12 +691,10 @@
       "author_schema": true,
       "og_image": true,
       "featured_media": true,
-      "sitemap": false,
+      "sitemap": true,
       "visible_len": 11806,
-      "issues": [
-        "sitemap"
-      ]
+      "issues": []
     }
   ],
-  "pass": false
+  "pass": true
 }
