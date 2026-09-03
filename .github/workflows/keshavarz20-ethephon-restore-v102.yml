@@ -1,0 +1,156 @@
+name: Keshavarz20 Ethephon Restore V102
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ethephon-restore-v102-trigger/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-ethephon-restore-v102
+  cancel-in-progress: false
+
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore original Elementor document, add narrow freshness block, and verify public article
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p ethephon-restore-v102-results
+          python3 - <<'PY'
+          import os,json,base64,urllib.request,urllib.error,re,time,html
+          from pathlib import Path
+          from urllib.parse import unquote
+
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          marker='به‌روزرسانی شهریور ۱۴۰۵'
+          review='آخرین بازبینی محتوایی'
+          probes=[
+            'اتفون چیست؟',
+            'اتفون چگونه در گیاه عمل می‌کند',
+            'مصرف اتفون در گوجه‌فرنگی',
+            'مهم‌ترین کاربردهای اتفون'
+          ]
+
+          def req(url,method='GET',payload=None,authn=True,ua='K20-Ethephon-Restore-V102/1.0'):
+              h={'User-Agent':ua,'Cache-Control':'no-cache','Pragma':'no-cache'}
+              if authn: h['Authorization']=auth
+              data=None if payload is None else json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode()
+              if data is not None: h['Content-Type']='application/json'
+              r=urllib.request.Request(url,data=data,method=method,headers=h)
+              try:
+                  with urllib.request.urlopen(r,timeout=120) as x:
+                      return x.getcode(),x.read().decode('utf-8','replace'),dict(x.headers),x.geturl()
+              except urllib.error.HTTPError as e:
+                  return e.code,e.read().decode('utf-8','replace'),dict(e.headers),url
+
+          hcode,hbody,_,_=req(base+'/wp-json/keshavarz20-indexability/v1/health')
+          try: hj=json.loads(hbody)
+          except Exception: hj={}
+          if hcode!=200 or hj.get('version')!='1.0.2':
+              raise SystemExit('Helper 1.0.2 health check failed: '+str(hcode)+' '+hbody[:700])
+          eth=(hj.get('ethephon') or {})
+          if not eth.get('original_backup_exists'):
+              raise SystemExit('Original Elementor backup is missing; refusing repair')
+
+          rcode,rbody,_,_=req(
+              base+'/wp-json/keshavarz20-indexability/v1/ethephon-repair',
+              'POST',
+              {'confirm':'restore-ethephon-elementor-and-add-refresh'}
+          )
+          try: rj=json.loads(rbody)
+          except Exception: rj={}
+          if rcode!=200 or not rj.get('ok'):
+              raise SystemExit('Ethephon safe repair failed: '+str(rcode)+' '+rbody[:1200])
+
+          time.sleep(6)
+          url=rj.get('url') or base+'/?p=142587'
+          sep='&' if '?' in url else '?'
+          pcode,pbody,ph,pfinal=req(url+sep+'k20restore=20260903',authn=False,ua='Mozilla/5.0 K20-Ethephon-Restore-QA/1.0')
+          robots=' '.join(re.findall(r'<meta[^>]+name=["\']robots["\'][^>]*>',pbody,re.I))
+          noindex=('noindex' in robots.lower()) or ('noindex' in str(ph.get('X-Robots-Tag','')).lower())
+          canonical=bool(
+              re.search(r'<link[^>]+rel=["\']canonical["\'][^>]+href=["\'][^"\']+',pbody,re.I) or
+              re.search(r'<link[^>]+href=["\'][^"\']+["\'][^>]+rel=["\']canonical["\']',pbody,re.I)
+          )
+          pub_marker=marker in pbody
+          pub_review=review in pbody
+          probe_map={x:(x in pbody) for x in probes}
+          probe_count=sum(1 for v in probe_map.values() if v)
+          old_intro='اتفون یا Ethephon یک تنظیم‌کننده رشد گیاه است' in pbody
+          # Elementor wrapper still exists and therefore page-builder design remains active.
+          elementor_wrapper=('data-elementor-id="142587"' in pbody) or ("data-elementor-id='142587'" in pbody)
+
+          scode,sbody,_,_=req(base+'/post-sitemap.xml?k20restore=20260903',authn=False,ua='Mozilla/5.0 K20-Sitemap-QA/1.0')
+          normalized_url=unquote(html.unescape(url)).lower().rstrip('/')
+          normalized_map=unquote(html.unescape(sbody)).lower()
+          in_sitemap=normalized_url in normalized_map
+
+          h2code,h2body,_,_=req(base+'/wp-json/keshavarz20-indexability/v1/health')
+          try: h2=json.loads(h2body)
+          except Exception: h2={}
+          eth2=h2.get('ethephon') or {}
+
+          out={
+            'health_http':hcode,
+            'helper_version':hj.get('version'),
+            'original_backup_exists':eth.get('original_backup_exists'),
+            'repair_http':rcode,
+            'repair':rj,
+            'public_http':pcode,
+            'public_final_url':pfinal,
+            'public_refresh':pub_marker,
+            'public_review':pub_review,
+            'public_noindex':noindex,
+            'public_canonical':canonical,
+            'elementor_wrapper':elementor_wrapper,
+            'original_probe_count':probe_count,
+            'original_probes':probe_map,
+            'old_intro_present':old_intro,
+            'sitemap_http':scode,
+            'in_sitemap':in_sitemap,
+            'post_health_http':h2code,
+            'post_health_ethephon':eth2,
+          }
+          out['pass']=all([
+              pcode==200,
+              pub_marker,
+              pub_review,
+              not noindex,
+              canonical,
+              elementor_wrapper,
+              probe_count>=3,
+              scode==200,
+              in_sitemap,
+              h2code==200,
+              eth2.get('elementor_data_has_refresh') is True,
+          ])
+          Path('ethephon-restore-v102-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          if not out['pass']:
+              raise SystemExit('Ethephon restore public verification failed')
+          PY
+      - name: Commit restore report
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- ethephon-restore-v102-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add ethephon-restore-v102-results/
+          git commit -m 'fix: record safe ethephon Elementor restore V102' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
