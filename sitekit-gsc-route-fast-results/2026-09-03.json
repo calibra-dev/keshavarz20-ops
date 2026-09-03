@@ -1,0 +1,1118 @@
+{
+  "http": 200,
+  "route_count": 60,
+  "routes": {
+    "/yoast/v1/site_kit_configuration_permanent_dismissal": {
+      "namespace": "yoast/v1",
+      "methods": [
+        "POST"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "POST"
+          ],
+          "args": [
+            "is_dismissed"
+          ]
+        }
+      ]
+    },
+    "/yoast/v1/site_kit_manage_consent": {
+      "namespace": "yoast/v1",
+      "methods": [
+        "POST"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "POST"
+          ],
+          "args": [
+            "consent"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": [
+            "context",
+            "namespace"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/site/data/setup-tag": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "POST",
+        "PUT",
+        "PATCH"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "POST",
+            "PUT",
+            "PATCH"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/site/data/connection": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/authentication": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/disconnect": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "POST",
+        "PUT",
+        "PATCH"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "POST",
+            "PUT",
+            "PATCH"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/get-token": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "POST"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "POST"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/user-input-settings": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET",
+        "POST"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        },
+        {
+          "methods": [
+            "POST"
+          ],
+          "args": [
+            "data"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/audience-settings": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        },
+        {
+          "methods": [
+            "POST",
+            "PUT",
+            "PATCH"
+          ],
+          "args": [
+            "data"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/conversion-reporting-settings": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        },
+        {
+          "methods": [
+            "POST",
+            "PUT",
+            "PATCH"
+          ],
+          "args": [
+            "data"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/email-reporting-settings": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        },
+        {
+          "methods": [
+            "POST",
+            "PUT",
+            "PATCH"
+          ],
+          "args": [
+            "data"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/email-reporting-next-report": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/initial-setup-settings": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        },
+        {
+          "methods": [
+            "POST",
+            "PUT",
+            "PATCH"
+          ],
+          "args": [
+            "data"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/modules/data/list": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/modules/data/activation": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "POST",
+        "PUT",
+        "PATCH"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "POST",
+            "PUT",
+            "PATCH"
+          ],
+          "args": [
+            "data"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/modules/data/info": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": [
+            "slug"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/modules/data/check-access": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "POST",
+        "PUT",
+        "PATCH"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "POST",
+            "PUT",
+            "PATCH"
+          ],
+          "args": [
+            "slug"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/modules/(?P<slug>[a-z0-9\\-]+)/data/notifications": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": [
+            "slug"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/modules/(?P<slug>[a-z0-9\\-]+)/data/settings": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": [
+            "slug"
+          ]
+        },
+        {
+          "methods": [
+            "POST",
+            "PUT",
+            "PATCH"
+          ],
+          "args": [
+            "data",
+            "slug"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/modules/(?P<slug>[a-z0-9\\-]+)/data/data-available": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "POST"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "POST"
+          ],
+          "args": [
+            "slug"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/modules/(?P<slug>[a-z0-9\\-]+)/data/(?P<datapoint>[a-z\\-]+)": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": [
+            "datapoint",
+            "slug"
+          ]
+        },
+        {
+          "methods": [
+            "POST",
+            "PUT",
+            "PATCH"
+          ],
+          "args": [
+            "data",
+            "datapoint",
+            "slug"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/modules/data/recover-modules": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "POST",
+        "PUT",
+        "PATCH"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "POST",
+            "PUT",
+            "PATCH"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/modules/data/sharing-settings": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "POST",
+        "PUT",
+        "PATCH",
+        "DELETE"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "POST",
+            "PUT",
+            "PATCH"
+          ],
+          "args": [
+            "data"
+          ]
+        },
+        {
+          "methods": [
+            "DELETE"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/dismissed-items": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET",
+        "DELETE"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        },
+        {
+          "methods": [
+            "DELETE"
+          ],
+          "args": [
+            "data"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/dismiss-item": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "POST"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "POST"
+          ],
+          "args": [
+            "data"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/expirable-items": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/set-expirable-item-timers": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "POST"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "POST"
+          ],
+          "args": [
+            "data"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/permissions": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/nonces": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/survey-trigger": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "POST"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "POST"
+          ],
+          "args": [
+            "data"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/survey-event": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "POST"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "POST"
+          ],
+          "args": [
+            "data"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/survey-timeouts": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/survey": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/site/data/reset": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "POST",
+        "PUT",
+        "PATCH"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "POST",
+            "PUT",
+            "PATCH"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/site/data/reset-persistent": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "POST",
+        "PUT",
+        "PATCH"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "POST",
+            "PUT",
+            "PATCH"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/site/data/developer-plugin": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/tracking": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET",
+        "POST"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        },
+        {
+          "methods": [
+            "POST"
+          ],
+          "args": [
+            "data"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/search/data/entity-search": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": [
+            "query"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/site/data/admin-bar-settings": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET",
+        "POST"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        },
+        {
+          "methods": [
+            "POST"
+          ],
+          "args": [
+            "data"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/site/data/notifications": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/site/data/mark-notification": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "POST",
+        "PUT",
+        "PATCH"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "POST",
+            "PUT",
+            "PATCH"
+          ],
+          "args": [
+            "data"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/site/data/site-health-tag-placement-test": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/site/data/health-checks": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/dismissed-tours": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/dismiss-tour": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "POST"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "POST"
+          ],
+          "args": [
+            "data"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/key-metrics": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET",
+        "POST"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        },
+        {
+          "methods": [
+            "POST"
+          ],
+          "args": [
+            "data"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/dismissed-prompts": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/user/data/dismiss-prompt": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "POST"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "POST"
+          ],
+          "args": [
+            "data"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/site/data/consent-mode": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        },
+        {
+          "methods": [
+            "POST",
+            "PUT",
+            "PATCH"
+          ],
+          "args": [
+            "data"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/site/data/consent-api-info": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/site/data/consent-api-activate": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "POST",
+        "PUT",
+        "PATCH"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "POST",
+            "PUT",
+            "PATCH"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/site/data/ads-measurement-status": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/site/data/conversion-tracking": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        },
+        {
+          "methods": [
+            "POST",
+            "PUT",
+            "PATCH"
+          ],
+          "args": [
+            "data"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/site/data/email-reporting": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        },
+        {
+          "methods": [
+            "POST",
+            "PUT",
+            "PATCH"
+          ],
+          "args": [
+            "data"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/site/data/email-reporting-eligible-subscribers": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": [
+            "page",
+            "per_page",
+            "search"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/site/data/email-reporting-subscribed-users": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": [
+            "page",
+            "per_page",
+            "search"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/site/data/email-reporting-unsubscribe-user": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "POST",
+        "PUT",
+        "PATCH"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "POST",
+            "PUT",
+            "PATCH"
+          ],
+          "args": [
+            "data"
+          ]
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/site/data/email-reporting-errors": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "GET"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "GET"
+          ],
+          "args": []
+        }
+      ]
+    },
+    "/google-site-kit/v1/core/site/data/email-reporting-invite-user": {
+      "namespace": "google-site-kit/v1",
+      "methods": [
+        "POST",
+        "PUT",
+        "PATCH"
+      ],
+      "endpoints": [
+        {
+          "methods": [
+            "POST",
+            "PUT",
+            "PATCH"
+          ],
+          "args": [
+            "data"
+          ]
+        }
+      ]
+    }
+  }
+}
