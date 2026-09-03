@@ -41,7 +41,7 @@ jobs:
           echo "request=$req" >> "$GITHUB_OUTPUT"
           echo "name=$name" >> "$GITHUB_OUTPUT"
       - name: Validate finalizer
-        run: python3 -m py_compile tools/k21_image_metadata_finalizer.py
+        run: python3 -m py_compile tools/k21_image_metadata_finalizer.py tools/k21_image_metadata_finalizer_human.py
       - name: Finalize image metadata and resolve shared attachments
         shell: bash
         env:
@@ -52,7 +52,7 @@ jobs:
           set -euo pipefail
           mapfile -t summaries < /tmp/args.txt
           out="k21-image-finalizer-results/${{ steps.req.outputs.name }}/summary.json"
-          python3 tools/k21_image_metadata_finalizer.py "$out" "${summaries[@]}"
+          python3 tools/k21_image_metadata_finalizer_human.py "$out" "${summaries[@]}"
       - name: Commit final-state image QA
         if: always()
         shell: bash
