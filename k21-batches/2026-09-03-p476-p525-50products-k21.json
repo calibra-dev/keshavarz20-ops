@@ -1,8 +1,16 @@
 {
   "batch": "2026-09-03-p476-p525-50products-k21",
-  "scope": "Next 50 authoritative Product rows after P475. Mixed pesticides, tools/pumps and other products. Read-only preflight is mandatory before expected route counts or any writes because P502 has a numeric slug and P507 is ambiguous by title.",
+  "scope": "Next 50 authoritative Product rows after P475. Mixed plant-protection inputs, tools/pumps, irrigation equipment, one agricultural input and one live nursery/plant-material product. Fresh read-only preflight and exact route-count enforcement are mandatory before any writes.",
   "scheduled_on": "2026-09-03",
   "source": "keshavarz20-indexing-priority-2026-09-02.xlsx / Priority 1-630",
+  "expected_routes": {
+    "equipment": 40,
+    "agri_input": 1,
+    "seed_input": 0,
+    "pesticide_input": 8,
+    "plant_material": 1,
+    "other": 0
+  },
   "products": [
     {"priority":476,"url":"https://keshavarz20.com/product/سم-حشره-کش-کنسالت-سازگان-شیمی/"},
     {"priority":477,"url":"https://keshavarz20.com/product/سم-علفکش-توفوردی-ام-سی-پی-آ-سازگاران-شی/"},
