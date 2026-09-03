@@ -1,0 +1,111 @@
+name: Keshavarz20 Articles Final Readiness QA
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'articles-final-readiness-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify final public SEO and AI-search readiness signals
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+        run: |
+          set -euo pipefail
+          mkdir -p articles-final-readiness-results
+          python3 - <<'PY'
+          import os,json,html,urllib.request,urllib.error
+          from pathlib import Path
+          from urllib.parse import urlsplit,urlunsplit,quote,unquote
+          from html.parser import HTMLParser
+          from concurrent.futures import ThreadPoolExecutor,as_completed
+
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          marker='به‌روزرسانی شهریور ۱۴۰۵';review='آخرین بازبینی محتوایی'
+          def safe(u):
+              p=urlsplit(u);return urlunsplit((p.scheme or 'https',p.netloc,quote(unquote(p.path),safe="/%:@!$&'()*+,;=-._~"),quote(unquote(p.query),safe="=&%:@!$'()*+,;/?-._~"),''))
+          def fetch(u,ua='Mozilla/5.0 Keshavarz20-Final-Readiness/1.0',timeout=40):
+              req=urllib.request.Request(safe(u),headers={'User-Agent':ua,'Cache-Control':'no-cache','Pragma':'no-cache'})
+              try:
+                  with urllib.request.urlopen(req,timeout=timeout) as r:return r.getcode(),r.read().decode('utf-8','replace'),dict(r.headers),r.geturl()
+              except urllib.error.HTTPError as e:return e.code,e.read().decode('utf-8','replace'),dict(e.headers),safe(u)
+              except Exception as e:return 0,repr(e),{},safe(u)
+          class S(HTMLParser):
+              def __init__(self):super().__init__(convert_charrefs=True);self.skip=0;self.text=[];self.noindex=False;self.canonical=False;self.og=False
+              def handle_starttag(self,tag,attrs):
+                  d=dict(attrs);t=tag.lower()
+                  if t in ('script','style'):self.skip+=1
+                  if t=='meta':
+                      if str(d.get('name','')).lower()=='robots' and 'noindex' in str(d.get('content','')).lower():self.noindex=True
+                      if str(d.get('property','')).lower()=='og:image' and d.get('content'):self.og=True
+                  if t=='link' and 'canonical' in str(d.get('rel','')).lower() and d.get('href'):self.canonical=True
+              def handle_endtag(self,tag):
+                  if tag.lower() in ('script','style') and self.skip>0:self.skip-=1
+              def handle_data(self,data):
+                  if self.skip==0:self.text.append(data)
+          code,body,_,_=fetch(base+'/wp-json/wp/v2/posts?per_page=100&status=publish&_fields=id,link,title,featured_media,modified_gmt,yoast_head_json',ua='Keshavarz20-Final-Readiness-REST/1.0',timeout=90)
+          if code!=200:raise SystemExit('Post inventory failed')
+          posts=json.loads(body)
+          scode,smap,_,_=fetch(base+'/post-sitemap.xml?finalreadiness=1',ua='Keshavarz20-Sitemap-Final/1.0')
+          smap=unquote(html.unescape(smap)).lower()
+          rcode,robots,_,_=fetch(base+'/robots.txt?finalreadiness=1',ua='Keshavarz20-Robots-Final/1.0')
+          def blocked_root(text,agent):
+              active=[];rules=[];groups=[]
+              for raw in text.splitlines()+['']:
+                  line=raw.split('#',1)[0].strip()
+                  if not line:
+                      if active:groups.append((active[:],rules[:]));active=[];rules=[]
+                      continue
+                  if ':' not in line:continue
+                  k,v=[x.strip() for x in line.split(':',1)];k=k.lower()
+                  if k=='user-agent':
+                      if rules:groups.append((active[:],rules[:]));active=[];rules=[]
+                      active.append(v.lower())
+                  elif k in ('allow','disallow') and active:rules.append((k,v))
+              exact=[rs for ag,rs in groups if agent.lower() in ag];chosen=exact if exact else [rs for ag,rs in groups if '*' in ag]
+              flat=[x for rs in chosen for x in rs]
+              return any(k=='disallow' and v=='/' for k,v in flat) and not any(k=='allow' and v=='/' for k,v in flat)
+          def check(p):
+              c,b,h,f=fetch(p['link']+('&' if '?' in p['link'] else '?')+'finalreadiness=20260903')
+              s=S();s.feed(b);visible=' '.join(' '.join(s.text).split());low=b.lower()
+              noindex=s.noindex or 'noindex' in str(h.get('X-Robots-Tag','')).lower()
+              css=bool(('.k20-ethephon{' in visible or '.k20-ethephon {' in visible) or (('box-sizing:border-box' in visible or 'box-sizing: border-box' in visible or 'grid-template-columns:' in visible) and bool(__import__('re').search(r'\.[A-Za-z][A-Za-z0-9_-]*\s*\{',visible))))
+              schema=any(x in low for x in ['"@type":"article"','"@type": "article"','"@type":"blogposting"','"@type": "blogposting"'])
+              row={'id':p['id'],'title':html.unescape((p.get('title') or {}).get('rendered','')),'url':p['link'],'http':c,'indexable':c==200 and not noindex,'canonical':s.canonical,'freshness':marker in b and review in b,'visible_css':css,'article_schema':schema,'dateModified':'"datemodified"' in low,'author_schema':'"author"' in low,'og_image':s.og,'featured_media':int(p.get('featured_media') or 0)>0,'sitemap':safe(p['link']).lower().rstrip('/') in smap,'visible_len':len(visible)}
+              row['issues']=[k for k,v in {'http':c==200,'indexable':row['indexable'],'canonical':row['canonical'],'freshness':row['freshness'],'css_clean':not css,'article_schema':row['article_schema'],'dateModified':row['dateModified'],'author_schema':row['author_schema'],'og_image':row['og_image'],'featured_media':row['featured_media'],'sitemap':row['sitemap']}.items() if not v]
+              return row
+          rows=[]
+          with ThreadPoolExecutor(max_workers=8) as ex:
+              fs=[ex.submit(check,p) for p in posts]
+              for f in as_completed(fs):rows.append(f.result())
+          rows.sort(key=lambda x:x['id'],reverse=True)
+          crawlers={}
+          sample=posts[0]['link'] if posts else base+'/'
+          for ua in ['Googlebot','Bingbot','OAI-SearchBot']:
+              cc,_,_,_=fetch(sample,ua=ua+'/1.0 Keshavarz20-Final-Readiness');crawlers[ua]={'http':cc,'robots_root_blocked':blocked_root(robots,ua)}
+          out={'post_count':len(rows),'http_200':sum(x['http']==200 for x in rows),'indexable':sum(x['indexable'] for x in rows),'canonical':sum(x['canonical'] for x in rows),'freshness':sum(x['freshness'] for x in rows),'visible_css_clean':sum(not x['visible_css'] for x in rows),'article_schema':sum(x['article_schema'] for x in rows),'dateModified':sum(x['dateModified'] for x in rows),'author_schema':sum(x['author_schema'] for x in rows),'og_image':sum(x['og_image'] for x in rows),'featured_media':sum(x['featured_media'] for x in rows),'sitemap':sum(x['sitemap'] for x in rows),'sitemap_http':scode,'robots_http':rcode,'crawlers':crawlers,'issues':[{'id':x['id'],'title':x['title'],'issues':x['issues']} for x in rows if x['issues']],'posts':rows}
+          out['pass']=len(rows)==37 and not out['issues'] and scode==200 and rcode==200 and all(v['http']==200 and not v['robots_root_blocked'] for v in crawlers.values())
+          Path('articles-final-readiness-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          if not out['pass']:raise SystemExit('Final readiness QA found unresolved issues')
+          PY
+      - name: Commit final readiness report
+        shell: bash
+        if: always()
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add articles-final-readiness-results/
+          git commit -m 'qa: record final 37-article search readiness audit' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
