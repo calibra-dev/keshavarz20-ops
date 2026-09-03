@@ -1,0 +1,81 @@
+name: Keshavarz20 Ethephon Content Overlap QA
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ethephon-overlap-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compare stored refreshed article with public Elementor render
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p ethephon-overlap-results
+          python3 - <<'PY'
+          import os,json,base64,urllib.request,urllib.error,re,html,hashlib
+          from pathlib import Path
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          def req(url,authn=False,method='GET',payload=None):
+              h={'User-Agent':'Mozilla/5.0 K20-Overlap-QA/1.0','Cache-Control':'no-cache','Pragma':'no-cache'}
+              if authn:h['Authorization']=auth
+              data=None if payload is None else json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode()
+              if data is not None:h['Content-Type']='application/json'
+              r=urllib.request.Request(url,data=data,method=method,headers=h)
+              try:
+                  with urllib.request.urlopen(r,timeout=70) as x:return x.getcode(),x.read().decode('utf-8','replace'),dict(x.headers),x.geturl()
+              except urllib.error.HTTPError as e:return e.code,e.read().decode('utf-8','replace'),dict(e.headers),url
+          def vis(x):
+              x=re.sub(r'<script\b[^>]*>.*?</script>',' ',x,flags=re.I|re.S)
+              x=re.sub(r'<style\b[^>]*>.*?</style>',' ',x,flags=re.I|re.S)
+              x=re.sub(r'<noscript\b[^>]*>.*?</noscript>',' ',x,flags=re.I|re.S)
+              x=html.unescape(re.sub(r'<[^>]+>',' ',x))
+              return re.sub(r'\s+',' ',x).strip()
+          bcode,bbody,_,_=req(base+'/wp-json/keshavarz20-ops/v2/execute',True,'POST',{'mode':'inspect','resource':'post','id':142587,'changes':{}})
+          bj=json.loads(bbody) if bbody else {}; p=(bj.get('before') or {}); stored=p.get('content') or ''; url=p.get('url') or base+'/?p=142587'
+          fcode,fbody,_,ffinal=req(url+'?k20overlap=20260903')
+          sp=vis(stored); fp=vis(fbody)
+          # Stable content probes from the refreshed source, excluding navigation-sized phrases.
+          probes=[]
+          for s in re.split(r'(?<=[.!؟])\s+|\n+',sp):
+              s=s.strip()
+              if 45<=len(s)<=220 and len(s.split())>=7:
+                  probes.append(s)
+              if len(probes)>=40: break
+          found=[s for s in probes if s in fp]
+          keywords=['خلاصه مدیریتی','اتفون چگونه در گیاه عمل می‌کند','مصرف اتفون در گوجه‌فرنگی','مهم‌ترین کاربردهای اتفون','آخرین بازبینی محتوایی','به‌روزرسانی شهریور ۱۴۰۵']
+          out={
+            'bridge_http':bcode,'front_http':fcode,'front_final':ffinal,
+            'stored_visible_chars':len(sp),'front_visible_chars':len(fp),
+            'probe_count':len(probes),'probe_found_count':len(found),'probe_ratio':(len(found)/len(probes) if probes else 0),
+            'keyword_presence':{k:(k in fp) for k in keywords},
+            'stored_refresh':('به‌روزرسانی شهریور ۱۴۰۵' in sp),'front_refresh':('به‌روزرسانی شهریور ۱۴۰۵' in fp),
+            'stored_review':('آخرین بازبینی محتوایی' in sp),'front_review':('آخرین بازبینی محتوایی' in fp),
+            'found_samples':found[:8]
+          }
+          Path('ethephon-overlap-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+      - name: Commit overlap QA
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add ethephon-overlap-results/
+          git commit -m 'qa: record ethephon stored-to-public overlap' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
