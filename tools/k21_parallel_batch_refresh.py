@@ -18,7 +18,64 @@ agri_patch.install_patch(b)
 AUDIT = os.environ.get('K20_AUDIT', 'catalog-audit-results/2026-09-02-full-published-products-fast.json')
 
 
-def resolve_all(batch):
+def _preflight_snapshot(batch):
+    name = str(batch.get('batch') or '').strip()
+    if not name:
+        return None, None
+    path = os.path.join('k21-preflight-results', name, 'summary.json')
+    if not os.path.isfile(path):
+        return None, None
+    try:
+        data = json.load(open(path, encoding='utf-8'))
+    except Exception:
+        return None, None
+    expected = batch.get('products') or []
+    rows = data.get('products') or []
+    if not data.get('ok') or data.get('errors') or len(expected) != 50 or len(rows) != 50:
+        return None, None
+    by_priority = {int(x['priority']): x for x in rows if isinstance(x, dict) and x.get('priority') is not None}
+    if len(by_priority) != 50:
+        return None, None
+    resolved = []
+    seen = set()
+    for spec in expected:
+        pr = int(spec['priority'])
+        snap = by_priority.get(pr)
+        if not snap:
+            return None, None
+        expected_url = r.canonical(spec['url'])
+        snapshot_url = r.canonical(snap.get('url'))
+        if not expected_url or snapshot_url != expected_url:
+            return None, None
+        pid = int(snap.get('id') or 0)
+        if not pid or pid in seen:
+            return None, None
+        seen.add(pid)
+        title = b.norm(snap.get('title'))
+        categories = snap.get('categories') or []
+        if not title:
+            return None, None
+        resolved.append({
+            'priority': pr,
+            'id': pid,
+            'url': snapshot_url,
+            'title': title,
+            'sku': '',
+            'categories': categories,
+            'image_id': 0,
+            'profile': b.infer_profile(title, categories),
+            'facts': b.explicit_facts(title),
+            'resolver_source': 'preflight-snapshot',
+        })
+    return resolved, {
+        'resolver_mode': 'preflight-snapshot',
+        'snapshot_path': path,
+        'snapshot_ok': True,
+        'snapshot_rows': len(resolved),
+    }
+
+
+def _audit_live_resolve(batch):
     exact, by_slug, diag = r.build_audit_indexes(AUDIT)
     resolved = []
     seen = set()
@@ -59,7 +116,47 @@ def resolve_all(batch):
         raise RuntimeError('resolution count mismatch')
     if len({x['id'] for x in resolved}) != len(resolved):
         raise RuntimeError('resolved IDs are not unique')
+    diag['resolver_mode'] = 'audit-live'
     return resolved, diag
+
+
+def resolve_all(batch):
+    resolved, diag = _preflight_snapshot(batch)
+    if resolved is not None:
+        return resolved, diag
+    return _audit_live_resolve(batch)
+
+
+def hydrate_selected_live(selected, resolved):
+    """Re-check only this chunk's products live before any write.
+
+    The preflight snapshot supplies the 50-product relationship graph. Each of
+    the ten selected products is still fetched from the Store API immediately
+    before processing so URL/title/category/image state is fresh and protected
+    commerce fields are later snapshotted again inside b.process().
+    """
+    by_id = {int(x['id']): x for x in resolved}
+    for item in selected:
+        current = b.store_product(int(item['id']))
+        if b.canonical(current.get('url')) != b.canonical(item.get('url')):
+            raise RuntimeError(f'live URL changed before write P{item["priority"]}: {current.get("url")} != {item.get("url")}')
+        title = b.norm(current.get('name'))
+        if not title:
+            raise RuntimeError(f'empty live title before write P{item["priority"]}')
+        categories = current.get('categories') or []
+        live_values = {
+            'url': current.get('url'),
+            'title': title,
+            'sku': current.get('sku', ''),
+            'categories': categories,
+            'image_id': current.get('image_id') or 0,
+            'profile': b.infer_profile(title, categories),
+            'facts': b.explicit_facts(title),
+            'resolver_source': 'preflight-snapshot+live-chunk-check',
+        }
+        item.update(live_values)
+        if int(item['id']) in by_id:
+            by_id[int(item['id'])].update(live_values)
 
 
 def main():
@@ -79,6 +176,9 @@ def main():
     selected = [item for pos, item in enumerate(resolved) if pos % chunk_count == chunk_index]
     if not selected:
         raise RuntimeError(f'chunk {chunk_index} is empty')
+    if diag.get('resolver_mode') == 'preflight-snapshot':
+        hydrate_selected_live(selected, resolved)
+        diag['live_chunk_rechecks'] = len(selected)
 
     Path(outdir).mkdir(parents=True, exist_ok=True)
     results = []
