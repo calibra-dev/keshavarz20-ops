@@ -1,0 +1,84 @@
+name: Keshavarz20 WC Category Image Direct
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'wc-category-image-direct-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Update WooCommerce category images through wc v3
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p wc-category-image-direct-results
+          python3 - <<'PY'
+          import os,json,base64,urllib.request,urllib.error,time
+          from pathlib import Path
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          def req(url,method='GET',payload=None):
+              h={'User-Agent':'K20-WC-Category-Image-Direct/1.0','Accept':'application/json','Authorization':auth,'Cache-Control':'no-cache'}
+              data=None
+              if payload is not None:
+                  data=json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode('utf-8'); h['Content-Type']='application/json'
+              r=urllib.request.Request(url,data=data,method=method,headers=h)
+              try:
+                  with urllib.request.urlopen(r,timeout=60) as x: return x.getcode(),x.read().decode('utf-8','replace')
+              except urllib.error.HTTPError as e: return e.code,e.read().decode('utf-8','replace')
+          expected={974:142972,1045:143045,874:142852}
+          checks=[]
+          # Canary: verify wc v3 route is available with WP Application Password.
+          c,b=req(base+'/wp-json/wc/v3/products/categories/974')
+          canary={'get_http':c,'preview':b[:500]}
+          if c!=200:
+              Path('wc-category-image-direct-results/2026-09-03.json').write_text(json.dumps({'canary':canary,'pass':False},ensure_ascii=False,indent=2),encoding='utf-8')
+              raise SystemExit('wc v3 category route unavailable')
+          for cid,mid in expected.items():
+              code,body=req(base+'/wp-json/wc/v3/products/categories/'+str(cid),'PUT',{'image':{'id':mid}})
+              row={'category_id':cid,'expected_media_id':mid,'put_http':code,'put_preview':body[:500]}
+              if code==200:
+                  try:
+                      obj=json.loads(body); img=obj.get('image') or {}; row['put_media_id']=int(img.get('id') or 0)
+                  except Exception: pass
+              time.sleep(1)
+              gc,gb=req(base+'/wp-json/wc/v3/products/categories/'+str(cid))
+              row['get_http']=gc
+              if gc==200:
+                  try:
+                      obj=json.loads(gb); img=obj.get('image') or {}; row['actual_media_id']=int(img.get('id') or 0); row['src']=img.get('src'); row['name']=obj.get('name')
+                  except Exception: pass
+              row['pass']=code==200 and gc==200 and row.get('actual_media_id')==mid
+              checks.append(row)
+          report={'canary':canary,'checks':checks,'pass':all(x['pass'] for x in checks)}
+          Path('wc-category-image-direct-results/2026-09-03.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+          if not report['pass']: raise SystemExit('wc category image update failed')
+          PY
+      - name: Commit result
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- wc-category-image-direct-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add wc-category-image-direct-results/
+          git commit -m 'qa: record direct WooCommerce category image update' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
