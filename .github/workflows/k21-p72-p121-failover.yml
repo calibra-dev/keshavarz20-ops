@@ -3,12 +3,12 @@ name: K21 P72-P121 Guarded Failover
 on:
   push:
     paths:
-      - 'k21-retry-requests/*.json'
+      - 'k21-retry-requests/*p72-p121*.json'
 
 permissions:
   contents: write
 
-# Share the legacy batch lock: this run cannot overlap the original P72-P121 writer.
+# Legacy failover is intentionally scoped only to P72-P121 requests.
 concurrency:
   group: keshavarz20-product-priority72-121
   cancel-in-progress: false
@@ -30,8 +30,9 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          req=$(git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'k21-retry-requests/*.json' | tail -n 1 || true)
-          if [[ -z "$req" ]]; then req=$(find k21-retry-requests -maxdepth 1 -type f -name '*.json' | sort | tail -n 1); fi
+          req=$(git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'k21-retry-requests/*p72-p121*.json' | tail -n 1 || true)
+          if [[ -z "$req" ]]; then req=$(find k21-retry-requests -maxdepth 1 -type f -name '*p72-p121*.json' | sort | tail -n 1); fi
+          test -n "$req"
           batch=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1],encoding="utf-8"))["batch_path"])' "$req")
           old_summary=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1],encoding="utf-8")).get("success_summary_path",""))' "$req")
           name=$(basename "$batch" .json)
@@ -51,7 +52,6 @@ jobs:
           echo "batch=$batch" >> "$GITHUB_OUTPUT"
           echo "name=$name" >> "$GITHUB_OUTPUT"
           echo "old_summary=$old_summary" >> "$GITHUB_OUTPUT"
-          echo "should_run=$should batch=$batch old_summary=$old_summary"
 
   refresh:
     needs: preflight
