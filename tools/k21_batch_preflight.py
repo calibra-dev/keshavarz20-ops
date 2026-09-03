@@ -52,7 +52,9 @@ def main():
     if len(products) != 50:
         raise RuntimeError(f'expected exactly 50 products, got {len(products)}')
 
-    resolved, diagnostics = runner.resolve_all(batch)
+    # A preflight is a fresh, read-only gate. Never recycle a prior preflight
+    # snapshot here; snapshots are consumed only by the later write workflow.
+    resolved, diagnostics = runner._audit_live_resolve(batch)
     errors = []
     warnings = []
     rows = []
