@@ -80,7 +80,8 @@ jobs:
               noindex=s.noindex or 'noindex' in str(h.get('X-Robots-Tag','')).lower()
               css=bool(('.k20-ethephon{' in visible or '.k20-ethephon {' in visible) or (('box-sizing:border-box' in visible or 'box-sizing: border-box' in visible or 'grid-template-columns:' in visible) and bool(__import__('re').search(r'\.[A-Za-z][A-Za-z0-9_-]*\s*\{',visible))))
               schema=any(x in low for x in ['"@type":"article"','"@type": "article"','"@type":"blogposting"','"@type": "blogposting"'])
-              row={'id':p['id'],'title':html.unescape((p.get('title') or {}).get('rendered','')),'url':p['link'],'http':c,'indexable':c==200 and not noindex,'canonical':s.canonical,'freshness':marker in b and review in b,'visible_css':css,'article_schema':schema,'dateModified':'"datemodified"' in low,'author_schema':'"author"' in low,'og_image':s.og,'featured_media':int(p.get('featured_media') or 0)>0,'sitemap':safe(p['link']).lower().rstrip('/') in smap,'visible_len':len(visible)}
+              sitemap_url=unquote(html.unescape(p['link'])).lower().rstrip('/')
+              row={'id':p['id'],'title':html.unescape((p.get('title') or {}).get('rendered','')),'url':p['link'],'http':c,'indexable':c==200 and not noindex,'canonical':s.canonical,'freshness':marker in b and review in b,'visible_css':css,'article_schema':schema,'dateModified':'"datemodified"' in low,'author_schema':'"author"' in low,'og_image':s.og,'featured_media':int(p.get('featured_media') or 0)>0,'sitemap':sitemap_url in smap,'visible_len':len(visible)}
               row['issues']=[k for k,v in {'http':c==200,'indexable':row['indexable'],'canonical':row['canonical'],'freshness':row['freshness'],'css_clean':not css,'article_schema':row['article_schema'],'dateModified':row['dateModified'],'author_schema':row['author_schema'],'og_image':row['og_image'],'featured_media':row['featured_media'],'sitemap':row['sitemap']}.items() if not v]
               return row
           rows=[]
