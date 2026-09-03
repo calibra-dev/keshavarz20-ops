@@ -1,0 +1,65 @@
+name: Keshavarz20 Indexability Route Probe
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'indexability-route-probe-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Probe existing indexability helper routes
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p indexability-route-probe-results
+          python3 - <<'PY'
+          import os,json,base64,urllib.request,urllib.error
+          from pathlib import Path
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          def req(url,method='GET'):
+              r=urllib.request.Request(url,method=method,headers={'Authorization':auth,'Accept':'application/json','User-Agent':'Keshavarz20-Indexability-Route-Probe/1.0','Cache-Control':'no-cache'})
+              try:
+                  with urllib.request.urlopen(r,timeout=60) as x:return x.getcode(),x.read().decode('utf-8','replace'),dict(x.headers)
+              except urllib.error.HTTPError as e:return e.code,e.read().decode('utf-8','replace'),dict(e.headers)
+          hc,hb,_=req(base+'/wp-json/keshavarz20-indexability/v1/health')
+          rc,rb,_=req(base+'/wp-json/')
+          try: root=json.loads(rb)
+          except Exception: root={}
+          routes={k:v for k,v in (root.get('routes') or {}).items() if 'keshavarz20-indexability/v1' in k}
+          options={}
+          for route in routes:
+              oc,ob,oh=req(base+'/wp-json'+route,'OPTIONS')
+              try: oj=json.loads(ob)
+              except Exception: oj={'raw':ob[:1000]}
+              options[route]={'http':oc,'body':oj,'allow':oh.get('Allow')}
+          try: health=json.loads(hb)
+          except Exception: health={'raw':hb[:1000]}
+          out={'health_http':hc,'health':health,'root_http':rc,'routes':routes,'options':options}
+          Path('indexability-route-probe-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+      - name: Commit probe
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add indexability-route-probe-results/
+          git commit -m 'seo: record indexability helper route probe' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
