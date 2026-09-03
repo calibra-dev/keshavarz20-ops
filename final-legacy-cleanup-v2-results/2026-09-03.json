@@ -1,0 +1,32 @@
+{
+  "legacy_target_count": 21,
+  "published_post_count": 37,
+  "css_changed_count": 21,
+  "css_left_count": 8,
+  "css_left_ids": [
+    143700,
+    143699,
+    143698,
+    143694,
+    143691,
+    143688,
+    143680,
+    132441
+  ],
+  "broken_link_fix_posts": [
+    {
+      "id": 143916,
+      "removed": 1
+    },
+    {
+      "id": 143859,
+      "removed": 1
+    },
+    {
+      "id": 143857,
+      "removed": 1
+    }
+  ],
+  "broken_href_leftovers": [],
+  "pass": false
+}
