@@ -59,8 +59,10 @@ def main():
         equipment_like = any(term in t for term in EQUIPMENT_TITLE_TERMS) and not is_seed and not is_pesticide
         agri_like = any(term in t for term in AGRI_TITLE_TERMS) and not is_seed and not is_pesticide
 
-        if family in counts:
+        if family in ('agri_input', 'seed_input', 'pesticide_input'):
             counts[family] += 1
+        elif equipment_like:
+            counts['equipment'] += 1
         else:
             counts['other'] += 1
 
