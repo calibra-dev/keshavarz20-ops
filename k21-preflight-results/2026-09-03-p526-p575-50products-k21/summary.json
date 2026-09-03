@@ -4,29 +4,7 @@
   "requested": 50,
   "resolved": 50,
   "errors": [],
-  "warnings": [
-    {
-      "priority": 565,
-      "id": 142047,
-      "type": "classification_relies_on_live_category_or_generic_title",
-      "title": "صابون محلول پاشی سازگان شیمی 5 لیتری",
-      "family": "",
-      "categories": [
-        "سم های کشاورزی"
-      ]
-    },
-    {
-      "priority": 567,
-      "id": 140220,
-      "type": "classification_relies_on_live_category_or_generic_title",
-      "title": "صابون محلول پاشی یونی (حاوی مرطوب کننده ها) بنیز",
-      "family": "agri_input",
-      "categories": [
-        "كودهای کشاورزی",
-        "نهاده های کشاورزی"
-      ]
-    }
-  ],
+  "warnings": [],
   "resolver_diagnostics": {
     "objects": 695,
     "objects_with_id": 677,
@@ -36,13 +14,22 @@
   },
   "route_counts": {
     "equipment": 45,
-    "agri_input": 3,
+    "agri_input": 1,
     "seed_input": 0,
     "pesticide_input": 0,
     "plant_material": 1,
-    "other": 1
+    "spray_adjuvant": 3,
+    "other": 0
   },
-  "expected_routes": {},
+  "expected_routes": {
+    "equipment": 45,
+    "agri_input": 1,
+    "seed_input": 0,
+    "pesticide_input": 0,
+    "plant_material": 1,
+    "spray_adjuvant": 3,
+    "other": 0
+  },
   "route_counts_match": true,
   "specialty_route_guard_ok": true,
   "duplicate_product_ids": [],
@@ -68,6 +55,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -93,6 +81,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -121,6 +110,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -149,6 +139,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -177,6 +168,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -205,6 +197,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -233,6 +226,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -261,6 +255,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -289,6 +284,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -317,6 +313,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -345,6 +342,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -373,6 +371,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -401,6 +400,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -429,6 +429,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -457,6 +458,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -485,6 +487,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -513,6 +516,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -541,6 +545,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -568,6 +573,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -595,6 +601,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -623,6 +630,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -651,6 +659,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -679,6 +688,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -707,6 +717,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -733,6 +744,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": true,
         "nursery_equipment_like": false
       }
@@ -759,6 +771,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -785,6 +798,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -812,6 +826,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -839,6 +854,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -866,6 +882,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -893,6 +910,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -920,6 +938,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -947,6 +966,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -973,6 +993,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -999,6 +1020,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -1025,6 +1047,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -1051,6 +1074,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -1077,6 +1101,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": true
       }
@@ -1104,6 +1129,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -1116,8 +1142,8 @@
       "categories": [
         "سم های کشاورزی"
       ],
-      "family": "",
-      "profile": "تجهیز آبیاری و آب",
+      "family": "spray_adjuvant",
+      "profile": "کمک‌ماده محلول‌پاشی",
       "facts": {
         "sizes": "5",
         "brand": "",
@@ -1129,6 +1155,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": true,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -1143,8 +1170,8 @@
         "كودهای کشاورزی",
         "نهاده های کشاورزی"
       ],
-      "family": "agri_input",
-      "profile": "کود و تغذیه گیاهی",
+      "family": "spray_adjuvant",
+      "profile": "کمک‌ماده محلول‌پاشی",
       "facts": {
         "sizes": "5",
         "brand": "",
@@ -1153,9 +1180,10 @@
       "resolver_source": "audit",
       "evidence": {
         "equipment_like": false,
-        "agri_like": true,
+        "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": true,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -1169,8 +1197,8 @@
         "كودهای کشاورزی",
         "نهاده های کشاورزی"
       ],
-      "family": "agri_input",
-      "profile": "کود و تغذیه گیاهی",
+      "family": "spray_adjuvant",
+      "profile": "کمک‌ماده محلول‌پاشی",
       "facts": {
         "sizes": "",
         "brand": "",
@@ -1182,6 +1210,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": true,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -1210,6 +1239,7 @@
         "agri_like": true,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -1237,6 +1267,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -1264,6 +1295,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -1291,6 +1323,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -1318,6 +1351,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -1345,6 +1379,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -1372,6 +1407,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
@@ -1399,6 +1435,7 @@
         "agri_like": false,
         "seed_like": false,
         "pesticide_like": false,
+        "spray_adjuvant_like": false,
         "nursery_like": false,
         "nursery_equipment_like": false
       }
