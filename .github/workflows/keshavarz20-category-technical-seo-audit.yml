@@ -1,0 +1,202 @@
+name: Keshavarz20 Category Technical SEO Audit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'category-technical-seo-audit-trigger/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-category-technical-seo-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Audit category indexability, canonical, sitemap, hierarchy, pagination and facets
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p category-technical-seo-audit-results
+          python3 - <<'PY'
+          import os,json,re,html,base64,urllib.request,urllib.error,time
+          from urllib.parse import urlsplit,urlunsplit,unquote
+          from pathlib import Path
+
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+
+          def req(url,method='GET',payload=None,use_auth=False,timeout=90):
+              headers={'User-Agent':'Keshavarz20-Category-Technical-SEO/1.0','Cache-Control':'no-cache','Pragma':'no-cache','Accept':'*/*'}
+              if use_auth: headers['Authorization']=auth
+              data=None
+              if payload is not None:
+                  data=json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode('utf-8')
+                  headers['Content-Type']='application/json'; headers['Accept']='application/json'
+              r=urllib.request.Request(url,data=data,method=method,headers=headers)
+              try:
+                  with urllib.request.urlopen(r,timeout=timeout) as x:
+                      return x.getcode(),x.read().decode('utf-8','replace'),dict(x.headers),x.geturl()
+              except urllib.error.HTTPError as e:
+                  return e.code,e.read().decode('utf-8','replace'),dict(e.headers),url
+              except Exception as e:
+                  return 0,str(e),{},url
+
+          def norm_url(u):
+              if not u: return ''
+              try:
+                  s=urlsplit(html.unescape(u.strip()))
+                  path=unquote(s.path or '/')
+                  if path!='/' and not path.endswith('/'): path+='/'
+                  return urlunsplit((s.scheme.lower(),s.netloc.lower(),path,'',''))
+              except Exception:
+                  return unquote(html.unescape(u.strip())).rstrip('/')+'/'
+
+          # Source of truth: live category list from the custom Bridge.
+          hcode,hbody,_,_=req(base+'/wp-json/keshavarz20-ops/v2/health',use_auth=True)
+          if hcode!=200: raise SystemExit('bridge health failed')
+          payload={'mode':'list','resource':'product_category','changes':{'per_page':100,'page':1}}
+          lcode,lbody,_,_=req(base+'/wp-json/keshavarz20-ops/v2/execute','POST',payload,True)
+          if lcode!=200: raise SystemExit('category list failed: '+str(lcode)+' '+lbody[:500])
+          obj=json.loads(lbody); items=obj.get('items') or obj.get('response',{}).get('items') or []
+          if len(items)!=62: raise SystemExit('unexpected category total '+str(len(items)))
+
+          # Public robots and sitemap discovery.
+          rcode,robots,_,_=req(base+'/robots.txt?k20cattech=20260903')
+          scode,sindex,_,_=req(base+'/sitemap_index.xml?k20cattech=20260903')
+          sitemap_locs=re.findall(r'<loc>\s*([^<]+)\s*</loc>',sindex,re.I)
+          cat_sitemap_urls=[u for u in sitemap_locs if re.search(r'(product[_-]?cat|product[-_]?categor)',u,re.I)]
+          # fallback common Yoast/Woo names if sitemap index parser is obscured by a cache/WAF layer
+          if not cat_sitemap_urls:
+              for cand in [base+'/product_cat-sitemap.xml',base+'/product-category-sitemap.xml']:
+                  c,b,_,_=req(cand+'?k20cattech=20260903')
+                  if c==200 and '<urlset' in b.lower(): cat_sitemap_urls.append(cand)
+          cat_sitemap_bodies=[]
+          for u in cat_sitemap_urls:
+              c,b,_,_=req(u+('&' if '?' in u else '?')+'k20cattech=20260903')
+              if c==200: cat_sitemap_bodies.append(b)
+          sitemap_blob='\n'.join(cat_sitemap_bodies)
+          sitemap_urls=[html.unescape(x.strip()) for x in re.findall(r'<loc>\s*([^<]+)\s*</loc>',sitemap_blob,re.I)]
+          sitemap_norm={norm_url(x) for x in sitemap_urls}
+
+          # Child map determines whether an empty parent is still a valuable browse hub.
+          children={int(x.get('id')):[] for x in items if x.get('id') is not None}
+          for x in items:
+              pid=int(x.get('parent') or 0)
+              if pid in children: children[pid].append(int(x.get('id')))
+
+          rows=[]; facet_samples=[]; pagination_samples=[]; discovered_param_patterns={}
+          for idx,x in enumerate(items):
+              cid=int(x.get('id')); url=x.get('url') or ''
+              count=int(x.get('count') or 0); child_ids=children.get(cid,[])
+              # Explicit utility exception: ID 824 is a generic helper page and has no products.
+              desired_index = (cid != 824) and (count>0 or bool(child_ids))
+              code,body,headers,final=req(url+('&' if '?' in url else '?')+'k20cattech=20260903') if url else (0,'',{},'')
+              robots_tags=' '.join(re.findall(r'<meta[^>]+name=["\']robots["\'][^>]*>',body,re.I))+' '+str(headers.get('X-Robots-Tag',''))
+              noindex='noindex' in robots_tags.lower()
+              can_m=re.search(r'<link[^>]+rel=["\']canonical["\'][^>]+href=["\']([^"\']+)',body,re.I) or re.search(r'<link[^>]+href=["\']([^"\']+)["\'][^>]+rel=["\']canonical["\']',body,re.I)
+              canonical=html.unescape(can_m.group(1)).strip() if can_m else ''
+              self_canonical=bool(canonical) and norm_url(canonical)==norm_url(url)
+              in_sitemap=norm_url(url) in sitemap_norm if url else False
+              h1s=re.findall(r'<h1\b[^>]*>(.*?)</h1>',body,re.I|re.S)
+              breadcrumb_schema=bool(re.search(r'BreadcrumbList',body,re.I))
+              # Crawlable pagination link detection.
+              hrefs=[html.unescape(h) for h in re.findall(r'<a\b[^>]*href=["\']([^"\']+)',body,re.I)]
+              p2=next((h for h in hrefs if re.search(r'/page/2/?(?:[?#]|$)',h,re.I)),None)
+              if p2 and len(pagination_samples)<8:
+                  pc,pb,ph,pfinal=req(p2+('&' if '?' in p2 else '?')+'k20cattech=20260903')
+                  pcm=re.search(r'<link[^>]+rel=["\']canonical["\'][^>]+href=["\']([^"\']+)',pb,re.I) or re.search(r'<link[^>]+href=["\']([^"\']+)["\'][^>]+rel=["\']canonical["\']',pb,re.I)
+                  pcan=html.unescape(pcm.group(1)).strip() if pcm else ''
+                  pro=' '.join(re.findall(r'<meta[^>]+name=["\']robots["\'][^>]*>',pb,re.I))+' '+str(ph.get('X-Robots-Tag',''))
+                  pagination_samples.append({'category_id':cid,'url':p2,'http':pc,'final_url':pfinal,'noindex':'noindex' in pro.lower(),'canonical':pcan,'canonical_self':norm_url(pcan)==norm_url(p2)})
+              # Record real filter/sort parameters actually linked from the category pages.
+              for h in hrefs:
+                  if '?' not in h: continue
+                  q=urlsplit(h).query
+                  keys=[]
+                  for part in q.split('&'):
+                      k=part.split('=',1)[0]
+                      if k: keys.append(k)
+                  for k in keys:
+                      if re.search(r'^(filter_|query_type_|orderby$|min_price$|max_price$|rating_filter$|product-page$|paged$)',k,re.I):
+                          discovered_param_patterns[k]=discovered_param_patterns.get(k,0)+1
+                          if len(facet_samples)<12 and not any(s.get('url')==h for s in facet_samples):
+                              fc,fb,fh,ffinal=req(h+('&' if '?' in h else '?')+'k20cattech=20260903')
+                              frm=' '.join(re.findall(r'<meta[^>]+name=["\']robots["\'][^>]*>',fb,re.I))+' '+str(fh.get('X-Robots-Tag',''))
+                              fcm=re.search(r'<link[^>]+rel=["\']canonical["\'][^>]+href=["\']([^"\']+)',fb,re.I) or re.search(r'<link[^>]+href=["\']([^"\']+)["\'][^>]+rel=["\']canonical["\']',fb,re.I)
+                              fcan=html.unescape(fcm.group(1)).strip() if fcm else ''
+                              facet_samples.append({'source_category_id':cid,'url':h,'http':fc,'final_url':ffinal,'noindex':'noindex' in frm.lower(),'canonical':fcan,'canonical_to_base':norm_url(fcan)==norm_url(url)})
+              issues=[]
+              if code!=200: issues.append('category_http_not_200')
+              if desired_index:
+                  if noindex: issues.append('unexpected_noindex')
+                  if not self_canonical: issues.append('missing_or_nonself_canonical')
+                  if not in_sitemap: issues.append('missing_from_product_category_sitemap')
+              else:
+                  if not noindex: issues.append('utility_or_empty_category_should_noindex')
+                  if in_sitemap: issues.append('noindex_category_still_in_sitemap')
+              if len(h1s)!=1: issues.append('h1_count_'+str(len(h1s)))
+              if not breadcrumb_schema: issues.append('missing_breadcrumb_schema')
+              rows.append({'id':cid,'name':x.get('name'),'slug':x.get('slug'),'parent':int(x.get('parent') or 0),'count':count,'child_ids':child_ids,'url':url,'desired_index':desired_index,'http':code,'final_url':final,'noindex':noindex,'canonical':canonical,'self_canonical':self_canonical,'in_product_category_sitemap':in_sitemap,'h1_count':len(h1s),'breadcrumb_schema':breadcrumb_schema,'issues':issues})
+              time.sleep(0.1)
+
+          # Evaluate facet controls. Canonical-to-base and/or noindex reduce index duplication; robots rules reduce crawling.
+          robots_low=robots.lower()
+          facet_robot_signals=[]
+          for pat in ['filter_','query_type_','orderby','min_price','max_price','rating_filter']:
+              facet_robot_signals.append({'pattern':pat,'mentioned_in_robots':pat in robots_low})
+
+          # Pagination pages should stay crawlable/indexable with their own canonical if they expose different product sets.
+          pagination_fail=[p for p in pagination_samples if p['http']!=200 or p['noindex'] or not p['canonical_self']]
+          # For filter/sort samples, flag only pages that are both indexable and self/non-base canonical; canonical-to-base is an acceptable consolidation signal.
+          facet_risky=[]
+          for f in facet_samples:
+              if f['http']==200 and (not f['noindex']) and (not f['canonical_to_base']): facet_risky.append(f)
+
+          critical_rows=[r for r in rows if any(i in r['issues'] for i in ['category_http_not_200','unexpected_noindex','missing_or_nonself_canonical','missing_from_product_category_sitemap','utility_or_empty_category_should_noindex','noindex_category_still_in_sitemap'])]
+          structural_rows=[r for r in rows if any(i.startswith('h1_count_') or i=='missing_breadcrumb_schema' for i in r['issues'])]
+          report={
+            'bridge_health_http':hcode,'list_http':lcode,'total':len(rows),
+            'robots_http':rcode,'robots_excerpt':robots[:4000],
+            'sitemap_index_http':scode,'category_sitemap_urls':cat_sitemap_urls,'category_sitemap_url_count':len(sitemap_urls),
+            'desired_index_count':sum(r['desired_index'] for r in rows),'desired_noindex_count':sum(not r['desired_index'] for r in rows),
+            'critical_issue_count':len(critical_rows),'critical_rows':critical_rows,
+            'structural_issue_count':len(structural_rows),'structural_rows':structural_rows,
+            'rows':rows,
+            'pagination_samples':pagination_samples,'pagination_fail_count':len(pagination_fail),'pagination_failures':pagination_fail,
+            'discovered_filter_param_patterns':discovered_param_patterns,'facet_samples':facet_samples,'facet_risky_count':len(facet_risky),'facet_risky':facet_risky,
+            'facet_robots_signals':facet_robot_signals,
+          }
+          report['pass_indexability_baseline']=(len(critical_rows)==0 and len(pagination_fail)==0)
+          Path('category-technical-seo-audit-results/2026-09-03.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+
+      - name: Commit report conflict-safe
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- category-technical-seo-audit-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add category-technical-seo-audit-results/
+          git commit -m 'seo: record deep category technical audit'
+          for n in 1 2 3; do
+            git fetch origin main
+            if git rebase origin/main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort || true
+            sleep $((n*2))
+          done
+          exit 1
