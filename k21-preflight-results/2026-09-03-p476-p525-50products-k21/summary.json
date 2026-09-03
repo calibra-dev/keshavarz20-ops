@@ -4,33 +4,30 @@
   "requested": 50,
   "resolved": 50,
   "errors": [],
-  "warnings": [
-    {
-      "priority": 507,
-      "id": 136084,
-      "type": "classification_relies_on_live_category_or_generic_title",
-      "title": "بابونه",
-      "family": "",
-      "categories": [
-        "محصولات کشاورزی",
-        "نشاء"
-      ]
-    }
-  ],
+  "warnings": [],
   "resolver_diagnostics": {
-    "resolver_mode": "preflight-snapshot",
-    "snapshot_path": "k21-preflight-results/2026-09-03-p476-p525-50products-k21/summary.json",
-    "snapshot_ok": true,
-    "snapshot_rows": 50
+    "objects": 695,
+    "objects_with_id": 677,
+    "url_pairs": 677,
+    "slug_pairs": 677,
+    "resolver_mode": "audit-live"
   },
   "route_counts": {
     "equipment": 40,
     "agri_input": 1,
     "seed_input": 0,
     "pesticide_input": 8,
-    "other": 1
+    "plant_material": 1,
+    "other": 0
   },
-  "expected_routes": {},
+  "expected_routes": {
+    "equipment": 40,
+    "agri_input": 1,
+    "seed_input": 0,
+    "pesticide_input": 8,
+    "plant_material": 1,
+    "other": 0
+  },
   "route_counts_match": true,
   "specialty_route_guard_ok": true,
   "duplicate_product_ids": [],
@@ -38,7 +35,7 @@
     {
       "priority": 476,
       "id": 142076,
-      "url": "https://keshavarz20.com/product/سم-حشره-کش-کنسالت-سازگان-شیمی/",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%d8%ad%d8%b4%d8%b1%d9%87-%da%a9%d8%b4-%da%a9%d9%86%d8%b3%d8%a7%d9%84%d8%aa-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d9%86-%d8%b4%db%8c%d9%85%db%8c/",
       "title": "سم حشره کش کنسالت سازگان شیمی 1 لیتری",
       "categories": [
         "سم های کشاورزی"
@@ -54,18 +51,19 @@
         "formulation": "",
         "percent": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": false,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": true
+        "pesticide_like": true,
+        "nursery_like": false
       }
     },
     {
       "priority": 477,
       "id": 142030,
-      "url": "https://keshavarz20.com/product/سم-علفکش-توفوردی-ام-سی-پی-آ-سازگاران-شی/",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%d8%b9%d9%84%d9%81%da%a9%d8%b4-%d8%aa%d9%88%d9%81%d9%88%d8%b1%d8%af%db%8c-%d8%a7%d9%85-%d8%b3%db%8c-%d9%be%db%8c-%d8%a2-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d8%b1%d8%a7%d9%86-%d8%b4%db%8c/",
       "title": "سم علفکش توفوردی + ام سی پی آ سازگان شیمی 1 لیتری",
       "categories": [
         "سم های کشاورزی"
@@ -81,18 +79,19 @@
         "formulation": "",
         "percent": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": false,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": true
+        "pesticide_like": true,
+        "nursery_like": false
       }
     },
     {
       "priority": 478,
       "id": 142045,
-      "url": "https://keshavarz20.com/product/سم-علفکش-پرتیلاکلر-سازگان-شیمی-500-سی-سی/",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%d8%b9%d9%84%d9%81%da%a9%d8%b4-%d9%be%d8%b1%d8%aa%db%8c%d9%84%d8%a7%da%a9%d9%84%d8%b1-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d9%86-%d8%b4%db%8c%d9%85%db%8c-500-%d8%b3%db%8c-%d8%b3%db%8c/",
       "title": "سم علفکش پرتیلاکلر سازگان شیمی 500 سی سی",
       "categories": [
         "سم های کشاورزی"
@@ -108,18 +107,19 @@
         "formulation": "",
         "percent": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": false,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": true
+        "pesticide_like": true,
+        "nursery_like": false
       }
     },
     {
       "priority": 479,
       "id": 142037,
-      "url": "https://keshavarz20.com/product/سم-علفکش-کلودینافوپ-پروپارژیل-تاپیک-س/",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%d8%b9%d9%84%d9%81%da%a9%d8%b4-%da%a9%d9%84%d9%88%d8%af%db%8c%d9%86%d8%a7%d9%81%d9%88%d9%be-%d9%be%d8%b1%d9%88%d9%be%d8%a7%d8%b1%da%98%db%8c%d9%84-%d8%aa%d8%a7%d9%be%db%8c%da%a9-%d8%b3/",
       "title": "سم علفکش کلودینافوپ پروپارژیل (تاپیک) سازگان شیمی 1 لیتری",
       "categories": [
         "سم های کشاورزی"
@@ -135,18 +135,19 @@
         "formulation": "",
         "percent": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": false,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": true
+        "pesticide_like": true,
+        "nursery_like": false
       }
     },
     {
       "priority": 480,
       "id": 142000,
-      "url": "https://keshavarz20.com/product/سم-قارچ-کش-بردوفیکس-باغبان-تاک-5-لیتری/",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%d9%82%d8%a7%d8%b1%da%86-%da%a9%d8%b4-%d8%a8%d8%b1%d8%af%d9%88%d9%81%db%8c%da%a9%d8%b3-%d8%a8%d8%a7%d8%ba%d8%a8%d8%a7%d9%86-%d8%aa%d8%a7%da%a9-5-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
       "title": "سم قارچ کش بردوفیکس باغبان تاک 5 لیتری",
       "categories": [
         "سم های کشاورزی"
@@ -162,18 +163,19 @@
         "formulation": "",
         "percent": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": false,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": true
+        "pesticide_like": true,
+        "nursery_like": false
       }
     },
     {
       "priority": 481,
       "id": 142032,
-      "url": "https://keshavarz20.com/product/سم-کنه-کش-بروموپروپیلات-سازگان-شیمی-نئ/",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%da%a9%d9%86%d9%87-%da%a9%d8%b4-%d8%a8%d8%b1%d9%88%d9%85%d9%88%d9%be%d8%b1%d9%88%d9%be%db%8c%d9%84%d8%a7%d8%aa-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d9%86-%d8%b4%db%8c%d9%85%db%8c-%d9%86%d8%a6/",
       "title": "سم کنه کش بروموپروپیلات سازگان شیمی (نئورون) 1 لیتری",
       "categories": [
         "سم های کشاورزی"
@@ -189,18 +191,19 @@
         "formulation": "",
         "percent": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": false,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": true
+        "pesticide_like": true,
+        "nursery_like": false
       }
     },
     {
       "priority": 482,
       "id": 142041,
-      "url": "https://keshavarz20.com/product/سم-کنه-کش-فن-پیروکسی-میت-ارتوس-سازگان-ش/",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%da%a9%d9%86%d9%87-%da%a9%d8%b4-%d9%81%d9%86-%d9%be%db%8c%d8%b1%d9%88%da%a9%d8%b3%db%8c-%d9%85%db%8c%d8%aa-%d8%a7%d8%b1%d8%aa%d9%88%d8%b3-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d9%86-%d8%b4/",
       "title": "سم کنه کش فن پیروکسی میت (ارتوس) سازگان شیمی 500 سی سی",
       "categories": [
         "سم های کشاورزی"
@@ -216,18 +219,19 @@
         "formulation": "",
         "percent": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": false,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": true
+        "pesticide_like": true,
+        "nursery_like": false
       }
     },
     {
       "priority": 483,
       "id": 142075,
-      "url": "https://keshavarz20.com/product/علف-کش-تری-فلوراین-ترفلان-سازگان-شیمی-1/",
+      "url": "https://keshavarz20.com/product/%d8%b9%d9%84%d9%81-%da%a9%d8%b4-%d8%aa%d8%b1%db%8c-%d9%81%d9%84%d9%88%d8%b1%d8%a7%db%8c%d9%86-%d8%aa%d8%b1%d9%81%d9%84%d8%a7%d9%86-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d9%86-%d8%b4%db%8c%d9%85%db%8c-1/",
       "title": "علف کش تری فلوراین (ترفلان) سازگان شیمی 1 لیتری",
       "categories": [
         "سم های کشاورزی"
@@ -243,18 +247,19 @@
         "formulation": "",
         "percent": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": false,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": true
+        "pesticide_like": true,
+        "nursery_like": false
       }
     },
     {
       "priority": 484,
       "id": 143188,
-      "url": "https://keshavarz20.com/product/درایور-بردی-موتور-dc-کنترل-سرعت-و-جهت-60-آمپ/",
+      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d8%a7%db%8c%d9%88%d8%b1-%d8%a8%d8%b1%d8%af%db%8c-%d9%85%d9%88%d8%aa%d9%88%d8%b1-dc-%da%a9%d9%86%d8%aa%d8%b1%d9%84-%d8%b3%d8%b1%d8%b9%d8%aa-%d9%88-%d8%ac%d9%87%d8%aa-60-%d8%a2%d9%85%d9%be/",
       "title": "درایور بردی موتور DC کنترل سرعت و جهت 60 آمپر با نمایشگر دیجیتال",
       "categories": [
         "ابزارآلات و تجهیزات صنعتی",
@@ -275,18 +280,19 @@
         "count": "",
         "features": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 485,
       "id": 142182,
-      "url": "https://keshavarz20.com/product/ست-کنترل-اتوماتیک-پمپ-آب-فلایژن-flygen/",
+      "url": "https://keshavarz20.com/product/%d8%b3%d8%aa-%da%a9%d9%86%d8%aa%d8%b1%d9%84-%d8%a7%d8%aa%d9%88%d9%85%d8%a7%d8%aa%db%8c%da%a9-%d9%be%d9%85%d9%be-%d8%a2%d8%a8-%d9%81%d9%84%d8%a7%db%8c%da%98%d9%86-flygen/",
       "title": "ست کنترل اتوماتیک پمپ آب فلایژن FLYGEN",
       "categories": [
         "ابزارآلات و تجهیزات صنعتی",
@@ -305,18 +311,19 @@
         "count": "",
         "features": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 486,
       "id": 143229,
-      "url": "https://keshavarz20.com/product/ست-۱۰۰-عددی-سری-درایور-و-پیچگوشتی-ایم/",
+      "url": "https://keshavarz20.com/product/%d8%b3%d8%aa-%db%b1%db%b0%db%b0-%d8%b9%d8%af%d8%af%db%8c-%d8%b3%d8%b1%db%8c-%d8%af%d8%b1%d8%a7%db%8c%d9%88%d8%b1-%d9%88-%d9%be%db%8c%da%86%da%af%d9%88%d8%b4%d8%aa%db%8c-%d8%a7%db%8c%d9%85/",
       "title": "ست ۱۰۰ عددی سری درایور و پیچ‌گوشتی ایمپکت میلواکی مدل SHOCKWAVE (Alloy Steel)",
       "categories": [
         "ابزارآلات",
@@ -335,18 +342,19 @@
         "count": "۱۰۰ عددی",
         "features": "ایمپکت"
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 487,
       "id": 143236,
-      "url": "https://keshavarz20.com/product/ست-۶۰-عددی-سری-درایور-و-دریل-ایمپکت-میلو/",
+      "url": "https://keshavarz20.com/product/%d8%b3%d8%aa-%db%b6%db%b0-%d8%b9%d8%af%d8%af%db%8c-%d8%b3%d8%b1%db%8c-%d8%af%d8%b1%d8%a7%db%8c%d9%88%d8%b1-%d9%88-%d8%af%d8%b1%db%8c%d9%84-%d8%a7%db%8c%d9%85%d9%be%da%a9%d8%aa-%d9%85%db%8c%d9%84%d9%88/",
       "title": "ست ۶۰ عددی سری درایور و دریل ایمپکت میلواکی مدل SHOCKWAVE 48-32-4097",
       "categories": [
         "ابزارآلات",
@@ -365,18 +373,19 @@
         "count": "۶۰ عددی",
         "features": "ایمپکت"
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 488,
       "id": 143223,
-      "url": "https://keshavarz20.com/product/ست-۷۴-عددی-سری-پیچگوشتی-ایمپکت-میلوا/",
+      "url": "https://keshavarz20.com/product/%d8%b3%d8%aa-%db%b7%db%b4-%d8%b9%d8%af%d8%af%db%8c-%d8%b3%d8%b1%db%8c-%d9%be%db%8c%da%86%da%af%d9%88%d8%b4%d8%aa%db%8c-%d8%a7%db%8c%d9%85%d9%be%da%a9%d8%aa-%d9%85%db%8c%d9%84%d9%88%d8%a7/",
       "title": "ست ۷۴ عددی سری پیچ‌گوشتی ایمپکت میلواکی مدل Milwaukee Shockwave Impact Driver Bit Set 48-32-4062",
       "categories": [
         "ابزارآلات",
@@ -395,18 +404,19 @@
         "count": "۷۴ عددی",
         "features": "ایمپکت"
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 489,
       "id": 135850,
-      "url": "https://keshavarz20.com/product/مته-دریلی-قطر-16-میلیمتر-2/",
+      "url": "https://keshavarz20.com/product/%d9%85%d8%aa%d9%87-%d8%af%d8%b1%db%8c%d9%84%db%8c-%d9%82%d8%b7%d8%b1-16-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-2/",
       "title": "مته دریلی قطر 16 میلیمتر",
       "categories": [
         "آچار اتصالات پلی اتیلن",
@@ -426,18 +436,19 @@
         "count": "",
         "features": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 490,
       "id": 142913,
-      "url": "https://keshavarz20.com/product/موتور-برق-3-کیلو-وات-اینورتری-فلایژن-flygen-م/",
+      "url": "https://keshavarz20.com/product/%d9%85%d9%88%d8%aa%d9%88%d8%b1-%d8%a8%d8%b1%d9%82-3-%da%a9%db%8c%d9%84%d9%88-%d9%88%d8%a7%d8%aa-%d8%a7%db%8c%d9%86%d9%88%d8%b1%d8%aa%d8%b1%db%8c-%d9%81%d9%84%d8%a7%db%8c%da%98%d9%86-flygen-%d9%85/",
       "title": "موتور برق 3 کیلو وات اینورتری فلایژن FLYGEN (مدل FG 3000i-k )",
       "categories": [
         "ابزارآلات و تجهیزات صنعتی",
@@ -456,18 +467,19 @@
         "count": "",
         "features": "اینورتری"
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 491,
       "id": 142919,
-      "url": "https://keshavarz20.com/product/موتور-برق-3-کیلو-وات-فلایژن-flygen-مدل-3500-fg/",
+      "url": "https://keshavarz20.com/product/%d9%85%d9%88%d8%aa%d9%88%d8%b1-%d8%a8%d8%b1%d9%82-3-%da%a9%db%8c%d9%84%d9%88-%d9%88%d8%a7%d8%aa-%d9%81%d9%84%d8%a7%db%8c%da%98%d9%86-flygen-%d9%85%d8%af%d9%84-3500-fg/",
       "title": "موتور برق 3 کیلو وات فلایژن FLYGEN مدل 3500 FG",
       "categories": [
         "ابزارآلات و تجهیزات صنعتی",
@@ -486,18 +498,19 @@
         "count": "",
         "features": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 492,
       "id": 143032,
-      "url": "https://keshavarz20.com/product/موتور-جوش-فلایژن-flygen-مدل-fg-160a/",
+      "url": "https://keshavarz20.com/product/%d9%85%d9%88%d8%aa%d9%88%d8%b1-%d8%ac%d9%88%d8%b4-%d9%81%d9%84%d8%a7%db%8c%da%98%d9%86-flygen-%d9%85%d8%af%d9%84-fg-160a/",
       "title": "موتور جوش فلایژن (FLYGEN) مدل ‎FG 160A",
       "categories": [
         "ابزارآلات و تجهیزات صنعتی",
@@ -516,18 +529,19 @@
         "count": "",
         "features": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 493,
       "id": 142203,
-      "url": "https://keshavarz20.com/product/پمپ-آب-1-اسب-بشقابی-فلای-ژن-flygen-cm100/",
+      "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%d8%a2%d8%a8-1-%d8%a7%d8%b3%d8%a8-%d8%a8%d8%b4%d9%82%d8%a7%d8%a8%db%8c-%d9%81%d9%84%d8%a7%db%8c-%da%98%d9%86-flygen-cm100/",
       "title": "پمپ آب 1 اسب بشقابی فلای ژن (FLYGEN CM100)2",
       "categories": [
         "ابزارآلات و تجهیزات صنعتی",
@@ -546,18 +560,19 @@
         "count": "",
         "features": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 494,
       "id": 142204,
-      "url": "https://keshavarz20.com/product/پمپ-آب-1-اسب-بشقابی-فلای-ژن-flygen-cpm158/",
+      "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%d8%a2%d8%a8-1-%d8%a7%d8%b3%d8%a8-%d8%a8%d8%b4%d9%82%d8%a7%d8%a8%db%8c-%d9%81%d9%84%d8%a7%db%8c-%da%98%d9%86-flygen-cpm158/",
       "title": "پمپ آب 1 اسب بشقابی فلای ژن (FLYGEN CPM158)",
       "categories": [
         "ابزارآلات و تجهیزات صنعتی",
@@ -576,18 +591,19 @@
         "count": "",
         "features": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 495,
       "id": 142183,
-      "url": "https://keshavarz20.com/product/پمپ-کف-کش-12-متری-1-اینچ-فلوتردار-کمل-camel/",
+      "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%da%a9%d9%81-%da%a9%d8%b4-12-%d9%85%d8%aa%d8%b1%db%8c-1-%d8%a7%db%8c%d9%86%da%86-%d9%81%d9%84%d9%88%d8%aa%d8%b1%d8%af%d8%a7%d8%b1-%da%a9%d9%85%d9%84-camel/",
       "title": "پمپ کف کش 12 متری 1 اینچ فلوتردار کمل Camel",
       "categories": [
         "ابزارآلات و تجهیزات صنعتی",
@@ -606,18 +622,19 @@
         "count": "",
         "features": "فلوتردار"
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 496,
       "id": 142199,
-      "url": "https://keshavarz20.com/product/پمپ-کف-کش-16-متری-2-اینچ-فلوتردار-کمل-camel/",
+      "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%da%a9%d9%81-%da%a9%d8%b4-16-%d9%85%d8%aa%d8%b1%db%8c-2-%d8%a7%db%8c%d9%86%da%86-%d9%81%d9%84%d9%88%d8%aa%d8%b1%d8%af%d8%a7%d8%b1-%da%a9%d9%85%d9%84-camel/",
       "title": "پمپ کف کش 16 متری 2 اینچ فلوتردار کمل Camel",
       "categories": [
         "ابزارآلات و تجهیزات صنعتی",
@@ -636,18 +653,19 @@
         "count": "",
         "features": "فلوتردار"
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 497,
       "id": 142195,
-      "url": "https://keshavarz20.com/product/پمپ-کف-کش-16-متری-ساده-2-اینچ-کمل-camel/",
+      "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%da%a9%d9%81-%da%a9%d8%b4-16-%d9%85%d8%aa%d8%b1%db%8c-%d8%b3%d8%a7%d8%af%d9%87-2-%d8%a7%db%8c%d9%86%da%86-%da%a9%d9%85%d9%84-camel/",
       "title": "پمپ کف کش 16 متری ساده 2 اینچ کمل Camel",
       "categories": [
         "ابزارآلات و تجهیزات صنعتی",
@@ -666,18 +684,19 @@
         "count": "",
         "features": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 498,
       "id": 142192,
-      "url": "https://keshavarz20.com/product/پمپ-کف-کش-17-متری-1-اینچ-فلوتردار-کمل-camel/",
+      "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%da%a9%d9%81-%da%a9%d8%b4-17-%d9%85%d8%aa%d8%b1%db%8c-1-%d8%a7%db%8c%d9%86%da%86-%d9%81%d9%84%d9%88%d8%aa%d8%b1%d8%af%d8%a7%d8%b1-%da%a9%d9%85%d9%84-camel/",
       "title": "پمپ کف کش 17 متری 1 اینچ فلوتردار کمل Camel",
       "categories": [
         "ابزارآلات و تجهیزات صنعتی",
@@ -696,18 +715,19 @@
         "count": "",
         "features": "فلوتردار"
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 499,
       "id": 142194,
-      "url": "https://keshavarz20.com/product/پمپ-کف-کش-17-متری-1-اینچ-کمل-camel/",
+      "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%da%a9%d9%81-%da%a9%d8%b4-17-%d9%85%d8%aa%d8%b1%db%8c-1-%d8%a7%db%8c%d9%86%da%86-%da%a9%d9%85%d9%84-camel/",
       "title": "پمپ کف کش 17 متری ساده 1 اینچ کمل Camel",
       "categories": [
         "ابزارآلات و تجهیزات صنعتی",
@@ -726,18 +746,19 @@
         "count": "",
         "features": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 500,
       "id": 142184,
-      "url": "https://keshavarz20.com/product/پمپ-کف-کش-25-متری-1-اینچ-فلوتردار-کمل-camel/",
+      "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%da%a9%d9%81-%da%a9%d8%b4-25-%d9%85%d8%aa%d8%b1%db%8c-1-%d8%a7%db%8c%d9%86%da%86-%d9%81%d9%84%d9%88%d8%aa%d8%b1%d8%af%d8%a7%d8%b1-%da%a9%d9%85%d9%84-camel/",
       "title": "پمپ کف کش 25 متری 1 اینچ فلوتردار کمل Camel",
       "categories": [
         "ابزارآلات و تجهیزات صنعتی",
@@ -756,18 +777,19 @@
         "count": "",
         "features": "فلوتردار"
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 501,
       "id": 142185,
-      "url": "https://keshavarz20.com/product/پمپ-کف-کش-32-متری-1-اینچ-فلوتردار-کمل-camel/",
+      "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%da%a9%d9%81-%da%a9%d8%b4-32-%d9%85%d8%aa%d8%b1%db%8c-1-%d8%a7%db%8c%d9%86%da%86-%d9%81%d9%84%d9%88%d8%aa%d8%b1%d8%af%d8%a7%d8%b1-%da%a9%d9%85%d9%84-camel/",
       "title": "پمپ کف کش 32 متری 1 اینچ فلوتردار کمل Camel",
       "categories": [
         "ابزارآلات و تجهیزات صنعتی",
@@ -786,12 +808,13 @@
         "count": "",
         "features": "فلوتردار"
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
@@ -813,18 +836,19 @@
         "brand": "",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": false,
         "agri_like": true,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 503,
       "id": 135377,
-      "url": "https://keshavarz20.com/product/انشعاب-دو-شاخه-161-2/",
+      "url": "https://keshavarz20.com/product/%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-%d8%af%d9%88-%d8%b4%d8%a7%d8%ae%d9%87-161-2/",
       "title": "انشعاب دوشاخه ۱۶×۱/۲",
       "categories": [
         "آبیاری قطره‌ای",
@@ -840,18 +864,19 @@
         "brand": "",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 504,
       "id": 135379,
-      "url": "https://keshavarz20.com/product/انشعاب-سه-شاخه-161-2/",
+      "url": "https://keshavarz20.com/product/%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-%d8%b3%d9%87-%d8%b4%d8%a7%d8%ae%d9%87-161-2/",
       "title": "انشعاب سه‌شاخه ۱۶×۳۲",
       "categories": [
         "آبیاری قطره‌ای",
@@ -867,18 +892,19 @@
         "brand": "",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 505,
       "id": 140442,
-      "url": "https://keshavarz20.com/product/بابلر-75ليتری-زلال-رود/",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%a7%d8%a8%d9%84%d8%b1-75%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
       "title": "بابلر ۷۵ لیتری زلال رود",
       "categories": [
         "آبیاری قطره‌ای",
@@ -892,18 +918,19 @@
         "brand": "زلال",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 506,
       "id": 140443,
-      "url": "https://keshavarz20.com/product/بابلر-تنظيمی-زلال-رود/",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%a7%d8%a8%d9%84%d8%b1-%d8%aa%d9%86%d8%b8%d9%8a%d9%85%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
       "title": "بابلر تنظیمی زلال رود",
       "categories": [
         "آبیاری قطره‌ای",
@@ -917,42 +944,44 @@
         "brand": "زلال",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 507,
       "id": 136084,
-      "url": "https://keshavarz20.com/product/بابونه/",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%a7%d8%a8%d9%88%d9%86%d9%87/",
       "title": "بابونه",
       "categories": [
         "محصولات کشاورزی",
         "نشاء"
       ],
-      "family": "",
-      "profile": "تجهیز آبیاری و آب",
+      "family": "plant_material",
+      "profile": "نشاء و مواد کاشت",
       "facts": {
         "sizes": "",
         "brand": "",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": false,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": true
       }
     },
     {
       "priority": 508,
       "id": 140395,
-      "url": "https://keshavarz20.com/product/بست-ابتدايي-1616-زلال-رود/",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%a7%d8%a8%d8%aa%d8%af%d8%a7%d9%8a%d9%8a-1616-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
       "title": "بست ابتدایی ۱۶×۱۶",
       "categories": [
         "آبیاری قطره‌ای",
@@ -966,18 +995,19 @@
         "brand": "",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 509,
       "id": 140394,
-      "url": "https://keshavarz20.com/product/بست-ابتدايي-1816-زلال-رود/",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%a7%d8%a8%d8%aa%d8%af%d8%a7%d9%8a%d9%8a-1816-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
       "title": "بست ابتدایی ۱۸×۱۶",
       "categories": [
         "آبیاری قطره‌ای",
@@ -991,18 +1021,19 @@
         "brand": "",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 510,
       "id": 141455,
-      "url": "https://keshavarz20.com/product/بست-تک-کپه-سایز-2-1-2-اینچ-75-میلیمتر/",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%aa%da%a9-%da%a9%d9%be%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-2-1-2-%d8%a7%db%8c%d9%86%da%86-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
       "title": "بست تک کپه سایز 2.1/2 اینچ (75 میلیمتر)",
       "categories": [
         "اتصالات چدنی و آهنی",
@@ -1015,18 +1046,19 @@
         "brand": "",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 511,
       "id": 141454,
-      "url": "https://keshavarz20.com/product/بست-تک-کپه-سایز-2-اینچ-63-میلیمتر/",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%aa%da%a9-%da%a9%d9%be%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-2-%d8%a7%db%8c%d9%86%da%86-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
       "title": "بست تک کپه سایز 2 اینچ (63 میلیمتر)",
       "categories": [
         "اتصالات چدنی و آهنی",
@@ -1039,18 +1071,19 @@
         "brand": "",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 512,
       "id": 141451,
-      "url": "https://keshavarz20.com/product/بست-تک-کپه-سایز-3-اینچ-90-میلیمتر/",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%aa%da%a9-%da%a9%d9%be%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-3-%d8%a7%db%8c%d9%86%da%86-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
       "title": "بست تک کپه سایز 3 اینچ (90 میلیمتر)",
       "categories": [
         "اتصالات چدنی و آهنی",
@@ -1063,18 +1096,19 @@
         "brand": "",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 513,
       "id": 141452,
-      "url": "https://keshavarz20.com/product/بست-تک-کپه-سایز-4-اینچ-110-میلیمتر/",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%aa%da%a9-%da%a9%d9%be%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-4-%d8%a7%db%8c%d9%86%da%86-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
       "title": "بست تک کپه سایز 4 اینچ (110 میلیمتر)",
       "categories": [
         "اتصالات چدنی و آهنی",
@@ -1087,18 +1121,19 @@
         "brand": "",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 514,
       "id": 141453,
-      "url": "https://keshavarz20.com/product/بست-تک-کپه-سایز-5-اینچ-125-میلیمتر/",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%aa%da%a9-%da%a9%d9%be%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-5-%d8%a7%db%8c%d9%86%da%86-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
       "title": "بست تک کپه سایز 5 اینچ (125 میلیمتر)",
       "categories": [
         "اتصالات چدنی و آهنی",
@@ -1111,18 +1146,19 @@
         "brand": "",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 515,
       "id": 141479,
-      "url": "https://keshavarz20.com/product/بست-دو-کپه-2-اینچ-63-میلیمتر/",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%af%d9%88-%da%a9%d9%be%d9%87-2-%d8%a7%db%8c%d9%86%da%86-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
       "title": "بست دو کپه 2 اینچ (63 میلیمتر)",
       "categories": [
         "اتصالات چدنی و آهنی",
@@ -1135,18 +1171,19 @@
         "brand": "",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 516,
       "id": 141480,
-      "url": "https://keshavarz20.com/product/بست-دو-کپه-3-اینچ-90-میلیمتر/",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%af%d9%88-%da%a9%d9%be%d9%87-3-%d8%a7%db%8c%d9%86%da%86-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
       "title": "بست دو کپه 3 اینچ (90 میلیمتر)",
       "categories": [
         "اتصالات چدنی و آهنی",
@@ -1159,18 +1196,19 @@
         "brand": "",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 517,
       "id": 141481,
-      "url": "https://keshavarz20.com/product/بست-دو-کپه-4-اینچ-110-میلیمتر/",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%af%d9%88-%da%a9%d9%be%d9%87-4-%d8%a7%db%8c%d9%86%da%86-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
       "title": "بست دو کپه 4 اینچ (110 میلیمتر)",
       "categories": [
         "اتصالات چدنی و آهنی",
@@ -1183,18 +1221,19 @@
         "brand": "",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 518,
       "id": 141483,
-      "url": "https://keshavarz20.com/product/بست-دو-کپه-6-اینچ-160-میلیمتر/",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%af%d9%88-%da%a9%d9%be%d9%87-6-%d8%a7%db%8c%d9%86%da%86-160-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
       "title": "بست دو کپه 6 اینچ (160 میلیمتر)",
       "categories": [
         "اتصالات چدنی و آهنی",
@@ -1207,18 +1246,19 @@
         "brand": "",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 519,
       "id": 141467,
-      "url": "https://keshavarz20.com/product/بست-هندلی-سایز-2-1-2-اینچ-75-میلیمتر/",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-2-1-2-%d8%a7%db%8c%d9%86%da%86-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
       "title": "بست هندلی سایز 2.1/2 اینچ (75 میلیمتر)",
       "categories": [
         "اتصالات چدنی و آهنی",
@@ -1231,18 +1271,19 @@
         "brand": "",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 520,
       "id": 141466,
-      "url": "https://keshavarz20.com/product/بست-هندلی-سایز-2-اینچ-63-میلیمتر/",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-2-%d8%a7%db%8c%d9%86%da%86-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
       "title": "بست هندلی سایز 2 اینچ (63 میلیمتر)",
       "categories": [
         "اتصالات چدنی و آهنی",
@@ -1255,18 +1296,19 @@
         "brand": "",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 521,
       "id": 141468,
-      "url": "https://keshavarz20.com/product/بست-هندلی-سایز-3-اینچ-90-میلیمتر/",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-3-%d8%a7%db%8c%d9%86%da%86-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
       "title": "بست هندلی سایز 3 اینچ (90 میلیمتر)",
       "categories": [
         "اتصالات چدنی و آهنی",
@@ -1279,18 +1321,19 @@
         "brand": "",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 522,
       "id": 141469,
-      "url": "https://keshavarz20.com/product/بست-هندلی-سایز-4-اینچ-110-میلیمتر/",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-4-%d8%a7%db%8c%d9%86%da%86-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
       "title": "بست هندلی سایز 4 اینچ (110 میلیمتر)",
       "categories": [
         "اتصالات چدنی و آهنی",
@@ -1303,18 +1346,19 @@
         "brand": "",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 523,
       "id": 141470,
-      "url": "https://keshavarz20.com/product/بست-هندلی-سایز-5-اینچ-125-میلیمتر/",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-5-%d8%a7%db%8c%d9%86%da%86-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
       "title": "بست هندلی سایز 5 اینچ (125 میلیمتر)",
       "categories": [
         "اتصالات چدنی و آهنی",
@@ -1327,18 +1371,19 @@
         "brand": "",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 524,
       "id": 141471,
-      "url": "https://keshavarz20.com/product/بست-هندلی-سایز-6-اینچ-160-میلیمتر/",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-6-%d8%a7%db%8c%d9%86%da%86-160-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
       "title": "بست هندلی سایز 5.5 اینچ (150 میلیمتر)",
       "categories": [
         "اتصالات چدنی و آهنی",
@@ -1351,18 +1396,19 @@
         "brand": "",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     },
     {
       "priority": 525,
       "id": 142055,
-      "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-آلمینیومی-سایز-1-1-2-اینچ-50/",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%88-%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d9%87%d8%b1%d9%85%db%8c-%d8%a2%d9%84%d9%85%db%8c%d9%86%db%8c%d9%88%d9%85%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-1-1-2-%d8%a7%db%8c%d9%86%da%86-50/",
       "title": "بست و قلاب اهرمی آلمینیومی سایز 1.1/2 اینچ (50 میلیمتر)",
       "categories": [
         "اتصالات چدنی و آهنی"
@@ -1374,12 +1420,13 @@
         "brand": "",
         "material": ""
       },
-      "resolver_source": "preflight-snapshot",
+      "resolver_source": "audit",
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
         "seed_like": false,
-        "pesticide_like": false
+        "pesticide_like": false,
+        "nursery_like": false
       }
     }
   ]
