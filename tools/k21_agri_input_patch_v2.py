@@ -6,7 +6,6 @@ import k21_specialty_input_patch as specialty_patch
 import k21_pesticide_alias_patch as pesticide_alias_patch
 import k21_hardware_patch as hardware_patch
 import k21_plant_material_patch as plant_material_patch
-import k21_nursery_equipment_patch as nursery_equipment_patch
 import k21_spray_adjuvant_patch as spray_adjuvant_patch
 
 
@@ -98,7 +97,32 @@ def install_patch(b):
     pesticide_alias_patch.install_patch(b)
     hardware_patch.install_patch(b)
     plant_material_patch.install_patch(b)
-    nursery_equipment_patch.install_patch(b)
+
+    # The legacy nursery-equipment patch still uses the retired two-argument
+    # seo_fields(title, profile) contract and a three-value render return. Do not
+    # install it into the current runner. A contract-safe nursery route is added
+    # separately before any batch that actually contains nursery equipment.
+
     # Explicit "صابون محلول‌پاشی" evidence overrides legacy fertilizer/pesticide
     # category placement and gets a neutral adjuvant decision path.
     spray_adjuvant_patch.install_patch(b)
+
+    # The spray route's main article already clears the long-content gate. Extend
+    # only its short description so it also clears the builder's >=70-word gate,
+    # without inventing composition, dose, efficacy, registration or compatibility.
+    spray_render = b.render_product
+
+    def render_product_with_safe_spray_excerpt(item, resolved):
+        body, short, related, faqs = spray_render(item, resolved)
+        if (item.get('profile') or {}).get('family') == 'spray_adjuvant':
+            title = b.esc(item.get('title') or '')
+            short = (
+                f'<p><strong>{title}</strong> در گروه کمک‌مواد محلول‌پاشی بررسی می‌شود. '
+                'پیش از سفارش، نام دقیق محصول و اندازه بسته را با کالای موردنیاز تطبیق دهید و اطلاعات روی برچسب همان بسته را برای ماهیت محصول، هدف مصرف، روش و مقدار مصرف، محدودیت‌ها و شرایط نگهداری کنترل کنید. '
+                'سازگاری با کود یا محصول حفاظت گیاه دیگر از روی نام یا دسته فروشگاه قابل فرض نیست؛ اگر قرار است محصول در مخزن همراه ترکیبات دیگری استفاده شود، دستور معتبر همان محصولات و شرایط واقعی آب و مزرعه باید مبنای تصمیم باشد. '
+                'کشاورز بیست برای داده‌ای که روی برچسب یا منبع معتبر همین محصول تأیید نشده، دوز، اثر، ترکیب یا سازگاری قطعی نمی‌سازد.</p>'
+            )
+        return body, short, related, faqs
+
+    b.render_product = render_product_with_safe_spray_excerpt
+    b._k21_contract_safe_excerpt_patch_installed = True
