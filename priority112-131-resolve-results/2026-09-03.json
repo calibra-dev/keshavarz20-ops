@@ -1,0 +1,150 @@
+{
+  "items": [
+    {
+      "priority_rank": 112,
+      "old_url": "https://keshavarz20.com/product/رابط-تبدیل-آبلوله-63-x-110-کپی/",
+      "attempts": [
+        {
+          "query": "رابط تبدیل آبلوله 63 110",
+          "http": 200,
+          "count": 0
+        },
+        {
+          "query": "رابط تبدیل 63 110",
+          "http": 200,
+          "count": 0
+        }
+      ],
+      "unique_candidates": []
+    },
+    {
+      "priority_rank": 115,
+      "old_url": "https://keshavarz20.com/product/رابط-تیپ-به-16-زلال-رود/",
+      "attempts": [
+        {
+          "query": "رابط تیپ به 16 زلال رود",
+          "http": 200,
+          "count": 1
+        },
+        {
+          "query": "زلال رود رابط 16",
+          "http": 200,
+          "count": 0
+        }
+      ],
+      "unique_candidates": [
+        {
+          "id": 140467,
+          "name": "رابط تیپ به ۱۶ زلال رود",
+          "permalink": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d8%aa%d9%8a%d9%be-%d8%a8%d9%87-16-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
+          "is_purchasable": true,
+          "is_in_stock": true
+        }
+      ]
+    },
+    {
+      "priority_rank": 116,
+      "old_url": "https://keshavarz20.com/product/رابط-تیپ-به-16-کشویی-زلال-رود/",
+      "attempts": [
+        {
+          "query": "رابط تیپ به 16 کشویی زلال رود",
+          "http": 200,
+          "count": 1
+        },
+        {
+          "query": "زلال رود کشویی 16",
+          "http": 200,
+          "count": 0
+        }
+      ],
+      "unique_candidates": [
+        {
+          "id": 140470,
+          "name": "رابط تیپ به 16 کشویی زلال رود",
+          "permalink": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d8%aa%d9%8a%d9%be-%d8%a8%d9%87-16-%d9%83%d8%b4%d9%88%d9%8a%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
+          "is_purchasable": true,
+          "is_in_stock": false
+        }
+      ]
+    },
+    {
+      "priority_rank": 119,
+      "old_url": "https://keshavarz20.com/product/رابط-تیپ-به-تیپ-کشویی/",
+      "attempts": [
+        {
+          "query": "رابط تیپ به تیپ کشویی",
+          "http": 200,
+          "count": 1
+        }
+      ],
+      "unique_candidates": [
+        {
+          "id": 140478,
+          "name": "رابط تیپ به تیپ کشویی زلال رود",
+          "permalink": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d8%aa%db%8c%d9%be-%d8%a8%d9%87-%d8%aa%db%8c%d9%be-%d9%83%d8%b4%d9%88%d9%8a%d9%8a-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
+          "is_purchasable": true,
+          "is_in_stock": false
+        }
+      ]
+    },
+    {
+      "priority_rank": 124,
+      "old_url": "https://keshavarz20.com/product/رابط-تیپ-به-لی-فلت-واشر-دار-آبافرین/",
+      "attempts": [
+        {
+          "query": "رابط تیپ به لی فلت واشر دار آبافرین",
+          "http": 200,
+          "count": 1
+        },
+        {
+          "query": "آبافرین رابط لی فلت",
+          "http": 200,
+          "count": 0
+        }
+      ],
+      "unique_candidates": [
+        {
+          "id": 140480,
+          "name": "رابط تیپ به لی فلت واشر دار آبافرین سر تخت",
+          "permalink": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d8%aa%db%8c%d9%be-%d8%a8%d9%87-%d9%84%db%8c-%d9%81%d9%84%d8%aa-%d9%88%d8%a7%d8%b4%d8%b1-%d8%af%d8%a7%d8%b1-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%d9%8a%d9%86/",
+          "is_purchasable": true,
+          "is_in_stock": false
+        }
+      ]
+    },
+    {
+      "priority_rank": 125,
+      "old_url": "https://keshavarz20.com/product/رابط-لوله-نخدار-فلت-100-x-100/",
+      "attempts": [
+        {
+          "query": "رابط لوله نخدار فلت 100 100",
+          "http": 200,
+          "count": 0
+        },
+        {
+          "query": "رابط لی فلت 100",
+          "http": 200,
+          "count": 0
+        }
+      ],
+      "unique_candidates": []
+    },
+    {
+      "priority_rank": 126,
+      "old_url": "https://keshavarz20.com/product/رابط-لوله-نخدار-فلت-75-x-75/",
+      "attempts": [
+        {
+          "query": "رابط لوله نخدار فلت 75 75",
+          "http": 200,
+          "count": 0
+        },
+        {
+          "query": "رابط لی فلت 75",
+          "http": 200,
+          "count": 0
+        }
+      ],
+      "unique_candidates": []
+    }
+  ]
+}
