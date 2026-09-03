@@ -1,0 +1,108 @@
+name: Keshavarz20 Category Redirect Verify V122 Fast
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'category-redirect-verify-v122-fast-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Fast parallel verification
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p category-redirect-verify-v122-fast-results
+          python3 - <<'PY'
+          import os,json,re,html,base64,urllib.request,urllib.error,concurrent.futures,time
+          from pathlib import Path
+          from urllib.parse import quote,urlparse,unquote,urljoin
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          class NR(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,req,fp,code,msg,headers,newurl): return None
+          nr=urllib.request.build_opener(NR)
+          def safe(u): return quote(u,safe=':/?=&%#[]@!$&\'()*+,;~-._')
+          def req(u,follow=True,authz=False):
+              h={'User-Agent':'Keshavarz20-Fast-Verify/1.2.2','Cache-Control':'no-cache, no-store','Pragma':'no-cache'}
+              if authz: h['Authorization']=auth
+              r=urllib.request.Request(safe(u),headers=h)
+              try:
+                  x=urllib.request.urlopen(r,timeout=20) if follow else nr.open(r,timeout=20)
+                  with x:return x.getcode(),x.read().decode('utf-8','replace'),dict(x.headers),x.geturl()
+              except urllib.error.HTTPError as e:return e.code,e.read().decode('utf-8','replace'),dict(e.headers),safe(u)
+              except Exception as e:return 0,str(e),{},safe(u)
+          def norm(u):
+              if not u:return ''
+              p=urlparse(unquote(html.unescape(u)));return (p.scheme.lower(),p.netloc.lower(),p.path.rstrip('/'))
+          def seo(b,h):
+              robots=' '.join(re.findall(r'<meta[^>]+name=["\']robots["\'][^>]*>',b,re.I))+' '+str(h.get('X-Robots-Tag',''))
+              ni='noindex' in robots.lower()
+              m=(re.search(r'<link[^>]+rel=["\']canonical["\'][^>]+href=["\']([^"\']+)',b,re.I) or re.search(r'<link[^>]+href=["\']([^"\']+)["\'][^>]+rel=["\']canonical["\']',b,re.I))
+              return ni,(html.unescape(m.group(1)).strip() if m else ''),robots
+
+          hc,hb,_,_=req(base+'/wp-json/keshavarz20-category-noindex/v1/health?fast=v122',True,True)
+          try:health=json.loads(hb)
+          except:health={}
+          specs=[
+            ('legacy_layflat','/product-category/تجهیزات-کشاورزی/لوله/لوله-نخدار/','/product-category/agricultural-equipment-supplies/irrigation-pipes/لوله-نخدار/'),
+            ('legacy_ball_valve','/product-category/تجهیزات-کشاورزی/اتصالات-پلی-اتیلن/پلی-اتیلن-پیچی/شیرآلات/شیر-توپی-پلیمری/','/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/polyethylene-valves/polymeric-ball-valve/'),
+            ('brand_xgreen','/product_brand/ایکس-گرین-xgreen/','/product-category/نهاده-های-کشاورزی/كودهای-کشاورزی/ایکس-گرین-xgreen/'),
+            ('brand_bellona','/product_brand/بلونا-bellona/','/product-category/نهاده-های-کشاورزی/كودهای-کشاورزی/بلونا-bellona/'),
+            ('brand_bidar','/product_brand/بیدار-رشد/','/product-category/نهاده-های-کشاورزی/كودهای-کشاورزی/بیدار-رشد/'),
+            ('brand_biofarm','/product_brand/بیوفارم-beau-farm/','/product-category/نهاده-های-کشاورزی/كودهای-کشاورزی/بیوفارم-beau-farm/'),
+            ('brand_shenzhen','/product_brand/شنژن-shenzhen/','/product-category/نهاده-های-کشاورزی/كودهای-کشاورزی/شنژن-shenzhen/'),
+            ('legacy_brand_abafarin','/brand/آبافرین/','/product_brand/آبافرین-سیستم/'),
+            ('legacy_brand_asayesh','/brand/آسایش-آذربایجان/','/product_brand/آسایش-آذربایجان/'),
+            ('legacy_brand_polyrod','/brand/پلی-رود/','/product_brand/پلی-رود-اتصال/'),
+          ]
+          def one(s):
+              key,srcp,tgtp=s; src=base+srcp+'?fastverify=20260904'; expected=base+tgtp
+              sc,sb,sh,_=req(src,False);loc=sh.get('Location','') or sh.get('location','');res=urljoin(safe(src),loc) if loc else ''
+              tc=0;ni=True;ca=''
+              if res:
+                  tc,tb,th,tf=req(res,True);ni,ca,_=seo(tb,th)
+              ok=sc in (301,308) and norm(res)==norm(expected) and tc==200 and not ni and bool(ca)
+              return {'key':key,'source_http':sc,'location':loc,'expected':expected,'target_http':tc,'target_noindex':ni,'target_canonical':ca,'location_is_png':'.png' in unquote(loc).lower(),'pass':ok}
+          with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex: redirects=list(ex.map(one,specs))
+          with concurrent.futures.ThreadPoolExecutor(max_workers=3) as ex:
+              pcat,pbrand,c824=list(ex.map(lambda u:req(u,True),[
+                  base+'/product_cat-sitemap.xml?fast=v122-'+str(time.time()),
+                  base+'/product_brand-sitemap.xml?fast=v122-'+str(time.time()),
+                  base+'/product-category/دسته-بندی/?fast=v122-'+str(time.time())]))
+          psc,psb,_,_=pcat;bsc,bsb,_,_=pbrand;cc,cb,ch,cf=c824;cni,cca,crobots=seo(cb,ch)
+          pnorm=unquote(html.unescape(psb)).lower();bnorm=unquote(html.unescape(bsb)).lower()
+          dup=[base+x[1] for x in specs[2:7]]; legacy_targets=[base+x[2] for x in specs[7:]]
+          brand_sources_out=all(unquote(u).lower().rstrip('/') not in bnorm for u in dup)
+          legacy_targets_in=all(unquote(u).lower().rstrip('/') in bnorm for u in legacy_targets)
+          c824in=unquote(base+'/product-category/دسته-بندی/').lower().rstrip('/') in pnorm
+          abaf=next(x for x in redirects if x['key']=='legacy_brand_abafarin')
+          report={'health_http':hc,'health_version':health.get('version'),'active_guard':health.get('active_guard'),'redirect_count':len(redirects),'redirects':redirects,'all_redirects_pass':all(x['pass'] for x in redirects),'abafarin_png_fixed':abaf['pass'] and not abaf['location_is_png'],'product_cat_sitemap_http':psc,'product_brand_sitemap_http':bsc,'duplicate_brand_sources_out_of_sitemap':brand_sources_out,'legacy_brand_targets_in_sitemap':legacy_targets_in,'category_824_http':cc,'category_824_noindex':cni,'category_824_in_sitemap':c824in}
+          report['pass']=hc==200 and health.get('version')=='1.2.2' and health.get('active_guard') is True and len(redirects)==10 and report['all_redirects_pass'] and report['abafarin_png_fixed'] and psc==200 and bsc==200 and brand_sources_out and legacy_targets_in and cc==200 and cni and not c824in
+          Path('category-redirect-verify-v122-fast-results/2026-09-04.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+          print(json.dumps({k:v for k,v in report.items() if k!='redirects'},ensure_ascii=False))
+          if not report['pass']:raise SystemExit('fast v1.2.2 verification failed')
+          PY
+      - name: Commit report
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- category-redirect-verify-v122-fast-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'; git config user.email 'actions@users.noreply.github.com'
+          git add category-redirect-verify-v122-fast-results/; git commit -m 'seo: record fast redirect verification v1.2.2' || exit 0
+          for attempt in 1 2 3; do git fetch origin main; if git rebase origin/main && git push origin HEAD:main; then exit 0; fi; git rebase --abort || true; sleep $((attempt*2)); done
+          exit 1
