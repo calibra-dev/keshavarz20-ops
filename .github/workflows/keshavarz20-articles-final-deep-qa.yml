@@ -1,0 +1,227 @@
+name: Keshavarz20 Articles Final Deep QA
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'articles-final-deep-qa-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Deep public QA for all published articles
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+        run: |
+          set -euo pipefail
+          mkdir -p articles-final-deep-qa-results
+          python3 - <<'PY'
+          import os,json,re,html,urllib.request,urllib.error
+          from pathlib import Path
+          from urllib.parse import urlparse,urljoin,unquote
+          from html.parser import HTMLParser
+          from concurrent.futures import ThreadPoolExecutor,as_completed
+
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          host=urlparse(base).netloc.lower()
+          marker='به‌روزرسانی شهریور ۱۴۰۵'
+          review='آخرین بازبینی محتوایی'
+
+          def get(url,ua='Mozilla/5.0 Keshavarz20-Final-Deep-QA/1.0',timeout=35):
+              req=urllib.request.Request(url,headers={'User-Agent':ua,'Cache-Control':'no-cache','Pragma':'no-cache','Accept':'text/html,application/json;q=0.9,*/*;q=0.8'})
+              try:
+                  with urllib.request.urlopen(req,timeout=timeout) as r:
+                      return r.getcode(),r.read().decode('utf-8','replace'),dict(r.headers),r.geturl()
+              except urllib.error.HTTPError as e:
+                  return e.code,e.read().decode('utf-8','replace'),dict(e.headers),url
+              except Exception as e:
+                  return 0,repr(e),{},url
+
+          class Signals(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True)
+                  self.skip=0; self.text=[]; self.links=[]; self.h1=0
+                  self.noindex=False; self.canonical=False; self.og_image=False
+              def handle_starttag(self,tag,attrs):
+                  attrs=dict(attrs); t=tag.lower()
+                  if t in ('script','style'): self.skip+=1
+                  if t=='a' and attrs.get('href'): self.links.append(attrs.get('href'))
+                  if t=='h1': self.h1+=1
+                  if t=='meta':
+                      name=str(attrs.get('name','')).lower(); prop=str(attrs.get('property','')).lower(); content=str(attrs.get('content','')).lower()
+                      if name=='robots' and 'noindex' in content: self.noindex=True
+                      if prop=='og:image' and attrs.get('content'): self.og_image=True
+                  if t=='link' and 'canonical' in str(attrs.get('rel','')).lower() and attrs.get('href'): self.canonical=True
+              def handle_endtag(self,tag):
+                  if tag.lower() in ('script','style') and self.skip>0: self.skip-=1
+              def handle_data(self,data):
+                  if self.skip==0: self.text.append(data)
+
+          def normalize(u):
+              try:
+                  p=urlparse(u)
+                  scheme=(p.scheme or 'https').lower(); netloc=p.netloc.lower()
+                  path=unquote(p.path or '/')
+                  if not path.endswith('/') and '.' not in path.rsplit('/',1)[-1]: path+='/'
+                  return scheme+'://'+netloc+path
+              except Exception:return u
+
+          # Public REST inventory.
+          rest=base+'/wp-json/wp/v2/posts?per_page=100&status=publish&_fields=id,link,modified_gmt,featured_media,title,content,excerpt,yoast_head_json'
+          rcode,rbody,_,_=get(rest,ua='Keshavarz20-Final-Deep-QA-REST/1.0')
+          if rcode!=200: raise SystemExit('Public posts REST failed: '+str(rcode)+' '+rbody[:500])
+          posts=json.loads(rbody)
+
+          # Sitemap and robots.
+          scode,sbody,_,_=get(base+'/post-sitemap.xml?k20deep=20260903',ua='Keshavarz20-Sitemap-QA/1.0')
+          robots_code,robots,_,_=get(base+'/robots.txt?k20deep=20260903',ua='Keshavarz20-Robots-QA/1.0')
+          sitemap_norm=unquote(html.unescape(sbody)).lower()
+
+          def root_blocked(text,ua):
+              groups=[]; agents=[]; rules=[]
+              def flush():
+                  nonlocal agents,rules
+                  if agents: groups.append((agents[:],rules[:]))
+                  agents=[]; rules=[]
+              for raw in text.splitlines():
+                  line=raw.split('#',1)[0].strip()
+                  if not line or ':' not in line: continue
+                  key,val=[x.strip() for x in line.split(':',1)]
+                  key=key.lower()
+                  if key=='user-agent':
+                      if rules: flush()
+                      agents.append(val.lower())
+                  elif key in ('allow','disallow') and agents:
+                      rules.append((key,val))
+              flush()
+              target=ua.lower()
+              exact=[r for a,r in groups if target in a]
+              chosen=exact if exact else [r for a,r in groups if '*' in a]
+              flat=[x for ruleset in chosen for x in ruleset]
+              # For homepage/article eligibility, explicit root disallow is the critical blocker.
+              dis=any(k=='disallow' and v.strip()=='/' for k,v in flat)
+              allow=any(k=='allow' and v.strip()=='/' for k,v in flat)
+              return bool(dis and not allow)
+
+          robots_status={ua:{'blocked_root':root_blocked(robots,ua)} for ua in ['Googlebot','Bingbot','OAI-SearchBot']}
+
+          def check_post(p):
+              url=p.get('link')
+              sep='&' if '?' in url else '?'
+              code,body,headers,final=get(url+sep+'k20deep=20260903')
+              parser=Signals(); parser.feed(body)
+              visible=' '.join(' '.join(parser.text).split())
+              xrobots=str(headers.get('X-Robots-Tag','')).lower()
+              noindex=parser.noindex or 'noindex' in xrobots
+              raw_lower=body.lower()
+              article_schema=any(token in raw_lower for token in ['"@type":"article"','"@type": "article"','"@type":"blogposting"','"@type": "blogposting"','"@type":"newsarticle"','"@type": "newsarticle"'])
+              date_modified=('"datemodified"' in raw_lower)
+              author_schema=('"author"' in raw_lower)
+              css_visible=any(token in visible for token in ['.k20-ethephon{','.k20-ethephon {','grid-template-columns:','box-sizing:border-box','box-sizing: border-box'])
+              internal=[]
+              for href in parser.links:
+                  if not href or href.startswith(('#','mailto:','tel:','javascript:')): continue
+                  absu=urljoin(url,html.unescape(href))
+                  pu=urlparse(absu)
+                  if pu.netloc.lower()!=host: continue
+                  if any(part in pu.path for part in ['/wp-content/','/wp-includes/','/wp-json/']): continue
+                  internal.append(absu.split('#',1)[0])
+              yh=p.get('yoast_head_json') or {}
+              issues=[]
+              if code!=200: issues.append('http')
+              if noindex: issues.append('noindex')
+              if not parser.canonical: issues.append('canonical')
+              if marker not in body or review not in body: issues.append('freshness_public')
+              if css_visible: issues.append('visible_css')
+              if not article_schema: issues.append('article_schema')
+              if not date_modified: issues.append('dateModified')
+              if not author_schema: issues.append('author_schema')
+              if not parser.og_image: issues.append('og_image')
+              if not p.get('featured_media'): issues.append('featured_media')
+              if not (yh.get('title') or ''): issues.append('yoast_title')
+              if not (yh.get('description') or ''): issues.append('yoast_description')
+              if normalize(url).lower().rstrip('/') not in sitemap_norm: issues.append('sitemap')
+              if not internal: issues.append('no_internal_links')
+              if len(visible)<700: issues.append('thin_visible_content')
+              return {
+                  'id':p.get('id'),'title':html.unescape((p.get('title') or {}).get('rendered','')),'url':url,'http':code,
+                  'noindex':noindex,'canonical':parser.canonical,'freshness_public':(marker in body and review in body),'visible_css':css_visible,
+                  'article_schema':article_schema,'dateModified':date_modified,'author_schema':author_schema,'og_image':parser.og_image,
+                  'featured_media':p.get('featured_media'),'modified_gmt':p.get('modified_gmt'),'h1_count':parser.h1,'visible_len':len(visible),
+                  'internal_links':sorted(set(internal)),'internal_link_count':len(set(internal)),'issues':issues
+              }
+
+          rows=[]
+          with ThreadPoolExecutor(max_workers=8) as ex:
+              futs=[ex.submit(check_post,p) for p in posts]
+              for f in as_completed(futs): rows.append(f.result())
+          rows.sort(key=lambda x:x['id'],reverse=True)
+
+          # Deduplicated internal-link target checks.
+          source_map={}
+          for row in rows:
+              for u in row['internal_links']:
+                  source_map.setdefault(u,[]).append(row['id'])
+
+          def check_link(u):
+              code,_,_,final=get(u,ua='Mozilla/5.0 Keshavarz20-Internal-Link-QA/1.0',timeout=25)
+              return {'url':u,'http':code,'final':final,'redirected':normalize(final)!=normalize(u),'source_ids':source_map.get(u,[])}
+
+          link_checks=[]
+          with ThreadPoolExecutor(max_workers=10) as ex:
+              futs={ex.submit(check_link,u):u for u in source_map}
+              for f in as_completed(futs): link_checks.append(f.result())
+          broken=[x for x in link_checks if x['http']==0 or x['http']>=400]
+          redirects=[x for x in link_checks if x['http'] and x['http']<400 and x['redirected']]
+
+          # Server accessibility for search crawler user-agents on one representative article.
+          representative=posts[0]['link'] if posts else base+'/'
+          crawler_http={}
+          for ua in ['Googlebot','Bingbot','OAI-SearchBot']:
+              code,_,_,_=get(representative,ua=ua+'/1.0 Keshavarz20-QA')
+              crawler_http[ua]=code
+
+          critical=[]
+          for row in rows:
+              if row['issues']: critical.append({'id':row['id'],'title':row['title'],'issues':row['issues']})
+          for ua,state in robots_status.items():
+              if state['blocked_root']: critical.append({'crawler':ua,'issues':['robots_root_block']})
+          for ua,code in crawler_http.items():
+              if code!=200: critical.append({'crawler':ua,'issues':['public_http_'+str(code)]})
+          if broken: critical.append({'internal_links':'broken','count':len(broken)})
+
+          out={
+              'post_count':len(posts),'public_http_200':sum(1 for x in rows if x['http']==200),'indexable':sum(1 for x in rows if x['http']==200 and not x['noindex']),
+              'canonical':sum(1 for x in rows if x['canonical']),'freshness_public':sum(1 for x in rows if x['freshness_public']),
+              'article_schema':sum(1 for x in rows if x['article_schema']),'dateModified':sum(1 for x in rows if x['dateModified']),
+              'author_schema':sum(1 for x in rows if x['author_schema']),'og_image':sum(1 for x in rows if x['og_image']),
+              'visible_css_clean':sum(1 for x in rows if not x['visible_css']),'sitemap_http':scode,'robots_http':robots_code,
+              'robots_status':robots_status,'crawler_http':crawler_http,
+              'unique_internal_links_checked':len(link_checks),'broken_internal_link_count':len(broken),'redirect_internal_link_count':len(redirects),
+              'broken_internal_links':broken[:50],'redirect_internal_links':redirects[:50],
+              'critical_issue_count':len(critical),'critical_issues':critical,'posts':rows
+          }
+          out['pass']=(len(posts)==37 and out['public_http_200']==37 and out['indexable']==37 and out['canonical']==37 and out['freshness_public']==37 and out['visible_css_clean']==37 and scode==200 and robots_code==200 and not broken and all(not v['blocked_root'] for v in robots_status.values()) and all(v==200 for v in crawler_http.values()))
+          Path('articles-final-deep-qa-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          if not out['pass']: raise SystemExit('Final deep QA found unresolved issues')
+          PY
+      - name: Commit deep QA report
+        shell: bash
+        if: always()
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- articles-final-deep-qa-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add articles-final-deep-qa-results/
+          git commit -m 'qa: record final deep audit for all 37 articles' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
