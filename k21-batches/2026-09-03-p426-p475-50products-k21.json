@@ -3,6 +3,7 @@
   "scope": "Next 50 actual Product rows from the authoritative 630-URL priority workbook after P425. Mixed scope: fertilizers P426-P453, irrigation bubbler P454, seeds P455-P473, pesticides P474-P475. Require specialty route preflight before any writes.",
   "scheduled_on": "2026-09-03",
   "source": "keshavarz20-indexing-priority-2026-09-02.xlsx / Priority 1-630",
+  "expected_routes": {"agri_input":28,"equipment":1,"seed_input":19,"pesticide_input":2,"other":0},
   "products": [
     {"priority":426,"url":"https://keshavarz20.com/product/کود-پتاسیم-ولگرو-رد-welgro-red/"},
     {"priority":427,"url":"https://keshavarz20.com/product/کود-پودری-سه-گانه-fe-zn-mn-شنژن-shenzhen/"},
