@@ -1,0 +1,95 @@
+name: Keshavarz20 Category Image Bridge Alias Canary
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'category-image-bridge-alias-canary-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Try safe image-field aliases against the controlled Bridge
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p category-image-bridge-alias-canary-results
+          python3 - <<'PY'
+          import os,json,base64,urllib.request,urllib.error,time
+          from pathlib import Path
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          cid=974; mid=142972
+          def req(url,method='GET',payload=None,authn=True,timeout=25):
+              h={'Accept':'application/json','User-Agent':'Keshavarz20-Bridge-Alias-Canary/1.0','Cache-Control':'no-cache'}
+              if authn: h['Authorization']=auth
+              data=None
+              if payload is not None:
+                  data=json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode(); h['Content-Type']='application/json'
+              r=urllib.request.Request(url,data=data,method=method,headers=h)
+              try:
+                  with urllib.request.urlopen(r,timeout=timeout) as x: return x.getcode(),x.read().decode('utf-8','replace')
+              except urllib.error.HTTPError as e: return e.code,e.read().decode('utf-8','replace')
+              except Exception as e: return 0,str(e)
+          def store_image():
+              c,b=req(base+'/wp-json/wc/store/v1/products/categories/'+str(cid),authn=False)
+              try: j=json.loads(b)
+              except Exception: j={}
+              img=j.get('image') if isinstance(j,dict) else None
+              iid=int(img.get('id') or 0) if isinstance(img,dict) else 0
+              return c,iid,img
+          variants=[
+            ('image_object',{'image':{'id':mid}}),
+            ('image_id',{'image_id':mid}),
+            ('thumbnail',{'thumbnail':mid}),
+            ('term_meta',{'term_meta':{'thumbnail_id':mid}}),
+            ('meta_input',{'meta_input':{'thumbnail_id':mid}}),
+            ('metadata',{'metadata':{'thumbnail_id':mid}}),
+            ('meta',{'meta':{'thumbnail_id':mid}}),
+          ]
+          out={'category_id':cid,'expected_media_id':mid,'attempts':[]}
+          sc,si,simg=store_image()
+          out['before']={'http':sc,'image_id':si,'image':simg}
+          if si==mid:
+              out['pass']=True; out['matched_variant']='already_set'
+          else:
+              out['pass']=False
+              for label,changes in variants:
+                  payload={'mode':'apply','resource':'product_category','id':cid,'changes':changes}
+                  c,b=req(base+'/wp-json/keshavarz20-ops/v2/execute','POST',payload)
+                  try: rj=json.loads(b) if b else {}
+                  except Exception: rj={'raw':b[:1000]}
+                  time.sleep(1)
+                  sc,si,simg=store_image()
+                  out['attempts'].append({'variant':label,'bridge_http':c,'bridge':rj,'store_http':sc,'store_image_id':si})
+                  if sc==200 and si==mid:
+                      out['pass']=True; out['matched_variant']=label; out['final_image']=simg; break
+          Path('category-image-bridge-alias-canary-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          if not out['pass']: raise SystemExit('No safe Bridge image alias succeeded')
+          PY
+      - name: Commit result conflict-safe
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- category-image-bridge-alias-canary-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add category-image-bridge-alias-canary-results/
+          git commit -m 'qa: record category image Bridge alias canary' || exit 0
+          for i in 1 2 3 4 5 6; do
+            git fetch origin main
+            if git rebase origin/main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort || true; sleep $((i*2))
+          done
+          exit 1
