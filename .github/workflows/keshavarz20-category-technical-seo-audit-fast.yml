@@ -1,0 +1,174 @@
+name: Keshavarz20 Category Technical SEO Audit Fast
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'category-technical-seo-audit-fast-trigger/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-category-technical-seo-audit-fast
+  cancel-in-progress: true
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Run parallel technical category audit
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p category-technical-seo-audit-fast-results
+          python3 - <<'PY'
+          import os,json,re,html,base64,urllib.request,urllib.error
+          from urllib.parse import urlsplit,urlunsplit,unquote,urljoin,parse_qsl,urlencode
+          from concurrent.futures import ThreadPoolExecutor,as_completed
+          from pathlib import Path
+
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          def req(url,method='GET',payload=None,use_auth=False,timeout=15):
+              if not url.startswith(('http://','https://')): url=urljoin(base+'/',url)
+              headers={'User-Agent':'Keshavarz20-Category-Tech-Fast/1.0','Cache-Control':'no-cache','Pragma':'no-cache','Accept':'*/*'}
+              if use_auth: headers['Authorization']=auth
+              data=None
+              if payload is not None:
+                  data=json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode(); headers['Content-Type']='application/json'; headers['Accept']='application/json'
+              try:
+                  r=urllib.request.Request(url,data=data,method=method,headers=headers)
+                  with urllib.request.urlopen(r,timeout=timeout) as x: return x.getcode(),x.read().decode('utf-8','replace'),dict(x.headers),x.geturl()
+              except urllib.error.HTTPError as e: return e.code,e.read().decode('utf-8','replace'),dict(e.headers),url
+              except Exception as e: return 0,str(e),{},url
+          def norm(u):
+              if not u:return ''
+              s=urlsplit(html.unescape(u.strip())); p=unquote(s.path or '/')
+              if p!='/' and not p.endswith('/'): p+='/'
+              return urlunsplit((s.scheme.lower(),s.netloc.lower(),p,'',''))
+          def canon(body):
+              m=re.search(r'<link[^>]+rel=["\']canonical["\'][^>]+href=["\']([^"\']+)',body,re.I) or re.search(r'<link[^>]+href=["\']([^"\']+)["\'][^>]+rel=["\']canonical["\']',body,re.I)
+              return html.unescape(m.group(1)).strip() if m else ''
+          def noidx(body,headers):
+              r=' '.join(re.findall(r'<meta[^>]+name=["\']robots["\'][^>]*>',body,re.I))+' '+str(headers.get('X-Robots-Tag',''))
+              return 'noindex' in r.lower()
+          def clean_href(src,h):
+              u=urljoin(src,html.unescape(h)); s=urlsplit(u)
+              qs=[(k,v) for k,v in parse_qsl(s.query,keep_blank_values=True) if k.lower() not in {'k20cattech','k20catqa','k20fresh','k20index'}]
+              return urlunsplit((s.scheme,s.netloc,s.path,urlencode(qs,doseq=True),''))
+
+          hc,_,_,_=req(base+'/wp-json/keshavarz20-ops/v2/health',use_auth=True)
+          payload={'mode':'list','resource':'product_category','changes':{'per_page':100,'page':1}}
+          lc,lb,_,_=req(base+'/wp-json/keshavarz20-ops/v2/execute','POST',payload,True)
+          if hc!=200 or lc!=200: raise SystemExit('bridge unavailable')
+          o=json.loads(lb); items=o.get('items') or o.get('response',{}).get('items') or []
+          if len(items)!=62: raise SystemExit('expected 62 categories, got '+str(len(items)))
+
+          rc,robots,_,_=req(base+'/robots.txt')
+          sc,sidx,_,_=req(base+'/sitemap_index.xml')
+          locs=[html.unescape(x.strip()) for x in re.findall(r'<loc>\s*([^<]+)',sidx,re.I)]
+          catsm=[x for x in locs if re.search(r'(product[_-]?cat|product[-_]?categor)',x,re.I)]
+          if not catsm:
+              for c in [base+'/product_cat-sitemap.xml',base+'/product-category-sitemap.xml']:
+                  cc,cb,_,_=req(c)
+                  if cc==200 and '<urlset' in cb.lower(): catsm.append(c)
+          smbody=''
+          for s in catsm:
+              cc,cb,_,_=req(s)
+              if cc==200: smbody+='\n'+cb
+          smset={norm(x) for x in re.findall(r'<loc>\s*([^<]+)',smbody,re.I)}
+
+          children={int(x['id']):[] for x in items}
+          for x in items:
+              p=int(x.get('parent') or 0)
+              if p in children: children[p].append(int(x['id']))
+
+          def audit_one(x):
+              cid=int(x['id']); url=x.get('url') or ''; count=int(x.get('count') or 0); ch=children.get(cid,[])
+              desired=(cid!=824) and (count>0 or bool(ch))
+              c,b,h,f=req(url)
+              ca=canon(b); ni=noidx(b,h); h1=len(re.findall(r'<h1\b[^>]*>.*?</h1>',b,re.I|re.S)); bc=bool(re.search(r'BreadcrumbList',b,re.I))
+              hrefs=[]
+              for raw in re.findall(r'<a\b[^>]*href=["\']([^"\']+)',b,re.I):
+                  try:
+                      u=clean_href(url,raw)
+                      if u.startswith(base): hrefs.append(u)
+                  except: pass
+              issues=[]
+              insm=norm(url) in smset
+              selfc=bool(ca) and norm(ca)==norm(url)
+              if c!=200: issues.append('http')
+              if desired:
+                  if ni: issues.append('unexpected_noindex')
+                  if not selfc: issues.append('canonical')
+                  if not insm: issues.append('sitemap')
+              else:
+                  if not ni: issues.append('needs_noindex')
+                  if insm: issues.append('must_leave_sitemap')
+              if h1!=1: issues.append('h1_'+str(h1))
+              if not bc: issues.append('breadcrumb_schema')
+              return {'id':cid,'name':x.get('name'),'parent':int(x.get('parent') or 0),'count':count,'child_ids':ch,'url':url,'desired_index':desired,'http':c,'noindex':ni,'canonical':ca,'self_canonical':selfc,'in_sitemap':insm,'h1_count':h1,'breadcrumb_schema':bc,'hrefs':hrefs,'issues':issues}
+
+          rows=[]
+          with ThreadPoolExecutor(max_workers=12) as ex:
+              futs=[ex.submit(audit_one,x) for x in items]
+              for f in as_completed(futs): rows.append(f.result())
+          rows.sort(key=lambda x:x['id'])
+
+          # Sampling actual pagination and filters discovered on real category pages.
+          p_urls=[]; f_urls=[]; params={}
+          for r in rows:
+              for u in r.pop('hrefs',[]):
+                  if re.search(r'/page/2/?(?:[?#]|$)',u,re.I) and u not in p_urls and len(p_urls)<8: p_urls.append(u)
+                  if '?' in u:
+                      keys=[k for k,v in parse_qsl(urlsplit(u).query,keep_blank_values=True)]
+                      if any(re.search(r'^(filter_|query_type_|orderby$|min_price$|max_price$|rating_filter$)',k,re.I) for k in keys):
+                          for k in keys:
+                              if re.search(r'^(filter_|query_type_|orderby$|min_price$|max_price$|rating_filter$)',k,re.I): params[k]=params.get(k,0)+1
+                          if u not in f_urls and len(f_urls)<12: f_urls.append(u)
+          def check_extra(u,kind):
+              c,b,h,f=req(u); ca=canon(b); ni=noidx(b,h)
+              return {'url':u,'http':c,'noindex':ni,'canonical':ca,'canonical_self':norm(ca)==norm(u),'kind':kind}
+          extras=[]
+          with ThreadPoolExecutor(max_workers=8) as ex:
+              futs=[ex.submit(check_extra,u,'pagination') for u in p_urls]+[ex.submit(check_extra,u,'facet') for u in f_urls]
+              for f in as_completed(futs): extras.append(f.result())
+          pagination=[e for e in extras if e['kind']=='pagination']
+          facets=[e for e in extras if e['kind']=='facet']
+          pagination_fail=[e for e in pagination if e['http']!=200 or e['noindex'] or not e['canonical_self']]
+          # For facet/sort URLs, indexable self-canonical is the dangerous case; canonical to a clean base or noindex is acceptable.
+          risky_facets=[]
+          for e in facets:
+              s=urlsplit(e['url']); base_clean=urlunsplit((s.scheme,s.netloc,s.path,'',''))
+              e['canonical_to_clean_base']=norm(e['canonical'])==norm(base_clean)
+              if e['http']==200 and not e['noindex'] and not e['canonical_to_clean_base']: risky_facets.append(e)
+
+          crit_names={'http','unexpected_noindex','canonical','sitemap','needs_noindex','must_leave_sitemap'}
+          critical=[r for r in rows if any(i in crit_names for i in r['issues'])]
+          structural=[r for r in rows if any(i.startswith('h1_') or i=='breadcrumb_schema' for i in r['issues'])]
+          out={'bridge_health_http':hc,'list_http':lc,'total':len(rows),'robots_http':rc,'robots_excerpt':robots[:4000],'sitemap_index_http':sc,'category_sitemaps':catsm,'category_sitemap_urls':len(smset),'desired_index_count':sum(r['desired_index'] for r in rows),'desired_noindex_count':sum(not r['desired_index'] for r in rows),'critical_issue_count':len(critical),'critical_rows':critical,'structural_issue_count':len(structural),'structural_rows':structural,'pagination_samples':pagination,'pagination_fail_count':len(pagination_fail),'pagination_failures':pagination_fail,'filter_param_patterns':params,'facet_samples':facets,'risky_facet_count':len(risky_facets),'risky_facets':risky_facets,'facet_robots_signals':{p:(p in robots.lower()) for p in ['filter_','query_type_','orderby','min_price','max_price','rating_filter']},'rows':rows}
+          out['pass_indexability_baseline']=len(critical)==0 and len(pagination_fail)==0
+          Path('category-technical-seo-audit-fast-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+      - name: Commit report
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- category-technical-seo-audit-fast-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add category-technical-seo-audit-fast-results/
+          git commit -m 'seo: record fast category technical audit' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
