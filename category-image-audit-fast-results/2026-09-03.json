@@ -1,0 +1,58 @@
+{
+  "source_total": 62,
+  "with_image": 56,
+  "missing_child_count": 3,
+  "missing_children": [
+    {
+      "id": 974,
+      "name": "بلونا (BELLONA)",
+      "parent": 802,
+      "count": 11,
+      "url": "https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona/",
+      "store_image": ""
+    },
+    {
+      "id": 1045,
+      "name": "بیدار رشد",
+      "parent": 802,
+      "count": 5,
+      "url": "https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d8%a8%db%8c%d8%af%d8%a7%d8%b1-%d8%b1%d8%b4%d8%af/",
+      "store_image": ""
+    },
+    {
+      "id": 874,
+      "name": "متفرقه",
+      "parent": 802,
+      "count": 9,
+      "url": "https://keshavarz20.com/product-category/%d9%86%d9%87%d8%a7%d8%af%d9%87-%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d9%83%d9%88%d8%af%d9%87%d8%a7%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/%d9%85%d8%aa%d9%81%d8%b1%d9%82%d9%87/",
+      "store_image": ""
+    }
+  ],
+  "missing_parent_count": 3,
+  "missing_parents": [
+    {
+      "id": 789,
+      "name": "تجهیزات و لوازم کشاورزی",
+      "parent": 0,
+      "count": 423,
+      "url": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/",
+      "store_image": ""
+    },
+    {
+      "id": 824,
+      "name": "دسته بندی",
+      "parent": 0,
+      "count": 0,
+      "url": "https://keshavarz20.com/product-category/%d8%af%d8%b3%d8%aa%d9%87-%d8%a8%d9%86%d8%af%db%8c/",
+      "store_image": ""
+    },
+    {
+      "id": 724,
+      "name": "محصولات کشاورزی",
+      "parent": 0,
+      "count": 288,
+      "url": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/",
+      "store_image": ""
+    }
+  ]
+}
