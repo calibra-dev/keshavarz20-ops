@@ -8,36 +8,12 @@
   "transient_link_warnings": [],
   "public_page_count": 37,
   "public_http_200_count": 37,
-  "public_canonical_count": 33,
-  "public_indexable_count": 33,
-  "critical_issue_count": 5,
+  "public_canonical_count": 37,
+  "public_indexable_count": 37,
+  "critical_issue_count": 1,
   "critical_issues": [
     {
       "url": "https://keshavarz20.com/%d8%a8%d8%b1%d8%b1%d8%b3%db%8c-%d9%88-%d8%aa%d8%ad%d9%84%db%8c%d9%84-%d9%87%d9%88%d8%b1%d9%85%d9%88%d9%86-%d8%a7%d8%aa%d9%81%d9%88%d9%86-%d8%af%d8%b1-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2/",
-      "issues": [
-        "public_page_signal_failure"
-      ]
-    },
-    {
-      "url": "https://keshavarz20.com/%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1/",
-      "issues": [
-        "public_page_signal_failure"
-      ]
-    },
-    {
-      "url": "https://keshavarz20.com/%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
-      "issues": [
-        "public_page_signal_failure"
-      ]
-    },
-    {
-      "url": "https://keshavarz20.com/%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-%d8%b3%db%8c%d8%b3%d8%aa%d9%85/",
-      "issues": [
-        "public_page_signal_failure"
-      ]
-    },
-    {
-      "url": "https://keshavarz20.com/%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1/",
       "issues": [
         "public_page_signal_failure"
       ]
@@ -593,7 +569,7 @@
       "featured_media": 142589,
       "refresh_marker": true,
       "visible_css_garbage": false,
-      "modified_gmt": "2026-09-03 06:31:58",
+      "modified_gmt": "2026-09-03 07:06:54",
       "issues": []
     },
     {
@@ -751,24 +727,10 @@
   ],
   "public_checks": [
     {
-      "url": "https://keshavarz20.com/polyethylene-pipe-size-flow-pressure-guide/",
-      "safe_url": "https://keshavarz20.com/polyethylene-pipe-size-flow-pressure-guide/",
+      "url": "https://keshavarz20.com/polyethylene-pipe-pressure-loss-leak-burst-troubleshooting/",
+      "safe_url": "https://keshavarz20.com/polyethylene-pipe-pressure-loss-leak-burst-troubleshooting/",
       "status": 200,
-      "final": "https://keshavarz20.com/polyethylene-pipe-size-flow-pressure-guide/",
-      "kind": "ok",
-      "noindex": false,
-      "canonical": true,
-      "refresh_public": true,
-      "article_schema": true,
-      "date_modified": true,
-      "author_schema": true,
-      "og_image": true
-    },
-    {
-      "url": "https://keshavarz20.com/layflat-hose-leak-burst-troubleshooting/",
-      "safe_url": "https://keshavarz20.com/layflat-hose-leak-burst-troubleshooting/",
-      "status": 200,
-      "final": "https://keshavarz20.com/layflat-hose-leak-burst-troubleshooting/",
+      "final": "https://keshavarz20.com/polyethylene-pipe-pressure-loss-leak-burst-troubleshooting/",
       "kind": "ok",
       "noindex": false,
       "canonical": true,
@@ -793,10 +755,10 @@
       "og_image": true
     },
     {
-      "url": "https://keshavarz20.com/iran-drought-heat-smart-irrigation-guide/",
-      "safe_url": "https://keshavarz20.com/iran-drought-heat-smart-irrigation-guide/",
+      "url": "https://keshavarz20.com/layflat-hose-leak-burst-troubleshooting/",
+      "safe_url": "https://keshavarz20.com/layflat-hose-leak-burst-troubleshooting/",
       "status": 200,
-      "final": "https://keshavarz20.com/iran-drought-heat-smart-irrigation-guide/",
+      "final": "https://keshavarz20.com/layflat-hose-leak-burst-troubleshooting/",
       "kind": "ok",
       "noindex": false,
       "canonical": true,
@@ -807,10 +769,10 @@
       "og_image": true
     },
     {
-      "url": "https://keshavarz20.com/polyethylene-pipe-pressure-loss-leak-burst-troubleshooting/",
-      "safe_url": "https://keshavarz20.com/polyethylene-pipe-pressure-loss-leak-burst-troubleshooting/",
+      "url": "https://keshavarz20.com/iran-drought-heat-smart-irrigation-guide/",
+      "safe_url": "https://keshavarz20.com/iran-drought-heat-smart-irrigation-guide/",
       "status": 200,
-      "final": "https://keshavarz20.com/polyethylene-pipe-pressure-loss-leak-burst-troubleshooting/",
+      "final": "https://keshavarz20.com/iran-drought-heat-smart-irrigation-guide/",
       "kind": "ok",
       "noindex": false,
       "canonical": true,
@@ -835,10 +797,10 @@
       "og_image": true
     },
     {
-      "url": "https://keshavarz20.com/layflat-hose-size-inch-mm-guide/",
-      "safe_url": "https://keshavarz20.com/layflat-hose-size-inch-mm-guide/",
+      "url": "https://keshavarz20.com/polyethylene-pipe-size-flow-pressure-guide/",
+      "safe_url": "https://keshavarz20.com/polyethylene-pipe-size-flow-pressure-guide/",
       "status": 200,
-      "final": "https://keshavarz20.com/layflat-hose-size-inch-mm-guide/",
+      "final": "https://keshavarz20.com/polyethylene-pipe-size-flow-pressure-guide/",
       "kind": "ok",
       "noindex": false,
       "canonical": true,
@@ -891,6 +853,20 @@
       "og_image": true
     },
     {
+      "url": "https://keshavarz20.com/layflat-hose-size-inch-mm-guide/",
+      "safe_url": "https://keshavarz20.com/layflat-hose-size-inch-mm-guide/",
+      "status": 200,
+      "final": "https://keshavarz20.com/layflat-hose-size-inch-mm-guide/",
+      "kind": "ok",
+      "noindex": false,
+      "canonical": true,
+      "refresh_public": true,
+      "article_schema": true,
+      "date_modified": true,
+      "author_schema": true,
+      "og_image": true
+    },
+    {
       "url": "https://keshavarz20.com/drip-tape-clogging-flushing-guide/",
       "safe_url": "https://keshavarz20.com/drip-tape-clogging-flushing-guide/",
       "status": 200,
@@ -933,20 +909,6 @@
       "og_image": true
     },
     {
-      "url": "https://keshavarz20.com/irrigation-valves-buying-guide/",
-      "safe_url": "https://keshavarz20.com/irrigation-valves-buying-guide/",
-      "status": 200,
-      "final": "https://keshavarz20.com/irrigation-valves-buying-guide/",
-      "kind": "ok",
-      "noindex": false,
-      "canonical": true,
-      "refresh_public": true,
-      "article_schema": true,
-      "date_modified": true,
-      "author_schema": true,
-      "og_image": true
-    },
-    {
       "url": "https://keshavarz20.com/asayesh-azarbaijan-layflat-pipe-price/",
       "safe_url": "https://keshavarz20.com/asayesh-azarbaijan-layflat-pipe-price/",
       "status": 200,
@@ -961,10 +923,10 @@
       "og_image": true
     },
     {
-      "url": "https://keshavarz20.com/complete-drip-irrigation-system-guide/",
-      "safe_url": "https://keshavarz20.com/complete-drip-irrigation-system-guide/",
+      "url": "https://keshavarz20.com/irrigation-valves-buying-guide/",
+      "safe_url": "https://keshavarz20.com/irrigation-valves-buying-guide/",
       "status": 200,
-      "final": "https://keshavarz20.com/complete-drip-irrigation-system-guide/",
+      "final": "https://keshavarz20.com/irrigation-valves-buying-guide/",
       "kind": "ok",
       "noindex": false,
       "canonical": true,
@@ -1003,10 +965,10 @@
       "og_image": true
     },
     {
-      "url": "https://keshavarz20.com/polyethylene-irrigation-pipe-buying-guide/",
-      "safe_url": "https://keshavarz20.com/polyethylene-irrigation-pipe-buying-guide/",
+      "url": "https://keshavarz20.com/complete-drip-irrigation-system-guide/",
+      "safe_url": "https://keshavarz20.com/complete-drip-irrigation-system-guide/",
       "status": 200,
-      "final": "https://keshavarz20.com/polyethylene-irrigation-pipe-buying-guide/",
+      "final": "https://keshavarz20.com/complete-drip-irrigation-system-guide/",
       "kind": "ok",
       "noindex": false,
       "canonical": true,
@@ -1035,6 +997,20 @@
       "safe_url": "https://keshavarz20.com/irrigation-filter-selection-guide/",
       "status": 200,
       "final": "https://keshavarz20.com/irrigation-filter-selection-guide/",
+      "kind": "ok",
+      "noindex": false,
+      "canonical": true,
+      "refresh_public": true,
+      "article_schema": true,
+      "date_modified": true,
+      "author_schema": true,
+      "og_image": true
+    },
+    {
+      "url": "https://keshavarz20.com/polyethylene-irrigation-pipe-buying-guide/",
+      "safe_url": "https://keshavarz20.com/polyethylene-irrigation-pipe-buying-guide/",
+      "status": 200,
+      "final": "https://keshavarz20.com/polyethylene-irrigation-pipe-buying-guide/",
       "kind": "ok",
       "noindex": false,
       "canonical": true,
@@ -1115,10 +1091,10 @@
       "og_image": true
     },
     {
-      "url": "https://keshavarz20.com/%d8%ae%d9%88%d8%a7%d8%b5-%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86-%d9%85%d8%b2%d8%a7%db%8c%d8%a7-%d9%88-%d9%85%d8%b9%d8%a7%db%8c%d8%a8/",
-      "safe_url": "https://keshavarz20.com/%D8%AE%D9%88%D8%A7%D8%B5-%DA%A9%D9%88%D8%AF-%D8%A2%D9%87%D9%86-%D9%85%D8%B2%D8%A7%DB%8C%D8%A7-%D9%88-%D9%85%D8%B9%D8%A7%DB%8C%D8%A8/",
+      "url": "https://keshavarz20.com/%d8%b9%d9%84%d8%a7%d8%a6%d9%85-%da%a9%d9%85%d8%a8%d9%88%d8%af-%d8%a2%d9%87%d9%86-%d8%af%d8%b1-%da%af%db%8c%d8%a7%d9%87%d8%a7%d9%86-%d9%88-%d8%b1%d9%88%d8%b4-%d9%87%d8%a7%db%8c-%d8%aa%d8%b4%d8%ae%db%8c/",
+      "safe_url": "https://keshavarz20.com/%D8%B9%D9%84%D8%A7%D8%A6%D9%85-%DA%A9%D9%85%D8%A8%D9%88%D8%AF-%D8%A2%D9%87%D9%86-%D8%AF%D8%B1-%DA%AF%DB%8C%D8%A7%D9%87%D8%A7%D9%86-%D9%88-%D8%B1%D9%88%D8%B4-%D9%87%D8%A7%DB%8C-%D8%AA%D8%B4%D8%AE%DB%8C/",
       "status": 200,
-      "final": "https://keshavarz20.com/%D8%AE%D9%88%D8%A7%D8%B5-%DA%A9%D9%88%D8%AF-%D8%A2%D9%87%D9%86-%D9%85%D8%B2%D8%A7%DB%8C%D8%A7-%D9%88-%D9%85%D8%B9%D8%A7%DB%8C%D8%A8/",
+      "final": "https://keshavarz20.com/%D8%B9%D9%84%D8%A7%D8%A6%D9%85-%DA%A9%D9%85%D8%A8%D9%88%D8%AF-%D8%A2%D9%87%D9%86-%D8%AF%D8%B1-%DA%AF%DB%8C%D8%A7%D9%87%D8%A7%D9%86-%D9%88-%D8%B1%D9%88%D8%B4-%D9%87%D8%A7%DB%8C-%D8%AA%D8%B4%D8%AE%DB%8C/",
       "kind": "ok",
       "noindex": false,
       "canonical": true,
@@ -1129,10 +1105,10 @@
       "og_image": true
     },
     {
-      "url": "https://keshavarz20.com/%d8%b9%d9%84%d8%a7%d8%a6%d9%85-%da%a9%d9%85%d8%a8%d9%88%d8%af-%d8%a2%d9%87%d9%86-%d8%af%d8%b1-%da%af%db%8c%d8%a7%d9%87%d8%a7%d9%86-%d9%88-%d8%b1%d9%88%d8%b4-%d9%87%d8%a7%db%8c-%d8%aa%d8%b4%d8%ae%db%8c/",
-      "safe_url": "https://keshavarz20.com/%D8%B9%D9%84%D8%A7%D8%A6%D9%85-%DA%A9%D9%85%D8%A8%D9%88%D8%AF-%D8%A2%D9%87%D9%86-%D8%AF%D8%B1-%DA%AF%DB%8C%D8%A7%D9%87%D8%A7%D9%86-%D9%88-%D8%B1%D9%88%D8%B4-%D9%87%D8%A7%DB%8C-%D8%AA%D8%B4%D8%AE%DB%8C/",
+      "url": "https://keshavarz20.com/%d8%ae%d9%88%d8%a7%d8%b5-%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86-%d9%85%d8%b2%d8%a7%db%8c%d8%a7-%d9%88-%d9%85%d8%b9%d8%a7%db%8c%d8%a8/",
+      "safe_url": "https://keshavarz20.com/%D8%AE%D9%88%D8%A7%D8%B5-%DA%A9%D9%88%D8%AF-%D8%A2%D9%87%D9%86-%D9%85%D8%B2%D8%A7%DB%8C%D8%A7-%D9%88-%D9%85%D8%B9%D8%A7%DB%8C%D8%A8/",
       "status": 200,
-      "final": "https://keshavarz20.com/%D8%B9%D9%84%D8%A7%D8%A6%D9%85-%DA%A9%D9%85%D8%A8%D9%88%D8%AF-%D8%A2%D9%87%D9%86-%D8%AF%D8%B1-%DA%AF%DB%8C%D8%A7%D9%87%D8%A7%D9%86-%D9%88-%D8%B1%D9%88%D8%B4-%D9%87%D8%A7%DB%8C-%D8%AA%D8%B4%D8%AE%DB%8C/",
+      "final": "https://keshavarz20.com/%D8%AE%D9%88%D8%A7%D8%B5-%DA%A9%D9%88%D8%AF-%D8%A2%D9%87%D9%86-%D9%85%D8%B2%D8%A7%DB%8C%D8%A7-%D9%88-%D9%85%D8%B9%D8%A7%DB%8C%D8%A8/",
       "kind": "ok",
       "noindex": false,
       "canonical": true,
@@ -1199,13 +1175,27 @@
       "og_image": true
     },
     {
+      "url": "https://keshavarz20.com/%d8%a7%d9%86%d9%88%d8%a7%d8%b9-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d9%88-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/",
+      "safe_url": "https://keshavarz20.com/%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D9%88-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/",
+      "status": 200,
+      "final": "https://keshavarz20.com/%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D9%88-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/",
+      "kind": "ok",
+      "noindex": false,
+      "canonical": true,
+      "refresh_public": true,
+      "article_schema": true,
+      "date_modified": true,
+      "author_schema": true,
+      "og_image": true
+    },
+    {
       "url": "https://keshavarz20.com/%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1/",
       "safe_url": "https://keshavarz20.com/%D9%88%DB%8C%D8%B3%D9%BE%D8%A7%D8%B1/",
       "status": 200,
       "final": "https://keshavarz20.com/%D9%88%DB%8C%D8%B3%D9%BE%D8%A7%D8%B1/",
       "kind": "ok",
-      "noindex": true,
-      "canonical": false,
+      "noindex": false,
+      "canonical": true,
       "refresh_public": true,
       "article_schema": true,
       "date_modified": true,
@@ -1217,20 +1207,6 @@
       "safe_url": "https://keshavarz20.com/%D8%B2%D9%84%D8%A7%D9%84-%D8%B1%D9%88%D8%AF/",
       "status": 200,
       "final": "https://keshavarz20.com/%D8%B2%D9%84%D8%A7%D9%84-%D8%B1%D9%88%D8%AF/",
-      "kind": "ok",
-      "noindex": true,
-      "canonical": false,
-      "refresh_public": true,
-      "article_schema": true,
-      "date_modified": true,
-      "author_schema": true,
-      "og_image": true
-    },
-    {
-      "url": "https://keshavarz20.com/%d8%a7%d9%86%d9%88%d8%a7%d8%b9-%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d9%88-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/",
-      "safe_url": "https://keshavarz20.com/%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D9%88-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/",
-      "status": 200,
-      "final": "https://keshavarz20.com/%D8%A7%D9%86%D9%88%D8%A7%D8%B9-%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D9%88-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/",
       "kind": "ok",
       "noindex": false,
       "canonical": true,
@@ -1246,8 +1222,8 @@
       "status": 200,
       "final": "https://keshavarz20.com/%D8%A2%D8%A8%D8%A7%D9%81%D8%B1%DB%8C%D9%86-%D8%B3%DB%8C%D8%B3%D8%AA%D9%85/",
       "kind": "ok",
-      "noindex": true,
-      "canonical": false,
+      "noindex": false,
+      "canonical": true,
       "refresh_public": true,
       "article_schema": true,
       "date_modified": true,
@@ -1260,8 +1236,8 @@
       "status": 200,
       "final": "https://keshavarz20.com/%D8%A2%D8%A8-%D9%84%D9%88%D9%84%D9%87-%D8%A8%D8%B3%D9%BE%D8%A7%D8%B1/",
       "kind": "ok",
-      "noindex": true,
-      "canonical": false,
+      "noindex": false,
+      "canonical": true,
       "refresh_public": true,
       "article_schema": true,
       "date_modified": true,
