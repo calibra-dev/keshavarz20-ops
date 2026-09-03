@@ -1,430 +1,4653 @@
 {
-  "ok": false,
+  "ok": true,
   "batch": "2026-09-03-p526-p575-50products-k21.json",
   "requested": 50,
-  "processed": 0,
-  "passed": 0,
-  "errors": [
-    {
-      "priority": 527,
-      "id": 142049,
-      "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
-      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%88-%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d9%87%d8%b1%d9%85%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-%db%b2-%d8%a7%db%8c%d9%86%da%86/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 532,
-      "id": 140415,
-      "title": "تبدیل دنده ای پلیمری 1/2 * 3/4 اینچ (20*25 میلیمتر)",
-      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-2-3-4-%d8%a7%db%8c%d9%86%da%86/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 537,
-      "id": 140004,
-      "title": "تبدیل دنده ای پلیمری 3/4 * 1 اینچ",
-      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-3-4-1-%d8%a7%db%8c%d9%86%da%86/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 542,
-      "id": 135098,
-      "title": "درپوش رزوه ای پلیمری 2 اینچ",
-      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2-%d8%a7%db%8c%d9%86%da%86/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 547,
-      "id": 135691,
-      "title": "رایزر پلیمری دو سر نر 60 سانتیمتر 1.1/2 اینچ (50 میلیمتر)",
-      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%db%8c%d8%b2%d8%b1-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%af%d9%88-%d8%b3%d8%b1-%d9%86%d8%b1-60-%d8%b3%d8%a7%d9%86%d8%aa%db%8c%d9%85%d8%aa%d8%b1-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c-2/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 552,
-      "id": 141198,
-      "title": "سر شلنگی فلزی سایز 4 اینچ (110 میلیمتر)",
-      "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%84%d9%86%da%af%db%8c-%d9%81%d9%84%d8%b2%db%8c-4-%d8%a7%db%8c%d9%86%da%86/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 557,
-      "id": 140523,
-      "title": "سر شيلنگ 3*90 اینچ (90 میلیمتر)",
-      "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%8a%d9%84%d9%86%da%af-3-%d8%a7%db%8c%d9%86%da%86-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-2/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 562,
-      "id": 141531,
-      "title": "سوپاپ چدنی 5 اینچ",
-      "url": "https://keshavarz20.com/product/%d8%b3%d9%88%d9%be%d8%a7%d9%be-%da%86%d8%af%d9%86%db%8c-5-%d8%a7%db%8c%d9%86%da%86/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 567,
-      "id": 140220,
-      "title": "صابون محلول پاشی یونی (حاوی مرطوب کننده ها) بنیز",
-      "url": "https://keshavarz20.com/product/%d8%b5%d8%a7%d8%a8%d9%88%d9%86-%d9%85%d8%ad%d9%84%d9%88%d9%84-%d9%be%d8%a7%d8%b4%db%8c-%db%8c%d9%88%d9%86%db%8c-%d8%ad%d8%a7%d9%88%db%8c-%d9%85%d8%b1%d8%b7%d9%88%d8%a8-%da%a9%d9%86%d9%86%d8%af%d9%87/",
-      "error": "content too short 140220: body=853, short=44"
-    },
-    {
-      "priority": 572,
-      "id": 140563,
-      "title": "فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر",
-      "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-%d8%ac%d9%88%d8%b4%db%8c-5-%d8%a7%db%8c%d9%86%da%86-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-6-%d8%a7%d8%aa%d9%85/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 529,
-      "id": 135140,
-      "title": "تبدیل دنده ای پلیمری 1.1/2 * 2 اینچ",
-      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-1-2-2-%d8%a7%db%8c%d9%86%da%86/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 534,
-      "id": 140416,
-      "title": "تبدیل دنده ای پلیمری 2.1/2 * 3 اینچ (75*90 میلیمتر)",
-      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2-1-2-3-%d8%a7%db%8c%d9%86%da%86/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 539,
-      "id": 140451,
-      "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
-      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%8a%d9%be%d8%b1-%d8%ae%d9%88%d8%af-%d8%b4%d9%88%d9%8a%d9%86%d8%af%d9%87-8-%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 544,
-      "id": 140486,
-      "title": "رایزر آلمینیومی 1 متری 1.1/2 اینچ",
-      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%db%8c%d8%b2%d8%b1-%d8%a2%d9%84%d9%85%db%8c%d9%86%db%8c%d9%88%d9%85%db%8c-1-%d9%85%d8%aa%d8%b1%db%8c-1-1-2-%d8%a7%db%8c%d9%86%da%86/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 549,
-      "id": 135689,
-      "title": "رایزر پلیمری دو سر نر 50 سانتیمتر 2 اینچ (63 میلیمتر)",
-      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%db%8c%d8%b2%d8%b1-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%af%d9%88-%d8%b3%d8%b1-%d9%86%d8%b1-75-%d8%b3%d8%a7%d9%86%d8%aa%db%8c%d9%85%d8%aa%d8%b1-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c-3/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 554,
-      "id": 140512,
-      "title": "سر شيلنگ 1/2*16",
-      "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%8a%d9%84%d9%86%da%af-1-216/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 559,
-      "id": 141530,
-      "title": "سوپاپ چدنی 2 اینچ",
-      "url": "https://keshavarz20.com/product/%d8%b3%d9%88%d9%be%d8%a7%d9%be-%da%86%d8%af%d9%86%db%8c-2-%d8%a7%db%8c%d9%86%da%86/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 564,
-      "id": 140551,
-      "title": "شیر انشعاب ۱۶ به ۱۶ فرات پلیمر",
-      "url": "https://keshavarz20.com/product/%d8%b4%d9%8a%d8%b1-%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-1616-%d9%81%d8%b1%d8%a7%d8%aa-%d9%be%d9%84%db%8c%d9%85%d8%b1/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 569,
-      "id": 135100,
-      "title": "فلنچ پلی اتیلن جوشی 3 اینچ (90 میلیمتر) 6 اتمسفر",
-      "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-%d8%ac%d9%88%d8%b4%db%8c-3-%d8%a7%db%8c%d9%86%da%86-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 574,
-      "id": 140565,
-      "title": "فلنچ پلی اتیلن جوشی 6 اینچ (160 میلیمتر) 6 اتمسفر",
-      "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-%d8%ac%d9%88%d8%b4%db%8c-6-%d8%a7%db%8c%d9%86%da%86-160-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-6-%d8%a7%d8%aa%d9%85/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
+  "processed": 50,
+  "passed": 50,
+  "errors": [],
+  "missing_priorities": [],
+  "unexpected_priorities": [],
+  "image_alt_ok": 50,
+  "extended_media_metadata_ok": 0,
+  "public_http_200": 50,
+  "public_indexable": 50,
+  "public_canonical_ok": 50,
+  "product_schema_detected": 47,
+  "title_preserved": 50,
+  "url_preserved": 50,
+  "price_preserved": 50,
+  "stock_preserved": 50,
+  "status_preserved": 50,
+  "faq_8": 50,
+  "internal_links_ok": 50,
+  "yoast_title_ok": 50,
+  "yoast_meta_ok": 50,
+  "focuskw_ok": 50,
+  "warnings": {
+    "550": [
+      "public_product_schema"
+    ],
+    "567": [
+      "public_product_schema"
+    ],
+    "568": [
+      "public_product_schema"
+    ]
+  },
+  "products": [
     {
       "priority": 526,
       "id": 142056,
       "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
       "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%88-%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d9%87%d8%b1%d9%85%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-1-%d8%a7%db%8c%d9%86%da%86-32-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1341,
+      "short_word_count": 118,
+      "seo_title": "خرید بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر) | کشاورز بیست",
+      "meta_description": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست…",
+      "focus_keyword": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        },
+        {
+          "id": 140454,
+          "title": "دریپر زیتونی بهاره زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-زيتوني-بهاره-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142050,
+        "alt": "نمای محصول بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%88-%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d9%87%d8%b1%d9%85%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-1-%d8%a7%db%8c%d9%86%da%86-32-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "600000",
+          "regular_price": "600000",
+          "sale_price": "600000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
     },
     {
-      "priority": 531,
-      "id": 140417,
-      "title": "تبدیل دنده ای پلیمری 1/2*1 اینچ (20*32 میلیمتر)",
-      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-2-1-%d8%a7%db%8c%d9%86%da%86/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 536,
-      "id": 140420,
-      "title": "تبدیل دنده ای پلیمری 3/4 * 1.1/2 اینچ (25*50 میلیمتر)",
-      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-3-4-1-1-2-%d8%a7%db%8c%d9%86%da%86/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 541,
-      "id": 135092,
-      "title": "درپوش رزوه ای پلیمری 1 اینچ",
-      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-%d8%a7%db%8c%d9%86%da%86/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 546,
-      "id": 135687,
-      "title": "رایزر پلیمری دو سر نر 50 سانتیمتر 1.1/2 اینچ (50 میلیمتر)",
-      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%db%8c%d8%b2%d8%b1-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%af%d9%88-%d8%b3%d8%b1-%d9%86%d8%b1-100-%d8%b3%d8%a7%d9%86%d8%aa%db%8c%d9%85%d8%aa%d8%b1-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c-3/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 551,
-      "id": 141197,
-      "title": "سر شلنگی فلزی سایز 3 اینچ (90 میلیمتر)",
-      "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%84%d9%86%da%af%db%8c-%d9%81%d9%84%d8%b2%db%8c-3-%d8%a7%db%8c%d9%86%da%86/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 556,
-      "id": 140525,
-      "title": "سر شيلنگ 2 اینچ (63 میلیمتر)",
-      "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%8a%d9%84%d9%86%da%af-2-%d8%a7%db%8c%d9%86%da%86-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 561,
-      "id": 141533,
-      "title": "سوپاپ چدنی 4 اینچ",
-      "url": "https://keshavarz20.com/product/%d8%b3%d9%88%d9%be%d8%a7%d9%be-%da%86%d8%af%d9%86%db%8c-4-%d8%a7%db%8c%d9%86%da%86/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 566,
-      "id": 140939,
-      "title": "صابون محلول پاشی یوساپ روم هلند 5 لیتری (Yousoap Room)",
-      "url": "https://keshavarz20.com/product/%d8%b5%d8%a7%d8%a8%d9%88%d9%86-%d9%85%d8%ad%d9%84%d9%88%d9%84-%d9%be%d8%a7%d8%b4%db%8c-%d8%b5%d8%a7%d8%a8%d9%88%d9%86-%d9%85%d8%ad%d9%84%d9%88%d9%84-%d9%be%d8%a7%d8%b4%db%8c-%db%8c%d9%88%d8%b3%d8%a7/",
-      "error": "content too short 140939: body=854, short=45"
-    },
-    {
-      "priority": 571,
-      "id": 140564,
-      "title": "فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر",
-      "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-%d8%ac%d9%88%d8%b4%db%8c-5-%d8%a7%db%8c%d9%86%da%86-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-6-%d8%a7%d8%aa%d9%85-2/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
+      "priority": 527,
+      "id": 142049,
+      "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%88-%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d9%87%d8%b1%d9%85%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-%db%b2-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1345,
+      "short_word_count": 119,
+      "seo_title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر) | کشاورز بیست",
+      "meta_description": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کش…",
+      "focus_keyword": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        },
+        {
+          "id": 140454,
+          "title": "دریپر زیتونی بهاره زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-زيتوني-بهاره-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142050,
+        "alt": "نمای محصول بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%88-%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d9%87%d8%b1%d9%85%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-%db%b2-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "820000",
+          "regular_price": "820000",
+          "sale_price": "820000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
     },
     {
       "priority": 528,
       "id": 140005,
       "title": "تبدیل دنده ای پلیمری 1 * 1.1/2 اینچ",
       "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-1-1-2-%d8%a7%db%8c%d9%86%da%86/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
+      "profile": "تبدیل سایز آبیاری",
+      "body_word_count": 1354,
+      "short_word_count": 105,
+      "seo_title": "خرید تبدیل دنده ای پلیمری 1 * 1.1/2 اینچ | کشاورز بیست",
+      "meta_description": "تبدیل دنده ای پلیمری 1 * 1.1/2 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی…",
+      "focus_keyword": "تبدیل دنده ای پلیمری 1 * 1.1/2 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 135140,
+          "title": "تبدیل دنده ای پلیمری 1.1/2 * 2 اینچ",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-2-2-اینچ/"
+        },
+        {
+          "id": 140418,
+          "title": "تبدیل دنده ای پلیمری 1.1/2*2 اینچ (50*63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-2-38/"
+        },
+        {
+          "id": 140417,
+          "title": "تبدیل دنده ای پلیمری 1/2*1 اینچ (20*32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-2-1-اینچ/"
+        },
+        {
+          "id": 140415,
+          "title": "تبدیل دنده ای پلیمری 1/2 * 3/4 اینچ (20*25 میلیمتر)",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-2-3-4-اینچ/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 144076,
+        "alt": "نمای محصول تبدیل دنده ای پلیمری 1 * 1.1/2 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "تبدیل دنده ای پلیمری 1 * 1.1/2 اینچ",
+        "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-1-1-2-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "58800",
+          "regular_price": "60000",
+          "sale_price": "58800",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
     },
     {
-      "priority": 533,
-      "id": 135138,
-      "title": "تبدیل دنده ای پلیمری 1 * 2 اینچ",
-      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-2-%d8%a7%db%8c%d9%86%da%86/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 538,
-      "id": 140457,
-      "title": "دریپر ۸ لیتری پرسی زلال رود",
-      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%8a%d9%be%d8%b1-8-%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d9%be%d8%b1%d8%b3%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 543,
-      "id": 140429,
-      "title": "درپوش رزوه ای پلیمری 3 اینچ",
-      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-3-%d8%a7%db%8c%d9%86%da%86-%da%a9%d9%be%db%8c/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 548,
-      "id": 135685,
-      "title": "رایزر پلیمری دو سر نر 60 سانتیمتر 2 اینچ (63 میلیمتر)",
-      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%db%8c%d8%b2%d8%b1-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%af%d9%88-%d8%b3%d8%b1-%d9%86%d8%b1-60-%d8%b3%d8%a7%d9%86%d8%aa%db%8c%d9%85%d8%aa%d8%b1-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 553,
-      "id": 140510,
-      "title": "سر شيلنگ 1/2*16 زلال رود",
-      "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%8a%d9%84%d9%86%da%af-1-216-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 558,
-      "id": 140518,
-      "title": "سر شيلنگ 75*3 اینچ (90 میلیمتر)",
-      "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%8a%d9%84%d9%86%da%af-3-%d8%a7%db%8c%d9%86%da%86-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 563,
-      "id": 141444,
-      "title": "سینی نشاء 112 حفره (لبه دار-پانچ شده) بسته 100 عددی",
-      "url": "https://keshavarz20.com/product/%d8%b3%db%8c%d9%86%db%8c-%d9%86%d8%b4%d8%a7%d8%a1-112-%d8%ad%d9%81%d8%b1%d9%87-%d9%84%d8%a8%d9%87-%d8%af%d8%a7%d8%b1-%d9%be%d8%a7%d9%86%da%86-%d8%b4%d8%af%d9%87-%d8%a8%d8%b3%d8%aa%d9%87-100-%d8%b9/",
-      "error": "module 'priority72_121_refresh_builder' has no attribute 'FAQ'"
-    },
-    {
-      "priority": 568,
-      "id": 140301,
-      "title": "فرتینوکس جلبک پودری SEAWEED",
-      "url": "https://keshavarz20.com/product/%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%ac%d9%84%d8%a8%da%a9-%d9%be%d9%88%d8%af%d8%b1%db%8c-seaweed/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
-    },
-    {
-      "priority": 573,
-      "id": 135104,
-      "title": "فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر",
-      "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-%d8%ac%d9%88%d8%b4%db%8c-5-%d8%a7%db%8c%d9%86%da%86-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
+      "priority": 529,
+      "id": 135140,
+      "title": "تبدیل دنده ای پلیمری 1.1/2 * 2 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-1-2-2-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تبدیل سایز آبیاری",
+      "body_word_count": 1353,
+      "short_word_count": 105,
+      "seo_title": "خرید تبدیل دنده ای پلیمری 1.1/2 * 2 اینچ | کشاورز بیست",
+      "meta_description": "تبدیل دنده ای پلیمری 1.1/2 * 2 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی…",
+      "focus_keyword": "تبدیل دنده ای پلیمری 1.1/2 * 2 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140005,
+          "title": "تبدیل دنده ای پلیمری 1 * 1.1/2 اینچ",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-1-2-اینچ/"
+        },
+        {
+          "id": 140418,
+          "title": "تبدیل دنده ای پلیمری 1.1/2*2 اینچ (50*63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-2-38/"
+        },
+        {
+          "id": 140417,
+          "title": "تبدیل دنده ای پلیمری 1/2*1 اینچ (20*32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-2-1-اینچ/"
+        },
+        {
+          "id": 140415,
+          "title": "تبدیل دنده ای پلیمری 1/2 * 3/4 اینچ (20*25 میلیمتر)",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-2-3-4-اینچ/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139317,
+        "alt": "نمای محصول تبدیل دنده ای پلیمری 1.1/2 * 2 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "تبدیل دنده ای پلیمری 1.1/2 * 2 اینچ",
+        "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-1-2-2-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "77146",
+          "regular_price": "78720",
+          "sale_price": "77146",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
     },
     {
       "priority": 530,
       "id": 140418,
       "title": "تبدیل دنده ای پلیمری 1.1/2*2 اینچ (50*63 میلیمتر)",
       "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-1-2-38/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
+      "profile": "تبدیل سایز آبیاری",
+      "body_word_count": 1367,
+      "short_word_count": 108,
+      "seo_title": "خرید تبدیل دنده ای پلیمری 1.1/2*2 اینچ (50*63 میلیمتر) | کشاورز بیست",
+      "meta_description": "تبدیل دنده ای پلیمری 1.1/2*2 اینچ (50*63 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاو…",
+      "focus_keyword": "تبدیل دنده ای پلیمری 1.1/2*2 اینچ (50*63 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140005,
+          "title": "تبدیل دنده ای پلیمری 1 * 1.1/2 اینچ",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-1-2-اینچ/"
+        },
+        {
+          "id": 135140,
+          "title": "تبدیل دنده ای پلیمری 1.1/2 * 2 اینچ",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-2-2-اینچ/"
+        },
+        {
+          "id": 140417,
+          "title": "تبدیل دنده ای پلیمری 1/2*1 اینچ (20*32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-2-1-اینچ/"
+        },
+        {
+          "id": 140415,
+          "title": "تبدیل دنده ای پلیمری 1/2 * 3/4 اینچ (20*25 میلیمتر)",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-2-3-4-اینچ/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 144078,
+        "alt": "نمای محصول تبدیل دنده ای پلیمری 1.1/2*2 اینچ (50*63 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "تبدیل دنده ای پلیمری 1.1/2*2 اینچ (50*63 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-1-2-38/",
+        "prices": {
+          "price": "77146",
+          "regular_price": "78720",
+          "sale_price": "77146",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 531,
+      "id": 140417,
+      "title": "تبدیل دنده ای پلیمری 1/2*1 اینچ (20*32 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-2-1-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تبدیل سایز آبیاری",
+      "body_word_count": 1362,
+      "short_word_count": 107,
+      "seo_title": "خرید تبدیل دنده ای پلیمری 1/2*1 اینچ (20*32 میلیمتر) | کشاورز بیست",
+      "meta_description": "تبدیل دنده ای پلیمری 1/2*1 اینچ (20*32 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز…",
+      "focus_keyword": "تبدیل دنده ای پلیمری 1/2*1 اینچ (20*32 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140005,
+          "title": "تبدیل دنده ای پلیمری 1 * 1.1/2 اینچ",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-1-2-اینچ/"
+        },
+        {
+          "id": 135140,
+          "title": "تبدیل دنده ای پلیمری 1.1/2 * 2 اینچ",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-2-2-اینچ/"
+        },
+        {
+          "id": 140418,
+          "title": "تبدیل دنده ای پلیمری 1.1/2*2 اینچ (50*63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-2-38/"
+        },
+        {
+          "id": 140415,
+          "title": "تبدیل دنده ای پلیمری 1/2 * 3/4 اینچ (20*25 میلیمتر)",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-2-3-4-اینچ/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 144080,
+        "alt": "نمای محصول تبدیل دنده ای پلیمری 1/2*1 اینچ (20*32 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "تبدیل دنده ای پلیمری 1/2*1 اینچ (20*32 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-2-1-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "29400",
+          "regular_price": "30000",
+          "sale_price": "29400",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 532,
+      "id": 140415,
+      "title": "تبدیل دنده ای پلیمری 1/2 * 3/4 اینچ (20*25 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-2-3-4-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تبدیل سایز آبیاری",
+      "body_word_count": 1367,
+      "short_word_count": 108,
+      "seo_title": "تبدیل دنده ای پلیمری 1/2 * 3/4 اینچ (20*25 میلیمتر) | کشاورز بیست",
+      "meta_description": "تبدیل دنده ای پلیمری 1/2 * 3/4 اینچ (20*25 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کش…",
+      "focus_keyword": "تبدیل دنده ای پلیمری 1/2 * 3/4 اینچ (20*25 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140005,
+          "title": "تبدیل دنده ای پلیمری 1 * 1.1/2 اینچ",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-1-2-اینچ/"
+        },
+        {
+          "id": 135140,
+          "title": "تبدیل دنده ای پلیمری 1.1/2 * 2 اینچ",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-2-2-اینچ/"
+        },
+        {
+          "id": 140418,
+          "title": "تبدیل دنده ای پلیمری 1.1/2*2 اینچ (50*63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-2-38/"
+        },
+        {
+          "id": 140417,
+          "title": "تبدیل دنده ای پلیمری 1/2*1 اینچ (20*32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-2-1-اینچ/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 144079,
+        "alt": "نمای محصول تبدیل دنده ای پلیمری 1/2 * 3/4 اینچ (20*25 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "تبدیل دنده ای پلیمری 1/2 * 3/4 اینچ (20*25 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-2-3-4-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "22344",
+          "regular_price": "22800",
+          "sale_price": "22344",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 533,
+      "id": 135138,
+      "title": "تبدیل دنده ای پلیمری 1 * 2 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-2-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تبدیل سایز آبیاری",
+      "body_word_count": 1338,
+      "short_word_count": 103,
+      "seo_title": "خرید تبدیل دنده ای پلیمری 1 * 2 اینچ | کشاورز بیست",
+      "meta_description": "تبدیل دنده ای پلیمری 1 * 2 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "تبدیل دنده ای پلیمری 1 * 2 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140005,
+          "title": "تبدیل دنده ای پلیمری 1 * 1.1/2 اینچ",
+          "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-1-1-2-%d8%a7%db%8c%d9%86%da%86/"
+        },
+        {
+          "id": 135140,
+          "title": "تبدیل دنده ای پلیمری 1.1/2 * 2 اینچ",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-2-2-اینچ/"
+        },
+        {
+          "id": 140418,
+          "title": "تبدیل دنده ای پلیمری 1.1/2*2 اینچ (50*63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-2-38/"
+        },
+        {
+          "id": 140417,
+          "title": "تبدیل دنده ای پلیمری 1/2*1 اینچ (20*32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-2-1-اینچ/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 144077,
+        "alt": "نمای محصول تبدیل دنده ای پلیمری 1 * 2 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "تبدیل دنده ای پلیمری 1 * 2 اینچ",
+        "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-2-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "77146",
+          "regular_price": "78720",
+          "sale_price": "77146",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 534,
+      "id": 140416,
+      "title": "تبدیل دنده ای پلیمری 2.1/2 * 3 اینچ (75*90 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2-1-2-3-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تبدیل سایز آبیاری",
+      "body_word_count": 1367,
+      "short_word_count": 108,
+      "seo_title": "تبدیل دنده ای پلیمری 2.1/2 * 3 اینچ (75*90 میلیمتر) | کشاورز بیست",
+      "meta_description": "تبدیل دنده ای پلیمری 2.1/2 * 3 اینچ (75*90 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کش…",
+      "focus_keyword": "تبدیل دنده ای پلیمری 2.1/2 * 3 اینچ (75*90 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140005,
+          "title": "تبدیل دنده ای پلیمری 1 * 1.1/2 اینچ",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-1-2-اینچ/"
+        },
+        {
+          "id": 135140,
+          "title": "تبدیل دنده ای پلیمری 1.1/2 * 2 اینچ",
+          "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-1-2-2-%d8%a7%db%8c%d9%86%da%86/"
+        },
+        {
+          "id": 140418,
+          "title": "تبدیل دنده ای پلیمری 1.1/2*2 اینچ (50*63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-2-38/"
+        },
+        {
+          "id": 140417,
+          "title": "تبدیل دنده ای پلیمری 1/2*1 اینچ (20*32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-2-1-اینچ/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 144082,
+        "alt": "نمای محصول تبدیل دنده ای پلیمری 2.1/2 * 3 اینچ (75*90 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "تبدیل دنده ای پلیمری 2.1/2 * 3 اینچ (75*90 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2-1-2-3-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "205800",
+          "regular_price": "210000",
+          "sale_price": "205800",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
     },
     {
       "priority": 535,
       "id": 140419,
       "title": "تبدیل دنده ای پلیمری 2 * 3 اینچ (63*90 میلیمتر)",
       "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2-3-%d8%a7%db%8c%d9%86%da%86/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
+      "profile": "تبدیل سایز آبیاری",
+      "body_word_count": 1355,
+      "short_word_count": 106,
+      "seo_title": "خرید تبدیل دنده ای پلیمری 2 * 3 اینچ (63*90 میلیمتر) | کشاورز بیست",
+      "meta_description": "تبدیل دنده ای پلیمری 2 * 3 اینچ (63*90 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز…",
+      "focus_keyword": "تبدیل دنده ای پلیمری 2 * 3 اینچ (63*90 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140005,
+          "title": "تبدیل دنده ای پلیمری 1 * 1.1/2 اینچ",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-1-2-اینچ/"
+        },
+        {
+          "id": 135140,
+          "title": "تبدیل دنده ای پلیمری 1.1/2 * 2 اینچ",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-2-2-اینچ/"
+        },
+        {
+          "id": 140418,
+          "title": "تبدیل دنده ای پلیمری 1.1/2*2 اینچ (50*63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-1-2-38/"
+        },
+        {
+          "id": 140417,
+          "title": "تبدیل دنده ای پلیمری 1/2*1 اینچ (20*32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-2-1-اینچ/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 144081,
+        "alt": "نمای محصول تبدیل دنده ای پلیمری 2 * 3 اینچ (63*90 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "تبدیل دنده ای پلیمری 2 * 3 اینچ (63*90 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2-3-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "205800",
+          "regular_price": "210000",
+          "sale_price": "205800",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 536,
+      "id": 140420,
+      "title": "تبدیل دنده ای پلیمری 3/4 * 1.1/2 اینچ (25*50 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-3-4-1-1-2-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تبدیل سایز آبیاری",
+      "body_word_count": 1373,
+      "short_word_count": 109,
+      "seo_title": "تبدیل دنده ای پلیمری 3/4 * 1.1/2 اینچ (25*50 میلیمتر) | کشاورز بیست",
+      "meta_description": "تبدیل دنده ای پلیمری 3/4 * 1.1/2 اینچ (25*50 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در…",
+      "focus_keyword": "تبدیل دنده ای پلیمری 3/4 * 1.1/2 اینچ (25*50 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140005,
+          "title": "تبدیل دنده ای پلیمری 1 * 1.1/2 اینچ",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-1-2-اینچ/"
+        },
+        {
+          "id": 135140,
+          "title": "تبدیل دنده ای پلیمری 1.1/2 * 2 اینچ",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-2-2-اینچ/"
+        },
+        {
+          "id": 140418,
+          "title": "تبدیل دنده ای پلیمری 1.1/2*2 اینچ (50*63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-2-38/"
+        },
+        {
+          "id": 140417,
+          "title": "تبدیل دنده ای پلیمری 1/2*1 اینچ (20*32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-2-1-%d8%a7%db%8c%d9%86%da%86/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 144084,
+        "alt": "نمای محصول تبدیل دنده ای پلیمری 3/4 * 1.1/2 اینچ (25*50 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "تبدیل دنده ای پلیمری 3/4 * 1.1/2 اینچ (25*50 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-3-4-1-1-2-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "64680",
+          "regular_price": "66000",
+          "sale_price": "64680",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 537,
+      "id": 140004,
+      "title": "تبدیل دنده ای پلیمری 3/4 * 1 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-3-4-1-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تبدیل سایز آبیاری",
+      "body_word_count": 1345,
+      "short_word_count": 104,
+      "seo_title": "خرید تبدیل دنده ای پلیمری 3/4 * 1 اینچ | کشاورز بیست",
+      "meta_description": "تبدیل دنده ای پلیمری 3/4 * 1 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "تبدیل دنده ای پلیمری 3/4 * 1 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140005,
+          "title": "تبدیل دنده ای پلیمری 1 * 1.1/2 اینچ",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-1-2-اینچ/"
+        },
+        {
+          "id": 135140,
+          "title": "تبدیل دنده ای پلیمری 1.1/2 * 2 اینچ",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-2-2-اینچ/"
+        },
+        {
+          "id": 140418,
+          "title": "تبدیل دنده ای پلیمری 1.1/2*2 اینچ (50*63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-1-2-38/"
+        },
+        {
+          "id": 140417,
+          "title": "تبدیل دنده ای پلیمری 1/2*1 اینچ (20*32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/تبدیل-دنده-ای-پلیمری-1-2-1-اینچ/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 144083,
+        "alt": "نمای محصول تبدیل دنده ای پلیمری 3/4 * 1 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "تبدیل دنده ای پلیمری 3/4 * 1 اینچ",
+        "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-3-4-1-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "25872",
+          "regular_price": "26400",
+          "sale_price": "25872",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 538,
+      "id": 140457,
+      "title": "دریپر ۸ لیتری پرسی زلال رود",
+      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%8a%d9%be%d8%b1-8-%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d9%be%d8%b1%d8%b3%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1354,
+      "short_word_count": 115,
+      "seo_title": "خرید دریپر ۸ لیتری پرسی زلال رود | کشاورز بیست",
+      "meta_description": "دریپر ۸ لیتری پرسی زلال رود؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "دریپر ۸ لیتری پرسی زلال رود",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        },
+        {
+          "id": 140454,
+          "title": "دریپر زیتونی بهاره زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-زيتوني-بهاره-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 143468,
+        "alt": "نمای محصول دریپر ۸ لیتری پرسی زلال رود",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "دریپر ۸ لیتری پرسی زلال رود",
+        "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%8a%d9%be%d8%b1-8-%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d9%be%d8%b1%d8%b3%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
+        "prices": {
+          "price": "9000",
+          "regular_price": "9000",
+          "sale_price": "9000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 539,
+      "id": 140451,
+      "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%8a%d9%be%d8%b1-%d8%ae%d9%88%d8%af-%d8%b4%d9%88%d9%8a%d9%86%d8%af%d9%87-8-%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1360,
+      "short_word_count": 118,
+      "seo_title": "خرید دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای | کشاورز بیست",
+      "meta_description": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز ب…",
+      "focus_keyword": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140454,
+          "title": "دریپر زیتونی بهاره زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-زيتوني-بهاره-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140452,
+        "alt": "نمای محصول دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+        "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%8a%d9%be%d8%b1-%d8%ae%d9%88%d8%af-%d8%b4%d9%88%d9%8a%d9%86%d8%af%d9%87-8-%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
+        "prices": {
+          "price": "9000",
+          "regular_price": "9000",
+          "sale_price": "9000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
     },
     {
       "priority": 540,
       "id": 140454,
       "title": "دریپر زیتونی بهاره زلال رود",
       "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%8a%d9%be%d8%b1-%d8%b2%d9%8a%d8%aa%d9%88%d9%86%d9%8a-%d8%a8%d9%87%d8%a7%d8%b1%d9%87-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1344,
+      "short_word_count": 114,
+      "seo_title": "خرید دریپر زیتونی بهاره زلال رود | کشاورز بیست",
+      "meta_description": "دریپر زیتونی بهاره زلال رود؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "دریپر زیتونی بهاره زلال رود",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140455,
+        "alt": "نمای محصول دریپر زیتونی بهاره زلال رود",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "دریپر زیتونی بهاره زلال رود",
+        "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%8a%d9%be%d8%b1-%d8%b2%d9%8a%d8%aa%d9%88%d9%86%d9%8a-%d8%a8%d9%87%d8%a7%d8%b1%d9%87-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
+        "prices": {
+          "price": "5000",
+          "regular_price": "5000",
+          "sale_price": "5000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 541,
+      "id": 135092,
+      "title": "درپوش رزوه ای پلیمری 1 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1352,
+      "short_word_count": 115,
+      "seo_title": "خرید درپوش رزوه ای پلیمری 1 اینچ | کشاورز بیست",
+      "meta_description": "درپوش رزوه ای پلیمری 1 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "درپوش رزوه ای پلیمری 1 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%88-%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d9%87%d8%b1%d9%85%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-1-%d8%a7%db%8c%d9%86%da%86-32-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139954,
+        "alt": "نمای محصول درپوش رزوه ای پلیمری 1 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "درپوش رزوه ای پلیمری 1 اینچ",
+        "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "10474",
+          "regular_price": "16875",
+          "sale_price": "10474",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 542,
+      "id": 135098,
+      "title": "درپوش رزوه ای پلیمری 2 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1352,
+      "short_word_count": 115,
+      "seo_title": "خرید درپوش رزوه ای پلیمری 2 اینچ | کشاورز بیست",
+      "meta_description": "درپوش رزوه ای پلیمری 2 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "درپوش رزوه ای پلیمری 2 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%88-%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d9%87%d8%b1%d9%85%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-%db%b2-%d8%a7%db%8c%d9%86%da%86/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 144087,
+        "alt": "نمای محصول درپوش رزوه ای پلیمری 2 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "درپوش رزوه ای پلیمری 2 اینچ",
+        "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "25603",
+          "regular_price": "41250",
+          "sale_price": "25603",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 543,
+      "id": 140429,
+      "title": "درپوش رزوه ای پلیمری 3 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-3-%d8%a7%db%8c%d9%86%da%86-%da%a9%d9%be%db%8c/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1353,
+      "short_word_count": 115,
+      "seo_title": "خرید درپوش رزوه ای پلیمری 3 اینچ | کشاورز بیست",
+      "meta_description": "درپوش رزوه ای پلیمری 3 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "درپوش رزوه ای پلیمری 3 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%8a%d9%be%d8%b1-8-%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d9%be%d8%b1%d8%b3%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 144088,
+        "alt": "نمای محصول درپوش رزوه ای پلیمری 3 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "درپوش رزوه ای پلیمری 3 اینچ",
+        "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-3-%d8%a7%db%8c%d9%86%da%86-%da%a9%d9%be%db%8c/",
+        "prices": {
+          "price": "147844",
+          "regular_price": "155625",
+          "sale_price": "147844",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 544,
+      "id": 140486,
+      "title": "رایزر آلمینیومی 1 متری 1.1/2 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%db%8c%d8%b2%d8%b1-%d8%a2%d9%84%d9%85%db%8c%d9%86%db%8c%d9%88%d9%85%db%8c-1-%d9%85%d8%aa%d8%b1%db%8c-1-1-2-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1353,
+      "short_word_count": 117,
+      "seo_title": "خرید رایزر آلمینیومی 1 متری 1.1/2 اینچ | کشاورز بیست",
+      "meta_description": "رایزر آلمینیومی 1 متری 1.1/2 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "رایزر آلمینیومی 1 متری 1.1/2 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%8a%d9%be%d8%b1-%d8%ae%d9%88%d8%af-%d8%b4%d9%88%d9%8a%d9%86%d8%af%d9%87-8-%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140487,
+        "alt": "نمای محصول رایزر آلمینیومی 1 متری 1.1/2 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "رایزر آلمینیومی 1 متری 1.1/2 اینچ",
+        "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%db%8c%d8%b2%d8%b1-%d8%a2%d9%84%d9%85%db%8c%d9%86%db%8c%d9%88%d9%85%db%8c-1-%d9%85%d8%aa%d8%b1%db%8c-1-1-2-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "1550000",
+          "regular_price": "1550000",
+          "sale_price": "1550000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
     },
     {
       "priority": 545,
       "id": 140485,
       "title": "رایزر آلمینیومی 1 متری 2 اینچ",
       "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%db%8c%d8%b2%d8%b1-%d8%a2%d9%84%d9%85%db%8c%d9%86%db%8c%d9%88%d9%85%db%8c-1-%d9%85%d8%aa%d8%b1%db%8c-2-%d8%a7%db%8c%d9%86%da%86/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1341,
+      "short_word_count": 115,
+      "seo_title": "خرید رایزر آلمینیومی 1 متری 2 اینچ | کشاورز بیست",
+      "meta_description": "رایزر آلمینیومی 1 متری 2 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "رایزر آلمینیومی 1 متری 2 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140487,
+        "alt": "نمای محصول رایزر آلمینیومی 1 متری 2 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "رایزر آلمینیومی 1 متری 2 اینچ",
+        "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%db%8c%d8%b2%d8%b1-%d8%a2%d9%84%d9%85%db%8c%d9%86%db%8c%d9%88%d9%85%db%8c-1-%d9%85%d8%aa%d8%b1%db%8c-2-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "1850000",
+          "regular_price": "1850000",
+          "sale_price": "1850000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 546,
+      "id": 135687,
+      "title": "رایزر پلیمری دو سر نر 50 سانتیمتر 1.1/2 اینچ (50 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%db%8c%d8%b2%d8%b1-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%af%d9%88-%d8%b3%d8%b1-%d9%86%d8%b1-100-%d8%b3%d8%a7%d9%86%d8%aa%db%8c%d9%85%d8%aa%d8%b1-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c-3/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1390,
+      "short_word_count": 122,
+      "seo_title": "رایزر پلیمری دو سر نر 50 سانتیمتر 1.1/2 اینچ (50 میلیم | کشاورز بیست",
+      "meta_description": "رایزر پلیمری دو سر نر 50 سانتیمتر 1.1/2 اینچ (50 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش…",
+      "focus_keyword": "رایزر پلیمری دو سر نر 50 سانتیمتر 1.1/2 اینچ (50 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%88-%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d9%87%d8%b1%d9%85%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-1-%d8%a7%db%8c%d9%86%da%86-32-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139762,
+        "alt": "نمای محصول رایزر پلیمری دو سر نر 50 سانتیمتر 1.1/2 اینچ (50 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "رایزر پلیمری دو سر نر 50 سانتیمتر 1.1/2 اینچ (50 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%db%8c%d8%b2%d8%b1-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%af%d9%88-%d8%b3%d8%b1-%d9%86%d8%b1-100-%d8%b3%d8%a7%d9%86%d8%aa%db%8c%d9%85%d8%aa%d8%b1-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c-3/",
+        "prices": {
+          "price": "334000",
+          "regular_price": "334000",
+          "sale_price": "334000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 547,
+      "id": 135691,
+      "title": "رایزر پلیمری دو سر نر 60 سانتیمتر 1.1/2 اینچ (50 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%db%8c%d8%b2%d8%b1-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%af%d9%88-%d8%b3%d8%b1-%d9%86%d8%b1-60-%d8%b3%d8%a7%d9%86%d8%aa%db%8c%d9%85%d8%aa%d8%b1-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c-2/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1390,
+      "short_word_count": 122,
+      "seo_title": "رایزر پلیمری دو سر نر 60 سانتیمتر 1.1/2 اینچ (50 میلیم | کشاورز بیست",
+      "meta_description": "رایزر پلیمری دو سر نر 60 سانتیمتر 1.1/2 اینچ (50 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش…",
+      "focus_keyword": "رایزر پلیمری دو سر نر 60 سانتیمتر 1.1/2 اینچ (50 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%88-%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d9%87%d8%b1%d9%85%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-%db%b2-%d8%a7%db%8c%d9%86%da%86/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139761,
+        "alt": "نمای محصول رایزر پلیمری دو سر نر 60 سانتیمتر 1.1/2 اینچ (50 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "رایزر پلیمری دو سر نر 60 سانتیمتر 1.1/2 اینچ (50 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%db%8c%d8%b2%d8%b1-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%af%d9%88-%d8%b3%d8%b1-%d9%86%d8%b1-60-%d8%b3%d8%a7%d9%86%d8%aa%db%8c%d9%85%d8%aa%d8%b1-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c-2/",
+        "prices": {
+          "price": "391000",
+          "regular_price": "391000",
+          "sale_price": "391000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 548,
+      "id": 135685,
+      "title": "رایزر پلیمری دو سر نر 60 سانتیمتر 2 اینچ (63 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%db%8c%d8%b2%d8%b1-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%af%d9%88-%d8%b3%d8%b1-%d9%86%d8%b1-60-%d8%b3%d8%a7%d9%86%d8%aa%db%8c%d9%85%d8%aa%d8%b1-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1378,
+      "short_word_count": 120,
+      "seo_title": "رایزر پلیمری دو سر نر 60 سانتیمتر 2 اینچ (63 میلیمتر) | کشاورز بیست",
+      "meta_description": "رایزر پلیمری دو سر نر 60 سانتیمتر 2 اینچ (63 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در…",
+      "focus_keyword": "رایزر پلیمری دو سر نر 60 سانتیمتر 2 اینچ (63 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%8a%d9%be%d8%b1-8-%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d9%be%d8%b1%d8%b3%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139763,
+        "alt": "نمای محصول رایزر پلیمری دو سر نر 60 سانتیمتر 2 اینچ (63 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "رایزر پلیمری دو سر نر 60 سانتیمتر 2 اینچ (63 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%db%8c%d8%b2%d8%b1-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%af%d9%88-%d8%b3%d8%b1-%d9%86%d8%b1-60-%d8%b3%d8%a7%d9%86%d8%aa%db%8c%d9%85%d8%aa%d8%b1-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c/",
+        "prices": {
+          "price": "615000",
+          "regular_price": "615000",
+          "sale_price": "615000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 549,
+      "id": 135689,
+      "title": "رایزر پلیمری دو سر نر 50 سانتیمتر 2 اینچ (63 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%db%8c%d8%b2%d8%b1-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%af%d9%88-%d8%b3%d8%b1-%d9%86%d8%b1-75-%d8%b3%d8%a7%d9%86%d8%aa%db%8c%d9%85%d8%aa%d8%b1-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c-3/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1378,
+      "short_word_count": 120,
+      "seo_title": "رایزر پلیمری دو سر نر 50 سانتیمتر 2 اینچ (63 میلیمتر) | کشاورز بیست",
+      "meta_description": "رایزر پلیمری دو سر نر 50 سانتیمتر 2 اینچ (63 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در…",
+      "focus_keyword": "رایزر پلیمری دو سر نر 50 سانتیمتر 2 اینچ (63 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%8a%d9%be%d8%b1-%d8%ae%d9%88%d8%af-%d8%b4%d9%88%d9%8a%d9%86%d8%af%d9%87-8-%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139760,
+        "alt": "نمای محصول رایزر پلیمری دو سر نر 50 سانتیمتر 2 اینچ (63 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "رایزر پلیمری دو سر نر 50 سانتیمتر 2 اینچ (63 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%db%8c%d8%b2%d8%b1-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%af%d9%88-%d8%b3%d8%b1-%d9%86%d8%b1-75-%d8%b3%d8%a7%d9%86%d8%aa%db%8c%d9%85%d8%aa%d8%b1-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c-3/",
+        "prices": {
+          "price": "541000",
+          "regular_price": "541000",
+          "sale_price": "541000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
     },
     {
       "priority": 550,
       "id": 136088,
       "title": "ریحان معطر",
       "url": "https://keshavarz20.com/product/%d8%b1%db%8c%d8%ad%d8%a7%d9%86-%d9%85%d8%b9%d8%b7%d8%b1/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
+      "profile": "نشاء و مواد کاشت",
+      "body_word_count": 936,
+      "short_word_count": 76,
+      "seo_title": "خرید ریحان معطر | راهنمای انتخاب و انتقال نشاء | کشاورز بیست",
+      "meta_description": "ریحان معطر: راهنمای بررسی هویت گیاه، سلامت نشاء، شرایط حمل و نکات انتقال. رقم و برنامه کاشت را فقط از اطلاعات معتبر همان محصول تطبیق دهید.",
+      "focus_keyword": "ریحان معطر",
+      "faq_count": 8,
+      "related": [],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139978,
+        "alt": "نمای محصول ریحان معطر",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "ریحان معطر",
+        "url": "https://keshavarz20.com/product/%d8%b1%db%8c%d8%ad%d8%a7%d9%86-%d9%85%d8%b9%d8%b7%d8%b1/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 551,
+      "id": 141197,
+      "title": "سر شلنگی فلزی سایز 3 اینچ (90 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%84%d9%86%da%af%db%8c-%d9%81%d9%84%d8%b2%db%8c-3-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1358,
+      "short_word_count": 117,
+      "seo_title": "خرید سر شلنگی فلزی سایز 3 اینچ (90 میلیمتر) | کشاورز بیست",
+      "meta_description": "سر شلنگی فلزی سایز 3 اینچ (90 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست برر…",
+      "focus_keyword": "سر شلنگی فلزی سایز 3 اینچ (90 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%88-%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d9%87%d8%b1%d9%85%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-1-%d8%a7%db%8c%d9%86%da%86-32-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141497,
+        "alt": "نمای محصول سر شلنگی فلزی سایز 3 اینچ (90 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سر شلنگی فلزی سایز 3 اینچ (90 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%84%d9%86%da%af%db%8c-%d9%81%d9%84%d8%b2%db%8c-3-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "450000",
+          "regular_price": "450000",
+          "sale_price": "450000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 552,
+      "id": 141198,
+      "title": "سر شلنگی فلزی سایز 4 اینچ (110 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%84%d9%86%da%af%db%8c-%d9%81%d9%84%d8%b2%db%8c-4-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1358,
+      "short_word_count": 117,
+      "seo_title": "خرید سر شلنگی فلزی سایز 4 اینچ (110 میلیمتر) | کشاورز بیست",
+      "meta_description": "سر شلنگی فلزی سایز 4 اینچ (110 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بر…",
+      "focus_keyword": "سر شلنگی فلزی سایز 4 اینچ (110 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%88-%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d9%87%d8%b1%d9%85%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-%db%b2-%d8%a7%db%8c%d9%86%da%86/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141498,
+        "alt": "نمای محصول سر شلنگی فلزی سایز 4 اینچ (110 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سر شلنگی فلزی سایز 4 اینچ (110 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%84%d9%86%da%af%db%8c-%d9%81%d9%84%d8%b2%db%8c-4-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "540000",
+          "regular_price": "540000",
+          "sale_price": "540000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 553,
+      "id": 140510,
+      "title": "سر شيلنگ 1/2*16 زلال رود",
+      "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%8a%d9%84%d9%86%da%af-1-216-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1356,
+      "short_word_count": 116,
+      "seo_title": "خرید سر شيلنگ 1/2*16 زلال رود | کشاورز بیست",
+      "meta_description": "سر شيلنگ 1/2*16 زلال رود؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "سر شيلنگ 1/2*16 زلال رود",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%8a%d9%be%d8%b1-8-%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d9%be%d8%b1%d8%b3%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140511,
+        "alt": "نمای محصول سر شيلنگ 1/2*16 زلال رود",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سر شيلنگ 1/2*16 زلال رود",
+        "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%8a%d9%84%d9%86%da%af-1-216-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
+        "prices": {
+          "price": "10000",
+          "regular_price": "10000",
+          "sale_price": "10000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 554,
+      "id": 140512,
+      "title": "سر شيلنگ 1/2*16",
+      "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%8a%d9%84%d9%86%da%af-1-216/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1340,
+      "short_word_count": 114,
+      "seo_title": "خرید سر شيلنگ 1/2*16 | کشاورز بیست",
+      "meta_description": "سر شيلنگ 1/2*16؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "سر شيلنگ 1/2*16",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%8a%d9%be%d8%b1-%d8%ae%d9%88%d8%af-%d8%b4%d9%88%d9%8a%d9%86%d8%af%d9%87-8-%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140511,
+        "alt": "نمای محصول سر شيلنگ 1/2*16",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سر شيلنگ 1/2*16",
+        "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%8a%d9%84%d9%86%da%af-1-216/",
+        "prices": {
+          "price": "10000",
+          "regular_price": "10000",
+          "sale_price": "10000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
     },
     {
       "priority": 555,
       "id": 140517,
       "title": "سر شيلنگ 2.5 اینچ (75 میلیمتر)",
       "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%8a%d9%84%d9%86%da%af-2-5-%d8%a7%db%8c%d9%86%da%86-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1352,
+      "short_word_count": 116,
+      "seo_title": "خرید سر شيلنگ 2.5 اینچ (75 میلیمتر) | کشاورز بیست",
+      "meta_description": "سر شيلنگ 2.5 اینچ (75 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "سر شيلنگ 2.5 اینچ (75 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140514,
+        "alt": "نمای محصول سر شيلنگ 2.5 اینچ (75 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سر شيلنگ 2.5 اینچ (75 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%8a%d9%84%d9%86%da%af-2-5-%d8%a7%db%8c%d9%86%da%86-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "105000",
+          "regular_price": "105000",
+          "sale_price": "105000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 556,
+      "id": 140525,
+      "title": "سر شيلنگ 2 اینچ (63 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%8a%d9%84%d9%86%da%af-2-%d8%a7%db%8c%d9%86%da%86-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1346,
+      "short_word_count": 115,
+      "seo_title": "خرید سر شيلنگ 2 اینچ (63 میلیمتر) | کشاورز بیست",
+      "meta_description": "سر شيلنگ 2 اینچ (63 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "سر شيلنگ 2 اینچ (63 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%88-%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d9%87%d8%b1%d9%85%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-1-%d8%a7%db%8c%d9%86%da%86-32-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140514,
+        "alt": "نمای محصول سر شيلنگ 2 اینچ (63 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سر شيلنگ 2 اینچ (63 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%8a%d9%84%d9%86%da%af-2-%d8%a7%db%8c%d9%86%da%86-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "75000",
+          "regular_price": "75000",
+          "sale_price": "75000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 557,
+      "id": 140523,
+      "title": "سر شيلنگ 3*90 اینچ (90 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%8a%d9%84%d9%86%da%af-3-%d8%a7%db%8c%d9%86%da%86-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-2/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1352,
+      "short_word_count": 116,
+      "seo_title": "خرید سر شيلنگ 3*90 اینچ (90 میلیمتر) | کشاورز بیست",
+      "meta_description": "سر شيلنگ 3*90 اینچ (90 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "سر شيلنگ 3*90 اینچ (90 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%88-%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d9%87%d8%b1%d9%85%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-%db%b2-%d8%a7%db%8c%d9%86%da%86/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140514,
+        "alt": "نمای محصول سر شيلنگ 3*90 اینچ (90 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سر شيلنگ 3*90 اینچ (90 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%8a%d9%84%d9%86%da%af-3-%d8%a7%db%8c%d9%86%da%86-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-2/",
+        "prices": {
+          "price": "115000",
+          "regular_price": "115000",
+          "sale_price": "115000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 558,
+      "id": 140518,
+      "title": "سر شيلنگ 75*3 اینچ (90 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%8a%d9%84%d9%86%da%af-3-%d8%a7%db%8c%d9%86%da%86-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1352,
+      "short_word_count": 116,
+      "seo_title": "خرید سر شيلنگ 75*3 اینچ (90 میلیمتر) | کشاورز بیست",
+      "meta_description": "سر شيلنگ 75*3 اینچ (90 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "سر شيلنگ 75*3 اینچ (90 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%8a%d9%be%d8%b1-8-%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d9%be%d8%b1%d8%b3%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140514,
+        "alt": "نمای محصول سر شيلنگ 75*3 اینچ (90 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سر شيلنگ 75*3 اینچ (90 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%8a%d9%84%d9%86%da%af-3-%d8%a7%db%8c%d9%86%da%86-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "115000",
+          "regular_price": "115000",
+          "sale_price": "115000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 559,
+      "id": 141530,
+      "title": "سوپاپ چدنی 2 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%88%d9%be%d8%a7%d9%be-%da%86%d8%af%d9%86%db%8c-2-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1330,
+      "short_word_count": 113,
+      "seo_title": "خرید سوپاپ چدنی 2 اینچ | کشاورز بیست",
+      "meta_description": "سوپاپ چدنی 2 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "سوپاپ چدنی 2 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%8a%d9%be%d8%b1-%d8%ae%d9%88%d8%af-%d8%b4%d9%88%d9%8a%d9%86%d8%af%d9%87-8-%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141552,
+        "alt": "نمای محصول سوپاپ چدنی 2 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سوپاپ چدنی 2 اینچ",
+        "url": "https://keshavarz20.com/product/%d8%b3%d9%88%d9%be%d8%a7%d9%be-%da%86%d8%af%d9%86%db%8c-2-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "1300000",
+          "regular_price": "1300000",
+          "sale_price": "1300000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
     },
     {
       "priority": 560,
       "id": 141532,
       "title": "سوپاپ چدنی 3 اینچ",
       "url": "https://keshavarz20.com/product/%d8%b3%d9%88%d9%be%d8%a7%d9%be-%da%86%d8%af%d9%86%db%8c-3-%d8%a7%db%8c%d9%86%da%86/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1330,
+      "short_word_count": 113,
+      "seo_title": "خرید سوپاپ چدنی 3 اینچ | کشاورز بیست",
+      "meta_description": "سوپاپ چدنی 3 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "سوپاپ چدنی 3 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141540,
+        "alt": "نمای محصول سوپاپ چدنی 3 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سوپاپ چدنی 3 اینچ",
+        "url": "https://keshavarz20.com/product/%d8%b3%d9%88%d9%be%d8%a7%d9%be-%da%86%d8%af%d9%86%db%8c-3-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "2100000",
+          "regular_price": "2100000",
+          "sale_price": "2100000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 561,
+      "id": 141533,
+      "title": "سوپاپ چدنی 4 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%88%d9%be%d8%a7%d9%be-%da%86%d8%af%d9%86%db%8c-4-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1330,
+      "short_word_count": 113,
+      "seo_title": "خرید سوپاپ چدنی 4 اینچ | کشاورز بیست",
+      "meta_description": "سوپاپ چدنی 4 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "سوپاپ چدنی 4 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%88-%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d9%87%d8%b1%d9%85%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-1-%d8%a7%db%8c%d9%86%da%86-32-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141539,
+        "alt": "نمای محصول سوپاپ چدنی 4 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سوپاپ چدنی 4 اینچ",
+        "url": "https://keshavarz20.com/product/%d8%b3%d9%88%d9%be%d8%a7%d9%be-%da%86%d8%af%d9%86%db%8c-4-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "2800000",
+          "regular_price": "2800000",
+          "sale_price": "2800000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 562,
+      "id": 141531,
+      "title": "سوپاپ چدنی 5 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%88%d9%be%d8%a7%d9%be-%da%86%d8%af%d9%86%db%8c-5-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1330,
+      "short_word_count": 113,
+      "seo_title": "خرید سوپاپ چدنی 5 اینچ | کشاورز بیست",
+      "meta_description": "سوپاپ چدنی 5 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "سوپاپ چدنی 5 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%88-%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d9%87%d8%b1%d9%85%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-%db%b2-%d8%a7%db%8c%d9%86%da%86/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141538,
+        "alt": "نمای محصول سوپاپ چدنی 5 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سوپاپ چدنی 5 اینچ",
+        "url": "https://keshavarz20.com/product/%d8%b3%d9%88%d9%be%d8%a7%d9%be-%da%86%d8%af%d9%86%db%8c-5-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "5700000",
+          "regular_price": "5700000",
+          "sale_price": "5700000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 563,
+      "id": 141444,
+      "title": "سینی نشاء 112 حفره (لبه دار-پانچ شده) بسته 100 عددی",
+      "url": "https://keshavarz20.com/product/%d8%b3%db%8c%d9%86%db%8c-%d9%86%d8%b4%d8%a7%d8%a1-112-%d8%ad%d9%81%d8%b1%d9%87-%d9%84%d8%a8%d9%87-%d8%af%d8%a7%d8%b1-%d9%be%d8%a7%d9%86%da%86-%d8%b4%d8%af%d9%87-%d8%a8%d8%b3%d8%aa%d9%87-100-%d8%b9/",
+      "profile": "تجهیزات تولید نشاء",
+      "body_word_count": 1270,
+      "short_word_count": 117,
+      "seo_title": "خرید سینی نشاء 112 حفره (لبه دار-پانچ شده) بسته 100 عددی | کشاورز بیست",
+      "meta_description": "سینی نشاء 112 حفره (لبه دار-پانچ شده) بسته 100 عددی؛ راهنمای بررسی تعداد حفره، زهکش، ابعاد و حجم سلول موردنیاز، بستر و نکات جابه‌جایی برای انتخاب دقیق‌تر تجهیزات…",
+      "focus_keyword": "سینی نشاء 112 حفره (لبه دار-پانچ شده) بسته 100 عددی",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 141531,
+          "title": "سوپاپ چدنی 5 اینچ",
+          "url": "https://keshavarz20.com/product/سوپاپ-چدنی-5-اینچ/"
+        },
+        {
+          "id": 140551,
+          "title": "شیر انشعاب ۱۶ به ۱۶ فرات پلیمر",
+          "url": "https://keshavarz20.com/product/شير-انشعاب-1616-فرات-پلیمر/"
+        },
+        {
+          "id": 141533,
+          "title": "سوپاپ چدنی 4 اینچ",
+          "url": "https://keshavarz20.com/product/سوپاپ-چدنی-4-اینچ/"
+        },
+        {
+          "id": 142047,
+          "title": "صابون محلول پاشی سازگان شیمی 5 لیتری",
+          "url": "https://keshavarz20.com/product/صابون-محلول-پاشی-سازگان-شیمی-5-لیتری/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141445,
+        "alt": "تصویر محصول سینی نشاء 112 حفره (لبه دار-پانچ شده) بسته 100 عددی",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سینی نشاء 112 حفره (لبه دار-پانچ شده) بسته 100 عددی",
+        "url": "https://keshavarz20.com/product/%d8%b3%db%8c%d9%86%db%8c-%d9%86%d8%b4%d8%a7%d8%a1-112-%d8%ad%d9%81%d8%b1%d9%87-%d9%84%d8%a8%d9%87-%d8%af%d8%a7%d8%b1-%d9%be%d8%a7%d9%86%da%86-%d8%b4%d8%af%d9%87-%d8%a8%d8%b3%d8%aa%d9%87-100-%d8%b9/",
+        "prices": {
+          "price": "3200000",
+          "regular_price": "3200000",
+          "sale_price": "3200000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 564,
+      "id": 140551,
+      "title": "شیر انشعاب ۱۶ به ۱۶ فرات پلیمر",
+      "url": "https://keshavarz20.com/product/%d8%b4%d9%8a%d8%b1-%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-1616-%d9%81%d8%b1%d8%a7%d8%aa-%d9%be%d9%84%db%8c%d9%85%d8%b1/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1346,
+      "short_word_count": 116,
+      "seo_title": "خرید شیر انشعاب ۱۶ به ۱۶ فرات پلیمر | کشاورز بیست",
+      "meta_description": "شیر انشعاب ۱۶ به ۱۶ فرات پلیمر؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "شیر انشعاب ۱۶ به ۱۶ فرات پلیمر",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%8a%d9%be%d8%b1-%d8%ae%d9%88%d8%af-%d8%b4%d9%88%d9%8a%d9%86%d8%af%d9%87-8-%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140552,
+        "alt": "نمای محصول شیر انشعاب ۱۶ به ۱۶ فرات پلیمر",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "شیر انشعاب ۱۶ به ۱۶ فرات پلیمر",
+        "url": "https://keshavarz20.com/product/%d8%b4%d9%8a%d8%b1-%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-1616-%d9%81%d8%b1%d8%a7%d8%aa-%d9%be%d9%84%db%8c%d9%85%d8%b1/",
+        "prices": {
+          "price": "20800",
+          "regular_price": "20800",
+          "sale_price": "20800",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
     },
     {
       "priority": 565,
       "id": 142047,
       "title": "صابون محلول پاشی سازگان شیمی 5 لیتری",
       "url": "https://keshavarz20.com/product/%d8%b5%d8%a7%d8%a8%d9%88%d9%86-%d9%85%d8%ad%d9%84%d9%88%d9%84-%d9%be%d8%a7%d8%b4%db%8c-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d9%86-%d8%b4%db%8c%d9%85%db%8c-5-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
-      "error": "content too short 142047: body=849, short=42"
+      "profile": "کمک‌ماده محلول‌پاشی",
+      "body_word_count": 849,
+      "short_word_count": 119,
+      "seo_title": "خرید صابون محلول پاشی سازگان شیمی 5 لیتری | کشاورز بیست",
+      "meta_description": "صابون محلول پاشی سازگان شیمی 5 لیتری؛ راهنمای بررسی برچسب، نقش محصول در محلول‌پاشی، محدودیت‌های اختلاط و نکات انتخاب بدون دوز یا ادعای فنی حدسی.",
+      "focus_keyword": "صابون محلول پاشی سازگان شیمی 5 لیتری",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140939,
+          "title": "صابون محلول پاشی یوساپ روم هلند 5 لیتری (Yousoap Room)",
+          "url": "https://keshavarz20.com/product/صابون-محلول-پاشی-صابون-محلول-پاشی-یوسا/"
+        },
+        {
+          "id": 140220,
+          "title": "صابون محلول پاشی یونی (حاوی مرطوب کننده ها) بنیز",
+          "url": "https://keshavarz20.com/product/صابون-محلول-پاشی-یونی-حاوی-مرطوب-کننده/"
+        },
+        {
+          "id": 140551,
+          "title": "شیر انشعاب ۱۶ به ۱۶ فرات پلیمر",
+          "url": "https://keshavarz20.com/product/شير-انشعاب-1616-فرات-پلیمر/"
+        },
+        {
+          "id": 141444,
+          "title": "سینی نشاء 112 حفره (لبه دار-پانچ شده) بسته 100 عددی",
+          "url": "https://keshavarz20.com/product/سینی-نشاء-112-حفره-لبه-دار-پانچ-شده-بسته-100-ع/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142048,
+        "alt": "تصویر محصول صابون محلول پاشی سازگان شیمی 5 لیتری",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "صابون محلول پاشی سازگان شیمی 5 لیتری",
+        "url": "https://keshavarz20.com/product/%d8%b5%d8%a7%d8%a8%d9%88%d9%86-%d9%85%d8%ad%d9%84%d9%88%d9%84-%d9%be%d8%a7%d8%b4%db%8c-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d9%86-%d8%b4%db%8c%d9%85%db%8c-5-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+        "prices": {
+          "price": "396000",
+          "regular_price": "396000",
+          "sale_price": "396000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 566,
+      "id": 140939,
+      "title": "صابون محلول پاشی یوساپ روم هلند 5 لیتری (Yousoap Room)",
+      "url": "https://keshavarz20.com/product/%d8%b5%d8%a7%d8%a8%d9%88%d9%86-%d9%85%d8%ad%d9%84%d9%88%d9%84-%d9%be%d8%a7%d8%b4%db%8c-%d8%b5%d8%a7%d8%a8%d9%88%d9%86-%d9%85%d8%ad%d9%84%d9%88%d9%84-%d9%be%d8%a7%d8%b4%db%8c-%db%8c%d9%88%d8%b3%d8%a7/",
+      "profile": "کمک‌ماده محلول‌پاشی",
+      "body_word_count": 854,
+      "short_word_count": 122,
+      "seo_title": "خرید صابون محلول پاشی یوساپ روم هلند 5 لیتری (Yousoap Room) | کشاورز بیست",
+      "meta_description": "صابون محلول پاشی یوساپ روم هلند 5 لیتری (Yousoap Room)؛ راهنمای بررسی برچسب، نقش محصول در محلول‌پاشی، محدودیت‌های اختلاط و نکات انتخاب بدون دوز یا ادعای فنی حدسی.",
+      "focus_keyword": "صابون محلول پاشی یوساپ روم هلند 5 لیتری (Yousoap Room)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142047,
+          "title": "صابون محلول پاشی سازگان شیمی 5 لیتری",
+          "url": "https://keshavarz20.com/product/صابون-محلول-پاشی-سازگان-شیمی-5-لیتری/"
+        },
+        {
+          "id": 140220,
+          "title": "صابون محلول پاشی یونی (حاوی مرطوب کننده ها) بنیز",
+          "url": "https://keshavarz20.com/product/صابون-محلول-پاشی-یونی-حاوی-مرطوب-کننده/"
+        },
+        {
+          "id": 140551,
+          "title": "شیر انشعاب ۱۶ به ۱۶ فرات پلیمر",
+          "url": "https://keshavarz20.com/product/شير-انشعاب-1616-فرات-پلیمر/"
+        },
+        {
+          "id": 140301,
+          "title": "فرتینوکس جلبک پودری SEAWEED",
+          "url": "https://keshavarz20.com/product/فرتینوکس-جلبک-پودری-seaweed/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140946,
+        "alt": "تصویر محصول صابون محلول پاشی یوساپ روم هلند 5 لیتری (Yousoap Room)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "صابون محلول پاشی یوساپ روم هلند 5 لیتری (Yousoap Room)",
+        "url": "https://keshavarz20.com/product/%d8%b5%d8%a7%d8%a8%d9%88%d9%86-%d9%85%d8%ad%d9%84%d9%88%d9%84-%d9%be%d8%a7%d8%b4%db%8c-%d8%b5%d8%a7%d8%a8%d9%88%d9%86-%d9%85%d8%ad%d9%84%d9%88%d9%84-%d9%be%d8%a7%d8%b4%db%8c-%db%8c%d9%88%d8%b3%d8%a7/",
+        "prices": {
+          "price": "970200",
+          "regular_price": "970200",
+          "sale_price": "970200",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 567,
+      "id": 140220,
+      "title": "صابون محلول پاشی یونی (حاوی مرطوب کننده ها) بنیز",
+      "url": "https://keshavarz20.com/product/%d8%b5%d8%a7%d8%a8%d9%88%d9%86-%d9%85%d8%ad%d9%84%d9%88%d9%84-%d9%be%d8%a7%d8%b4%db%8c-%db%8c%d9%88%d9%86%db%8c-%d8%ad%d8%a7%d9%88%db%8c-%d9%85%d8%b1%d8%b7%d9%88%d8%a8-%da%a9%d9%86%d9%86%d8%af%d9%87/",
+      "profile": "کمک‌ماده محلول‌پاشی",
+      "body_word_count": 853,
+      "short_word_count": 121,
+      "seo_title": "خرید صابون محلول پاشی یونی (حاوی مرطوب کننده ها) بنیز | کشاورز بیست",
+      "meta_description": "صابون محلول پاشی یونی (حاوی مرطوب کننده ها) بنیز؛ راهنمای بررسی برچسب، نقش محصول در محلول‌پاشی، محدودیت‌های اختلاط و نکات انتخاب بدون دوز یا ادعای فنی حدسی.",
+      "focus_keyword": "صابون محلول پاشی یونی (حاوی مرطوب کننده ها) بنیز",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142047,
+          "title": "صابون محلول پاشی سازگان شیمی 5 لیتری",
+          "url": "https://keshavarz20.com/product/صابون-محلول-پاشی-سازگان-شیمی-5-لیتری/"
+        },
+        {
+          "id": 140939,
+          "title": "صابون محلول پاشی یوساپ روم هلند 5 لیتری (Yousoap Room)",
+          "url": "https://keshavarz20.com/product/صابون-محلول-پاشی-صابون-محلول-پاشی-یوسا/"
+        },
+        {
+          "id": 140301,
+          "title": "فرتینوکس جلبک پودری SEAWEED",
+          "url": "https://keshavarz20.com/product/فرتینوکس-جلبک-پودری-seaweed/"
+        },
+        {
+          "id": 135100,
+          "title": "فلنچ پلی اتیلن جوشی 3 اینچ (90 میلیمتر) 6 اتمسفر",
+          "url": "https://keshavarz20.com/product/فلنچ-پلی-اتیلن-جوشی-3-اینچ-90-میلیمتر/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140248,
+        "alt": "تصویر محصول صابون محلول پاشی یونی (حاوی مرطوب کننده ها) بنیز",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "صابون محلول پاشی یونی  (حاوی مرطوب کننده ها) بنیز",
+        "url": "https://keshavarz20.com/product/%d8%b5%d8%a7%d8%a8%d9%88%d9%86-%d9%85%d8%ad%d9%84%d9%88%d9%84-%d9%be%d8%a7%d8%b4%db%8c-%db%8c%d9%88%d9%86%db%8c-%d8%ad%d8%a7%d9%88%db%8c-%d9%85%d8%b1%d8%b7%d9%88%d8%a8-%da%a9%d9%86%d9%86%d8%af%d9%87/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 568,
+      "id": 140301,
+      "title": "فرتینوکس جلبک پودری SEAWEED",
+      "url": "https://keshavarz20.com/product/%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%ac%d9%84%d8%a8%da%a9-%d9%be%d9%88%d8%af%d8%b1%db%8c-seaweed/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1424,
+      "short_word_count": 90,
+      "seo_title": "خرید فرتینوکس جلبک پودری SEAWEED | کشاورز بیست",
+      "meta_description": "فرتینوکس جلبک پودری SEAWEED؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "فرتینوکس جلبک پودری SEAWEED",
+      "faq_count": 8,
+      "related": [],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140312,
+        "alt": "تصویر محصول فرتینوکس جلبک پودری SEAWEED",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "فرتینوکس جلبک پودری SEAWEED",
+        "url": "https://keshavarz20.com/product/%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%ac%d9%84%d8%a8%da%a9-%d9%be%d9%88%d8%af%d8%b1%db%8c-seaweed/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 569,
+      "id": 135100,
+      "title": "فلنچ پلی اتیلن جوشی 3 اینچ (90 میلیمتر) 6 اتمسفر",
+      "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-%d8%ac%d9%88%d8%b4%db%8c-3-%d8%a7%db%8c%d9%86%da%86-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1367,
+      "short_word_count": 119,
+      "seo_title": "خرید فلنچ پلی اتیلن جوشی 3 اینچ (90 میلیمتر) 6 اتمسفر | کشاورز بیست",
+      "meta_description": "فلنچ پلی اتیلن جوشی 3 اینچ (90 میلیمتر) 6 اتمسفر؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاور…",
+      "focus_keyword": "فلنچ پلی اتیلن جوشی 3 اینچ (90 میلیمتر) 6 اتمسفر",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%8a%d9%be%d8%b1-%d8%ae%d9%88%d8%af-%d8%b4%d9%88%d9%8a%d9%86%d8%af%d9%87-8-%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139325,
+        "alt": "نمای محصول فلنچ پلی اتیلن جوشی 3 اینچ (90 میلیمتر) 6 اتمسفر",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "فلنچ پلی اتیلن جوشی 3 اینچ (90 میلیمتر) 6 اتمسفر",
+        "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-%d8%ac%d9%88%d8%b4%db%8c-3-%d8%a7%db%8c%d9%86%da%86-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "135000",
+          "regular_price": "135000",
+          "sale_price": "135000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
     },
     {
       "priority": 570,
       "id": 140559,
       "title": "فلنچ پلی اتیلن جوشی 4 اینچ (110 میلیمتر) 6 اتمسفر",
       "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-%d8%ac%d9%88%d8%b4%db%8c-4-%d8%a7%db%8c%d9%86%da%86-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-6-%d8%a7%d8%aa%d9%85/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1367,
+      "short_word_count": 119,
+      "seo_title": "خرید فلنچ پلی اتیلن جوشی 4 اینچ (110 میلیمتر) 6 اتمسفر | کشاورز بیست",
+      "meta_description": "فلنچ پلی اتیلن جوشی 4 اینچ (110 میلیمتر) 6 اتمسفر؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاو…",
+      "focus_keyword": "فلنچ پلی اتیلن جوشی 4 اینچ (110 میلیمتر) 6 اتمسفر",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139324,
+        "alt": "نمای محصول فلنچ پلی اتیلن جوشی 4 اینچ (110 میلیمتر) 6 اتمسفر",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "فلنچ پلی اتیلن جوشی 4 اینچ (110 میلیمتر) 6 اتمسفر",
+        "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-%d8%ac%d9%88%d8%b4%db%8c-4-%d8%a7%db%8c%d9%86%da%86-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-6-%d8%a7%d8%aa%d9%85/",
+        "prices": {
+          "price": "195000",
+          "regular_price": "195000",
+          "sale_price": "195000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 571,
+      "id": 140564,
+      "title": "فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر",
+      "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-%d8%ac%d9%88%d8%b4%db%8c-5-%d8%a7%db%8c%d9%86%da%86-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-6-%d8%a7%d8%aa%d9%85-2/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1368,
+      "short_word_count": 119,
+      "seo_title": "خرید فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر | کشاورز بیست",
+      "meta_description": "فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاو…",
+      "focus_keyword": "فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%88-%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d9%87%d8%b1%d9%85%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-1-%d8%a7%db%8c%d9%86%da%86-32-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139323,
+        "alt": "نمای محصول فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر",
+        "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-%d8%ac%d9%88%d8%b4%db%8c-5-%d8%a7%db%8c%d9%86%da%86-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-6-%d8%a7%d8%aa%d9%85-2/",
+        "prices": {
+          "price": "230000",
+          "regular_price": "230000",
+          "sale_price": "230000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 572,
+      "id": 140563,
+      "title": "فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر",
+      "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-%d8%ac%d9%88%d8%b4%db%8c-5-%d8%a7%db%8c%d9%86%da%86-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-6-%d8%a7%d8%aa%d9%85/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1368,
+      "short_word_count": 119,
+      "seo_title": "خرید فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر | کشاورز بیست",
+      "meta_description": "فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاو…",
+      "focus_keyword": "فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%88-%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d9%87%d8%b1%d9%85%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-%db%b2-%d8%a7%db%8c%d9%86%da%86/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139323,
+        "alt": "نمای محصول فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر",
+        "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-%d8%ac%d9%88%d8%b4%db%8c-5-%d8%a7%db%8c%d9%86%da%86-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-6-%d8%a7%d8%aa%d9%85/",
+        "prices": {
+          "price": "230000",
+          "regular_price": "230000",
+          "sale_price": "230000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 573,
+      "id": 135104,
+      "title": "فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر",
+      "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-%d8%ac%d9%88%d8%b4%db%8c-5-%d8%a7%db%8c%d9%86%da%86-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1367,
+      "short_word_count": 119,
+      "seo_title": "خرید فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر | کشاورز بیست",
+      "meta_description": "فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاو…",
+      "focus_keyword": "فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%8a%d9%be%d8%b1-8-%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d9%be%d8%b1%d8%b3%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139323,
+        "alt": "نمای محصول فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "فلنچ پلی اتیلن جوشی 5 اینچ (125 میلیمتر) 6 اتمسفر",
+        "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-%d8%ac%d9%88%d8%b4%db%8c-5-%d8%a7%db%8c%d9%86%da%86-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "255000",
+          "regular_price": "255000",
+          "sale_price": "255000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 574,
+      "id": 140565,
+      "title": "فلنچ پلی اتیلن جوشی 6 اینچ (160 میلیمتر) 6 اتمسفر",
+      "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-%d8%ac%d9%88%d8%b4%db%8c-6-%d8%a7%db%8c%d9%86%da%86-160-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-6-%d8%a7%d8%aa%d9%85/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1370,
+      "short_word_count": 119,
+      "seo_title": "خرید فلنچ پلی اتیلن جوشی 6 اینچ (160 میلیمتر) 6 اتمسفر | کشاورز بیست",
+      "meta_description": "فلنچ پلی اتیلن جوشی 6 اینچ (160 میلیمتر) 6 اتمسفر؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاو…",
+      "focus_keyword": "فلنچ پلی اتیلن جوشی 6 اینچ (160 میلیمتر) 6 اتمسفر",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%8a%d9%be%d8%b1-%d8%ae%d9%88%d8%af-%d8%b4%d9%88%d9%8a%d9%86%d8%af%d9%87-8-%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139319,
+        "alt": "نمای محصول فلنچ پلی اتیلن جوشی 6 اینچ (160 میلیمتر) 6 اتمسفر",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "فلنچ پلی اتیلن جوشی 6 اینچ (160 میلیمتر) 6 اتمسفر",
+        "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-%d8%ac%d9%88%d8%b4%db%8c-6-%d8%a7%db%8c%d9%86%da%86-160-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-6-%d8%a7%d8%aa%d9%85/",
+        "prices": {
+          "price": "315000",
+          "regular_price": "315000",
+          "sale_price": "315000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
     },
     {
       "priority": 575,
       "id": 135112,
       "title": "فلنچ پلی اتیلن جوشی 6 اینچ (160 میلیمتر) 6 اتمسفر",
       "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-%d8%ac%d9%88%d8%b4%db%8c-6-%d8%a7%db%8c%d9%86%da%86-160-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
-      "error": "install_patch.<locals>.seo_fields() missing 1 required positional argument: 'profile'"
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1369,
+      "short_word_count": 119,
+      "seo_title": "خرید فلنچ پلی اتیلن جوشی 6 اینچ (160 میلیمتر) 6 اتمسفر | کشاورز بیست",
+      "meta_description": "فلنچ پلی اتیلن جوشی 6 اینچ (160 میلیمتر) 6 اتمسفر؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاو…",
+      "focus_keyword": "فلنچ پلی اتیلن جوشی 6 اینچ (160 میلیمتر) 6 اتمسفر",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142056,
+          "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+        },
+        {
+          "id": 142049,
+          "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+        },
+        {
+          "id": 140457,
+          "title": "دریپر ۸ لیتری پرسی زلال رود",
+          "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+        },
+        {
+          "id": 140451,
+          "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+          "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139319,
+        "alt": "نمای محصول فلنچ پلی اتیلن جوشی 6 اینچ (160 میلیمتر) 6 اتمسفر",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "فلنچ پلی اتیلن جوشی 6 اینچ (160 میلیمتر) 6 اتمسفر",
+        "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-%d8%ac%d9%88%d8%b4%db%8c-6-%d8%a7%db%8c%d9%86%da%86-160-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "480000",
+          "regular_price": "480000",
+          "sale_price": "480000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
     }
-  ],
-  "missing_priorities": [
-    526,
-    527,
-    528,
-    529,
-    530,
-    531,
-    532,
-    533,
-    534,
-    535,
-    536,
-    537,
-    538,
-    539,
-    540,
-    541,
-    542,
-    543,
-    544,
-    545,
-    546,
-    547,
-    548,
-    549,
-    550,
-    551,
-    552,
-    553,
-    554,
-    555,
-    556,
-    557,
-    558,
-    559,
-    560,
-    561,
-    562,
-    563,
-    564,
-    565,
-    566,
-    567,
-    568,
-    569,
-    570,
-    571,
-    572,
-    573,
-    574,
-    575
-  ],
-  "unexpected_priorities": [],
-  "image_alt_ok": 0,
-  "extended_media_metadata_ok": 0,
-  "public_http_200": 0,
-  "public_indexable": 0,
-  "public_canonical_ok": 0,
-  "product_schema_detected": 0,
-  "title_preserved": 0,
-  "url_preserved": 0,
-  "price_preserved": 0,
-  "stock_preserved": 0,
-  "status_preserved": 0,
-  "faq_8": 0,
-  "internal_links_ok": 0,
-  "yoast_title_ok": 0,
-  "yoast_meta_ok": 0,
-  "focuskw_ok": 0,
-  "warnings": {},
-  "products": []
+  ]
 }

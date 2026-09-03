@@ -1,0 +1,93 @@
+{
+  "priority": 560,
+  "id": 141532,
+  "title": "سوپاپ چدنی 3 اینچ",
+  "url": "https://keshavarz20.com/product/%d8%b3%d9%88%d9%be%d8%a7%d9%be-%da%86%d8%af%d9%86%db%8c-3-%d8%a7%db%8c%d9%86%da%86/",
+  "profile": "تجهیز آبیاری و آب",
+  "body_word_count": 1330,
+  "short_word_count": 113,
+  "seo_title": "خرید سوپاپ چدنی 3 اینچ | کشاورز بیست",
+  "meta_description": "سوپاپ چدنی 3 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+  "focus_keyword": "سوپاپ چدنی 3 اینچ",
+  "faq_count": 8,
+  "related": [
+    {
+      "id": 142056,
+      "title": "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+      "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"
+    },
+    {
+      "id": 142049,
+      "title": "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+      "url": "https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"
+    },
+    {
+      "id": 140457,
+      "title": "دریپر ۸ لیتری پرسی زلال رود",
+      "url": "https://keshavarz20.com/product/دريپر-8-ليتری-پرسی-زلال-رود/"
+    },
+    {
+      "id": 140451,
+      "title": "دریپر خود شوینده ۸ لیتری مخصوص آبیاری قطره‌ای",
+      "url": "https://keshavarz20.com/product/دريپر-خود-شوينده-8-ليتری-زلال-رود/"
+    }
+  ],
+  "media": {
+    "ok": true,
+    "extended": false,
+    "attachment_id": 141540,
+    "alt": "نمای محصول سوپاپ چدنی 3 اینچ",
+    "fallback_http": 200,
+    "direct_media_http": 403
+  },
+  "public_health": {
+    "http_200": true,
+    "indexable_meta": true,
+    "product_schema": true,
+    "canonical_ok": true,
+    "title_present": true
+  },
+  "checks": {
+    "inspect_http_200": true,
+    "title_preserved": true,
+    "url_preserved": true,
+    "slug_preserved": true,
+    "price_preserved": true,
+    "stock_preserved": true,
+    "status_preserved": true,
+    "content_updated": true,
+    "short_updated": true,
+    "faq_8": true,
+    "internal_links": true,
+    "yoast_title": true,
+    "yoast_meta": true,
+    "focuskw": true,
+    "image_alt": true,
+    "public_http_200": true,
+    "public_indexable": true,
+    "public_canonical": true,
+    "public_product_schema": true,
+    "public_title_present": true
+  },
+  "validation_passed": true,
+  "warnings": [],
+  "preserved": {
+    "name": "سوپاپ چدنی 3 اینچ",
+    "url": "https://keshavarz20.com/product/%d8%b3%d9%88%d9%be%d8%a7%d9%be-%da%86%d8%af%d9%86%db%8c-3-%d8%a7%db%8c%d9%86%da%86/",
+    "prices": {
+      "price": "2100000",
+      "regular_price": "2100000",
+      "sale_price": "2100000",
+      "price_range": null,
+      "currency_code": "IRT",
+      "currency_symbol": "تومان",
+      "currency_minor_unit": 0,
+      "currency_decimal_separator": ",",
+      "currency_thousand_separator": ",",
+      "currency_prefix": "",
+      "currency_suffix": " تومان"
+    },
+    "is_in_stock": true,
+    "status": "publish"
+  }
+}
