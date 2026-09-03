@@ -1,0 +1,168 @@
+name: Keshavarz20 Final Legacy Content Cleanup
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'final-legacy-cleanup-trigger/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-final-legacy-cleanup
+  cancel-in-progress: false
+
+jobs:
+  cleanup:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Remove visible CSS garbage and broken internal links
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p final-legacy-cleanup-results
+          python3 - <<'PY'
+          import os, json, re, base64, urllib.request, time
+          from pathlib import Path
+
+          base = os.environ['WP_BASE_URL'].rstrip('/')
+          ep = base + '/wp-json/keshavarz20-ops/v2/execute'
+          auth = base64.b64encode((os.environ['WP_USERNAME'] + ':' + os.environ['WP_APP_PASSWORD']).encode()).decode()
+
+          ids = [143871,143870,143869,143850,143849,143848,143790,143779,143700,143699,143698,143694,143691,143688,143680,143677,143666,143190,132458,132452,132441]
+
+          broken = [
+            'https://keshavarz20.com/%d8%ae%d9%88%d8%a7%d8%b5-%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86-%d8%a8%d8%b1%d8%a7%db%8c-%da%af%db%8c%d8%a7%d9%87%d8%a7%d9%86/',
+            'https://keshavarz20.com/layflat-hose-buying-guide/',
+            'https://keshavarz20.com/product-category/%D8%AA%D8%AC%D9%87%DB%8C%D8%B2%D8%A7%D8%AA-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%BE%D9%84%DB%8C-%D8%A7%D8%AA%DB%8C%D9%84%D9%86/%D9%BE%D9%84%DB%8C-%D8%A7%D8%AA%DB%8C%D9%84%D9%86-%D9%BE%DB%8C%DA%86%DB%8C/',
+            'https://keshavarz20.com/product-category/%D8%AA%D8%AC%D9%87%DB%8C%D8%B2%D8%A7%D8%AA-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/%D9%84%D9%88%D9%84%D9%87/%D9%84%D9%88%D9%84%D9%87-%D9%BE%D9%84%DB%8C-%D8%A7%D8%AA%DB%8C%D9%84%D9%86/',
+            'https://keshavarz20.com/product/%D8%B4%DB%8C%D8%B1-%D8%A7%D9%86%D8%B4%D8%B9%D8%A7%D8%A8-16mm1-2/'
+          ]
+
+          def call(payload, retries=3):
+              body = json.dumps(payload, ensure_ascii=False, separators=(',', ':')).encode()
+              for attempt in range(retries):
+                  req = urllib.request.Request(ep, data=body, headers={
+                      'Content-Type': 'application/json',
+                      'Authorization': 'Basic ' + auth,
+                      'User-Agent': 'keshavarz20-final-cleanup/1.0'
+                  })
+                  try:
+                      with urllib.request.urlopen(req, timeout=180) as r:
+                          return json.loads(r.read().decode())
+                  except Exception:
+                      if attempt == retries - 1:
+                          raise
+                      time.sleep(3 + attempt * 2)
+
+          def add_style_to_tag(html, tag, style):
+              pat = re.compile(r'<'+tag+r'\b(?![^>]*\bstyle=)([^>]*)>', re.I)
+              return pat.sub(lambda m: '<'+tag+m.group(1)+' style="'+style+'">', html)
+
+          def add_style_by_class_hint(html, hints, style):
+              hint_re = '|'.join(re.escape(h) for h in hints)
+              pat = re.compile(r'<(div|section|nav|aside)\b([^>]*class=["\'][^"\']*(?:'+hint_re+r')[^"\']*["\'][^>]*)(?<!style=["\'])>', re.I)
+              def repl(m):
+                  attrs = m.group(2)
+                  if re.search(r'\bstyle\s*=', attrs, re.I):
+                      return m.group(0)
+                  return '<'+m.group(1)+attrs+' style="'+style+'">'
+              return pat.sub(repl, html)
+
+          report = []
+          for pid in ids:
+              before = call({'mode':'inspect','resource':'post','id':pid,'changes':{}}).get('before') or {}
+              content = before.get('content') or ''
+              original = content
+
+              # Remove real style blocks that WordPress/KSES may expose as visible CSS.
+              content = re.sub(r'<style\b[^>]*>.*?</style>\s*', '', content, flags=re.I|re.S)
+
+              # Remove CSS-only paragraphs accidentally created by sanitization, only when they contain selector/braces and no normal prose tags.
+              def css_para(m):
+                  inner = m.group(1)
+                  text = re.sub(r'<[^>]+>', '', inner).strip()
+                  cssish = ('{' in text and '}' in text and ('.k20-' in text or '@media' in text or 'box-sizing:' in text or 'grid-template-columns:' in text))
+                  return '' if cssish else m.group(0)
+              content = re.sub(r'<p\b[^>]*>(.*?)</p>', css_para, content, flags=re.I|re.S)
+
+              # Safe responsive/readable inline baseline styling.
+              content = add_style_to_tag(content, 'article', 'direction:rtl;text-align:right;max-width:1000px;margin:0 auto;color:#26352e;font-size:17px;line-height:2;overflow-wrap:break-word')
+              content = add_style_to_tag(content, 'h2', 'margin:38px 0 14px;color:#125d3b;font-size:26px;line-height:1.7')
+              content = add_style_to_tag(content, 'h3', 'margin:25px 0 9px;color:#1a754b;font-size:20px;line-height:1.75')
+              content = add_style_to_tag(content, 'details', 'padding:14px 16px;margin:10px 0;border:1px solid #dce7e1;border-radius:11px;background:#fff')
+              content = add_style_to_tag(content, 'summary', 'cursor:pointer;font-weight:700;color:#125d3a')
+              content = add_style_by_class_hint(content, ['hero','summary','info','blue','check'], 'padding:18px;margin:16px 0 26px;border:1px solid #d4e5dc;border-radius:14px;background:#f2f9f5')
+              content = add_style_by_class_hint(content, ['warning'], 'padding:18px;margin:16px 0 26px;border:1px solid #eadcc8;border-right:5px solid #d28b2d;border-radius:13px;background:#fff8ec')
+              content = add_style_by_class_hint(content, ['toc'], 'padding:18px;margin:18px 0 28px;border:1px solid #dce7e1;border-radius:14px;background:#fff')
+              content = add_style_by_class_hint(content, ['source'], 'padding:18px;margin-top:28px;border:1px dashed #cedbd4;border-radius:12px;background:#fafbfa;font-size:14px;color:#5d6963')
+              content = add_style_by_class_hint(content, ['cta'], 'padding:21px;margin:30px 0;border-radius:15px;background:#145b39;color:#fff')
+              content = add_style_by_class_hint(content, ['card'], 'padding:16px;margin:10px 0;border:1px solid #dce7e1;border-radius:12px;background:#fff')
+
+              removed_links = 0
+              for url in broken:
+                  pat = re.compile(r'<a\b([^>]*?)href=["\']'+re.escape(url)+r'["\']([^>]*)>(.*?)</a>', re.I|re.S)
+                  content, n = pat.subn(lambda m: m.group(3), content)
+                  removed_links += n
+
+              changed = content != original
+              after = before
+              if changed:
+                  resp = call({'mode':'apply','resource':'post','id':pid,'changes':{'content':content}})
+                  after = resp.get('after') or {}
+
+              final_content = after.get('content') or content
+              css_left = bool(re.search(r'<style\b|\.k20-[\w-]+\s*[,\{]|@media\s*\(', final_content, re.I))
+              report.append({
+                  'id': pid,
+                  'title': after.get('title') or before.get('title'),
+                  'url': after.get('url') or before.get('url'),
+                  'changed': changed,
+                  'removed_broken_links': removed_links,
+                  'style_tag_left': bool(re.search(r'<style\b', final_content, re.I)),
+                  'css_signature_left': css_left,
+                  'status': after.get('status') or before.get('status')
+              })
+
+          # Second pass across the 21 target posts verifies exact broken hrefs are gone.
+          leftovers = []
+          for pid in ids:
+              current = call({'mode':'inspect','resource':'post','id':pid,'changes':{}}).get('before') or {}
+              c = current.get('content') or ''
+              for u in broken:
+                  if u.lower() in c.lower():
+                      leftovers.append({'id':pid,'url':u})
+
+          out = {
+              'target_count': len(ids),
+              'changed_count': sum(1 for x in report if x['changed']),
+              'removed_broken_link_count': sum(x['removed_broken_links'] for x in report),
+              'style_tag_left_count': sum(1 for x in report if x['style_tag_left']),
+              'broken_href_leftovers': leftovers,
+              'posts': report
+          }
+          Path('final-legacy-cleanup-results/2026-09-03.json').write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding='utf-8')
+          if out['style_tag_left_count'] or leftovers:
+              raise SystemExit('Final cleanup verification failed')
+          PY
+
+      - name: Commit cleanup report
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add final-legacy-cleanup-results/
+          git diff --cached --quiet && exit 0
+          git commit -m 'fix: complete legacy content CSS and broken-link cleanup'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
