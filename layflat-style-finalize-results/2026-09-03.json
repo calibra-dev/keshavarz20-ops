@@ -1,0 +1,45 @@
+{
+  "posts": [
+    {
+      "id": 143858,
+      "title": "اتصالات لوله نخدار و لی‌فلت؛ راهنمای انشعاب‌گیری، سوراخ‌کاری و نصب بدون نشتی",
+      "url": "https://keshavarz20.com/layflat-hose-fittings-installation-guide/",
+      "before_len": 14435,
+      "after_len": 19799,
+      "heading_probes": [
+        "خلاصه مدیریتی",
+        "اتصالات اصلی لوله نخدار کدام‌اند؟",
+        "رابط لوله نخدار"
+      ],
+      "probes_ok": 3,
+      "public_http": 200,
+      "css_visible": false,
+      "refresh": true,
+      "noindex": false,
+      "canonical": true,
+      "rolled_back": false,
+      "pass": true
+    },
+    {
+      "id": 143857,
+      "title": "راهنمای سایز لوله نخدار؛ جدول اینچ و میلی‌متر و روش انتخاب قطر مناسب",
+      "url": "https://keshavarz20.com/layflat-hose-size-inch-mm-guide/",
+      "before_len": 26119,
+      "after_len": 38345,
+      "heading_probes": [
+        "به‌روزرسانی شهریور ۱۴۰۵",
+        "چک‌لیست اجرایی جدید",
+        "برای ادامه مطالعه"
+      ],
+      "probes_ok": 3,
+      "public_http": 200,
+      "css_visible": false,
+      "refresh": true,
+      "noindex": false,
+      "canonical": true,
+      "rolled_back": false,
+      "pass": true
+    }
+  ],
+  "pass": true
+}

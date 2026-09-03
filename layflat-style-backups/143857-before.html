@@ -1,0 +1,951 @@
+<!-- wp:html -->
+
+.lf-size-guide,
+.lf-size-guide *{
+  box-sizing:border-box;
+}
+
+.lf-size-guide{
+  direction:rtl;
+  text-align:right;
+  width:100%;
+  max-width:1000px;
+  margin:0 auto;
+  color:#26352e;
+  font-family:inherit;
+  font-size:17px;
+  line-height:2;
+  overflow-wrap:break-word;
+}
+
+.lf-size-guide p{margin:0 0 18px}
+
+.lf-size-guide h2{
+  margin:42px 0 14px;
+  color:#135e3c;
+  font-size:26px;
+  line-height:1.65;
+}
+
+.lf-size-guide h3{
+  margin:27px 0 10px;
+  color:#19774b;
+  font-size:20px;
+  line-height:1.75;
+}
+
+.lf-size-guide ul,
+.lf-size-guide ol{
+  margin:10px 0 22px;
+  padding-right:24px;
+}
+
+.lf-size-guide li{margin-bottom:8px}
+
+.lf-size-guide a{
+  color:#0877ad;
+  text-decoration:none;
+}
+
+.lf-size-guide a:hover{text-decoration:underline}
+
+.lf-size-meta{
+  color:#68756e;
+  font-size:14px;
+  margin-bottom:12px;
+}
+
+.lf-size-hero{
+  padding:23px;
+  margin:10px 0 28px;
+  border:1px solid #d5e8de;
+  border-right:6px solid #168250;
+  border-radius:18px;
+  background:linear-gradient(135deg,#ebf8f0 0%,#f2faff 58%,#fff8e9 100%);
+}
+
+.lf-size-hero strong{
+  color:#105b38;
+  font-size:19px;
+}
+
+.lf-size-summary{
+  padding:20px;
+  margin:15px 0 27px;
+  border:1px solid #cae3d4;
+  border-radius:15px;
+  background:#edf8f1;
+}
+
+.lf-size-summary strong{color:#105b38}
+
+.lf-size-toc{
+  padding:19px;
+  margin:20px 0 30px;
+  background:#fff;
+  border:1px solid #dce7e1;
+  border-radius:14px;
+  box-shadow:0 3px 14px rgba(30,70,50,.06);
+}
+
+.lf-size-toc strong{
+  display:block;
+  margin-bottom:8px;
+  color:#125e3b;
+}
+
+.lf-size-toc a{
+  display:block;
+  padding:4px 0;
+}
+
+.lf-size-info,
+.lf-size-warning,
+.lf-size-blue{
+  padding:17px 18px;
+  margin:19px 0 24px;
+  border-radius:12px;
+}
+
+.lf-size-info{
+  background:#eff8f2;
+  border-right:5px solid #4b965f;
+}
+
+.lf-size-warning{
+  background:#fff7e9;
+  border-right:5px solid #d9912d;
+}
+
+.lf-size-blue{
+  background:#eef7fc;
+  border-right:5px solid #3287b0;
+}
+
+.lf-size-table{
+  width:100%;
+  margin:18px 0 28px;
+  border-collapse:collapse;
+  table-layout:fixed;
+  background:#fff;
+  border:1px solid #dce7e1;
+}
+
+.lf-size-table th,
+.lf-size-table td{
+  padding:12px 8px;
+  border:1px solid #e0e8e3;
+  text-align:center;
+  vertical-align:middle;
+  overflow-wrap:anywhere;
+}
+
+.lf-size-table th{
+  background:#e9f6ef;
+  color:#115c39;
+  font-weight:700;
+}
+
+.lf-size-table tr:nth-child(even) td{
+  background:#fbfdfc;
+}
+
+.lf-size-table a{
+  display:inline-block;
+  padding:5px 8px;
+  border-radius:7px;
+  background:#eef7fc;
+  font-size:14px;
+  font-weight:700;
+}
+
+.lf-size-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+  margin:18px 0 28px;
+}
+
+.lf-size-card{
+  padding:17px;
+  border:1px solid #dce7e1;
+  border-radius:13px;
+  background:#fff;
+}
+
+.lf-size-card strong{
+  display:block;
+  margin-bottom:5px;
+  color:#145f3c;
+}
+
+.lf-size-step{
+  position:relative;
+  padding:16px 55px 16px 16px;
+  margin:10px 0;
+  border:1px solid #dce7e1;
+  border-radius:12px;
+  background:#fff;
+}
+
+.lf-size-step b{
+  position:absolute;
+  right:14px;
+  top:15px;
+  width:29px;
+  height:29px;
+  line-height:29px;
+  border-radius:50%;
+  text-align:center;
+  color:#fff;
+  background:#17784a;
+}
+
+.lf-size-products{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:10px;
+  margin:18px 0 28px;
+}
+
+.lf-size-products a{
+  display:block;
+  padding:13px 14px;
+  background:#f8fbfa;
+  border:1px solid #dce7e1;
+  border-radius:10px;
+  font-weight:700;
+}
+
+.lf-size-check{
+  padding:19px;
+  margin:18px 0 28px;
+  border-radius:13px;
+  background:#f7faf8;
+  border:1px solid #dce7e1;
+}
+
+.lf-size-faq details{
+  padding:14px 16px;
+  margin-bottom:10px;
+  border:1px solid #dce7e1;
+  border-radius:11px;
+  background:#fff;
+}
+
+.lf-size-faq summary{
+  cursor:pointer;
+  color:#125d3a;
+  font-weight:700;
+}
+
+.lf-size-faq p{
+  margin:11px 0 0;
+}
+
+.lf-size-cta{
+  padding:23px;
+  margin:32px 0 26px;
+  border-radius:16px;
+  color:#fff;
+  background:linear-gradient(135deg,#105b38,#197c4d);
+}
+
+.lf-size-cta h2{
+  margin-top:0;
+  color:#fff;
+}
+
+.lf-size-cta p{color:#fff}
+
+.lf-size-source{
+  padding:18px;
+  margin-top:30px;
+  border:1px dashed #cedbd4;
+  border-radius:11px;
+  background:#fafbfa;
+  color:#5e6b64;
+  font-size:14px;
+}
+
+.lf-size-source h2{
+  margin-top:0;
+  font-size:20px;
+}
+
+@media(max-width:720px){
+
+  .lf-size-guide{
+    font-size:16px;
+    line-height:1.9;
+  }
+
+  .lf-size-guide h2{font-size:22px}
+  .lf-size-guide h3{font-size:18px}
+
+  .lf-size-grid,
+  .lf-size-products{
+    grid-template-columns:1fr;
+  }
+
+  .lf-size-table,
+  .lf-size-table tbody,
+  .lf-size-table tr,
+  .lf-size-table td{
+    display:block;
+    width:100%;
+  }
+
+  .lf-size-table thead{
+    display:none;
+  }
+
+  .lf-size-table{
+    border:0;
+    background:transparent;
+  }
+
+  .lf-size-table tr{
+    margin-bottom:12px;
+    padding:9px;
+    border:1px solid #dce7e1;
+    border-radius:12px;
+    background:#fff;
+  }
+
+  .lf-size-table td{
+    position:relative;
+    min-height:38px;
+    padding:8px 47% 8px 8px;
+    border:0;
+    border-bottom:1px solid #edf2ef;
+    text-align:right;
+  }
+
+  .lf-size-table td:last-child{
+    border-bottom:0;
+  }
+
+  .lf-size-table td:before{
+    content:attr(data-label);
+    position:absolute;
+    right:8px;
+    top:8px;
+    width:43%;
+    color:#145e3c;
+    font-weight:700;
+  }
+
+  .lf-size-hero,
+  .lf-size-summary,
+  .lf-size-check,
+  .lf-size-cta{
+    padding:16px;
+  }
+}
+
+
+<article class="lf-size-guide" dir="rtl">
+
+<p class="lf-size-meta">
+مرکز دانش کشاورز بیست |
+آخرین بازبینی: ۱۷ مرداد ۱۴۰۵
+</p><section data-k20-refresh="2026-09" aria-label="به‌روزرسانی شهریور ۱۴۰۵" style="direction:rtl;text-align:right;margin:26px 0;padding:20px;border:1px solid #d5e7dc;border-right:5px solid #1d7045;border-radius:14px;background:#f5fbf7;line-height:2"><h2 style="margin:0 0 10px;color:#145a36;font-size:23px">به‌روزرسانی شهریور ۱۴۰۵</h2><p>در لوله‌های تاشو و نخدار، تبدیل اینچ به میلی‌متر همیشه به معنی قطر واقعی قابل‌اندازه‌گیری بدنه نیست. سایز اسمی برای انتخاب گروه محصول مفید است، اما هنگام اتصال باید ابعاد واقعی قطعه، نوع سرشلنگی یا رابط و مشخصات همان برند کنترل شود. برای پروژه‌ای که اتصال قبلی دارد، اندازه‌گیری قطعه موجود از حدس‌زدن بر اساس نام سایز مطمئن‌تر است.</p><h3 style="margin:14px 0 6px;color:#1b6842;font-size:18px">چک‌لیست اجرایی جدید</h3><ul><li>سایز اسمی را با ابعاد اتصال واقعی اشتباه نگیرید.</li><li>قبل از خرید، سرشلنگی، بست و قطعه مقابل را مشخص کنید.</li><li>در تعویض برند، سازگاری ابعادی را دوباره بررسی کنید.</li></ul><h3 style="margin:14px 0 6px;color:#1b6842;font-size:18px">برای ادامه مطالعه</h3><ul><li><a href="https://keshavarz20.com/layflat-hose-fittings-installation-guide/">اتصالات لوله نخدار و لی‌فلت؛ راهنمای انشعاب‌گیری، سوراخ‌کاری و نصب بدون نشتی</a></li><li><a href="https://keshavarz20.com/%d8%b1%d8%a7%d9%87%d9%86%d9%85%d8%a7%db%8c-%d8%ae%d8%b1%db%8c%d8%af-%d9%84%d9%88%d9%84%d9%87-%d9%86%d8%ae%d8%af%d8%a7%d8%b1-%d9%88-%d9%84%db%8c%d9%81%d9%84%d8%aa-%da%a9%d8%b4%d8%a7%d9%88/">راهنمای خرید لوله نخدار و لی‌فلت کشاورزی؛ بررسی سایز، فشار، مسیر و اتصالات</a></li></ul><p style="font-size:14px;color:#5d6b63;margin-bottom:0"><strong>آخرین بازبینی محتوایی:</strong> شهریور ۱۴۰۵ — تحریریه کشاورز بیست</p></section>
+
+<div class="lf-size-hero">
+<strong>اگر بین لوله نخدار ۳، ۴، ۵ یا ۶ اینچ مردد هستید، فقط عدد اینچ را مقایسه نکنید.</strong>
+سایز مناسب زمانی مشخص می‌شود که دبی موردنیاز، طول مسیر، اختلاف ارتفاع،
+فشار موجود، قطر داخلی واقعی و اتصالات شبکه کنار هم بررسی شوند.
+جدول اینچ و میلی‌متر برای شناخت سایز بسیار مفید است، اما جای محاسبه هیدرولیکی را نمی‌گیرد.
+</div>
+
+
+<section id="summary">
+<h2>خلاصه مدیریتی</h2>
+
+<div class="lf-size-summary">
+<strong>سایز لوله نخدار یک نام اسمی است و همیشه معادل تبدیل ریاضی اینچ به میلی‌متر نیست.</strong>
+در جدول ارسالی، سایزهای ۲ تا ۸ اینچ با نام‌های ۵۰ تا ۲۰۰ میلی‌متر معرفی شده‌اند.
+برای انتخاب واقعی، دبی، طول مسیر، اختلاف ارتفاع، فشار و قطر داخلی محصول را بررسی کنید.
+سایز بزرگ‌تر افت اصطکاک را کاهش می‌دهد، اما بدون نیاز واقعی می‌تواند هزینه لوله و اتصالات را بالا ببرد.
+</div>
+</section>
+
+
+<nav class="lf-size-toc">
+<strong>در این راهنما می‌خوانید:</strong>
+
+<a href="#table">جدول سایز لوله نخدار به اینچ و میلی‌متر</a>
+<a href="#nominal">تفاوت سایز اسمی و قطر واقعی</a>
+<a href="#pressure">فشار کاری جدول ارسالی</a>
+<a href="#flow">چرا دبی در انتخاب قطر مهم است؟</a>
+<a href="#length">اثر طول مسیر</a>
+<a href="#elevation">اثر شیب و اختلاف ارتفاع</a>
+<a href="#choose">روش انتخاب مرحله‌به‌مرحله</a>
+<a href="#products">لینک محصولات هر سایز</a>
+<a href="#mistakes">اشتباهات رایج</a>
+<a href="#faq">پرسش‌های پرتکرار</a>
+</nav>
+
+
+<section id="table">
+
+<h2>جدول سایز لوله نخدار به اینچ و میلی‌متر</h2>
+
+<p>
+جدول زیر مستقیماً از تصویر فنی ارسالی برای این راهنما استخراج شده است.
+اعداد میلی‌متری این جدول را باید به‌عنوان <strong>سایز اسمی این خانواده محصول</strong>
+در نظر گرفت، نه تبدیل ریاضی اینچ به میلی‌متر.
+</p>
+
+<table class="lf-size-table">
+<thead>
+<tr>
+<th>سایز اینچ</th>
+<th>سایز اسمی میلی‌متر</th>
+<th>فشار کاری درج‌شده در تصویر</th>
+<th>طول Coil در تصویر</th>
+<th>محصول مرتبط</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td data-label="سایز اینچ">۲ اینچ</td>
+<td data-label="سایز میلی‌متر">۵۰ mm</td>
+<td data-label="فشار تصویر">۱٫۵ bar</td>
+<td data-label="طول تصویر">۱۰۱ m</td>
+<td data-label="محصول">
+<a href="https://keshavarz20.com/product/%D9%84%D9%88%D9%84%D9%87-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B3%D8%A7%DB%8C%D8%B4-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D9%85%D8%AF%D9%84-%D9%86%D8%AE-%D8%AF%D8%A7%D8%B1-2/">
+مشاهده ۲ اینچ
+</a>
+</td>
+</tr>
+
+<tr>
+<td data-label="سایز اینچ">۲٫۵ اینچ</td>
+<td data-label="سایز میلی‌متر">۶۳ mm</td>
+<td data-label="فشار تصویر">۱٫۵ bar</td>
+<td data-label="طول تصویر">۱۰۱ m</td>
+<td data-label="محصول">
+<a href="https://keshavarz20.com/product/%D9%84%D9%88%D9%84%D9%87-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B3%D8%A7%DB%8C%D8%B4-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D9%85%D8%AF%D9%84-%D9%86%D8%AE-%D8%AF%D8%A7%D8%B1-3/">
+مشاهده ۲٫۵ اینچ
+</a>
+</td>
+</tr>
+
+<tr>
+<td data-label="سایز اینچ">۳ اینچ</td>
+<td data-label="سایز میلی‌متر">۷۵ mm</td>
+<td data-label="فشار تصویر">۱٫۵ bar</td>
+<td data-label="طول تصویر">۱۰۱ m</td>
+<td data-label="محصول">
+<a href="https://keshavarz20.com/product/%D9%84%D9%88%D9%84%D9%87-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B3%D8%A7%DB%8C%D8%B4-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D9%85%D8%AF%D9%84-%D9%86%D8%AE-%D8%AF%D8%A7%D8%B1-9/">
+مشاهده ۳ اینچ
+</a>
+</td>
+</tr>
+
+<tr>
+<td data-label="سایز اینچ">۳٫۵ اینچ</td>
+<td data-label="سایز میلی‌متر">۹۰ mm</td>
+<td data-label="فشار تصویر">۱٫۵ bar</td>
+<td data-label="طول تصویر">۱۰۱ m</td>
+<td data-label="محصول">
+<a href="https://keshavarz20.com/product/%D9%84%D9%88%D9%84%D9%87-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B3%D8%A7%DB%8C%D8%B4-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D9%85%D8%AF%D9%84-%D9%86%D8%AE-%D8%AF%D8%A7%D8%B1-4/">
+مشاهده ۳٫۵ اینچ
+</a>
+</td>
+</tr>
+
+<tr>
+<td data-label="سایز اینچ">۴ اینچ</td>
+<td data-label="سایز میلی‌متر">۱۰۰ mm</td>
+<td data-label="فشار تصویر">۱٫۵ bar</td>
+<td data-label="طول تصویر">۱۰۱ m</td>
+<td data-label="محصول">
+<a href="https://keshavarz20.com/product/%D9%84%D9%88%D9%84%D9%87-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B3%D8%A7%DB%8C%D8%B4-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D9%85%D8%AF%D9%84-%D9%86%D8%AE-%D8%AF%D8%A7%D8%B1-7/">
+مشاهده ۴ اینچ
+</a>
+</td>
+</tr>
+
+<tr>
+<td data-label="سایز اینچ">۴٫۵ اینچ</td>
+<td data-label="سایز میلی‌متر">۱۱۰ mm</td>
+<td data-label="فشار تصویر">۱٫۵ bar</td>
+<td data-label="طول تصویر">۱۰۱ m</td>
+<td data-label="محصول">
+<a href="https://keshavarz20.com/product/%D9%84%D9%88%D9%84%D9%87-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B3%D8%A7%DB%8C%D8%B4-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D9%85%D8%AF%D9%84-%D9%86%D8%AE-%D8%AF%D8%A7%D8%B1-6/">
+مشاهده ۴٫۵ اینچ
+</a>
+</td>
+</tr>
+
+<tr>
+<td data-label="سایز اینچ">۵ اینچ</td>
+<td data-label="سایز میلی‌متر">۱۲۵ mm</td>
+<td data-label="فشار تصویر">۱٫۵ bar</td>
+<td data-label="طول تصویر">۱۰۱ m</td>
+<td data-label="محصول">
+<a href="https://keshavarz20.com/product/%D9%84%D9%88%D9%84%D9%87-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B3%D8%A7%DB%8C%D8%B4-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D9%85%D8%AF%D9%84-%D9%86%D8%AE-%D8%AF%D8%A7%D8%B1-5/">
+مشاهده ۵ اینچ
+</a>
+</td>
+</tr>
+
+<tr>
+<td data-label="سایز اینچ">۵٫۵ اینچ</td>
+<td data-label="سایز میلی‌متر">۱۴۰ mm</td>
+<td data-label="فشار تصویر">۱٫۵ bar</td>
+<td data-label="طول تصویر">۱۰۱ m</td>
+<td data-label="محصول">
+<a href="https://keshavarz20.com/product/%D9%84%D9%88%D9%84%D9%87-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B3%D8%A7%DB%8C%D8%B4-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D9%85%D8%AF%D9%84-%D9%86%D8%AE-%D8%AF%D8%A7%D8%B1-8/">
+مشاهده ۵٫۵ اینچ
+</a>
+</td>
+</tr>
+
+<tr>
+<td data-label="سایز اینچ">۶ اینچ</td>
+<td data-label="سایز میلی‌متر">۱۵۰ mm</td>
+<td data-label="فشار تصویر">۱٫۴ bar</td>
+<td data-label="طول تصویر">۱۰۱ m</td>
+<td data-label="محصول">
+<a href="https://keshavarz20.com/product/%D9%84%D9%88%D9%84%D9%87-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B3%D8%A7%DB%8C%D8%B4-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D9%85%D8%AF%D9%84-%D9%86%D8%AE-%D8%AF%D8%A7-10/">
+مشاهده ۶ اینچ
+</a>
+</td>
+</tr>
+
+<tr>
+<td data-label="سایز اینچ">۶٫۵ اینچ</td>
+<td data-label="سایز میلی‌متر">۱۶۰ mm</td>
+<td data-label="فشار تصویر">۱٫۴ bar</td>
+<td data-label="طول تصویر">۱۰۱ m</td>
+<td data-label="محصول">
+<a href="https://keshavarz20.com/product/%D9%84%D9%88%D9%84%D9%87-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B3%D8%A7%DB%8C%D8%B4-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-5-%D9%84%D8%A7%DB%8C%D9%87-%D9%86%D8%AE-%D8%AF-2/">
+مشاهده ۶٫۵ اینچ
+</a>
+</td>
+</tr>
+
+<tr>
+<td data-label="سایز اینچ">۸ اینچ</td>
+<td data-label="سایز میلی‌متر">۲۰۰ mm</td>
+<td data-label="فشار تصویر">۱٫۳ bar</td>
+<td data-label="طول تصویر">۱۰۱ m</td>
+<td data-label="محصول">
+<a href="https://keshavarz20.com/product/%D9%84%D9%88%D9%84%D9%87-%D9%86%D8%AE%D8%AF%D8%A7%D8%B1-5-%D9%84%D8%A7%DB%8C%D9%87-200/">
+مشاهده ۸ اینچ
+</a>
+</td>
+</tr>
+
+</tbody>
+</table>
+
+
+<div class="lf-size-warning">
+<strong>دو نکته درباره جدول:</strong><br>
+۱) ستون C.hz در تصویر ارسالی مقدار ۱۴۵ را نشان می‌دهد، اما تعریف این پارامتر
+از خود تصویر مشخص نیست؛ بنابراین عمداً برای آن معنی فنی نساخته‌ایم.<br>
+۲) طول Coil در تصویر ۱۰۱ متر نوشته شده، در حالی که محصولات فعلی سایت
+با عنوان رول ۱۰۰ متری عرضه می‌شوند. هنگام خرید، مشخصات درج‌شده روی همان
+صفحه محصول و چاپ روی رول ملاک نهایی است.
+</div>
+
+</section>
+
+
+<section id="nominal">
+
+<h2>چرا ۳ اینچ در جدول ۷۵ میلی‌متر است، نه ۷۶٫۲ میلی‌متر؟</h2>
+
+<p>
+از نظر تبدیل واحد، هر یک اینچ دقیقاً ۲۵٫۴ میلی‌متر است؛ بنابراین
+۳ اینچ ریاضی برابر ۷۶٫۲ میلی‌متر و ۴ اینچ برابر ۱۰۱٫۶ میلی‌متر است.
+اما در صنعت لوله، عبارت‌هایی مانند «۳ اینچ»، «سایز ۷۵» یا «۴ اینچ، سایز ۱۰۰»
+اغلب نام‌های اسمی خانواده محصول هستند.
+</p>
+
+<div class="lf-size-info">
+<strong>نتیجه عملی:</strong>
+برای خرید رابط، کمربند، تبدیل یا قطعه اتصال، فقط ماشین‌حساب تبدیل اینچ به
+میلی‌متر را مبنا قرار ندهید. سایز اسمی درج‌شده روی لوله، قطر داخلی واقعی
+و جدول سازگاری اتصال را بررسی کنید.
+</div>
+
+<p>
+برای نمونه، در بعضی لوله‌های صنعتی یک سازنده، ۲٫۵ اینچ با ID حدود ۶۳ میلی‌متر
+و ۸ اینچ با ID حدود ۲۰۳ میلی‌متر عرضه می‌شود. این تفاوت نشان می‌دهد
+نام اسمی و قطر واقعی باید برای همان مدل بررسی شوند.
+</p>
+
+</section>
+
+
+<section id="pressure">
+
+<h2>آیا فشارهای ۱٫۳ تا ۱٫۵ بار جدول برای همه لوله‌های نخدار معتبر است؟</h2>
+
+<p>
+خیر. این فشارها فقط داده‌ای هستند که در تصویر ارسالی برای همان خانواده محصول
+دیده می‌شوند. لوله‌های Layflat با جنس، تعداد لایه، نوع تقویت و کاربردهای بسیار
+متفاوت تولید می‌شوند و فشار کاری آن‌ها می‌تواند کاملاً متفاوت باشد.
+</p>
+
+<div class="lf-size-warning">
+<strong>فشار کاری را از روی سایز حدس نزنید.</strong>
+قبل از خرید یا تنظیم پمپ، فشار کاری چاپ‌شده روی همان رول یا دیتاشیت همان مدل
+را بررسی کنید. فشار لحظه‌ای ناشی از تغییر جریان نیز با فشار کار عادی یکسان نیست.
+</div>
+
+</section>
+
+
+<section id="flow">
+
+<h2>دبی چه ارتباطی با سایز لوله نخدار دارد؟</h2>
+
+<p>
+دبی یعنی حجم آبی که باید در واحد زمان از خط عبور کند. برای یک دبی مشخص،
+کوچک‌شدن قطر داخلی سرعت جریان را افزایش می‌دهد و معمولاً افت اصطکاک را
+بیشتر می‌کند. به همین دلیل انتخاب قطر فقط از روی مساحت زمین یا قدرت پمپ
+روش دقیقی نیست.
+</p>
+
+<div class="lf-size-blue">
+<strong>برای انتخاب سایز ابتدا دبی زون را پیدا کنید.</strong>
+اگر یک لی‌فلت آب چندین ردیف نوار تیپ را تأمین می‌کند، مجموع نیاز خطوطی که
+هم‌زمان کار می‌کنند مبنای اولیه دبی آن بخش است.
+</div>
+
+<p>
+رابطه پایه جریان نیز از حاصل‌ضرب سرعت متوسط آب در سطح مقطع داخلی لوله
+به دست می‌آید. به همین دلیل «قطر داخلی واقعی» در محاسبه اهمیت دارد.
+</p>
+
+</section>
+
+
+<section id="length">
+
+<h2>چرا طول مسیر می‌تواند سایز موردنیاز را تغییر دهد؟</h2>
+
+<p>
+هرچه آب مسیر طولانی‌تری را طی کند، افت فشار ناشی از اصطکاک بیشتر می‌شود.
+ممکن است یک قطر برای مسیر کوتاه قابل قبول باشد اما همان قطر در مسیر چندصد متری
+افت فشار زیادی ایجاد کند.
+</p>
+
+<div class="lf-size-info">
+<strong>قاعده خرید:</strong>
+هنگام درخواست سایز مناسب، فقط نگویید «پمپ من چند اینچ است».
+دبی واقعی، طول مسیر و اختلاف ارتفاع را هم اعلام کنید.
+</div>
+
+</section>
+
+
+<section id="elevation">
+
+<h2>اختلاف ارتفاع زمین چه اثری دارد؟</h2>
+
+<p>
+ارتفاع و اصطکاک هر دو در فشار نهایی شبکه نقش دارند. در مسیر سربالایی بخشی
+از هد برای غلبه بر اختلاف ارتفاع مصرف می‌شود و در مسیر سرازیری فشار استاتیک
+افزایش پیدا می‌کند.
+</p>
+
+<p>
+به همین دلیل دو زمین با دبی و طول یکسان ممکن است به طراحی متفاوتی نیاز داشته باشند.
+</p>
+
+</section>
+
+
+<section id="choose">
+
+<h2>روش انتخاب سایز لوله نخدار در ۶ مرحله</h2>
+
+<div class="lf-size-step">
+<b>۱</b>
+<strong>دبی واقعی موردنیاز را مشخص کنید.</strong><br>
+مجموع مصرف زون‌هایی که هم‌زمان فعال‌اند را محاسبه کنید.
+</div>
+
+<div class="lf-size-step">
+<b>۲</b>
+<strong>طول مسیر انتقال را اندازه بگیرید.</strong><br>
+فاصله منبع یا پمپ تا انتهای خط و طول نیمه‌اصلی را جداگانه ثبت کنید.
+</div>
+
+<div class="lf-size-step">
+<b>۳</b>
+<strong>اختلاف ارتفاع را ثبت کنید.</strong><br>
+فقط طول افقی زمین برای محاسبه فشار کافی نیست.
+</div>
+
+<div class="lf-size-step">
+<b>۴</b>
+<strong>فشار واقعی را بررسی کنید.</strong><br>
+فشار نزدیک پمپ با فشار ورودی به مزرعه الزاماً یکسان نیست.
+</div>
+
+<div class="lf-size-step">
+<b>۵</b>
+<strong>قطر داخلی و جدول هیدرولیکی همان لوله را ببینید.</strong><br>
+اسم ۴ اینچ یا ۱۰۰ میلی‌متر به‌تنهایی برای محاسبه افت فشار کافی نیست.
+</div>
+
+<div class="lf-size-step">
+<b>۶</b>
+<strong>اتصالات را هم‌زمان انتخاب کنید.</strong><br>
+رابط، کمربند، شیر، تبدیل و قطعه انتهایی باید با سایز و روش اجرای خط هماهنگ باشند.
+</div>
+
+</section>
+
+
+<section id="products">
+
+<h2>مشاهده لوله‌های نخدار براساس سایز</h2>
+
+<div class="lf-size-products">
+
+<a href="https://keshavarz20.com/product/%D9%84%D9%88%D9%84%D9%87-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B3%D8%A7%DB%8C%D8%B4-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D9%85%D8%AF%D9%84-%D9%86%D8%AE-%D8%AF%D8%A7%D8%B1-2/">
+لوله نخدار ۲ اینچ
+</a>
+
+<a href="https://keshavarz20.com/product/%D9%84%D9%88%D9%84%D9%87-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B3%D8%A7%DB%8C%D8%B4-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D9%85%D8%AF%D9%84-%D9%86%D8%AE-%D8%AF%D8%A7%D8%B1-3/">
+لوله نخدار ۲٫۵ اینچ
+</a>
+
+<a href="https://keshavarz20.com/product/%D9%84%D9%88%D9%84%D9%87-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B3%D8%A7%DB%8C%D8%B4-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D9%85%D8%AF%D9%84-%D9%86%D8%AE-%D8%AF%D8%A7%D8%B1-9/">
+لوله نخدار ۳ اینچ
+</a>
+
+<a href="https://keshavarz20.com/product/%D9%84%D9%88%D9%84%D9%87-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B3%D8%A7%DB%8C%D8%B4-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D9%85%D8%AF%D9%84-%D9%86%D8%AE-%D8%AF%D8%A7%D8%B1-4/">
+لوله نخدار ۳٫۵ اینچ
+</a>
+
+<a href="https://keshavarz20.com/product/%D9%84%D9%88%D9%84%D9%87-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B3%D8%A7%DB%8C%D8%B4-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D9%85%D8%AF%D9%84-%D9%86%D8%AE-%D8%AF%D8%A7%D8%B1-7/">
+لوله نخدار ۴ اینچ
+</a>
+
+<a href="https://keshavarz20.com/product/%D9%84%D9%88%D9%84%D9%87-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B3%D8%A7%DB%8C%D8%B4-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D9%85%D8%AF%D9%84-%D9%86%D8%AE-%D8%AF%D8%A7%D8%B1-6/">
+لوله نخدار ۴٫۵ اینچ
+</a>
+
+<a href="https://keshavarz20.com/product/%D9%84%D9%88%D9%84%D9%87-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B3%D8%A7%DB%8C%D8%B4-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D9%85%D8%AF%D9%84-%D9%86%D8%AE-%D8%AF%D8%A7%D8%B1-5/">
+لوله نخدار ۵ اینچ
+</a>
+
+<a href="https://keshavarz20.com/product/%D9%84%D9%88%D9%84%D9%87-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B3%D8%A7%DB%8C%D8%B4-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D9%85%D8%AF%D9%84-%D9%86%D8%AE-%D8%AF%D8%A7%D8%B1-8/">
+لوله نخدار ۵٫۵ اینچ
+</a>
+
+<a href="https://keshavarz20.com/product/%D9%84%D9%88%D9%84%D9%87-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B3%D8%A7%DB%8C%D8%B4-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-%D9%85%D8%AF%D9%84-%D9%86%D8%AE-%D8%AF%D8%A7-10/">
+لوله نخدار ۶ اینچ
+</a>
+
+<a href="https://keshavarz20.com/product/%D9%84%D9%88%D9%84%D9%87-%D8%A2%D8%A8%DB%8C%D8%A7%D8%B1%DB%8C-%D8%A2%D8%B3%D8%A7%DB%8C%D8%B4-%D8%A2%D8%B0%D8%B1%D8%A8%D8%A7%DB%8C%D8%AC%D8%A7%D9%86-5-%D9%84%D8%A7%DB%8C%D9%87-%D9%86%D8%AE-%D8%AF-2/">
+لوله نخدار ۶٫۵ اینچ
+</a>
+
+<a href="https://keshavarz20.com/product/%D9%84%D9%88%D9%84%D9%87-%D9%86%D8%AE%D8%AF%D8%A7%D8%B1-5-%D9%84%D8%A7%DB%8C%D9%87-200/">
+لوله نخدار ۸ اینچ
+</a>
+
+</div>
+
+<p>
+برای مقایسه کلی‌تر ساختار، کاربرد و شرایط خرید نیز
+
+راهنمای خرید لوله نخدار و لی‌فلت
+
+را ببینید.
+</p>
+
+<p>
+همه محصولات این خانواده در
+<a href="https://keshavarz20.com/product-category/agricultural-equipment-supplies/irrigation-pipes/%D9%84%D9%88%D9%84%D9%87-%D9%86%D8%AE%D8%AF%D8%A7%D8%B1/">
+دسته لوله نخدار کشاورز بیست
+</a>
+قابل بررسی هستند.
+</p>
+
+</section>
+
+
+<section id="mistakes">
+
+<h2>اشتباهات رایج در انتخاب سایز لوله نخدار</h2>
+
+<ul>
+<li>تبدیل مستقیم ۴ اینچ به ۱۰۱٫۶ میلی‌متر و خرید اتصال فقط بر همین اساس.</li>
+<li>انتخاب قطر فقط از روی دهانه پمپ.</li>
+<li>نادیده‌گرفتن دبی واقعی زون.</li>
+<li>ندیدن طول مسیر و افت اصطکاک.</li>
+<li>نادیده‌گرفتن اختلاف ارتفاع زمین.</li>
+<li>فرض اینکه لوله بزرگ‌تر همیشه انتخاب بهتری است.</li>
+<li>استفاده از فشار کاری یک مدل برای تمام لوله‌های نخدار.</li>
+<li>خرید لوله بدون رابط، شیر، کمربند یا قطعات انتهایی لازم.</li>
+</ul>
+
+</section>
+
+
+<section>
+
+<h2>چک‌لیست انتخاب سایز قبل از خرید</h2>
+
+<div class="lf-size-check">
+<ul>
+<li>☐ دبی موردنیاز زون مشخص است.</li>
+<li>☐ طول مسیر اندازه‌گیری شده است.</li>
+<li>☐ اختلاف ارتفاع مسیر معلوم است.</li>
+<li>☐ فشار واقعی ورودی مشخص است.</li>
+<li>☐ قطر داخلی محصول بررسی شده است.</li>
+<li>☐ فشار کاری همان مدل کنترل شده است.</li>
+<li>☐ سایز اتصال ورودی و خروجی مشخص است.</li>
+<li>☐ تعداد انشعابات معلوم است.</li>
+<li>☐ رابط‌ها و قطعات انتهایی همراه لوله بررسی شده‌اند.</li>
+</ul>
+</div>
+
+</section>
+
+
+<section id="faq">
+
+<h2>سؤالات متداول درباره سایز لوله نخدار</h2>
+
+<div class="lf-size-faq">
+
+<details>
+<summary>لوله نخدار ۲ اینچ چند میلی‌متر است؟</summary>
+<p>
+در جدول ارسالی این خانواده محصول، ۲ اینچ با سایز اسمی ۵۰ میلی‌متر معرفی شده است.
+تبدیل ریاضی ۲ اینچ ۵۰٫۸ میلی‌متر است؛ برای اتصال، مشخصات واقعی محصول ملاک است.
+</p>
+</details>
+
+<details>
+<summary>لوله نخدار ۳ اینچ چند میلی‌متر است؟</summary>
+<p>
+در جدول این محصول، ۳ اینچ با نام اسمی ۷۵ میلی‌متر معرفی شده است.
+این عدد را نباید با قطر داخلی اندازه‌گیری‌شده همه مدل‌ها یکی دانست.
+</p>
+</details>
+
+<details>
+<summary>لوله نخدار ۴ اینچ سایز ۱۰۰ است یا ۱۱۰؟</summary>
+<p>
+در جدول ارسالی، ۴ اینچ معادل اسمی ۱۰۰ و ۴٫۵ اینچ معادل اسمی ۱۱۰ معرفی شده‌اند.
+هنگام خرید اتصال، سایز همان محصول را کنترل کنید.
+</p>
+</details>
+
+<details>
+<summary>۶ اینچ چند میلی‌متر در نظر گرفته می‌شود؟</summary>
+<p>
+در جدول ارسالی، ۶ اینچ با سایز اسمی ۱۵۰ میلی‌متر معرفی شده است.
+قطر داخلی واقعی می‌تواند بسته به ساختار محصول متفاوت باشد.
+</p>
+</details>
+
+<details>
+<summary>۸ اینچ همان سایز ۲۰۰ است؟</summary>
+<p>
+در خانواده محصول مورد بررسی، بله؛ ۸ اینچ با نام سایز ۲۰۰ عرضه می‌شود.
+اما این یک نام اسمی است و نباید به‌عنوان اندازه‌گیری دقیق قطر داخلی تفسیر شود.
+</p>
+</details>
+
+<details>
+<summary>برای زمین بزرگ‌تر حتماً باید لوله بزرگ‌تر بخرم؟</summary>
+<p>
+خیر. مساحت به‌تنهایی تعیین‌کننده نیست. دبی هم‌زمان، طول مسیر،
+اختلاف ارتفاع، فشار و آرایش زون‌ها تعیین‌کننده‌تر هستند.
+</p>
+</details>
+
+<details>
+<summary>آیا سایز بزرگ‌تر همیشه افت فشار کمتری دارد؟</summary>
+<p>
+برای دبی و شرایط مشابه، افزایش قطر داخلی معمولاً سرعت و افت اصطکاک را کاهش می‌دهد؛
+اما طراحی نهایی باید هزینه، فشار، اتصالات و شرایط واقعی شبکه را هم در نظر بگیرد.
+</p>
+</details>
+
+</div>
+
+</section>
+
+
+<section class="lf-size-cta">
+
+<h2>برای انتخاب قطر، چهار عدد را قبل از سفارش آماده کنید</h2>
+
+<p>
+دبی آب، طول مسیر، اختلاف ارتفاع و فشار واقعی ورودی را مشخص کنید.
+اگر تعداد انشعابات و نوع مصرف نیز معلوم باشد، انتخاب بین سایزهای مختلف
+بسیار دقیق‌تر می‌شود و احتمال خرید لوله یا اتصالات نامتناسب کاهش پیدا می‌کند.
+</p>
+
+</section>
+
+
+<section class="lf-size-source">
+
+<h2>منابع و روش بررسی</h2>
+
+<p>
+جدول سایز و فشار ابتدای مقاله از تصویر فنی ارائه‌شده برای تهیه این راهنما استخراج شده است.
+مشخصات هر کالای قابل خرید باید با اطلاعات همان صفحه محصول و چاپ روی رول کنترل شود.
+</p>
+
+<ul>
+
+<li>
+NIST — SI Units: Length<br>
+<a href="https://www.nist.gov/pml/owm/si-units-length" target="_blank" rel="noopener">
+تعریف دقیق اینچ و میلی‌متر
+</a>
+</li>
+
+<li>
+Utah State University Extension — Irrigation Water Flow Measurement<br>
+<a href="https://extension.usu.edu/irrigation/research/accurate-irrigation-water-flow-pipes" target="_blank" rel="noopener">
+دبی، سرعت و قطر داخلی
+</a>
+</li>
+
+<li>
+Oklahoma State University — Irrigation Pump System Testing<br>
+<a href="https://extension.okstate.edu/fact-sheets/irrigation-pump-system-testing" target="_blank" rel="noopener">
+افت فشار، طول و قطر خط
+</a>
+</li>
+
+<li>
+Kuriyama — نمونه مشخصات واقعی ID لوله Layflat<br>
+<a href="https://products.kuriyama.com/item/water-discharge-hoses/0-psi-epdm-layflat-water-discharge-hoses-1/t253aa250x100" target="_blank" rel="noopener">
+نمونه اختلاف سایز اسمی و قطر واقعی
+</a>
+</li>
+
+</ul>
+
+<p>
+<strong>تهیه و تدوین:</strong> تیم محتوای کشاورز بیست<br>
+<strong>تاریخ بررسی منابع:</strong> ۱۷ مرداد ۱۴۰۵ / ۸ اوت ۲۰۲۶
+</p>
+
+</section>
+
+</article>
+<!-- /wp:html -->
