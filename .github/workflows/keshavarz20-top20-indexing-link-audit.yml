@@ -25,6 +25,7 @@ jobs:
           from pathlib import Path
           from urllib.parse import urlsplit,urlunsplit,quote,unquote
           from concurrent.futures import ThreadPoolExecutor,as_completed
+          from html.parser import HTMLParser
 
           urls = [
             'https://keshavarz20.com/product/آبپاش-آلومینیوم-تمام-دور-پایا/',
@@ -53,8 +54,21 @@ jobs:
               p=urlsplit(u)
               return urlunsplit((p.scheme,p.netloc,quote(unquote(p.path),safe="/%:@!$&'()*+,;=-._~"),quote(unquote(p.query),safe="=&%:@!$'()*+,;/?-._~"),''))
 
+          def normalized(u):
+              return unquote(safe(u)).lower().rstrip('/')
+
+          class Signals(HTMLParser):
+              def __init__(self):
+                  super().__init__(convert_charrefs=True);self.canonical='';self.noindex=False
+              def handle_starttag(self,tag,attrs):
+                  d={str(k).lower():v for k,v in attrs};t=tag.lower()
+                  if t=='link' and 'canonical' in str(d.get('rel','')).lower() and d.get('href'):
+                      self.canonical=d['href']
+                  if t=='meta' and str(d.get('name','')).lower()=='robots' and 'noindex' in str(d.get('content','')).lower():
+                      self.noindex=True
+
           def fetch(u):
-              req=urllib.request.Request(safe(u),headers={'User-Agent':'Mozilla/5.0 Keshavarz20-Link-Audit/1.0','Cache-Control':'no-cache'})
+              req=urllib.request.Request(safe(u),headers={'User-Agent':'Mozilla/5.0 Keshavarz20-Link-Audit/1.1','Cache-Control':'no-cache'})
               try:
                   with urllib.request.urlopen(req,timeout=35) as r:
                       return r.getcode(),r.read().decode('utf-8','replace'),r.geturl(),dict(r.headers)
@@ -66,22 +80,21 @@ jobs:
           def check(item):
               rank,u=item
               code,body,final,headers=fetch(u)
-              low=body.lower()
+              low=body.lower();sig=Signals()
+              try:sig.feed(body)
+              except Exception:pass
               title=''
               m=re.search(r'<title[^>]*>(.*?)</title>',body,re.I|re.S)
               if m:title=html.unescape(re.sub(r'<[^>]+>',' ',m.group(1))).strip()
-              canon=''
-              m=re.search(r'<link[^>]+rel=["\']canonical["\'][^>]+href=["\']([^"\']+)',body,re.I)
-              if not m:
-                  m=re.search(r'<link[^>]+href=["\']([^"\']+)["\'][^>]+rel=["\']canonical["\']',body,re.I)
-              if m:canon=html.unescape(m.group(1))
-              noindex=('noindex' in low) or ('noindex' in str(headers.get('X-Robots-Tag','')).lower())
+              noindex=sig.noindex or ('noindex' in str(headers.get('X-Robots-Tag','')).lower())
               product_schema=('"@type":"product"' in low or '"@type": "product"' in low)
+              redirected=normalized(u)!=normalized(final)
+              canonical_ok=bool(sig.canonical) and normalized(sig.canonical)==normalized(final)
               return {
-                'priority_rank':rank,'url':u,'http':code,'final_url':final,'redirected':safe(u).rstrip('/')!=final.rstrip('/'),
-                'title':title,'canonical':canon,'canonical_ok':bool(canon) and safe(canon).rstrip('/')==final.rstrip('/'),
+                'priority_rank':rank,'url':u,'http':code,'final_url':final,'redirected':redirected,
+                'title':title,'canonical':sig.canonical,'canonical_ok':canonical_ok,
                 'indexable':code==200 and not noindex,'product_schema':product_schema,
-                'eligible_for_internal_link':code==200 and not noindex and bool(canon)
+                'eligible_for_internal_link':code==200 and not noindex and canonical_ok and not redirected
               }
 
           rows=[]
@@ -95,6 +108,7 @@ jobs:
             'indexable':sum(r['indexable'] for r in rows),
             'canonical_ok':sum(r['canonical_ok'] for r in rows),
             'redirects':sum(r['redirected'] for r in rows),
+            'product_schema':sum(r['product_schema'] for r in rows),
             'eligible':sum(r['eligible_for_internal_link'] for r in rows),
             'rows':rows
           }
@@ -108,6 +122,10 @@ jobs:
           git config user.email 'actions@users.noreply.github.com'
           git add top20-indexing-link-audit-results/
           git commit -m 'seo: record top 20 indexing link audit' || exit 0
-          git fetch origin main
-          git rebase origin/main
-          git push origin HEAD:main
+          for attempt in 1 2 3 4; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((attempt * 2))
+          done
+          exit 1
