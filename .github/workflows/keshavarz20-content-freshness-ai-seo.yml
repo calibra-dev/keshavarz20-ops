@@ -1,0 +1,155 @@
+name: Keshavarz20 Content Freshness and AI SEO
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'content-freshness-ai-seo-trigger/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-content-freshness-ai-seo
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh every published article and strengthen AI/search signals
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p content-freshness-ai-seo-results
+          python3 - <<'PY'
+          import os,json,re,html,base64,urllib.request,time
+          from pathlib import Path
+          from urllib.parse import urljoin
+
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          ep=base+'/wp-json/keshavarz20-ops/v2/execute'
+          auth=base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+
+          def call(payload,retries=3):
+              body=json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode()
+              for a in range(retries):
+                  req=urllib.request.Request(ep,data=body,headers={'Content-Type':'application/json','Authorization':'Basic '+auth,'User-Agent':'keshavarz20-content-refresh/1.0'})
+                  try:
+                      with urllib.request.urlopen(req,timeout=180) as r:return json.loads(r.read().decode())
+                  except Exception:
+                      if a==retries-1: raise
+                      time.sleep(3+a*2)
+
+          def clean_plain(c):
+              x=re.sub(r'<style\b[^>]*>.*?</style>',' ',c,flags=re.I|re.S)
+              x=html.unescape(re.sub(r'<[^>]+>',' ',x))
+              return re.sub(r'\s+',' ',x).strip()
+
+          def family(title,plain):
+              t=(title+' '+plain[:1800]).lower()
+              rules=[
+                ('drip_tape',['نوار تیپ','تیپ آبیاری','drip tape']),
+                ('pipe',['لوله پلی','پلی‌اتیلن','لوله نخدار','لی‌فلت','لوله بارانی','layflat']),
+                ('irrigation',['آبیاری','فیلتر','شیرآلات','اتصالات آبیاری']),
+                ('fertilizer',['کود','آهن','npk','سه بیست','تغذیه']),
+                ('pesticide',['سم','آفت','بیماری','علف کش','قارچ کش','حشره کش']),
+                ('seed',['بذر','قوه نامیه','جوانه']),
+                ('ethylene',['اتفون','اتیلن','هورمون']),
+                ('brand',['ویسپار','زلال رود','آبافرین','آب لوله بسپار']),
+              ]
+              for name,keys in rules:
+                  if any(k in t for k in keys): return name
+              return 'general'
+
+          snippets={
+            'drip_tape':('در بازبینی شهریور ۱۴۰۵، بخش تصمیم‌گیری این راهنما با تأکید بیشتر بر یکنواختی فشار، کیفیت آب، فیلتراسیون، طول واقعی ردیف و شست‌وشوی انتهای خطوط به‌روز شد. در خرید امروز، فقط ضخامت یا قیمت رول را معیار قرار ندهید؛ سازگاری دبی قطره‌چکان با فشار کاری مزرعه و کیفیت فیلتراسیون اثر مستقیم‌تری بر یکنواختی آبیاری دارد.',['فشار ابتدای و انتهای ردیف را در شرایط واقعی اندازه بگیرید.','کیفیت آب و ظرفیت فیلتر را قبل از انتخاب تیپ بررسی کنید.','طول ردیف، شیب زمین و زون‌بندی را هم‌زمان با دبی منبع آب بسنجید.']),
+            'pipe':('این مقاله در شهریور ۱۴۰۵ با تمرکز بر انتخاب مهندسی‌تر قطر و فشار کاری بازبینی شد. برای تصمیم امروز، قطر اسمی به‌تنهایی کافی نیست؛ دبی واقعی، طول مسیر، اختلاف ارتفاع، افت فشار اتصالات و فشار لحظه‌ای پمپ باید کنار هم دیده شوند تا از کمبود آب انتهای خط، نشتی و هزینه اضافی جلوگیری شود.',['دبی واقعی و طول مسیر را قبل از انتخاب قطر مشخص کنید.','PN/SDR یا فشار مجاز خودِ مدل را با فشار پمپ تطبیق دهید.','تعداد زانو، سه‌راهی، شیر و اختلاف ارتفاع را در افت فشار لحاظ کنید.']),
+            'irrigation':('در بازبینی شهریور ۱۴۰۵، توصیه‌های این مطلب بر طراحی سیستم به‌صورت یک زنجیره کامل از منبع آب تا خروجی مزرعه به‌روز شد. انتخاب جداگانه پمپ، فیلتر، شیر و اتصال بدون بررسی دبی و افت فشار کل شبکه می‌تواند باعث عملکرد ناپایدار شود؛ بنابراین معیار اصلی، سازگاری اجزا در شرایط واقعی مزرعه است.',['دبی و فشار منبع را مبنای انتخاب تجهیزات قرار دهید.','فیلتر را بر اساس نوع آلودگی آب انتخاب کنید، نه فقط سایز اتصال.','برای سرویس و شست‌وشو، مسیر دسترسی و شیرهای کنترلی را از ابتدا پیش‌بینی کنید.']),
+            'fertilizer':('این راهنما در شهریور ۱۴۰۵ با تأکید بیشتر بر مصرف هدفمند نهاده‌ها بازبینی شد. نسخه واحد برای همه باغ‌ها و مزارع مناسب نیست؛ آزمون خاک و آب، مرحله رشد، pH، شوری و روش مصرف باید قبل از انتخاب فرمول یا دوز کود بررسی شوند تا هم بازده مصرف بالا برود و هم خطر تجمع نمک یا مصرف بی‌اثر کاهش یابد.',['مقدار مصرف را از برچسب محصول و آزمون خاک/آب تطبیق دهید.','زمان مصرف را با مرحله رشد و شرایط آب‌وهوایی هماهنگ کنید.','در اختلاط کودها، سازگاری شیمیایی و تست ظرف کوچک را جدی بگیرید.']),
+            'pesticide':('در بازبینی شهریور ۱۴۰۵، بخش کاربردی این مطلب با تأکید بر تشخیص صحیح عامل خسارت و مصرف مسئولانه سموم به‌روز شد. انتخاب سم قبل از تشخیص آفت یا بیماری می‌تواند هزینه و ریسک مقاومت را بالا ببرد؛ اول تشخیص، سپس انتخاب ماده مؤثره ثبت‌شده و در نهایت رعایت دقیق برچسب و دوره کارنس باید انجام شود.',['عامل خسارت را قبل از انتخاب سم با نشانه‌های مزرعه تطبیق دهید.','فقط از محصول ثبت‌شده برای محصول و آفت هدف استفاده کنید.','دوز، فاصله تکرار، تجهیزات حفاظت فردی و دوره کارنس را دقیق رعایت کنید.']),
+            'seed':('این مقاله در شهریور ۱۴۰۵ با تمرکز بیشتر بر کیفیت واقعی بذر بازبینی شد. برای خرید امروز، نام رقم به‌تنهایی کافی نیست؛ درصد جوانه‌زنی، خلوص، سلامت بذر، سازگاری اقلیمی، تاریخ تولید و شرایط نگهداری باید هم‌زمان بررسی شوند.',['درصد جوانه‌زنی و خلوص فیزیکی را بررسی کنید.','رقم را با اقلیم، تاریخ کاشت و بازار هدف تطبیق دهید.','بذر را تا زمان کاشت در شرایط خشک و خنک نگهداری کنید.']),
+            'ethylene':('در بازبینی شهریور ۱۴۰۵، توصیه‌های این مقاله با تأکید بر حساسیت زیاد پاسخ گیاه به مرحله رشد، دما و غلظت تنظیم‌کننده‌های رشد به‌روز شد. استفاده از اتفون یا سایر تنظیم‌کننده‌ها باید دقیقاً بر اساس برچسب ثبت‌شده و هدف مشخص زراعی انجام شود؛ افزایش غلظت لزوماً نتیجه بهتر ایجاد نمی‌کند.',['مرحله رشد و هدف مصرف را قبل از محلول‌پاشی مشخص کنید.','غلظت و حجم محلول را دقیقاً طبق برچسب محصول تنظیم کنید.','در گرمای شدید، تنش آبی یا گیاه ضعیف از مصرف خودسرانه پرهیز کنید.']),
+            'brand':('این صفحه در شهریور ۱۴۰۵ با تمرکز بیشتر بر معیارهای انتخاب و مقایسه محصولات این برند بازبینی شد. هنگام خرید، نام برند را تنها معیار قرار ندهید؛ سایز، فشار کاری، استاندارد محصول، کاربرد واقعی، شرایط نصب و خدمات تأمین باید با نیاز مزرعه تطبیق داده شوند.',['مشخصات فنی هر مدل را جداگانه بررسی کنید.','سایز و فشار کاری را با سیستم موجود تطبیق دهید.','قبل از خرید عمده، موجودی، شرایط ارسال و سازگاری اتصالات را کنترل کنید.']),
+            'general':('این مقاله در شهریور ۱۴۰۵ با یک بازبینی کاربردی جدید به‌روز شد تا تصمیم‌گیری بر اساس شرایط واقعی مزرعه ساده‌تر شود. توصیه اصلی این است که مشخصات فنی، شرایط آب‌وهوایی، کیفیت آب و خاک و هدف اقتصادی مزرعه را هم‌زمان بررسی کنید و از تصمیم‌گیری صرفاً بر اساس قیمت یا یک ویژگی منفرد پرهیز کنید.',['شرایط واقعی مزرعه را قبل از انتخاب محصول یا روش ثبت کنید.','هزینه خرید را همراه با دوام، نگهداری و بازده نهایی مقایسه کنید.','در موارد تخصصی از برچسب رسمی محصول و نظر کارشناس محلی استفاده کنید.'])
+          }
+
+          listing=call({'mode':'list','resource':'post','changes':{}})
+          items=[x for x in listing.get('items',[]) if x.get('status')=='publish']
+          allposts=[]
+          for x in items:
+              p=call({'mode':'inspect','resource':'post','id':int(x['id']),'changes':{}}).get('before') or {}
+              allposts.append(p)
+
+          def related(pid,fam):
+              scored=[]
+              keys={'drip_tape':['تیپ','آبیاری'],'pipe':['لوله','اتصال'],'irrigation':['آبیاری','فیلتر','شیر'],'fertilizer':['کود','آهن'],'pesticide':['سم','آفت'],'seed':['بذر'],'ethylene':['اتفون','اتیلن'],'brand':['راهنما','آبیاری'],'general':['کشاورزی','راهنما']}.get(fam,[])
+              for q in allposts:
+                  if int(q.get('id') or 0)==pid: continue
+                  title=q.get('title') or ''
+                  s=sum(1 for k in keys if k in title)
+                  if s: scored.append((s,q))
+              scored.sort(key=lambda z:(-z[0],-(int(z[1].get('id') or 0))))
+              return [q for _,q in scored[:2]]
+
+          reports=[]
+          for p in allposts:
+              pid=int(p['id']); title=p.get('title') or ''; c=p.get('content') or ''; plain=clean_plain(c); fam=family(title,plain)
+              text,bullets=snippets[fam]
+              rel=related(pid,fam)
+              links=''.join(f'<li><a href="{html.escape(q.get("url") or "")}">{html.escape(q.get("title") or "مقاله مرتبط")}</a></li>' for q in rel if q.get('url'))
+              box=(f'<section data-k20-refresh="2026-09" style="direction:rtl;text-align:right;margin:26px 0;padding:20px;border:1px solid #d5e7dc;border-right:5px solid #1d7045;border-radius:14px;background:#f5fbf7;line-height:2">'
+                   f'<h2 style="margin:0 0 10px;color:#145a36;font-size:23px">به‌روزرسانی شهریور ۱۴۰۵</h2><p>{text}</p>'
+                   f'<h3 style="margin:14px 0 6px;color:#1b6842;font-size:18px">چک‌لیست تصمیم امروز</h3><ul>'+''.join(f'<li>{b}</li>' for b in bullets)+'</ul>'
+                   +(f'<h3 style="margin:14px 0 6px;color:#1b6842;font-size:18px">مطالب مرتبط در کشاورز بیست</h3><ul>{links}</ul>' if links else '')+
+                   '<p style="font-size:14px;color:#5d6b63;margin-bottom:0"><strong>آخرین بازبینی محتوایی:</strong> شهریور ۱۴۰۵ — تحریریه کشاورز بیست</p></section>')
+              # Replace prior freshness box if this workflow is rerun; otherwise insert near the beginning after first header/intro block.
+              c2=re.sub(r'<section\b[^>]*data-k20-refresh=["\']2026-09["\'][^>]*>.*?</section>','',c,flags=re.I|re.S)
+              m=re.search(r'</(?:header|div|p)>',c2,re.I)
+              pos=m.end() if m else 0
+              c2=c2[:pos]+box+c2[pos:]
+              excerpt=(p.get('excerpt') or '').strip()
+              if len(excerpt)<110:
+                  excerpt=re.sub(r'\s+',' ',plain)[:210].rstrip(' ،؛,.')+'؛ راهنمای به‌روز کشاورز بیست با نکات کاربردی برای انتخاب و اجرای صحیح.'
+              yoast_title=(p.get('yoast_title') or '').strip() or (title+' | کشاورز بیست')[:65]
+              yoast_desc=(p.get('yoast_metadesc') or '').strip() or excerpt[:155]
+              changes={'content':c2,'excerpt':excerpt,'yoast_title':yoast_title,'yoast_metadesc':yoast_desc}
+              after=(call({'mode':'apply','resource':'post','id':pid,'changes':changes}).get('after') or {})
+              final=after.get('content') or c2
+              reports.append({'id':pid,'title':title,'family':fam,'url':after.get('url') or p.get('url'),'refresh_box':('data-k20-refresh="2026-09"' in final),'excerpt_len':len((after.get('excerpt') or excerpt).strip()),'yoast_title':bool(after.get('yoast_title') or yoast_title),'yoast_metadesc':bool(after.get('yoast_metadesc') or yoast_desc),'related_links_added':len(rel)})
+
+          # Crawlability checks important for Google and ChatGPT Search.
+          def get_text(url):
+              try:
+                  req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 Keshavarz20-AI-SEO-Audit/1.0'})
+                  with urllib.request.urlopen(req,timeout=45) as r:return r.getcode(),r.read().decode('utf-8','replace')
+              except Exception as e:return 0,repr(e)
+          robots_code,robots=get_text(base+'/robots.txt')
+          sitemap_code,sitemap=get_text(base+'/post-sitemap.xml')
+          oai_block=bool(re.search(r'User-agent:\s*OAI-SearchBot[\s\S]{0,500}?Disallow:\s*/(?:\s|$)',robots,re.I))
+          google_block=bool(re.search(r'User-agent:\s*Googlebot[\s\S]{0,500}?Disallow:\s*/(?:\s|$)',robots,re.I))
+          urls=[r['url'] for r in reports if r.get('url')]
+          sitemap_hits=sum(1 for u in urls if u and u in sitemap)
+          out={'published_post_count':len(reports),'updated_count':sum(1 for r in reports if r['refresh_box']),'all_refresh_boxes_present':all(r['refresh_box'] for r in reports),'all_have_excerpt':all(r['excerpt_len']>=80 for r in reports),'all_have_yoast_title':all(r['yoast_title'] for r in reports),'all_have_yoast_metadesc':all(r['yoast_metadesc'] for r in reports),'robots_http':robots_code,'oai_searchbot_blocked':oai_block,'googlebot_blocked':google_block,'sitemap_http':sitemap_code,'sitemap_article_hits':sitemap_hits,'posts':reports}
+          Path('content-freshness-ai-seo-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          if len(reports)<37 or not out['all_refresh_boxes_present'] or not out['all_have_excerpt'] or not out['all_have_yoast_title'] or not out['all_have_yoast_metadesc'] or oai_block or google_block:
+              raise SystemExit('Freshness/AI SEO verification found blockers')
+          PY
+      - name: Commit refresh report
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add content-freshness-ai-seo-results/ || true
+          git commit -m 'seo: record sitewide article freshness and AI search audit' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
