@@ -1,0 +1,6 @@
+{
+  "batch_path": "k21-batches/2026-09-03-p376-p425-50products-k21.json",
+  "mode": "read-only",
+  "routing_version": "hardened-persian-arabic-v2",
+  "checks": ["resolve_50_unique_products", "live_title_and_url", "equipment_vs_agri_routing", "live_categories", "facts_preview"]
+}
