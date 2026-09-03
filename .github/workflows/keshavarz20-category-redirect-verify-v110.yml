@@ -1,0 +1,199 @@
+name: Keshavarz20 Category Redirect Verify V110
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'category-redirect-verify-v110-trigger/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-category-redirect-verify-v110
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Verify helper, redirects, noindex and sitemap
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p category-redirect-verify-v110-results
+          python3 - <<'PY'
+          import os, json, re, base64, urllib.request, urllib.error, html
+          from urllib.parse import quote, unquote, urljoin, urlsplit, urlunsplit
+          from pathlib import Path
+
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  return None
+
+          no_redirect_opener=urllib.request.build_opener(NoRedirect)
+
+          def request(url, authz=False, follow=True, method='GET'):
+              headers={
+                  'User-Agent':'Keshavarz20-Category-Redirect-Verify/1.1.0',
+                  'Cache-Control':'no-cache',
+                  'Pragma':'no-cache',
+                  'Accept':'*/*',
+              }
+              if authz:
+                  headers['Authorization']=auth
+              req=urllib.request.Request(url,headers=headers,method=method)
+              opener=urllib.request.urlopen if follow else no_redirect_opener.open
+              try:
+                  with opener(req,timeout=90) as r:
+                      return r.getcode(),r.read().decode('utf-8','replace'),dict(r.headers),r.geturl()
+              except urllib.error.HTTPError as e:
+                  return e.code,e.read().decode('utf-8','replace'),dict(e.headers),url
+
+          def normalize_url(u):
+              if not u: return ''
+              p=urlsplit(html.unescape(u))
+              path=unquote(p.path).rstrip('/')+'/'
+              return urlunsplit((p.scheme.lower(),p.netloc.lower(),path,'',''))
+
+          def canonical_from(body):
+              m=(re.search(r'<link[^>]+rel=["\']canonical["\'][^>]+href=["\']([^"\']+)',body,re.I)
+                 or re.search(r'<link[^>]+href=["\']([^"\']+)["\'][^>]+rel=["\']canonical["\']',body,re.I))
+              return html.unescape(m.group(1)).strip() if m else ''
+
+          def robots_from(body,headers):
+              meta=' '.join(re.findall(r'<meta[^>]+name=["\']robots["\'][^>]*>',body,re.I))
+              return meta+' '+str(headers.get('X-Robots-Tag',''))
+
+          # Authenticated helper health.
+          hcode,hbody,_,_=request(base+'/wp-json/keshavarz20-category-noindex/v1/health',authz=True)
+          try: health=json.loads(hbody)
+          except Exception: health={'raw':hbody[:1000]}
+
+          redirect_rows=[]
+          for item in health.get('legacy_redirects') or []:
+              source_path=item.get('source_path') or ''
+              target=item.get('target_url') or ''
+              encoded_path=quote(source_path,safe='/')
+              source_url=base+encoded_path+'/?verify=20260904'
+
+              scode,sbody,sheaders,seffective=request(source_url,follow=False)
+              location=sheaders.get('Location') or sheaders.get('location') or ''
+              resolved=urljoin(source_url,location) if location else ''
+
+              tcode,tbody,theaders,tfinal=request(resolved or target,follow=True)
+              tcanonical=canonical_from(tbody)
+              trobots=robots_from(tbody,theaders)
+              tnoindex='noindex' in trobots.lower()
+
+              row={
+                  'source_path':source_path,
+                  'source_url':source_url,
+                  'source_http':scode,
+                  'location':location,
+                  'resolved_location':resolved,
+                  'expected_target_term_id':item.get('target_term_id'),
+                  'expected_target_url':target,
+                  'target_http':tcode,
+                  'target_final_url':tfinal,
+                  'target_canonical':tcanonical,
+                  'target_noindex':tnoindex,
+              }
+              row['pass']=(
+                  scode==301
+                  and normalize_url(resolved)==normalize_url(target)
+                  and tcode==200
+                  and normalize_url(tfinal)==normalize_url(target)
+                  and normalize_url(tcanonical)==normalize_url(target)
+                  and not tnoindex
+              )
+              redirect_rows.append(row)
+
+          # Empty helper category ID 824: must be noindex and absent from product_cat sitemap.
+          cat824=base+'/product-category/%D8%AF%D8%B3%D8%AA%D9%87-%D8%A8%D9%86%D8%AF%DB%8C/'
+          pcode,pbody,pheaders,pfinal=request(cat824+'?verify=20260904')
+          robots=robots_from(pbody,pheaders)
+          noindex='noindex' in robots.lower()
+          canonical824=canonical_from(pbody)
+
+          smcode,smbody,_,_=request(base+'/product_cat-sitemap.xml?verify=20260904')
+          locs=re.findall(r'<loc>(.*?)</loc>',smbody,re.I|re.S)
+          norm_locs={normalize_url(x) for x in locs}
+          in_sitemap_824=normalize_url(cat824) in norm_locs
+
+          targets_in_sitemap=[]
+          for item in health.get('legacy_redirects') or []:
+              target=item.get('target_url') or ''
+              targets_in_sitemap.append({
+                  'term_id':item.get('target_term_id'),
+                  'url':target,
+                  'in_sitemap':normalize_url(target) in norm_locs,
+              })
+
+          report={
+              'health_http':hcode,
+              'health':health,
+              'redirects':redirect_rows,
+              'category_824':{
+                  'http':pcode,
+                  'final_url':pfinal,
+                  'robots':robots,
+                  'noindex':noindex,
+                  'canonical':canonical824,
+                  'in_sitemap':in_sitemap_824,
+              },
+              'sitemap_http':smcode,
+              'sitemap_url_count':len(locs),
+              'redirect_targets_in_sitemap':targets_in_sitemap,
+          }
+          report['pass']=(
+              hcode==200
+              and health.get('ok') is True
+              and health.get('version')=='1.1.0'
+              and health.get('active_guard') is True
+              and health.get('legacy_redirect_action_registered') is True
+              and len(redirect_rows)==2
+              and all(r.get('pass') for r in redirect_rows)
+              and pcode==200
+              and noindex
+              and smcode==200
+              and not in_sitemap_824
+              and all(x.get('in_sitemap') for x in targets_in_sitemap)
+          )
+
+          Path('category-redirect-verify-v110-results/2026-09-04.json').write_text(
+              json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8'
+          )
+          if not report['pass']:
+              raise SystemExit('redirect/noindex verification failed; see report')
+          PY
+
+      - name: Commit report conflict-safe
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- category-redirect-verify-v110-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add category-redirect-verify-v110-results/
+          git commit -m 'seo: record category redirect v1.1.0 verification' || exit 0
+          for i in 1 2 3; do
+            git fetch origin main
+            if git rebase origin/main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort || true
+            sleep $((i*2))
+          done
+          exit 1
