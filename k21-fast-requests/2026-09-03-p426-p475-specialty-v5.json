@@ -1,0 +1,12 @@
+{
+  "batch_path": "k21-batches/2026-09-03-p426-p475-50products-k21.json",
+  "result_dir": "k21-fast-results/2026-09-03-p426-p475-50products-k21",
+  "expected_count": 50,
+  "preflight_path": "k21-preflight-results/2026-09-03-p426-p475-50products-k21/summary.json",
+  "preflight_run_id": 33736186504,
+  "preflight_ok": true,
+  "route_counts_match": true,
+  "routing_version": "fertilizer-seed-pesticide-equipment-v5-strict",
+  "resolver_mode": "preflight-snapshot-plus-live-chunk-check",
+  "scope": "Write only after strict 50/50 preflight: 28 agronomic inputs, 1 irrigation equipment product, 19 seeds and 2 pesticides. Preserve title, URL, price, stock and status. Fertilizer content must not guess dose or compatibility; seed content must not guess germination, purity, treatment, yield, resistance or sowing rate; pesticide content must not guess dose, target crop/pest, registration, PHI/REI, mixing, efficacy or PPE. Run live QA after every product."
+}
