@@ -1,0 +1,1365 @@
+{
+  "ok": true,
+  "requested": 50,
+  "processed": 50,
+  "passed": 50,
+  "errors": [],
+  "catalog_products_scanned": 677,
+  "cloned_for_shared_attachment": 0,
+  "updated_in_place_unique_attachment": 50,
+  "full_metadata_verified": 50,
+  "stable_alt_verified": 50,
+  "protected_fields_verified": 50,
+  "products": [
+    {
+      "priority": 426,
+      "id": 142797,
+      "title": "کود پتاسیم ولگرو رد (WELGRO-RED)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85-%d9%88%d9%84%da%af%d8%b1%d9%88-%d8%b1%d8%af-welgro-red/",
+      "original_attachment": 142799,
+      "final_attachment": 142799,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود پتاسیم ولگرو رد (WELGRO-RED)",
+        "title": "کود پتاسیم ولگرو رد (WELGRO-RED)",
+        "caption": "تصویر اصلی کود پتاسیم ولگرو رد (WELGRO-RED) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود پتاسیم ولگرو رد (WELGRO-RED) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 427,
+      "id": 142960,
+      "title": "کود پودری سه گانه Fe Zn Mn شنژن (Shenzhen)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%b3%d9%87-%da%af%d8%a7%d9%86%d9%87-fe-zn-mn-%d8%b4%d9%86%da%98%d9%86-shenzhen/",
+      "original_attachment": 142961,
+      "final_attachment": 142961,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود پودری سه گانه Fe Zn Mn شنژن (Shenzhen)",
+        "title": "کود پودری سه گانه Fe Zn Mn شنژن (Shenzhen)",
+        "caption": "تصویر اصلی کود پودری سه گانه Fe Zn Mn شنژن (Shenzhen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود پودری سه گانه Fe Zn Mn شنژن (Shenzhen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 428,
+      "id": 140221,
+      "title": "کود پودری فرتینوکس 10-50-10 پلاس (فسفر بالا) بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b3-10-50-10-%d9%be%d9%84%d8%a7%d8%b3-%d9%81%d8%b3%d9%81%d8%b1-%d8%a8%d8%a7%d9%84%d8%a7-%d8%a8%d9%86/",
+      "original_attachment": 140246,
+      "final_attachment": 140246,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود پودری فرتینوکس 10-50-10 پلاس (فسفر بالا) بنیز",
+        "title": "کود پودری فرتینوکس 10-50-10 پلاس (فسفر بالا) بنیز",
+        "caption": "تصویر اصلی کود پودری فرتینوکس 10-50-10 پلاس (فسفر بالا) بنیز در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود پودری فرتینوکس 10-50-10 پلاس (فسفر بالا) بنیز در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 429,
+      "id": 140290,
+      "title": "کود پودری فرتینوکس 13-40-13 پلاس",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b3-13-40-13-%d9%be%d9%84%d8%a7%d8%b3/",
+      "original_attachment": 140295,
+      "final_attachment": 140295,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود پودری فرتینوکس 13-40-13 پلاس",
+        "title": "کود پودری فرتینوکس 13-40-13 پلاس",
+        "caption": "تصویر اصلی کود پودری فرتینوکس 13-40-13 پلاس در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود پودری فرتینوکس 13-40-13 پلاس در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 430,
+      "id": 140215,
+      "title": "کود پودری فرتینوکس 20-20-20 پلاس بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b3-20-20-20-%d9%be%d9%84%d8%a7%d8%b3-%d8%a8%d9%86%db%8c%d8%b2/",
+      "original_attachment": 140255,
+      "final_attachment": 140255,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود پودری فرتینوکس 20-20-20 پلاس بنیز",
+        "title": "کود پودری فرتینوکس 20-20-20 پلاس بنیز",
+        "caption": "تصویر اصلی کود پودری فرتینوکس 20-20-20 پلاس بنیز در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود پودری فرتینوکس 20-20-20 پلاس بنیز در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 431,
+      "id": 140216,
+      "title": "کود پودری فرتینوکس 30-05-15 (پتاس بالا) بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b3-30-05-15-%d9%be%d8%aa%d8%a7%d8%b3-%d8%a8%d8%a7%d9%84%d8%a7-%d8%a8%d9%86%db%8c%d8%b2/",
+      "original_attachment": 140254,
+      "final_attachment": 140254,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود پودری فرتینوکس 30-05-15 (پتاس بالا) بنیز",
+        "title": "کود پودری فرتینوکس 30-05-15 (پتاس بالا) بنیز",
+        "caption": "تصویر اصلی کود پودری فرتینوکس 30-05-15 (پتاس بالا) بنیز در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود پودری فرتینوکس 30-05-15 (پتاس بالا) بنیز در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 432,
+      "id": 140217,
+      "title": "کود پودری فرتینوکس 30-08-18 پلاس (پتاس بالا) بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b3-30-08-18-%d9%be%d9%84%d8%a7%d8%b3-%d9%be%d8%aa%d8%a7%d8%b3-%d8%a8%d8%a7%d9%84%d8%a7-%d8%a8%d9%86/",
+      "original_attachment": 140253,
+      "final_attachment": 140253,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود پودری فرتینوکس 30-08-18 پلاس (پتاس بالا) بنیز",
+        "title": "کود پودری فرتینوکس 30-08-18 پلاس (پتاس بالا) بنیز",
+        "caption": "تصویر اصلی کود پودری فرتینوکس 30-08-18 پلاس (پتاس بالا) بنیز در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود پودری فرتینوکس 30-08-18 پلاس (پتاس بالا) بنیز در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 433,
+      "id": 140305,
+      "title": "کود پودری فرتینوکس 36-12-12",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b3-36-12-12/",
+      "original_attachment": 140307,
+      "final_attachment": 140307,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود پودری فرتینوکس 36-12-12",
+        "title": "کود پودری فرتینوکس 36-12-12",
+        "caption": "تصویر اصلی کود پودری فرتینوکس 36-12-12 در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود پودری فرتینوکس 36-12-12 در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 434,
+      "id": 140289,
+      "title": "کود پودری فرتینوکس 44-04-10 پلاس",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b3-44-04-10-%d9%be%d9%84%d8%a7%d8%b3/",
+      "original_attachment": 140298,
+      "final_attachment": 140298,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود پودری فرتینوکس 44-04-10 پلاس",
+        "title": "کود پودری فرتینوکس 44-04-10 پلاس",
+        "caption": "تصویر اصلی کود پودری فرتینوکس 44-04-10 پلاس در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود پودری فرتینوکس 44-04-10 پلاس در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 435,
+      "id": 140302,
+      "title": "کود پودری فرتینوکس51-0-0 (سولفات پتاسیم)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b351-0-0-%d8%b3%d9%88%d9%84%d9%81%d8%a7%d8%aa-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85/",
+      "original_attachment": 140310,
+      "final_attachment": 140310,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود پودری فرتینوکس51-0-0 (سولفات پتاسیم)",
+        "title": "کود پودری فرتینوکس51-0-0 (سولفات پتاسیم)",
+        "caption": "تصویر اصلی کود پودری فرتینوکس51-0-0 (سولفات پتاسیم) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود پودری فرتینوکس51-0-0 (سولفات پتاسیم) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 436,
+      "id": 142940,
+      "title": "کود پودری هیومیک اسید بلونا | BELLONA",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona/",
+      "original_attachment": 142941,
+      "final_attachment": 142941,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود پودری هیومیک اسید بلونا | BELLONA",
+        "title": "کود پودری هیومیک اسید بلونا | BELLONA",
+        "caption": "تصویر اصلی کود پودری هیومیک اسید بلونا | BELLONA در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود پودری هیومیک اسید بلونا | BELLONA در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 437,
+      "id": 143041,
+      "title": "کود کا ۵۰ (K50) مایع بیدار رشد 1 لیتری",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%da%a9%d8%a7-%db%b5%db%b0-k50-%d9%85%d8%a7%db%8c%d8%b9-%d8%a8%db%8c%d8%af%d8%a7%d8%b1-%d8%b1%d8%b4%d8%af-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "original_attachment": 143043,
+      "final_attachment": 143043,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود کا ۵۰ (K50) مایع بیدار رشد 1 لیتری",
+        "title": "کود کا ۵۰ (K50) مایع بیدار رشد 1 لیتری",
+        "caption": "تصویر اصلی کود کا ۵۰ (K50) مایع بیدار رشد 1 لیتری در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود کا ۵۰ (K50) مایع بیدار رشد 1 لیتری در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 438,
+      "id": 142923,
+      "title": "کود کامل NPK 20-20-20 بلونا 10 کیلویی (20-20-20 BELLONA)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%da%a9%d8%a7%d9%85%d9%84-20-20-20-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona/",
+      "original_attachment": 142924,
+      "final_attachment": 142924,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود کامل NPK 20-20-20 بلونا 10 کیلویی (20-20-20 BELLONA)",
+        "title": "کود کامل NPK 20-20-20 بلونا 10 کیلویی (20-20-20 BELLONA)",
+        "caption": "تصویر اصلی کود کامل NPK 20-20-20 بلونا 10 کیلویی (20-20-20 BELLONA) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود کامل NPK 20-20-20 بلونا 10 کیلویی (20-20-20 BELLONA) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 439,
+      "id": 140940,
+      "title": "کود مایع کلات آهن اف ای 8 روم هلند 1 لیتری (Fe8 Room)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%da%a9%d9%84%d8%a7%d8%aa-%d8%a2%d9%87%d9%86-8-room/",
+      "original_attachment": 140976,
+      "final_attachment": 140976,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع کلات آهن اف ای 8 روم هلند 1 لیتری (Fe8 Room)",
+        "title": "کود مایع کلات آهن اف ای 8 روم هلند 1 لیتری (Fe8 Room)",
+        "caption": "تصویر اصلی کود مایع کلات آهن اف ای 8 روم هلند 1 لیتری (Fe8 Room) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع کلات آهن اف ای 8 روم هلند 1 لیتری (Fe8 Room) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 440,
+      "id": 140943,
+      "title": "کود مایع کلات بور 14 روم هلند 1 لیتری (B14 Room)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%da%a9%d9%84%d8%a7%d8%aa-%d8%a8%d9%88%d8%b1-14-room-%d9%82%d9%88%d8%b7%db%8c-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "original_attachment": 140972,
+      "final_attachment": 140972,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع کلات بور 14 روم هلند 1 لیتری (B14 Room)",
+        "title": "کود مایع کلات بور 14 روم هلند 1 لیتری (B14 Room)",
+        "caption": "تصویر اصلی کود مایع کلات بور 14 روم هلند 1 لیتری (B14 Room) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع کلات بور 14 روم هلند 1 لیتری (B14 Room) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 441,
+      "id": 140942,
+      "title": "کود مایع کلات روی 11 روم هلند (Zn11 Room)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%da%a9%d9%84%d8%a7%d8%aa-%d8%b1%d9%88%db%8c-11-room/",
+      "original_attachment": 140974,
+      "final_attachment": 140974,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع کلات روی 11 روم هلند (Zn11 Room)",
+        "title": "کود مایع کلات روی 11 روم هلند (Zn11 Room)",
+        "caption": "تصویر اصلی کود مایع کلات روی 11 روم هلند (Zn11 Room) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع کلات روی 11 روم هلند (Zn11 Room) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 442,
+      "id": 143037,
+      "title": "کود کلات روی (ZINC) مایع 7% بیدار رشد 1 لیتری",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%da%a9%d9%84%d8%a7%d8%aa-%d8%b1%d9%88%db%8c-zinc-%d9%85%d8%a7%db%8c%d8%b9-7-%d8%a8%db%8c%d8%af%d8%a7%d8%b1-%d8%b1%d8%b4%d8%af-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "original_attachment": 143038,
+      "final_attachment": 143038,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود کلات روی (ZINC) مایع 7% بیدار رشد 1 لیتری",
+        "title": "کود کلات روی (ZINC) مایع 7% بیدار رشد 1 لیتری",
+        "caption": "تصویر اصلی کود کلات روی (ZINC) مایع 7% بیدار رشد 1 لیتری در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود کلات روی (ZINC) مایع 7% بیدار رشد 1 لیتری در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 443,
+      "id": 140941,
+      "title": "کود مایع کلات منگنز 8 روم هلند 1 لیتری (Mn8 Room)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%da%a9%d9%84%d8%a7%d8%aa-%d9%85%d9%86%da%af%d9%86%d8%b2-8-%d9%85%db%8c%d9%86%db%8c-room/",
+      "original_attachment": 140975,
+      "final_attachment": 140975,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع کلات منگنز 8 روم هلند 1 لیتری (Mn8 Room)",
+        "title": "کود مایع کلات منگنز 8 روم هلند 1 لیتری (Mn8 Room)",
+        "caption": "تصویر اصلی کود مایع کلات منگنز 8 روم هلند 1 لیتری (Mn8 Room) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع کلات منگنز 8 روم هلند 1 لیتری (Mn8 Room) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 444,
+      "id": 142073,
+      "title": "کود کلات کلسیم ۳۴٪ ایکس گرین ۱ کیلوگرمی (Ca 34% XGreen)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%da%a9%d9%84%d8%a7%d8%aa-%da%a9%d9%84%d8%b3%db%8c%d9%85-34-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%b3%d8%a8%d8%b2%da%af%d9%84-1-%da%a9%db%8c%d9%84%d9%88%db%8c%db%8c-c/",
+      "original_attachment": 142074,
+      "final_attachment": 142074,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود کلات کلسیم ۳۴٪ ایکس گرین ۱ کیلوگرمی (Ca 34% XGreen)",
+        "title": "کود کلات کلسیم ۳۴٪ ایکس گرین ۱ کیلوگرمی (Ca 34% XGreen)",
+        "caption": "تصویر اصلی کود کلات کلسیم ۳۴٪ ایکس گرین ۱ کیلوگرمی (Ca 34% XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود کلات کلسیم ۳۴٪ ایکس گرین ۱ کیلوگرمی (Ca 34% XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 445,
+      "id": 141804,
+      "title": "کود مایع فسفیت پتاسیم کینگ ایکس گرین ۱ لیتری (King XGreen)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%da%a9%db%8c%d9%86%da%af-%d9%85%d8%a7%db%8c%d8%b9-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-king-xgree/",
+      "original_attachment": 141346,
+      "final_attachment": 141346,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع فسفیت پتاسیم کینگ ایکس گرین ۱ لیتری (King XGreen)",
+        "title": "کود مایع فسفیت پتاسیم کینگ ایکس گرین ۱ لیتری (King XGreen)",
+        "caption": "تصویر اصلی کود مایع فسفیت پتاسیم کینگ ایکس گرین ۱ لیتری (King XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع فسفیت پتاسیم کینگ ایکس گرین ۱ لیتری (King XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 446,
+      "id": 142851,
+      "title": "کود سولوپتاس یونی چم 25 کیلو ای امارات 50-0-0 (Uni Chem)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%db%8c%d9%88%d9%86%db%8c-%da%86%d9%85-%d8%a7%d9%85%d8%a7%d8%b1%d8%a7%d8%aa-50-0-0-uni-chem/",
+      "original_attachment": 142852,
+      "final_attachment": 142852,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود سولوپتاس یونی چم 25 کیلو ای امارات 50-0-0 (Uni Chem)",
+        "title": "کود سولوپتاس یونی چم 25 کیلو ای امارات 50-0-0 (Uni Chem)",
+        "caption": "تصویر اصلی کود سولوپتاس یونی چم 25 کیلو ای امارات 50-0-0 (Uni Chem) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود سولوپتاس یونی چم 25 کیلو ای امارات 50-0-0 (Uni Chem) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 447,
+      "id": 141030,
+      "title": "کود پودری ماکرو 10-52-10 روم هلند 10 کیلویی (macro Room 10-52-10+TE)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af10-52-10-room/",
+      "original_attachment": 141041,
+      "final_attachment": 141041,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود پودری ماکرو 10-52-10 روم هلند 10 کیلویی (macro Room 10-52-10+TE)",
+        "title": "کود پودری ماکرو 10-52-10 روم هلند 10 کیلویی (macro Room 10-52-10+TE)",
+        "caption": "تصویر اصلی کود پودری ماکرو 10-52-10 روم هلند 10 کیلویی (macro Room 10-52-10+TE) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود پودری ماکرو 10-52-10 روم هلند 10 کیلویی (macro Room 10-52-10+TE) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 448,
+      "id": 141222,
+      "title": "کود مایع کوئین ایکس گرین آمریکا 1 لیتری (Queen XGreen)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%db%8c%db%8c%d9%86-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-pk-0-40-80/",
+      "original_attachment": 141341,
+      "final_attachment": 141341,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع کوئین ایکس گرین آمریکا 1 لیتری (Queen XGreen)",
+        "title": "کود مایع کوئین ایکس گرین آمریکا 1 لیتری (Queen XGreen)",
+        "caption": "تصویر اصلی کود مایع کوئین ایکس گرین آمریکا 1 لیتری (Queen XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع کوئین ایکس گرین آمریکا 1 لیتری (Queen XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 449,
+      "id": 141218,
+      "title": "کود آمینوفسفیت پتاسیم کینگ گلد ایکس گرین ۱ لیتری (King Gold XGreen)",
+      "url": "https://keshavarz20.com/product/%da%a9%db%8c%d9%86%da%af-%da%af%d9%84%d8%af-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-king-gold-xgreen/",
+      "original_attachment": 141348,
+      "final_attachment": 141348,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود آمینوفسفیت پتاسیم کینگ گلد ایکس گرین ۱ لیتری (King Gold XGreen)",
+        "title": "کود آمینوفسفیت پتاسیم کینگ گلد ایکس گرین ۱ لیتری (King Gold XGreen)",
+        "caption": "تصویر اصلی کود آمینوفسفیت پتاسیم کینگ گلد ایکس گرین ۱ لیتری (King Gold XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود آمینوفسفیت پتاسیم کینگ گلد ایکس گرین ۱ لیتری (King Gold XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 450,
+      "id": 140781,
+      "title": "کود مایع پتاسیم و گوگرد گارد ۱ لیتری (Guard XGreen)",
+      "url": "https://keshavarz20.com/product/%da%af%d8%a7%d8%b1%d8%af-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "original_attachment": 140785,
+      "final_attachment": 140785,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع پتاسیم و گوگرد گارد ۱ لیتری (Guard XGreen)",
+        "title": "کود مایع پتاسیم و گوگرد گارد ۱ لیتری (Guard XGreen)",
+        "caption": "تصویر اصلی کود مایع پتاسیم و گوگرد گارد ۱ لیتری (Guard XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع پتاسیم و گوگرد گارد ۱ لیتری (Guard XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 451,
+      "id": 140735,
+      "title": "گرانول ۵-۵-۵ ایکس گرین",
+      "url": "https://keshavarz20.com/product/%da%af%d8%b1%d8%a7%d9%86%d9%88%d9%84-%db%b5-%db%b5-%db%b5-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "original_attachment": 140740,
+      "final_attachment": 140740,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول گرانول ۵-۵-۵ ایکس گرین",
+        "title": "گرانول ۵-۵-۵ ایکس گرین",
+        "caption": "تصویر اصلی گرانول ۵-۵-۵ ایکس گرین در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول گرانول ۵-۵-۵ ایکس گرین در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 452,
+      "id": 140937,
+      "title": "گوگرد سوسپانسیون 80 Room گالن 5 لیتری",
+      "url": "https://keshavarz20.com/product/%da%af%d9%88%da%af%d8%b1%d8%af-%d8%b3%d9%88%d8%b3%d9%be%d8%a7%d9%86%d8%b3%db%8c%d9%88%d9%86-80-room-%da%af%d8%a7%d9%84%d9%86-5-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "original_attachment": 140955,
+      "final_attachment": 140955,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول گوگرد سوسپانسیون 80 Room گالن 5 لیتری",
+        "title": "گوگرد سوسپانسیون 80 Room گالن 5 لیتری",
+        "caption": "تصویر اصلی گوگرد سوسپانسیون 80 Room گالن 5 لیتری در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول گوگرد سوسپانسیون 80 Room گالن 5 لیتری در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 453,
+      "id": 140938,
+      "title": "گوگرد پودری و گوگرد بنتونیت دار Room کیسه 25 کیلو گرمی",
+      "url": "https://keshavarz20.com/product/%da%af%d9%88%da%af%d8%b1%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%88-%da%af%d9%88%da%af%d8%b1%d8%af-%d8%a8%d9%86%d8%aa%d9%88%d9%86%db%8c%d8%aa-%d8%af%d8%a7%d8%b1-room-%da%a9%db%8c%d8%b3%d9%87-25/",
+      "original_attachment": 140951,
+      "final_attachment": 140951,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول گوگرد پودری و گوگرد بنتونیت دار Room کیسه 25 کیلو گرمی",
+        "title": "گوگرد پودری و گوگرد بنتونیت دار Room کیسه 25 کیلو گرمی",
+        "caption": "تصویر اصلی گوگرد پودری و گوگرد بنتونیت دار Room کیسه 25 کیلو گرمی در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول گوگرد پودری و گوگرد بنتونیت دار Room کیسه 25 کیلو گرمی در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 454,
+      "id": 140448,
+      "title": "بابلر قارچی بزرگ زلال رود",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%a7%d8%a8%d9%84%d8%b1-%d9%82%d8%a7%d8%b1%da%86%db%8c-%d8%a8%d8%b2%d8%b1%da%af-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
+      "original_attachment": 140449,
+      "final_attachment": 140449,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول بابلر قارچی بزرگ زلال رود",
+        "title": "بابلر قارچی بزرگ زلال رود",
+        "caption": "تصویر اصلی بابلر قارچی بزرگ زلال رود در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بابلر قارچی بزرگ زلال رود در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 455,
+      "id": 136179,
+      "title": "بذر گوجه افرا تايلند",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%a7%d9%81%d8%b1%d8%a7-%d8%aa%d8%a7%d9%8a%d9%84%d9%86%d8%af/",
+      "original_attachment": 139737,
+      "final_attachment": 139737,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول بذر گوجه افرا تايلند",
+        "title": "بذر گوجه افرا تايلند",
+        "caption": "تصویر اصلی بذر گوجه افرا تايلند در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بذر گوجه افرا تايلند در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 456,
+      "id": 136182,
+      "title": "بذر گوجه افرا پرو",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%a7%d9%81%d8%b1%d8%a7-%d9%be%d8%b1%d9%88/",
+      "original_attachment": 139736,
+      "final_attachment": 139736,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول بذر گوجه افرا پرو",
+        "title": "بذر گوجه افرا پرو",
+        "caption": "تصویر اصلی بذر گوجه افرا پرو در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بذر گوجه افرا پرو در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 457,
+      "id": 136346,
+      "title": "بذر گوجه اليسا تايلند",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%a7%d9%84%d9%8a%d8%b3%d8%a7-%d8%aa%d8%a7%d9%8a%d9%84%d9%86%d8%af/",
+      "original_attachment": 139675,
+      "final_attachment": 139675,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول بذر گوجه اليسا تايلند",
+        "title": "بذر گوجه اليسا تايلند",
+        "caption": "تصویر اصلی بذر گوجه اليسا تايلند در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بذر گوجه اليسا تايلند در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 458,
+      "id": 136172,
+      "title": "بذر گوجه تي دي",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%aa%d9%8a-%d8%af%d9%8a/",
+      "original_attachment": 139739,
+      "final_attachment": 139739,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول بذر گوجه تي دي",
+        "title": "بذر گوجه تي دي",
+        "caption": "تصویر اصلی بذر گوجه تي دي در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بذر گوجه تي دي در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 459,
+      "id": 136225,
+      "title": "بذر گوجه تيوا",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%aa%d9%8a%d9%88%d8%a7/",
+      "original_attachment": 139720,
+      "final_attachment": 139720,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول بذر گوجه تيوا",
+        "title": "بذر گوجه تيوا",
+        "caption": "تصویر اصلی بذر گوجه تيوا در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بذر گوجه تيوا در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 460,
+      "id": 136343,
+      "title": "بذر گوجه دورتا",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%af%d9%88%d8%b1%d8%aa%d8%a7/",
+      "original_attachment": 139676,
+      "final_attachment": 139676,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول بذر گوجه دورتا",
+        "title": "بذر گوجه دورتا",
+        "caption": "تصویر اصلی بذر گوجه دورتا در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بذر گوجه دورتا در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 461,
+      "id": 136185,
+      "title": "بذر گوجه سانسيد 6189",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%b3%d8%a7%d9%86%d8%b3%d9%8a%d8%af-6189/",
+      "original_attachment": 139735,
+      "final_attachment": 139735,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول بذر گوجه سانسيد 6189",
+        "title": "بذر گوجه سانسيد 6189",
+        "caption": "تصویر اصلی بذر گوجه سانسيد 6189 در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بذر گوجه سانسيد 6189 در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 462,
+      "id": 136234,
+      "title": "بذر گوجه سرين دنفلد",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%b3%d8%b1%d9%8a%d9%86-%d8%af%d9%86%d9%81%d9%84%d8%af/",
+      "original_attachment": 139717,
+      "final_attachment": 139717,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول بذر گوجه سرين دنفلد",
+        "title": "بذر گوجه سرين دنفلد",
+        "caption": "تصویر اصلی بذر گوجه سرين دنفلد در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بذر گوجه سرين دنفلد در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 463,
+      "id": 136258,
+      "title": "بذر گوجه سرين سينجينتا",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%b3%d8%b1%d9%8a%d9%86-%d8%b3%d9%8a%d9%86%d8%ac%d9%8a%d9%86%d8%aa%d8%a7/",
+      "original_attachment": 139709,
+      "final_attachment": 139709,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول بذر گوجه سرين سينجينتا",
+        "title": "بذر گوجه سرين سينجينتا",
+        "caption": "تصویر اصلی بذر گوجه سرين سينجينتا در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بذر گوجه سرين سينجينتا در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 464,
+      "id": 136278,
+      "title": "بذر گوجه سهند",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%b3%d9%87%d9%86%d8%af/",
+      "original_attachment": 139703,
+      "final_attachment": 139703,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول بذر گوجه سهند",
+        "title": "بذر گوجه سهند",
+        "caption": "تصویر اصلی بذر گوجه سهند در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بذر گوجه سهند در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 465,
+      "id": 136230,
+      "title": "بذر گوجه سيمينس 8320 قوطي هند",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%b3%d9%8a%d9%85%d9%8a%d9%86%d8%b3-8320-%d9%82%d9%88%d8%b7%d9%8a-%d9%87%d9%86%d8%af/",
+      "original_attachment": 139718,
+      "final_attachment": 139718,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول بذر گوجه سيمينس 8320 قوطي هند",
+        "title": "بذر گوجه سيمينس 8320 قوطي هند",
+        "caption": "تصویر اصلی بذر گوجه سيمينس 8320 قوطي هند در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بذر گوجه سيمينس 8320 قوطي هند در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 466,
+      "id": 136227,
+      "title": "بذر گوجه سيمينس 8320 پاكت هند",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%b3%d9%8a%d9%85%d9%8a%d9%86%d8%b3-8320-%d9%be%d8%a7%d9%83%d8%aa-%d9%87%d9%86%d8%af/",
+      "original_attachment": 139719,
+      "final_attachment": 139719,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول بذر گوجه سيمينس 8320 پاكت هند",
+        "title": "بذر گوجه سيمينس 8320 پاكت هند",
+        "caption": "تصویر اصلی بذر گوجه سيمينس 8320 پاكت هند در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بذر گوجه سيمينس 8320 پاكت هند در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 467,
+      "id": 136215,
+      "title": "بذر گوجه سيمينس بدرو تايلند",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%b3%d9%8a%d9%85%d9%8a%d9%86%d8%b3-%d8%a8%d8%af%d8%b1%d9%88-%d8%aa%d8%a7%d9%8a%d9%84%d9%86%d8%af/",
+      "original_attachment": 139723,
+      "final_attachment": 139723,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول بذر گوجه سيمينس بدرو تايلند",
+        "title": "بذر گوجه سيمينس بدرو تايلند",
+        "caption": "تصویر اصلی بذر گوجه سيمينس بدرو تايلند در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بذر گوجه سيمينس بدرو تايلند در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 468,
+      "id": 136212,
+      "title": "بذر گوجه سيمينس بدرو هند",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%b3%d9%8a%d9%85%d9%8a%d9%86%d8%b3-%d8%a8%d8%af%d8%b1%d9%88-%d9%87%d9%86%d8%af/",
+      "original_attachment": 139724,
+      "final_attachment": 139724,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول بذر گوجه سيمينس بدرو هند",
+        "title": "بذر گوجه سيمينس بدرو هند",
+        "caption": "تصویر اصلی بذر گوجه سيمينس بدرو هند در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بذر گوجه سيمينس بدرو هند در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 469,
+      "id": 136187,
+      "title": "بذر گوجه سيمينس برنتا تايلند",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%b3%d9%8a%d9%85%d9%8a%d9%86%d8%b3-%d8%a8%d8%b1%d9%86%d8%aa%d8%a7-%d8%aa%d8%a7%d9%8a%d9%84%d9%86%d8%af/",
+      "original_attachment": 139734,
+      "final_attachment": 139734,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول بذر گوجه سيمينس برنتا تايلند",
+        "title": "بذر گوجه سيمينس برنتا تايلند",
+        "caption": "تصویر اصلی بذر گوجه سيمينس برنتا تايلند در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بذر گوجه سيمينس برنتا تايلند در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 470,
+      "id": 136220,
+      "title": "بذر گوجه سيمينس بريويو تايلند",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%b3%d9%8a%d9%85%d9%8a%d9%86%d8%b3-%d8%a8%d8%b1%d9%8a%d9%88%d9%8a%d9%88-%d8%aa%d8%a7%d9%8a%d9%84%d9%86%d8%af/",
+      "original_attachment": 139721,
+      "final_attachment": 139721,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول بذر گوجه سيمينس بريويو تايلند",
+        "title": "بذر گوجه سيمينس بريويو تايلند",
+        "caption": "تصویر اصلی بذر گوجه سيمينس بريويو تايلند در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بذر گوجه سيمينس بريويو تايلند در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 471,
+      "id": 136218,
+      "title": "بذر گوجه سيمينس بريويو هند",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%b3%d9%8a%d9%85%d9%8a%d9%86%d8%b3-%d8%a8%d8%b1%d9%8a%d9%88%d9%8a%d9%88-%d9%87%d9%86%d8%af/",
+      "original_attachment": 139722,
+      "final_attachment": 139722,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول بذر گوجه سيمينس بريويو هند",
+        "title": "بذر گوجه سيمينس بريويو هند",
+        "caption": "تصویر اصلی بذر گوجه سيمينس بريويو هند در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بذر گوجه سيمينس بريويو هند در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 472,
+      "id": 136292,
+      "title": "بذر گوجه فلات واي",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d9%81%d9%84%d8%a7%d8%aa-%d9%88%d8%a7%d9%8a/",
+      "original_attachment": 139697,
+      "final_attachment": 139697,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول بذر گوجه فلات واي",
+        "title": "بذر گوجه فلات واي",
+        "caption": "تصویر اصلی بذر گوجه فلات واي در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بذر گوجه فلات واي در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 473,
+      "id": 136304,
+      "title": "بذر گوجه نرو",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d9%86%d8%b1%d9%88/",
+      "original_attachment": 139692,
+      "final_attachment": 139692,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول بذر گوجه نرو",
+        "title": "بذر گوجه نرو",
+        "caption": "تصویر اصلی بذر گوجه نرو در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بذر گوجه نرو در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 474,
+      "id": 142031,
+      "title": "سم حشره کش آبامکتین سازگان شیمی 500 سی سی",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%d8%ad%d8%b4%d8%b1%d9%87-%da%a9%d8%b4-%d8%a2%d8%a8%d8%a7%d9%85%da%a9%d8%aa%db%8c%d9%86-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d9%86-%d8%b4%db%8c%d9%85%db%8c-500-%d8%b3%db%8c-%d8%b3%db%8c/",
+      "original_attachment": 142035,
+      "final_attachment": 142035,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سم حشره کش آبامکتین سازگان شیمی 500 سی سی",
+        "title": "سم حشره کش آبامکتین سازگان شیمی 500 سی سی",
+        "caption": "تصویر اصلی سم حشره کش آبامکتین سازگان شیمی 500 سی سی در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سم حشره کش آبامکتین سازگان شیمی 500 سی سی در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 475,
+      "id": 142039,
+      "title": "سم حشره کش دورسبان (کلروپیریفوس) سازگان شیمی 1 لیتری",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%d8%ad%d8%b4%d8%b1%d9%87-%da%a9%d8%b4-%d8%af%d9%88%d8%b1%d8%b3%d8%a8%d8%a7%d9%86-%da%a9%d9%84%d8%b1%d9%88%d9%be%db%8c%d8%b1%db%8c%d9%81%d9%88%d8%b3-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d9%86/",
+      "original_attachment": 142040,
+      "final_attachment": 142040,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سم حشره کش دورسبان (کلروپیریفوس) سازگان شیمی 1 لیتری",
+        "title": "سم حشره کش دورسبان (کلروپیریفوس) سازگان شیمی 1 لیتری",
+        "caption": "تصویر اصلی سم حشره کش دورسبان (کلروپیریفوس) سازگان شیمی 1 لیتری در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سم حشره کش دورسبان (کلروپیریفوس) سازگان شیمی 1 لیتری در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    }
+  ]
+}
