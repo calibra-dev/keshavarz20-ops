@@ -1,0 +1,104 @@
+name: Keshavarz20 Ethephon CSS Fix V103
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ethephon-css-fix-v103-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wrap legacy ethephon CSS in real style tag and verify public page
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p ethephon-css-fix-v103-results
+          python3 - <<'PY'
+          import os,json,base64,urllib.request,urllib.error,re,time,html
+          from pathlib import Path
+          from urllib.parse import unquote
+
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          marker='به‌روزرسانی شهریور ۱۴۰۵'
+          review='آخرین بازبینی محتوایی'
+          probes=['اتفون چیست؟','اتفون چگونه در گیاه عمل می‌کند؟','مهم‌ترین کاربردهای اتفون در کشاورزی','مصرف اتفون در گوجه‌فرنگی']
+
+          def req(url,method='GET',payload=None,authn=True,ua='K20-Ethephon-CSS-Fix-V103/1.0'):
+              h={'User-Agent':ua,'Cache-Control':'no-cache','Pragma':'no-cache'}
+              if authn:h['Authorization']=auth
+              data=None if payload is None else json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode()
+              if data is not None:h['Content-Type']='application/json'
+              r=urllib.request.Request(url,data=data,method=method,headers=h)
+              try:
+                  with urllib.request.urlopen(r,timeout=120) as x:return x.getcode(),x.read().decode('utf-8','replace'),dict(x.headers),x.geturl()
+              except urllib.error.HTTPError as e:return e.code,e.read().decode('utf-8','replace'),dict(e.headers),url
+
+          hcode,hbody,_,_=req(base+'/wp-json/keshavarz20-indexability/v1/health')
+          try: hj=json.loads(hbody)
+          except Exception: hj={}
+          if hcode!=200 or hj.get('version')!='1.0.3':
+              raise SystemExit('Helper 1.0.3 health check failed: '+str(hcode)+' '+hbody[:800])
+
+          fcode,fbody,_,_=req(base+'/wp-json/keshavarz20-indexability/v1/ethephon-css-fix','POST',{'confirm':'fix-ethephon-visible-css-only'})
+          try: fj=json.loads(fbody)
+          except Exception: fj={}
+          if fcode!=200 or not fj.get('ok'):
+              raise SystemExit('Ethephon CSS fix failed: '+str(fcode)+' '+fbody[:1400])
+
+          time.sleep(6)
+          url=fj.get('url') or base+'/?p=142587'
+          sep='&' if '?' in url else '?'
+          pcode,pbody,ph,pfinal=req(url+sep+'k20cssfixed=20260903',authn=False,ua='Mozilla/5.0 K20-Ethephon-CSS-Public-QA/1.0')
+          visible=re.sub(r'<script\\b[^>]*>.*?</script>',' ',pbody,flags=re.I|re.S)
+          visible=re.sub(r'<style\\b[^>]*>.*?</style>',' ',visible,flags=re.I|re.S)
+          visible=re.sub(r'\\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',visible))).strip()
+          css_visible=bool(re.search(r'\\.k20-ethephon\\s*\\{',visible) or re.search(r'grid-template-columns\\s*:',visible) or re.search(r'box-sizing\\s*:\\s*border-box',visible))
+          style_present='<style id="k20-ethephon-inline-css">' in pbody
+          probe_map={x:(x in pbody) for x in probes}
+          robots=' '.join(re.findall(r'<meta[^>]+name=["\\']robots["\\'][^>]*>',pbody,re.I))
+          noindex=('noindex' in robots.lower()) or ('noindex' in str(ph.get('X-Robots-Tag','')).lower())
+          canonical=bool(re.search(r'<link[^>]+rel=["\\']canonical["\\'][^>]+href=["\\'][^"\\']+',pbody,re.I) or re.search(r'<link[^>]+href=["\\'][^"\\']+["\\'][^>]+rel=["\\']canonical["\\']',pbody,re.I))
+          elementor_wrapper=('data-elementor-id="142587"' in pbody) or ("data-elementor-id='142587'" in pbody)
+          refresh=(marker in pbody and review in pbody)
+
+          scode,sbody,_,_=req(base+'/post-sitemap.xml?k20cssfixed=20260903',authn=False,ua='Mozilla/5.0 K20-Sitemap-QA/1.0')
+          normalized_url=unquote(html.unescape(url)).lower().rstrip('/')
+          in_sitemap=normalized_url in unquote(html.unescape(sbody)).lower()
+
+          out={
+            'health_http':hcode,'helper_version':hj.get('version'),'fix_http':fcode,'fix':fj,
+            'public_http':pcode,'public_final_url':pfinal,'style_present':style_present,'css_visible':css_visible,
+            'refresh_public':refresh,'public_noindex':noindex,'public_canonical':canonical,'elementor_wrapper':elementor_wrapper,
+            'original_probes':probe_map,'original_probe_count':sum(1 for v in probe_map.values() if v),
+            'sitemap_http':scode,'in_sitemap':in_sitemap,'visible_len':len(visible)
+          }
+          out['pass']=all([pcode==200,style_present,not css_visible,refresh,not noindex,canonical,elementor_wrapper,sum(1 for v in probe_map.values() if v)>=3,scode==200,in_sitemap])
+          Path('ethephon-css-fix-v103-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          if not out['pass']:
+              raise SystemExit('Ethephon CSS public verification failed')
+          PY
+      - name: Commit CSS fix report
+        shell: bash
+        if: always()
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- ethephon-css-fix-v103-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add ethephon-css-fix-v103-results/
+          git commit -m 'fix: record ethephon visible CSS wrapper repair' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
