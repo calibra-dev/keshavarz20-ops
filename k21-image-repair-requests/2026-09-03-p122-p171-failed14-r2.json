@@ -1,0 +1,5 @@
+{
+  "core_summary": "k21-fast-results/2026-09-03-p122-p171-k21/summary-final.json",
+  "failed_summary": "k21-image-finalizer-results/2026-09-03-p122-p171-full-metadata/summary.json",
+  "reason": "repair only failed image metadata using complete 50-product final summary"
+}
