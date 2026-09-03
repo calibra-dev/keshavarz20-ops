@@ -43,7 +43,7 @@ jobs:
           PY
           echo "NAME=$name" >> "$GITHUB_ENV"
       - name: Validate fixed finalizer
-        run: python3 -m py_compile tools/k21_image_metadata_finalizer.py
+        run: python3 -m py_compile tools/k21_image_metadata_finalizer.py tools/k21_image_metadata_finalizer_human.py
       - name: Repair only failed image metadata
         env:
           WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
@@ -54,7 +54,7 @@ jobs:
           set -euo pipefail
           out="k21-image-repair-results/$NAME/summary.json"
           mkdir -p "$(dirname "$out")"
-          python3 tools/k21_image_metadata_finalizer.py "$out" /tmp/image-repair-targets.json
+          python3 tools/k21_image_metadata_finalizer_human.py "$out" /tmp/image-repair-targets.json
       - name: Commit repair evidence
         if: always()
         shell: bash
