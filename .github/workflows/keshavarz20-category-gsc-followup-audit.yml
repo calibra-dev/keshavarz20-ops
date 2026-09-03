@@ -1,0 +1,168 @@
+name: Keshavarz20 Category GSC Follow-up Audit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'category-gsc-followup-trigger/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-category-gsc-followup-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Recheck 15 category URLs previously reported as discovered-not-indexed
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p category-gsc-followup-results
+          python3 - <<'PY'
+          import os,json,re,html,base64,urllib.request,urllib.error,concurrent.futures
+          from urllib.parse import urlsplit,urlunsplit,unquote,urljoin
+          from pathlib import Path
+
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          historical=[
+            base+'/product-category/industrial-tools-and-equipment/%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1%D8%A2%D9%84%D8%A7%D8%AA/',
+            base+'/product-category/industrial-tools-and-equipment/%D9%85%D9%88%D8%AA%D9%88%D8%B1-%D8%A8%D8%B1%D9%82-%D9%88-%D9%BE%D9%85%D9%BE-%D8%A8%D9%86%D8%B2%DB%8C%D9%86%DB%8C/',
+            base+'/product-category/industrial-tools-and-equipment/%D9%BE%D9%85%D9%BE-%D9%88-%D8%B3%D8%AA-%DA%A9%D9%86%D8%AA%D8%B1%D9%84/',
+            base+'/product-category/%D8%A7%D8%AF%D9%88%D8%A7%D8%AA-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/',
+            base+'/product-category/%D8%A8%D8%B0%D8%B1%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/',
+            base+'/product-category/%D8%B3%D9%85-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/',
+            base+'/product-category/%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/',
+            base+'/product-category/%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/%D8%A8%D8%B3%D8%AA%D8%B1-%D9%83%D8%B4%D8%AA/',
+            base+'/product-category/%D9%86%D9%87%D8%A7%D8%AF%D9%87-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/',
+            base+'/product-category/%D9%86%D9%87%D8%A7%D8%AF%D9%87-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/%D9%83%D9%88%D8%AF%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/',
+            base+'/product-category/%D9%86%D9%87%D8%A7%D8%AF%D9%87-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/%D9%83%D9%88%D8%AF%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/%D8%A8%D9%84%D9%88%D9%86%D8%A7-bellona/',
+            base+'/product-category/%D9%86%D9%87%D8%A7%D8%AF%D9%87-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/%D9%83%D9%88%D8%AF%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/%D8%A8%DB%8C%D8%AF%D8%A7%D8%B1-%D8%B1%D8%B4%D8%AF/',
+            base+'/product-category/%D9%86%D9%87%D8%A7%D8%AF%D9%87-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/%D9%83%D9%88%D8%AF%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/%D8%A8%DB%8C%D9%88%D9%81%D8%A7%D8%B1%D9%85-beau-farm/',
+            base+'/product-category/%D9%86%D9%87%D8%A7%D8%AF%D9%87-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/%D9%83%D9%88%D8%AF%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/%D9%84%D8%B1%D8%AF/',
+            base+'/product-category/%D9%86%D9%87%D8%A7%D8%AF%D9%87-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/%D9%83%D9%88%D8%AF%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/%D9%85%D8%AA%D9%81%D8%B1%D9%82%D9%87/'
+          ]
+
+          def req(url,method='GET',payload=None,use_auth=False,timeout=90):
+              headers={'User-Agent':'Keshavarz20-GSC-Category-Followup/1.0','Cache-Control':'no-cache','Pragma':'no-cache','Accept':'*/*'}
+              if use_auth: headers['Authorization']=auth
+              data=None
+              if payload is not None:
+                  data=json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode('utf-8')
+                  headers['Content-Type']='application/json'; headers['Accept']='application/json'
+              r=urllib.request.Request(url,data=data,method=method,headers=headers)
+              try:
+                  with urllib.request.urlopen(r,timeout=timeout) as x:
+                      return x.getcode(),x.read().decode('utf-8','replace'),dict(x.headers),x.geturl()
+              except urllib.error.HTTPError as e:
+                  return e.code,e.read().decode('utf-8','replace'),dict(e.headers),e.geturl()
+              except Exception as e:
+                  return 0,str(e),{},url
+
+          def norm(u):
+              if not u: return ''
+              s=urlsplit(html.unescape(u.strip()))
+              path=unquote(s.path or '/')
+              path=re.sub(r'/+','/',path)
+              if path!='/' and not path.endswith('/'): path+='/'
+              return urlunsplit((s.scheme.lower(),s.netloc.lower(),path,'',''))
+
+          def parse_page(url):
+              code,body,headers,final=req(url+('&' if '?' in url else '?')+'gscfollow=20260903')
+              robots=' '.join(re.findall(r'<meta[^>]+name=["\']robots["\'][^>]*>',body,re.I))+' '+str(headers.get('X-Robots-Tag',''))
+              cm=re.search(r'<link[^>]+rel=["\']canonical["\'][^>]+href=["\']([^"\']+)',body,re.I) or re.search(r'<link[^>]+href=["\']([^"\']+)["\'][^>]+rel=["\']canonical["\']',body,re.I)
+              canonical=html.unescape(cm.group(1)).strip() if cm else ''
+              hrefs=[urljoin(final,html.unescape(x)) for x in re.findall(r'<a\b[^>]*href=["\']([^"\']+)',body,re.I)]
+              return {'http':code,'body':body,'final_url':final,'noindex':'noindex' in robots.lower(),'canonical':canonical,'self_canonical':bool(canonical) and norm(canonical)==norm(final),'hrefs':hrefs,'h1_count':len(re.findall(r'<h1\b',body,re.I)),'breadcrumb':bool(re.search(r'BreadcrumbList',body,re.I))}
+
+          hcode,hbody,_,_=req(base+'/wp-json/keshavarz20-ops/v2/health',use_auth=True)
+          lp={'mode':'list','resource':'product_category','changes':{'per_page':100,'page':1}}
+          lcode,lbody,_,_=req(base+'/wp-json/keshavarz20-ops/v2/execute','POST',lp,True)
+          items=[]
+          if lcode==200:
+              ob=json.loads(lbody); items=ob.get('items') or ob.get('response',{}).get('items') or []
+          by_norm={norm(x.get('url') or ''):x for x in items}
+          by_id={int(x['id']):x for x in items if x.get('id') is not None}
+
+          scode,sbody,_,_=req(base+'/product_cat-sitemap.xml?gscfollow=20260903')
+          sitemap_norm={norm(x) for x in re.findall(r'<loc>\s*([^<]+)\s*</loc>',sbody,re.I)} if scode==200 else set()
+          shop=parse_page(base+'/shop/')
+          home=parse_page(base+'/')
+          shop_links={norm(x) for x in shop['hrefs']}
+          home_links={norm(x) for x in home['hrefs']}
+
+          def one(old):
+              p=parse_page(old)
+              current=by_norm.get(norm(old)) or by_norm.get(norm(p['final_url']))
+              parent=None; parent_page=None; parent_links=set()
+              if current and int(current.get('parent') or 0) in by_id:
+                  parent=by_id[int(current.get('parent'))]
+                  parent_page=parse_page(parent.get('url') or '')
+                  parent_links={norm(x) for x in parent_page['hrefs']}
+              target_norm=norm(p['final_url'])
+              inbound=[]
+              if target_norm in shop_links: inbound.append('shop')
+              if target_norm in home_links: inbound.append('home')
+              if target_norm in parent_links: inbound.append('parent')
+              desc=(current or {}).get('description') or ''
+              outbound_internal=len(re.findall(r'<a\b[^>]+href=["\']https?://(?:www\.)?keshavarz20\.com/',desc,re.I))
+              issues=[]
+              if p['http']!=200: issues.append('http_not_200')
+              if p['noindex']: issues.append('unexpected_noindex')
+              if not p['self_canonical']: issues.append('canonical_not_self')
+              if target_norm not in sitemap_norm: issues.append('missing_from_sitemap')
+              if p['h1_count']!=1: issues.append('h1_count_'+str(p['h1_count']))
+              if not p['breadcrumb']: issues.append('missing_breadcrumb')
+              if current and int(current.get('parent') or 0)!=0 and 'parent' not in inbound: issues.append('no_direct_parent_link')
+              if current and int(current.get('parent') or 0)==0 and not ({'shop','home'} & set(inbound)): issues.append('no_shop_or_home_link')
+              return {
+                'historical_url':old,'id':(current or {}).get('id'),'name':(current or {}).get('name'),'parent':(current or {}).get('parent'),'count':(current or {}).get('count'),
+                'current_url':(current or {}).get('url') or p['final_url'],'http':p['http'],'noindex':p['noindex'],'canonical':p['canonical'],'self_canonical':p['self_canonical'],
+                'in_sitemap':target_norm in sitemap_norm,'h1_count':p['h1_count'],'breadcrumb':p['breadcrumb'],'inbound_sources':inbound,'description_internal_links':outbound_internal,'issues':issues
+              }
+
+          with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+              rows=list(ex.map(one,historical))
+
+          report={
+            'source':'2026-09-02 Search Console Discovered - currently not indexed export',
+            'bridge_health_http':hcode,'bridge_list_http':lcode,'live_category_total':len(items),'sitemap_http':scode,'sitemap_category_urls':len(sitemap_norm),
+            'shop_http':shop['http'],'home_http':home['http'],'targets':len(rows),'issue_count':sum(bool(r['issues']) for r in rows),
+            'rows':rows,
+            'ready_for_google_recheck_count':sum(not r['issues'] for r in rows),
+            'needs_internal_link_action':[r for r in rows if 'no_direct_parent_link' in r['issues'] or 'no_shop_or_home_link' in r['issues']],
+            'technical_failures':[r for r in rows if any(i in r['issues'] for i in ['http_not_200','unexpected_noindex','canonical_not_self','missing_from_sitemap','missing_breadcrumb'])]
+          }
+          report['pass']=report['issue_count']==0
+          Path('category-gsc-followup-results/2026-09-03.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+
+      - name: Commit report conflict-safe
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- category-gsc-followup-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add category-gsc-followup-results/
+          git commit -m 'seo: record category GSC follow-up audit' || exit 0
+          for n in 1 2 3; do
+            git fetch origin main
+            if git rebase origin/main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort || true
+            sleep $((n*2))
+          done
+          exit 1
