@@ -1,0 +1,109 @@
+name: Keshavarz20 Priority112-131 Audit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'priority112-131-audit-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Audit product health and current article inbound coverage
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+        run: |
+          set -euo pipefail
+          mkdir -p priority112-131-audit-results
+          python3 - <<'PY'
+          import os,json,re,html,urllib.request,urllib.error
+          from pathlib import Path
+          from urllib.parse import urlsplit,urlunsplit,quote,unquote
+          from concurrent.futures import ThreadPoolExecutor,as_completed
+          from html.parser import HTMLParser
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          targets=[
+            (112,'https://keshavarz20.com/product/رابط-تبدیل-آبلوله-63-x-110-کپی/'),
+            (113,'https://keshavarz20.com/product/رابط-تبدیل-آبلوله-90-x-110/'),
+            (114,'https://keshavarz20.com/product/رابط-تبدیل-پلی-رود-32-63/'),
+            (115,'https://keshavarz20.com/product/رابط-تیپ-به-16-زلال-رود/'),
+            (116,'https://keshavarz20.com/product/رابط-تیپ-به-16-کشویی-زلال-رود/'),
+            (117,'https://keshavarz20.com/product/رابط-تیپ-به-16-فرات/'),
+            (118,'https://keshavarz20.com/product/رابط-تیپ-به-تیپ-زلال-رود/'),
+            (119,'https://keshavarz20.com/product/رابط-تیپ-به-تیپ-کشویی/'),
+            (120,'https://keshavarz20.com/product/رابط-تیپ-به-تیپ-مهره-نارنجی/'),
+            (121,'https://keshavarz20.com/product/رابط-تیپ-به-لوله-مهره-نارنجی/'),
+            (122,'https://keshavarz20.com/product/رابط-تیپ-به-لی-فلت-بدون-واشر-آبافرین/'),
+            (123,'https://keshavarz20.com/product/رابط-تیپ-به-لی-فلت-زلال-رود/'),
+            (124,'https://keshavarz20.com/product/رابط-تیپ-به-لی-فلت-واشر-دار-آبافرین/'),
+            (125,'https://keshavarz20.com/product/رابط-لوله-نخدار-فلت-100-x-100/'),
+            (126,'https://keshavarz20.com/product/رابط-لوله-نخدار-فلت-75-x-75/'),
+            (127,'https://keshavarz20.com/product/رابط-مساوی-آبلوله-20-میلیمتر/'),
+            (128,'https://keshavarz20.com/product/رابط-مساوی-آبلوله-25-میلیمتر/'),
+            (129,'https://keshavarz20.com/product/رابط-مساوی-آبلوله-32-میلیمتر/'),
+            (130,'https://keshavarz20.com/product/رابط-مساوی-آبلوله-40-میلیمتر/'),
+            (131,'https://keshavarz20.com/product/رابط-مساوی-آبلوله-50-میلیمتر/')
+          ]
+          def safe(u):
+              p=urlsplit(u);return urlunsplit((p.scheme,p.netloc,quote(unquote(p.path),safe="/%:@!$&'()*+,;=-._~"),quote(unquote(p.query),safe="=&%:@!$'()*+,;/?-._~"),''))
+          def norm(u):
+              try:return unquote(urlsplit(html.unescape(u)).path).lower().rstrip('/')
+              except:return ''
+          class S(HTMLParser):
+              def __init__(self):super().__init__(convert_charrefs=True);self.noindex=False;self.canonical=''
+              def handle_starttag(self,tag,attrs):
+                  d={str(k).lower():v for k,v in attrs};t=tag.lower()
+                  if t=='meta' and str(d.get('name','')).lower()=='robots' and 'noindex' in str(d.get('content','')).lower():self.noindex=True
+                  if t=='link' and 'canonical' in str(d.get('rel','')).lower() and d.get('href'):self.canonical=d['href']
+          def fetch(u,ua='Mozilla/5.0 Keshavarz20-Priority112-131-Audit/1.0',timeout=40):
+              req=urllib.request.Request(safe(u),headers={'User-Agent':ua,'Cache-Control':'no-cache'})
+              try:
+                  with urllib.request.urlopen(req,timeout=timeout) as r:return r.getcode(),r.read().decode('utf-8','replace'),r.geturl(),dict(r.headers)
+              except urllib.error.HTTPError as e:return e.code,e.read().decode('utf-8','replace'),safe(u),dict(e.headers)
+              except Exception as e:return 0,repr(e),safe(u),{}
+          def check(t):
+              rank,u=t;code,body,final,headers=fetch(u);s=S()
+              try:s.feed(body)
+              except:pass
+              low=body.lower();noindex=s.noindex or 'noindex' in str(headers.get('X-Robots-Tag','')).lower()
+              redirected=norm(u)!=norm(final);canon=bool(s.canonical) and norm(s.canonical)==norm(final)
+              return {'priority_rank':rank,'url':u,'http':code,'final_url':final,'redirected':redirected,'canonical':s.canonical,'canonical_ok':canon,'indexable':code==200 and not noindex,'product_schema':('"@type":"product"' in low or '"@type": "product"' in low),'eligible':code==200 and not noindex and canon and not redirected}
+          rows=[]
+          with ThreadPoolExecutor(max_workers=6) as ex:
+              fs=[ex.submit(check,t) for t in targets]
+              for f in as_completed(fs):rows.append(f.result())
+          rows.sort(key=lambda x:x['priority_rank'])
+          c,b,_,_=fetch(base+'/wp-json/wp/v2/posts?per_page=100&status=publish&_fields=id,link,title,content',ua='Keshavarz20-Priority112-131-Coverage/1.0',timeout=90)
+          posts=json.loads(b) if c==200 else [];pl=[]
+          for p in posts:
+              hs=re.findall(r'href=["\']([^"\']+)',(p.get('content') or {}).get('rendered',''),re.I);pl.append((p,{norm(h) for h in hs if 'keshavarz20.com' in h or h.startswith('/')}))
+          for row in rows:
+              src=[];n=norm(row['url'])
+              for p,links in pl:
+                  if n in links:src.append({'id':p['id'],'title':html.unescape((p.get('title') or {}).get('rendered','')),'url':p.get('link')})
+              row['article_inbound_count']=len(src);row['sources']=src
+          out={'targets':20,'http_200':sum(x['http']==200 for x in rows),'indexable':sum(x['indexable'] for x in rows),'canonical_ok':sum(x['canonical_ok'] for x in rows),'redirects':sum(x['redirected'] for x in rows),'product_schema':sum(x['product_schema'] for x in rows),'eligible':sum(x['eligible'] for x in rows),'covered':sum(x['article_inbound_count']>0 for x in rows),'uncovered':sum(x['article_inbound_count']==0 for x in rows),'rows':rows}
+          Path('priority112-131-audit-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+      - name: Commit audit report
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add priority112-131-audit-results/
+          git commit -m 'seo: record priority 112-131 health and inbound coverage audit' || exit 0
+          for attempt in 1 2 3 4; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((attempt * 2))
+          done
+          exit 1
