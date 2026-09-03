@@ -1,0 +1,374 @@
+[
+  {
+    "id": 1031,
+    "name": "تغذیه گیاه و کود دهی",
+    "slug": "%d8%aa%d8%ba%d8%b0%db%8c%d9%87-%da%af%db%8c%d8%a7%d9%87-%d9%88-%da%a9%d9%88%d8%af-%d8%af%d9%87%db%8c",
+    "parent": 544,
+    "count": 2,
+    "description": "راهنماهای تخصصی کشاورز بیست درباره تغذیه گیاه، انتخاب کود، آزمون خاک و آب، زمان‌بندی مصرف و کاهش هدررفت عناصر غذایی؛ با تأکید بر انتخاب بر پایه نیاز واقعی مزرعه و اطلاعات معتبر.",
+    "link": "https://keshavarz20.com/category/knowledge-center/%d8%aa%d8%ba%d8%b0%db%8c%d9%87-%da%af%db%8c%d8%a7%d9%87-%d9%88-%da%a9%d9%88%d8%af-%d8%af%d9%87%db%8c/",
+    "yoast_head_json": {
+      "title": "نام دسته | کشاورز بیست",
+      "description": "خرید و بررسی محصولات این دسته در فروشگاه اینترنتی کشاورز بیست، همراه با مشاهده قیمت، موجودی، ثبت سفارش آنلاین و دریافت پیش‌فاکتور.",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://keshavarz20.com/category/knowledge-center/تغذیه-گیاه-و-کود-دهی/",
+      "og_locale": "fa_IR",
+      "og_type": "article",
+      "og_title": "عنوان شرایط | کشاورز بیست",
+      "og_description": "مشاهده و خرید محصولات این دسته از کشاورز بیست، همراه با بررسی قیمت، موجودی، ثبت سفارش آنلاین و دریافت پیش‌فاکتور برای سفارش‌های عمده و ترکیبی.",
+      "og_url": "https://keshavarz20.com/category/knowledge-center/تغذیه-گیاه-و-کود-دهی/",
+      "og_site_name": "کشاورز بیست",
+      "og_image": [
+        {
+          "width": 1672,
+          "height": 899,
+          "url": "https://keshavarz20.com/wp-content/uploads/2024/08/keshavarz20.jpg",
+          "type": "image/jpeg"
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollectionPage",
+            "@id": "https://keshavarz20.com/category/knowledge-center/%d8%aa%d8%ba%d8%b0%db%8c%d9%87-%da%af%db%8c%d8%a7%d9%87-%d9%88-%da%a9%d9%88%d8%af-%d8%af%d9%87%db%8c/",
+            "url": "https://keshavarz20.com/category/knowledge-center/%d8%aa%d8%ba%d8%b0%db%8c%d9%87-%da%af%db%8c%d8%a7%d9%87-%d9%88-%da%a9%d9%88%d8%af-%d8%af%d9%87%db%8c/",
+            "name": "نام دسته | کشاورز بیست",
+            "isPartOf": {
+              "@id": "https://keshavarz20.com/#website"
+            },
+            "description": "خرید و بررسی محصولات این دسته در فروشگاه اینترنتی کشاورز بیست، همراه با مشاهده قیمت، موجودی، ثبت سفارش آنلاین و دریافت پیش‌فاکتور.",
+            "breadcrumb": {
+              "@id": "https://keshavarz20.com/category/knowledge-center/%d8%aa%d8%ba%d8%b0%db%8c%d9%87-%da%af%db%8c%d8%a7%d9%87-%d9%88-%da%a9%d9%88%d8%af-%d8%af%d9%87%db%8c/#breadcrumb"
+            },
+            "inLanguage": "fa-IR"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://keshavarz20.com/category/knowledge-center/%d8%aa%d8%ba%d8%b0%db%8c%d9%87-%da%af%db%8c%d8%a7%d9%87-%d9%88-%da%a9%d9%88%d8%af-%d8%af%d9%87%db%8c/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://keshavarz20.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "مرکز دانش کشاورز بیست",
+                "item": "https://keshavarz20.com/category/knowledge-center/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "تغذیه گیاه و کود دهی"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://keshavarz20.com/#website",
+            "url": "https://keshavarz20.com/",
+            "name": "فروشگاه اینترنتی کشاورز بیست",
+            "description": "تأمین معتبر، راهنمای انتخاب و خرید مطمئن کشاورزی",
+            "publisher": {
+              "@id": "https://keshavarz20.com/#organization"
+            },
+            "alternateName": "فروشگاه اینترنتی کشاورز بیست",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://keshavarz20.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "fa-IR"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://keshavarz20.com/#organization",
+            "name": "فروشگاه اینترنتی کشاورز بیست",
+            "alternateName": "فروشگاه اینترنتی کشاورز بیست",
+            "url": "https://keshavarz20.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "fa-IR",
+              "@id": "https://keshavarz20.com/#/schema/logo/image/",
+              "url": "https://keshavarz20.com/wp-content/uploads/2024/05/logo-deks22-keshavarz20.png",
+              "contentUrl": "https://keshavarz20.com/wp-content/uploads/2024/05/logo-deks22-keshavarz20.png",
+              "width": 150,
+              "height": 150,
+              "caption": "فروشگاه اینترنتی کشاورز بیست"
+            },
+            "image": {
+              "@id": "https://keshavarz20.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.instagram.com/keshavarz__20/"
+            ],
+            "description": "فروشگاه اینترنتی کشاورز بیست، بررسی، انتخاب و خرید آنلاین کشاورز بیست: مرکز جامع خرید آنلاین تجهیزات و نهاده‌های کشاورزی کشاورز بیست ارائه‌دهنده انواع کود، بذر، سم، لوازم آبیاری، و تجهیزات گلخانه‌ای با کیفیت بالا و قیمت مناسب است. فروش انواع نهاده‌های کشاورزی و لوازم آبیاری پخش لوله و اتصالات کشاورزی تولید و عرضه نشاء و محصولات گلخانه‌ای طراحی و تولید تجهیزات گلخانه‌ای داروخانه گیاهپزشکی رویال کشاورز بیست، فروشگاه کشاورزی، خرید آنلاین کود، بذر، سم، لوازم آبیاری، تجهیزات گلخانه‌ای، و داروخانه گیاهپزشکی. برای خرید بهترین تجهیزات و نهاده‌های کشاورزی، به کشاورز بیست سر بزنید و از تخفیف‌های ویژه بهره‌مند شوید.",
+            "email": "keshavarz20.com@gmail.com",
+            "telephone": "07136303146",
+            "legalName": "گروه توسعه تجارت الکترونیک به جا خرید ایرانیان",
+            "foundingDate": "2022-02-09",
+            "vatID": "14009801520",
+            "taxID": "14009801520",
+            "numberOfEmployees": {
+              "@type": "QuantitativeValue",
+              "minValue": "1",
+              "maxValue": "10"
+            },
+            "publishingPrinciples": "https://keshavarz20.com/%d8%aa%d9%85%d8%a7%d8%b3-%d8%a8%d8%a7-%d9%85%d8%a7/",
+            "ownershipFundingInfo": "https://keshavarz20.com/%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%85%d8%a7/",
+            "actionableFeedbackPolicy": "https://keshavarz20.com/send-message/",
+            "hasShippingService": {
+              "@type": "ShippingService",
+              "@id": "https://keshavarz20.com/#shipping-service",
+              "name": "سرویس ارسال سفارشات کشاورز بیست",
+              "description": "آماده سازی سفارش های کشاورز بیست معمولاً 1 تا 3 روز زمان می برد. پس از تحویل سفارش به شرکت حمل، زمان حمل بسته به مقصد و مسیر معمولاً بین 1 تا 5 روز است. در مسیرهای مستقیم باربری، حمل معمولاً حداکثر حدود 48 ساعت زمان می برد. در مقصدهایی که نیاز به انتقال بار بین چند باربری وجود دارد، زمان حمل ممکن است تا حدود 5 روز افزایش پیدا کند. هزینه حمل ثابت نیست و بر اساس نوع کالا، وزن، حجم، مقصد، روش حمل و تعداد مراحل باربری محاسبه شده و بر عهده مشتری است.",
+              "fulfillmentType": "https://schema.org/FulfillmentTypeDelivery",
+              "handlingTime": {
+                "@type": "ServicePeriod",
+                "duration": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 1,
+                  "maxValue": 3,
+                  "unitCode": "DAY"
+                }
+              },
+              "shippingConditions": {
+                "@type": "ShippingConditions",
+                "shippingDestination": {
+                  "@type": "DefinedRegion",
+                  "addressCountry": "IR"
+                },
+                "shippingOrigin": {
+                  "@type": "DefinedRegion",
+                  "addressCountry": "IR"
+                },
+                "transitTime": {
+                  "@type": "ServicePeriod",
+                  "duration": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 1,
+                    "maxValue": 5,
+                    "unitCode": "DAY"
+                  }
+                }
+              }
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "میدان معلم",
+              "addressLocality": "شیراز",
+              "addressRegion": "فارس",
+              "postalCode": "7185915694",
+              "addressCountry": "IR"
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": 983,
+    "name": "راهنمای کود و تغذیه گیاه",
+    "slug": "fertilizer-plant-nutrition",
+    "parent": 544,
+    "count": 4,
+    "description": "در بخش راهنمای کود و تغذیه گیاه، مطالب آموزشی درباره انتخاب کود مناسب، زمان مصرف، نحوه استفاده، اشتباهات رایج کوددهی و نکات تغذیه‌ای محصولات کشاورزی منتشر می‌شود تا کشاورزان قبل از خرید کود و نهاده، انتخاب دقیق‌تر و مطمئن‌تری داشته باشند.",
+    "link": "https://keshavarz20.com/category/knowledge-center/fertilizer-plant-nutrition/",
+    "yoast_head_json": {
+      "title": "راهنمای انتخاب کود و تغذیه گیاه | کشاورز بیست",
+      "description": "راهنمای انتخاب کود، تغذیه گیاه و نکات کوددهی محصولات کشاورزی در مرکز دانش کشاورز بیست؛ برای خرید مطمئن‌تر کود و نهاده کشاورزی.",
+      "robots": {
+        "index": "index",
+        "follow": "follow",
+        "max-snippet": "max-snippet:-1",
+        "max-image-preview": "max-image-preview:large",
+        "max-video-preview": "max-video-preview:-1"
+      },
+      "canonical": "https://keshavarz20.com/category/knowledge-center/fertilizer-plant-nutrition/",
+      "og_locale": "fa_IR",
+      "og_type": "article",
+      "og_title": "عنوان شرایط | کشاورز بیست",
+      "og_description": "مشاهده و خرید محصولات این دسته از کشاورز بیست، همراه با بررسی قیمت، موجودی، ثبت سفارش آنلاین و دریافت پیش‌فاکتور برای سفارش‌های عمده و ترکیبی.",
+      "og_url": "https://keshavarz20.com/category/knowledge-center/fertilizer-plant-nutrition/",
+      "og_site_name": "کشاورز بیست",
+      "og_image": [
+        {
+          "width": 1672,
+          "height": 899,
+          "url": "https://keshavarz20.com/wp-content/uploads/2024/08/keshavarz20.jpg",
+          "type": "image/jpeg"
+        }
+      ],
+      "twitter_card": "summary_large_image",
+      "schema": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollectionPage",
+            "@id": "https://keshavarz20.com/category/knowledge-center/fertilizer-plant-nutrition/",
+            "url": "https://keshavarz20.com/category/knowledge-center/fertilizer-plant-nutrition/",
+            "name": "راهنمای انتخاب کود و تغذیه گیاه | کشاورز بیست",
+            "isPartOf": {
+              "@id": "https://keshavarz20.com/#website"
+            },
+            "description": "راهنمای انتخاب کود، تغذیه گیاه و نکات کوددهی محصولات کشاورزی در مرکز دانش کشاورز بیست؛ برای خرید مطمئن‌تر کود و نهاده کشاورزی.",
+            "breadcrumb": {
+              "@id": "https://keshavarz20.com/category/knowledge-center/fertilizer-plant-nutrition/#breadcrumb"
+            },
+            "inLanguage": "fa-IR"
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://keshavarz20.com/category/knowledge-center/fertilizer-plant-nutrition/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://keshavarz20.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "مرکز دانش کشاورز بیست",
+                "item": "https://keshavarz20.com/category/knowledge-center/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "راهنمای کود و تغذیه گیاه"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://keshavarz20.com/#website",
+            "url": "https://keshavarz20.com/",
+            "name": "فروشگاه اینترنتی کشاورز بیست",
+            "description": "تأمین معتبر، راهنمای انتخاب و خرید مطمئن کشاورزی",
+            "publisher": {
+              "@id": "https://keshavarz20.com/#organization"
+            },
+            "alternateName": "فروشگاه اینترنتی کشاورز بیست",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://keshavarz20.com/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "fa-IR"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://keshavarz20.com/#organization",
+            "name": "فروشگاه اینترنتی کشاورز بیست",
+            "alternateName": "فروشگاه اینترنتی کشاورز بیست",
+            "url": "https://keshavarz20.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "inLanguage": "fa-IR",
+              "@id": "https://keshavarz20.com/#/schema/logo/image/",
+              "url": "https://keshavarz20.com/wp-content/uploads/2024/05/logo-deks22-keshavarz20.png",
+              "contentUrl": "https://keshavarz20.com/wp-content/uploads/2024/05/logo-deks22-keshavarz20.png",
+              "width": 150,
+              "height": 150,
+              "caption": "فروشگاه اینترنتی کشاورز بیست"
+            },
+            "image": {
+              "@id": "https://keshavarz20.com/#/schema/logo/image/"
+            },
+            "sameAs": [
+              "https://www.instagram.com/keshavarz__20/"
+            ],
+            "description": "فروشگاه اینترنتی کشاورز بیست، بررسی، انتخاب و خرید آنلاین کشاورز بیست: مرکز جامع خرید آنلاین تجهیزات و نهاده‌های کشاورزی کشاورز بیست ارائه‌دهنده انواع کود، بذر، سم، لوازم آبیاری، و تجهیزات گلخانه‌ای با کیفیت بالا و قیمت مناسب است. فروش انواع نهاده‌های کشاورزی و لوازم آبیاری پخش لوله و اتصالات کشاورزی تولید و عرضه نشاء و محصولات گلخانه‌ای طراحی و تولید تجهیزات گلخانه‌ای داروخانه گیاهپزشکی رویال کشاورز بیست، فروشگاه کشاورزی، خرید آنلاین کود، بذر، سم، لوازم آبیاری، تجهیزات گلخانه‌ای، و داروخانه گیاهپزشکی. برای خرید بهترین تجهیزات و نهاده‌های کشاورزی، به کشاورز بیست سر بزنید و از تخفیف‌های ویژه بهره‌مند شوید.",
+            "email": "keshavarz20.com@gmail.com",
+            "telephone": "07136303146",
+            "legalName": "گروه توسعه تجارت الکترونیک به جا خرید ایرانیان",
+            "foundingDate": "2022-02-09",
+            "vatID": "14009801520",
+            "taxID": "14009801520",
+            "numberOfEmployees": {
+              "@type": "QuantitativeValue",
+              "minValue": "1",
+              "maxValue": "10"
+            },
+            "publishingPrinciples": "https://keshavarz20.com/%d8%aa%d9%85%d8%a7%d8%b3-%d8%a8%d8%a7-%d9%85%d8%a7/",
+            "ownershipFundingInfo": "https://keshavarz20.com/%d8%af%d8%b1%d8%a8%d8%a7%d8%b1%d9%87-%d9%85%d8%a7/",
+            "actionableFeedbackPolicy": "https://keshavarz20.com/send-message/",
+            "hasShippingService": {
+              "@type": "ShippingService",
+              "@id": "https://keshavarz20.com/#shipping-service",
+              "name": "سرویس ارسال سفارشات کشاورز بیست",
+              "description": "آماده سازی سفارش های کشاورز بیست معمولاً 1 تا 3 روز زمان می برد. پس از تحویل سفارش به شرکت حمل، زمان حمل بسته به مقصد و مسیر معمولاً بین 1 تا 5 روز است. در مسیرهای مستقیم باربری، حمل معمولاً حداکثر حدود 48 ساعت زمان می برد. در مقصدهایی که نیاز به انتقال بار بین چند باربری وجود دارد، زمان حمل ممکن است تا حدود 5 روز افزایش پیدا کند. هزینه حمل ثابت نیست و بر اساس نوع کالا، وزن، حجم، مقصد، روش حمل و تعداد مراحل باربری محاسبه شده و بر عهده مشتری است.",
+              "fulfillmentType": "https://schema.org/FulfillmentTypeDelivery",
+              "handlingTime": {
+                "@type": "ServicePeriod",
+                "duration": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 1,
+                  "maxValue": 3,
+                  "unitCode": "DAY"
+                }
+              },
+              "shippingConditions": {
+                "@type": "ShippingConditions",
+                "shippingDestination": {
+                  "@type": "DefinedRegion",
+                  "addressCountry": "IR"
+                },
+                "shippingOrigin": {
+                  "@type": "DefinedRegion",
+                  "addressCountry": "IR"
+                },
+                "transitTime": {
+                  "@type": "ServicePeriod",
+                  "duration": {
+                    "@type": "QuantitativeValue",
+                    "minValue": 1,
+                    "maxValue": 5,
+                    "unitCode": "DAY"
+                  }
+                }
+              }
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "میدان معلم",
+              "addressLocality": "شیراز",
+              "addressRegion": "فارس",
+              "postalCode": "7185915694",
+              "addressCountry": "IR"
+            }
+          }
+        ]
+      }
+    }
+  }
+]
