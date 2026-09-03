@@ -1,0 +1,118 @@
+name: Keshavarz20 Category Finalize
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'category-finalize-trigger/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-category-finalize
+  cancel-in-progress: false
+
+jobs:
+  finalize:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Apply final category changes and verify live state
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p category-finalize-results
+          python3 - <<'PY'
+          import os,json,base64,urllib.request,urllib.error,re,html,time
+          from pathlib import Path
+
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          def req(url,method='GET',payload=None,timeout=120):
+              headers={'User-Agent':'K20-Category-Finalize/1.0','Accept':'application/json','Cache-Control':'no-cache','Authorization':auth}
+              data=None
+              if payload is not None:
+                  data=json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode('utf-8')
+                  headers['Content-Type']='application/json'
+              r=urllib.request.Request(url,data=data,method=method,headers=headers)
+              try:
+                  with urllib.request.urlopen(r,timeout=timeout) as x:
+                      return x.getcode(),x.read().decode('utf-8','replace')
+              except urllib.error.HTTPError as e:
+                  return e.code,e.read().decode('utf-8','replace')
+
+          health_code,health_body=req(base+'/wp-json/keshavarz20-ops/v2/health')
+          if health_code!=200: raise SystemExit('health failed '+str(health_code)+' '+health_body[:500])
+
+          request_paths=[
+            'full-ops/20260903-category-848-final-polish.json',
+            'full-ops/20260903-category-764-final-polish.json',
+            'full-ops/20260903-category-824-final-polish.json'
+          ]
+          applied=[]
+          for path in request_paths:
+              payload=json.loads(Path(path).read_text(encoding='utf-8'))
+              code,body=req(base+'/wp-json/keshavarz20-ops/v2/execute','POST',payload)
+              applied.append({'path':path,'id':payload.get('id'),'http':code,'body_preview':body[:400]})
+              if code<200 or code>=300: raise SystemExit('apply failed '+path+' '+str(code)+' '+body[:800])
+              time.sleep(1)
+
+          list_payload={'mode':'list','resource':'product_category','changes':{'per_page':100,'page':1}}
+          code,body=req(base+'/wp-json/keshavarz20-ops/v2/execute','POST',list_payload)
+          if code!=200: raise SystemExit('list verify failed '+str(code)+' '+body[:800])
+          obj=json.loads(body)
+          items=obj.get('items') or obj.get('response',{}).get('items') or []
+          byid={int(x.get('id')):x for x in items if x.get('id') is not None}
+
+          expected={
+            848:{'name':'ابزارآلات و تجهیزات صنعتی','focus':'ابزارآلات و تجهیزات صنعتی'},
+            764:{'name':'سرشلنگی و رابط ها','focus':'خرید سرشلنگی و رابط آبیاری'},
+            824:{'name':'دسته بندی','focus':'دسته بندی محصولات کشاورز بیست'}
+          }
+          checks=[]
+          for cid,e in expected.items():
+              x=byid.get(cid) or {}
+              desc=x.get('description') or ''
+              title=(x.get('yoast_title') or '').strip()
+              meta=(x.get('yoast_metadesc') or '').strip()
+              focus=(x.get('yoast_focuskw') or '').strip()
+              text=re.sub(r'<[^>]+>',' ',html.unescape(desc))
+              text=re.sub(r'\s+',' ',text).strip()
+              row={
+                'id':cid,'name':x.get('name'),'slug':x.get('slug'),'parent':x.get('parent'),'count':x.get('count'),'url':x.get('url'),
+                'description_chars':len(text),'h2_count':len(re.findall(r'<h2\b',desc,re.I)),'internal_links':len(re.findall(r'<a\b',desc,re.I)),
+                'yoast_title':title,'yoast_metadesc':meta,'yoast_focuskw':focus,
+                'name_preserved':x.get('name')==e['name'],'focus_ok':focus==e['focus'],
+                'pass':bool(x) and x.get('name')==e['name'] and len(text)>=650 and len(re.findall(r'<h2\b',desc,re.I))>=1 and bool(title) and bool(meta) and focus==e['focus']
+              }
+              checks.append(row)
+
+          report={'health_http':health_code,'apply':applied,'verify_http':code,'checks':checks,'pass':all(c['pass'] for c in checks)}
+          Path('category-finalize-results/2026-09-03-final.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+          if not report['pass']:
+              raise SystemExit('final category verification failed; report written')
+          PY
+
+      - name: Commit final verification report
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- category-finalize-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add category-finalize-results/
+          git commit -m 'qa: record final live category verification' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
