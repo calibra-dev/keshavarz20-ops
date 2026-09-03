@@ -4,6 +4,7 @@ import re
 import k21_agri_input_patch as base_patch
 import k21_specialty_input_patch as specialty_patch
 import k21_pesticide_alias_patch as pesticide_alias_patch
+import k21_hardware_patch as hardware_patch
 
 
 def install_patch(b):
@@ -106,3 +107,7 @@ def install_patch(b):
     # Recognize explicit pesticide class names that omit the literal word "سم"
     # (for example "علف‌کش ...") without inventing any crop/dose/registration facts.
     pesticide_alias_patch.install_patch(b)
+
+    # Finally install title-evidence routes for pumps, pump controls, power equipment
+    # and tool kits so they never inherit irrigation-specific generic copy.
+    hardware_patch.install_patch(b)
