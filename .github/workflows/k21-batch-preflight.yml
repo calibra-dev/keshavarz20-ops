@@ -38,7 +38,17 @@ jobs:
           echo "name=$name" >> "$GITHUB_OUTPUT"
 
       - name: Validate preflight tools
-        run: python3 -m py_compile tools/k21_batch_preflight.py tools/k21_parallel_batch_refresh.py tools/k21_agri_input_patch.py tools/k21_agri_input_patch_v2.py tools/k21_specialty_input_patch.py tools/priority72_121_refresh_builder.py tools/resolve_priority_product_catalog.py
+        run: >-
+          python3 -m py_compile
+          tools/k21_batch_preflight.py
+          tools/k21_parallel_batch_refresh.py
+          tools/k21_agri_input_patch.py
+          tools/k21_agri_input_patch_v2.py
+          tools/k21_specialty_input_patch.py
+          tools/k21_pesticide_alias_patch.py
+          tools/k21_hardware_patch.py
+          tools/priority72_121_refresh_builder.py
+          tools/resolve_priority_product_catalog.py
 
       - name: Resolve live products and validate routing without writes
         env:
