@@ -1,0 +1,118 @@
+name: Keshavarz20 Article Commercial Link Enrichment
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'article-commercial-link-enrichment-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add limited contextual discovery links with backup and rollback
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p article-commercial-link-enrichment-results article-commercial-link-enrichment-backups
+          python3 - <<'PY'
+          import os,json,subprocess,html,re,time,urllib.request,urllib.error
+          from pathlib import Path
+          from urllib.parse import quote,urlsplit,urlunsplit,unquote
+
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          user=os.environ['WP_USERNAME']; pw=os.environ['WP_APP_PASSWORD']
+          marker='keshavarz20-discovery-links-20260903'
+          plans={
+            143858:[
+              ('بست ابتدایی لی‌فلت به تیپ ویسپار','https://keshavarz20.com/product/%D8%A8%D8%B3%D8%AA-%D8%A7%D8%A8%D8%AA%D8%AF%D8%A7%DB%8C%DB%8C-%D9%84%DB%8C-%D9%81%D9%84%D8%AA-%D8%A8%D9%87-%D8%AA%DB%8C%D9%BE-%D9%88%DB%8C%D8%B3%D9%BE%D8%A7%D8%B1/'),
+              ('رابط تیپ به لی‌فلت زلال رود','https://keshavarz20.com/product/%D8%B1%D8%A7%D8%A8%D8%B7-%D8%AA%DB%8C%D9%BE-%D8%A8%D9%87-%D9%84%DB%8C-%D9%81%D9%84%D8%AA-%D8%B2%D9%84%D8%A7%D9%84-%D8%B1%D9%88%D8%AF/'),
+              ('رابط لوله نخدار ۷۵×۷۵','https://keshavarz20.com/product/%D8%B1%D8%A7%D8%A8%D8%B7-%D9%84%D9%88%D9%84%D9%87-%D9%86%D8%AE%D8%AF%D8%A7%D8%B1-%D9%81%D9%84%D8%AA-75x75/'),
+              ('رابط لوله نخدار ۱۰۰×۱۰۰','https://keshavarz20.com/product/%D8%B1%D8%A7%D8%A8%D8%B7-%D9%84%D9%88%D9%84%D9%87-%D9%86%D8%AE%D8%AF%D8%A7%D8%B1-%D9%81%D9%84%D8%AA-100x100/')],
+            143666:[
+              ('رابط ۱۶ میلی‌متر','https://keshavarz20.com/product/%D8%B1%D8%A7%D8%A8%D8%B7-16-%D9%85%DB%8C%D9%84%DB%8C%D9%85%D8%AA%D8%B1/'),
+              ('رابط تیپ به ۱۶ زلال رود','https://keshavarz20.com/product/%D8%B1%D8%A7%D8%A8%D8%B7-%D8%AA%D9%8A%D9%BE-%D8%A8%D9%87-16-%D8%B2%D9%84%D8%A7%D9%84-%D8%B1%D9%88%D8%AF/'),
+              ('رابط تیپ به تیپ زلال رود','https://keshavarz20.com/product/%D8%B1%D8%A7%D8%A8%D8%B7-%D8%AA%DB%8C%D9%BE-%D8%A8%D9%87-%D8%AA%DB%8C%D9%BE-%D8%B2%D9%84%D8%A7%D9%84-%D8%B1%D9%88%D8%AF/'),
+              ('رابط تیپ به لوله مهره نارنجی','https://keshavarz20.com/product/%D8%B1%D8%A7%D8%A8%D8%B7-%D8%AA%DB%8C%D9%BE-%D8%A8%D9%87-%D9%84%D9%88%D9%84%D9%87-%D9%85%D9%87%D8%B1%D9%87-%D9%86%D8%A7%D8%B1%D9%86%D8%AC%DB%8C/')],
+            132441:[
+              ('رابط مساوی آبلوله ۲۵ میلی‌متر','https://keshavarz20.com/product/%D8%B1%D8%A7%D8%A8%D8%B7-%D9%85%D8%B3%D8%A7%D9%88%DB%8C-%D8%A2%D8%A8%D9%84%D9%88%D9%84%D9%87-25-%D9%85%DB%8C%D9%84%DB%8C%D9%85%D8%AA%D8%B1/'),
+              ('اتصال نر آبلوله ۲۵ میلی‌متر','https://keshavarz20.com/product/%D8%A7%D8%AA%D8%B5%D8%A7%D9%84-%D9%86%D8%B1-%D8%A2%D8%A8%D9%84%D9%88%D9%84%D9%87-25-%D9%85%DB%8C%D9%84%DB%8C%D9%85%D8%AA%D8%B1/'),
+              ('اتصال ماده آبلوله ۳۲ میلی‌متر','https://keshavarz20.com/product/%D8%A7%D8%AA%D8%B5%D8%A7%D9%84-%D9%85%D8%A7%D8%AF%D9%87-%D8%A2%D8%A8%D9%84%D9%88%D9%84%D9%87-32-%D9%85%DB%8C%D9%84%DB%8C%D9%85%D8%AA%D8%B1/'),
+              ('درپوش انتهایی پیچی آبلوله ۶۳ میلی‌متر','https://keshavarz20.com/product/%D8%AF%D8%B1%D9%BE%D9%88%D8%B4-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%DB%8C%DB%8C-%D9%BE%DB%8C%DA%86%DB%8C-%D8%A2%D8%A8%D9%84%D9%88%D9%84%D9%87-63-%D9%85%DB%8C%D9%84%DB%8C%D9%85%D8%AA%D8%B1/')],
+            132458:[('دسته کودهای کشاورزی','https://keshavarz20.com/product-category/%D9%86%D9%87%D8%A7%D8%AF%D9%87-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/%D9%83%D9%88%D8%AF%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/')],
+            132452:[('دسته بذرهای کشاورزی','https://keshavarz20.com/product-category/%D8%A8%D8%B0%D8%B1%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/')],
+            132461:[('دسته سم‌های کشاورزی','https://keshavarz20.com/product-category/%D8%B3%D9%85-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/')]
+          }
+          def safe(u):
+              p=urlsplit(u);return urlunsplit((p.scheme,p.netloc,quote(unquote(p.path),safe="/%:@!$&'()*+,;=-._~"),quote(unquote(p.query),safe="=&%:@!$'()*+,;/?-._~"),''))
+          def get(u):
+              req=urllib.request.Request(safe(u),headers={'User-Agent':'Mozilla/5.0 Keshavarz20-Link-Enrichment/1.0','Cache-Control':'no-cache'})
+              try:
+                  with urllib.request.urlopen(req,timeout=35) as r:return r.getcode(),r.geturl(),r.read().decode('utf-8','replace')
+              except urllib.error.HTTPError as e:return e.code,safe(u),e.read().decode('utf-8','replace')
+              except Exception as e:return 0,safe(u),repr(e)
+          def bridge(payload):
+              Path('/tmp/payload.json').write_text(json.dumps(payload,ensure_ascii=False),encoding='utf-8')
+              out=subprocess.check_output(['curl','-fsS','--user',f'{user}:{pw}','-H','Content-Type: application/json','--data-binary','@/tmp/payload.json',base+'/wp-json/keshavarz20-ops/v2/execute'],text=True)
+              return json.loads(out)
+          # Preflight targets: only use exact URLs that resolve 200 and do not redirect.
+          valid={}
+          for pid,links in plans.items():
+              keep=[]
+              for label,u in links:
+                  c,f,_=get(u)
+                  if c==200 and safe(f).rstrip('/').lower()==safe(u).rstrip('/').lower(): keep.append((label,u))
+              valid[pid]=keep
+          report=[]
+          for pid,links in valid.items():
+              ins=bridge({'mode':'inspect','resource':'post','id':pid,'changes':{}})
+              before=ins['before']['content']; title=ins['before']['title']; url=ins['before']['url']
+              Path(f'article-commercial-link-enrichment-backups/{pid}.html').write_text(before,encoding='utf-8')
+              if marker in before or not links:
+                  report.append({'id':pid,'title':title,'url':url,'status':'skipped','valid_targets':len(links),'reason':'already_enriched_or_no_exact_200_targets'})
+                  continue
+              lis=''.join(f'<li style="margin:7px 0"><a href="{html.escape(u,quote=True)}">{html.escape(label)}</a></li>' for label,u in links)
+              block=(f'\n<!-- {marker} -->\n<section aria-label="مسیرهای مرتبط برای بررسی و خرید" style="direction:rtl;text-align:right;margin:30px 0;padding:18px 20px;border:1px solid #d9e7df;border-radius:14px;background:#f7fbf8">'
+                     f'<h2 style="font-size:21px;line-height:1.7;margin:0 0 10px;color:#145a36">مسیرهای مرتبط برای بررسی و خرید</h2>'
+                     f'<p style="margin:0 0 10px">اگر بعد از مطالعه این راهنما به مرحله انتخاب قطعه یا محصول رسیده‌اید، این صفحات مرتبط را هم ببینید. تطبیق سایز، نوع اتصال و شرایط کاربرد را قبل از سفارش بررسی کنید.</p>'
+                     f'<ul style="margin:0;padding-right:22px">{lis}</ul></section>\n')
+              # Insert before FAQ or sources when possible; otherwise before closing article/end.
+              points=[m.start() for m in re.finditer(r'<h2[^>]*>\s*(?:پرسش|سوال|منابع|جمع‌بندی)',before,flags=re.I)]
+              if points: after=before[:points[0]]+block+before[points[0]:]
+              elif '</article>' in before.lower():
+                  pos=before.lower().rfind('</article>');after=before[:pos]+block+before[pos:]
+              else: after=before+block
+              ap=bridge({'mode':'apply','resource':'post','id':pid,'changes':{'content':after}})
+              time.sleep(1)
+              c,f,b=get(url+'?linkenrich=20260903')
+              ok=(c==200 and marker not in b and 'noindex' not in b.lower() and 'canonical' in b.lower() and all(label in b for label,_ in links))
+              rolled=False
+              if not ok:
+                  bridge({'mode':'apply','resource':'post','id':pid,'changes':{'content':before}});rolled=True
+              report.append({'id':pid,'title':title,'url':url,'status':'applied' if ok else 'rolled_back','targets':[u for _,u in links],'target_count':len(links),'public_http':c,'canonical':'canonical' in b.lower(),'noindex':'noindex' in b.lower(),'links_visible':all(label in b for label,_ in links),'rolled_back':rolled,'pass':ok})
+          out={'posts':report,'applied':sum(x.get('status')=='applied' for x in report),'rolled_back':sum(x.get('rolled_back',False) for x in report),'skipped':sum(x.get('status')=='skipped' for x in report)}
+          out['pass']=out['rolled_back']==0 and out['applied']>=4
+          Path('article-commercial-link-enrichment-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          if not out['pass']:raise SystemExit('Link enrichment did not meet safety threshold')
+          PY
+      - name: Commit backups and report
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add article-commercial-link-enrichment-results/ article-commercial-link-enrichment-backups/
+          git commit -m 'seo: enrich article discovery links safely' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
