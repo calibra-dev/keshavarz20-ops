@@ -1,0 +1,582 @@
+{
+  "ok": true,
+  "requested": 21,
+  "processed": 21,
+  "passed": 21,
+  "errors": [],
+  "catalog_products_scanned": 677,
+  "cloned_for_shared_attachment": 21,
+  "updated_in_place_unique_attachment": 0,
+  "full_metadata_verified": 21,
+  "stable_alt_verified": 21,
+  "protected_fields_verified": 21,
+  "products": [
+    {
+      "priority": 72,
+      "id": 140376,
+      "title": "اتصال ماده 50 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-50-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139864,
+      "final_attachment": 144008,
+      "original_global_usage_count": 2,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول اتصال ماده 50 میلیمتر",
+        "title": "اتصال ماده 50 میلیمتر",
+        "caption": "تصویر محصول اتصال ماده 50 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول اتصال ماده 50 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 73,
+      "id": 135481,
+      "title": "اتصال ماده آبلوله 63 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139860,
+      "final_attachment": 144009,
+      "original_global_usage_count": 2,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول اتصال ماده آبلوله 63 میلیمتر",
+        "title": "اتصال ماده آبلوله 63 میلیمتر",
+        "caption": "تصویر محصول اتصال ماده آبلوله 63 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول اتصال ماده آبلوله 63 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 74,
+      "id": 140371,
+      "title": "اتصال ماده پلی رود 1/2 × 32",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-1-2-x-32/",
+      "original_attachment": 139865,
+      "final_attachment": 144010,
+      "original_global_usage_count": 3,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول اتصال ماده پلی رود 1/2 × 32",
+        "title": "اتصال ماده پلی رود 1/2 × 32",
+        "caption": "تصویر محصول اتصال ماده پلی رود 1/2 × 32 در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول اتصال ماده پلی رود 1/2 × 32 در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 75,
+      "id": 140646,
+      "title": "اتصال ماده &#8220;2*75 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-275-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139863,
+      "final_attachment": 144011,
+      "original_global_usage_count": 2,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول اتصال ماده &#8220;2*75 میلیمتر",
+        "title": "اتصال ماده &#8220;2*75 میلیمتر",
+        "caption": "تصویر محصول اتصال ماده &#8220;2*75 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول اتصال ماده &#8220;2*75 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 76,
+      "id": 135479,
+      "title": "اتصال ماده آبلوله 20 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-40-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139864,
+      "final_attachment": 144012,
+      "original_global_usage_count": 2,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول اتصال ماده آبلوله 20 میلیمتر",
+        "title": "اتصال ماده آبلوله 20 میلیمتر",
+        "caption": "تصویر محصول اتصال ماده آبلوله 20 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول اتصال ماده آبلوله 20 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 77,
+      "id": 140380,
+      "title": "اتصال نر 20 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%86%d8%b1-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-20-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139858,
+      "final_attachment": 144013,
+      "original_global_usage_count": 6,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول اتصال نر 20 میلیمتر",
+        "title": "اتصال نر 20 میلیمتر",
+        "caption": "تصویر محصول اتصال نر 20 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول اتصال نر 20 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 78,
+      "id": 140384,
+      "title": "اتصال نر 25 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%86%d8%b1-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-25-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139858,
+      "final_attachment": 144014,
+      "original_global_usage_count": 6,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول اتصال نر 25 میلیمتر",
+        "title": "اتصال نر 25 میلیمتر",
+        "caption": "تصویر محصول اتصال نر 25 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول اتصال نر 25 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 79,
+      "id": 140387,
+      "title": "اتصال نر 50 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%86%d8%b1-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-50-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139858,
+      "final_attachment": 144015,
+      "original_global_usage_count": 6,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول اتصال نر 50 میلیمتر",
+        "title": "اتصال نر 50 میلیمتر",
+        "caption": "تصویر محصول اتصال نر 50 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول اتصال نر 50 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 80,
+      "id": 140389,
+      "title": "اتصال نر 63 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%86%d8%b1-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139858,
+      "final_attachment": 144016,
+      "original_global_usage_count": 6,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول اتصال نر 63 میلیمتر",
+        "title": "اتصال نر 63 میلیمتر",
+        "caption": "تصویر محصول اتصال نر 63 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول اتصال نر 63 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 81,
+      "id": 140652,
+      "title": "اتصال نر آبلوله 75 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%86%d8%b1-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139858,
+      "final_attachment": 144017,
+      "original_global_usage_count": 6,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول اتصال نر آبلوله 75 میلیمتر",
+        "title": "اتصال نر آبلوله 75 میلیمتر",
+        "caption": "تصویر محصول اتصال نر آبلوله 75 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول اتصال نر آبلوله 75 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 84,
+      "id": 140403,
+      "title": "بوشن رزوه ای پليمري 1.1/2 اینچ ویسپار (پايا) u-pvc",
+      "url": "https://keshavarz20.com/product/%d8%a8%d9%88%d8%b4%d9%86-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%d9%8a%d9%85%d8%b1%d9%8a-1-1-2-%d8%a7%db%8c%d9%86%da%86-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%d9%8a%d8%a7-u-pvc/",
+      "original_attachment": 140401,
+      "final_attachment": 144018,
+      "original_global_usage_count": 5,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول بوشن رزوه ای پليمري 1.1/2 اینچ ویسپار (پايا) u-pvc",
+        "title": "بوشن رزوه ای پليمري 1.1/2 اینچ ویسپار (پايا) u-pvc",
+        "caption": "تصویر محصول بوشن رزوه ای پليمري 1.1/2 اینچ ویسپار (پايا) u-pvc در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بوشن رزوه ای پليمري 1.1/2 اینچ ویسپار (پايا) u-pvc در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 85,
+      "id": 140405,
+      "title": "بوشن رزوه ای پليمري 1/2 ویسپار (پايا) u-pvc",
+      "url": "https://keshavarz20.com/product/%d8%a8%d9%88%d8%b4%d9%86-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%d9%8a%d9%85%d8%b1%d9%8a-1-2-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%d9%8a%d8%a7-u-pvc/",
+      "original_attachment": 140401,
+      "final_attachment": 144019,
+      "original_global_usage_count": 5,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول بوشن رزوه ای پليمري 1/2 ویسپار (پايا) u-pvc",
+        "title": "بوشن رزوه ای پليمري 1/2 ویسپار (پايا) u-pvc",
+        "caption": "تصویر محصول بوشن رزوه ای پليمري 1/2 ویسپار (پايا) u-pvc در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بوشن رزوه ای پليمري 1/2 ویسپار (پايا) u-pvc در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 86,
+      "id": 140399,
+      "title": "بوشن رزوه ای پليمري 1 اینچ ویسپار (پايا) u-pvc",
+      "url": "https://keshavarz20.com/product/%d8%a8%d9%88%d8%b4%d9%86-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%d9%8a%d9%85%d8%b1%d9%8a-1-%d8%a7%db%8c%d9%86%da%86-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%d9%8a%d8%a7-u-pvc/",
+      "original_attachment": 140401,
+      "final_attachment": 144020,
+      "original_global_usage_count": 5,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول بوشن رزوه ای پليمري 1 اینچ ویسپار (پايا) u-pvc",
+        "title": "بوشن رزوه ای پليمري 1 اینچ ویسپار (پايا) u-pvc",
+        "caption": "تصویر محصول بوشن رزوه ای پليمري 1 اینچ ویسپار (پايا) u-pvc در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بوشن رزوه ای پليمري 1 اینچ ویسپار (پايا) u-pvc در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 87,
+      "id": 140398,
+      "title": "بوشن رزوه ای پليمري 3/4 ویسپار (پايا) u-pvc",
+      "url": "https://keshavarz20.com/product/%d8%a8%d9%88%d8%b4%d9%86-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%d9%8a%d9%85%d8%b1%d9%8a-3-4-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%d9%8a%d8%a7-u-pvc/",
+      "original_attachment": 140401,
+      "final_attachment": 144021,
+      "original_global_usage_count": 5,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول بوشن رزوه ای پليمري 3/4 ویسپار (پايا) u-pvc",
+        "title": "بوشن رزوه ای پليمري 3/4 ویسپار (پايا) u-pvc",
+        "caption": "تصویر محصول بوشن رزوه ای پليمري 3/4 ویسپار (پايا) u-pvc در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول بوشن رزوه ای پليمري 3/4 ویسپار (پايا) u-pvc در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 99,
+      "id": 140437,
+      "title": "درپوش رزوهای ویسپار (پایا) 1.1/2 اینچ 50 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%b1%d8%b2%d9%88%d9%87%d8%a7%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%db%8c%d8%a7-1-1-2-%d8%a7%db%8c%d9%86%da%86-50-%d9%85%db%8c%d9%84%db%8c%d9%85/",
+      "original_attachment": 140433,
+      "final_attachment": 144024,
+      "original_global_usage_count": 5,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول درپوش رزوهای ویسپار (پایا) 1.1/2 اینچ 50 میلیمتر",
+        "title": "درپوش رزوهای ویسپار (پایا) 1.1/2 اینچ 50 میلیمتر",
+        "caption": "تصویر محصول درپوش رزوهای ویسپار (پایا) 1.1/2 اینچ 50 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول درپوش رزوهای ویسپار (پایا) 1.1/2 اینچ 50 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 100,
+      "id": 140432,
+      "title": "درپوش رزوهای ویسپار (پایا) 1 اینچ 32 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%b1%d8%b2%d9%88%d9%87%d8%a7%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%db%8c%d8%a7-1-%d8%a7%db%8c%d9%86%da%86-32-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa/",
+      "original_attachment": 140433,
+      "final_attachment": 144026,
+      "original_global_usage_count": 5,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول درپوش رزوهای ویسپار (پایا) 1 اینچ 32 میلیمتر",
+        "title": "درپوش رزوهای ویسپار (پایا) 1 اینچ 32 میلیمتر",
+        "caption": "تصویر محصول درپوش رزوهای ویسپار (پایا) 1 اینچ 32 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول درپوش رزوهای ویسپار (پایا) 1 اینچ 32 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 101,
+      "id": 140434,
+      "title": "درپوش رزوهای ویسپار (پایا) 2.1/2 اینچ 75 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%b1%d8%b2%d9%88%d9%87%d8%a7%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%db%8c%d8%a7-2-1-2-%d8%a7%db%8c%d9%86%da%86-75-%d9%85%db%8c%d9%84%db%8c%d9%85/",
+      "original_attachment": 140433,
+      "final_attachment": 144028,
+      "original_global_usage_count": 5,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول درپوش رزوهای ویسپار (پایا) 2.1/2 اینچ 75 میلیمتر",
+        "title": "درپوش رزوهای ویسپار (پایا) 2.1/2 اینچ 75 میلیمتر",
+        "caption": "تصویر محصول درپوش رزوهای ویسپار (پایا) 2.1/2 اینچ 75 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول درپوش رزوهای ویسپار (پایا) 2.1/2 اینچ 75 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 102,
+      "id": 140435,
+      "title": "درپوش رزوهای ویسپار (پایا) 2 اینچ 63 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%b1%d8%b2%d9%88%d9%87%d8%a7%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%db%8c%d8%a7-2-%d8%a7%db%8c%d9%86%da%86-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa/",
+      "original_attachment": 140433,
+      "final_attachment": 144030,
+      "original_global_usage_count": 5,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول درپوش رزوهای ویسپار (پایا) 2 اینچ 63 میلیمتر",
+        "title": "درپوش رزوهای ویسپار (پایا) 2 اینچ 63 میلیمتر",
+        "caption": "تصویر محصول درپوش رزوهای ویسپار (پایا) 2 اینچ 63 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول درپوش رزوهای ویسپار (پایا) 2 اینچ 63 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 103,
+      "id": 140436,
+      "title": "درپوش رزوهای ویسپار (پایا) 3/4 اینچ 25 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%b1%d8%b2%d9%88%d9%87%d8%a7%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%db%8c%d8%a7-3-4-%d8%a7%db%8c%d9%86%da%86-25-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa/",
+      "original_attachment": 140433,
+      "final_attachment": 144033,
+      "original_global_usage_count": 5,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول درپوش رزوهای ویسپار (پایا) 3/4 اینچ 25 میلیمتر",
+        "title": "درپوش رزوهای ویسپار (پایا) 3/4 اینچ 25 میلیمتر",
+        "caption": "تصویر محصول درپوش رزوهای ویسپار (پایا) 3/4 اینچ 25 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول درپوش رزوهای ویسپار (پایا) 3/4 اینچ 25 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 112,
+      "id": 140414,
+      "title": "رابط تبدیل 63 × 110 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-63-x-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%da%a9%d9%be%db%8c/",
+      "original_attachment": 139329,
+      "final_attachment": 144035,
+      "original_global_usage_count": 2,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول رابط تبدیل 63 × 110 میلیمتر",
+        "title": "رابط تبدیل 63 × 110 میلیمتر",
+        "caption": "تصویر محصول رابط تبدیل 63 × 110 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول رابط تبدیل 63 × 110 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 113,
+      "id": 135395,
+      "title": "رابط تبدیل پلی رود 90 × 110 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-90-x-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-2/",
+      "original_attachment": 139329,
+      "final_attachment": 144038,
+      "original_global_usage_count": 2,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول رابط تبدیل پلی رود 90 × 110 میلیمتر",
+        "title": "رابط تبدیل پلی رود 90 × 110 میلیمتر",
+        "caption": "تصویر محصول رابط تبدیل پلی رود 90 × 110 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول رابط تبدیل پلی رود 90 × 110 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    }
+  ]
+}
