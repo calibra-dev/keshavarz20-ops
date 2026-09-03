@@ -1,0 +1,96 @@
+name: Keshavarz20 New Article Cluster Backlinks
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'new-article-cluster-backlinks-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  link:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add one contextual backlink from established guides to each new article
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p new-article-cluster-backlinks-results new-article-cluster-backlinks-backups
+          python3 - <<'PY'
+          import os,json,subprocess,re,time,urllib.request,urllib.error
+          from pathlib import Path
+          from urllib.parse import urlsplit,urlunsplit,quote,unquote
+          base=os.environ['WP_BASE_URL'].rstrip('/'); user=os.environ['WP_USERNAME']; pw=os.environ['WP_APP_PASSWORD']
+          drought='https://keshavarz20.com/iran-drought-heat-smart-irrigation-guide/'
+          fertilizer='https://keshavarz20.com/smart-fertilizer-use-efficiency-iran-1405/'
+          plans={
+            143870:(drought,'برای مدیریت آبیاری در شرایط کم‌آبی و موج گرما، راهنمای جدید کشاورز بیست درباره خشکسالی و تنش گرمایی را هم ببینید.'),
+            143850:(drought,'اگر افت فشار با محدودیت آب و گرمای شدید هم‌زمان شده است، راهنمای مدیریت آبیاری در خشکسالی و موج گرما را هم بررسی کنید.'),
+            143699:(drought,'برای طراحی سیستم در سال‌های کم‌آب، راهنمای مدیریت آبیاری در خشکسالی و موج گرما مکمل این مطلب است.'),
+            143871:(drought,'در شرایط گرما و کم‌آبی، تغییر الگوی بهره‌برداری می‌تواند روی فشار و تنش شبکه اثر بگذارد؛ راهنمای مدیریت آبیاری در خشکسالی و موج گرما را هم بخوانید.'),
+            143790:(fertilizer,'برای تصمیم‌گیری درباره خرید و مصرف کود در شرایط افزایش هزینه و ریسک تأمین، راهنمای مصرف هوشمند کود در ۱۴۰۵ را هم بررسی کنید.'),
+            142938:(fertilizer,'قبل از افزایش مقدار کود، راهنمای مصرف هوشمند کود در ۱۴۰۵ می‌تواند به تفکیک تشخیص کمبود از مصرف بیش‌ازنیاز کمک کند.'),
+            142954:(fertilizer,'برای برنامه‌ریزی تغذیه و کاهش هدررفت، راهنمای مصرف هوشمند کود در ۱۴۰۵ را هم در کنار این مطلب بخوانید.'),
+            142956:(fertilizer,'اگر هدف شما انتخاب اقتصادی‌تر و دقیق‌تر برنامه تغذیه است، راهنمای مصرف هوشمند کود در ۱۴۰۵ را هم ببینید.')
+          }
+          marker='keshavarz20-cluster-backlink-20260903'
+          def safe(u):
+              p=urlsplit(u);return urlunsplit((p.scheme,p.netloc,quote(unquote(p.path),safe="/%:@!$&'()*+,;=-._~"),quote(unquote(p.query),safe="=&%:@!$'()*+,;/?-._~"),''))
+          def get(u):
+              req=urllib.request.Request(safe(u),headers={'User-Agent':'Mozilla/5.0 Keshavarz20-Cluster-Link/1.0','Cache-Control':'no-cache'})
+              try:
+                  with urllib.request.urlopen(req,timeout=35) as r:return r.getcode(),r.read().decode('utf-8','replace')
+              except urllib.error.HTTPError as e:return e.code,e.read().decode('utf-8','replace')
+              except Exception as e:return 0,repr(e)
+          def bridge(payload):
+              Path('/tmp/payload.json').write_text(json.dumps(payload,ensure_ascii=False),encoding='utf-8')
+              out=subprocess.check_output(['curl','-fsS','--user',f'{user}:{pw}','-H','Content-Type: application/json','--data-binary','@/tmp/payload.json',base+'/wp-json/keshavarz20-ops/v2/execute'],text=True)
+              return json.loads(out)
+          for target in (drought,fertilizer):
+              c,_=get(target)
+              if c!=200:raise SystemExit(f'target not 200: {target}')
+          rows=[]
+          for pid,(target,text) in plans.items():
+              ins=bridge({'mode':'inspect','resource':'post','id':pid,'changes':{}}); before=ins['before']['content']; url=ins['before']['url']; title=ins['before']['title']
+              Path(f'new-article-cluster-backlinks-backups/{pid}.html').write_text(before,encoding='utf-8')
+              if target in before:
+                  rows.append({'id':pid,'title':title,'url':url,'status':'already_linked','pass':True});continue
+              linktext='راهنمای مدیریت آبیاری در خشکسالی و موج گرما' if target==drought else 'راهنمای مصرف هوشمند کود در ۱۴۰۵'
+              para=f'\n<!-- {marker} --><p style="direction:rtl;text-align:right;margin:18px 0;padding:12px 14px;border-right:4px solid #17643a;background:#f6faf7"><strong>مطالعه مرتبط:</strong> {text[:-1]} <a href="{target}">{linktext}</a>.</p>\n'
+              # Place before first FAQ/sources/conclusion heading, else before article close.
+              m=re.search(r'<h2[^>]*>\s*(?:پرسش|سوال|منابع|جمع‌بندی)',before,flags=re.I)
+              if m: after=before[:m.start()]+para+before[m.start():]
+              elif '</article>' in before.lower():
+                  pos=before.lower().rfind('</article>');after=before[:pos]+para+before[pos:]
+              else: after=before+para
+              bridge({'mode':'apply','resource':'post','id':pid,'changes':{'content':after}});time.sleep(0.5)
+              c,b=get(url+'?clusterlink=20260903')
+              ok=c==200 and target in b and 'noindex' not in b.lower() and 'canonical' in b.lower()
+              rolled=False
+              if not ok:
+                  bridge({'mode':'apply','resource':'post','id':pid,'changes':{'content':before}});rolled=True
+              rows.append({'id':pid,'title':title,'url':url,'target':target,'public_http':c,'target_visible':target in b,'canonical':'canonical' in b.lower(),'noindex':'noindex' in b.lower(),'rolled_back':rolled,'pass':ok})
+          out={'posts':rows,'passed':sum(x.get('pass') for x in rows),'rolled_back':sum(x.get('rolled_back',False) for x in rows)};out['pass']=out['passed']==len(rows) and out['rolled_back']==0
+          Path('new-article-cluster-backlinks-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          if not out['pass']:raise SystemExit('cluster backlink QA failed')
+          PY
+      - name: Commit backups and report
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add new-article-cluster-backlinks-results/ new-article-cluster-backlinks-backups/
+          git commit -m 'seo: add contextual backlinks to new article clusters' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
