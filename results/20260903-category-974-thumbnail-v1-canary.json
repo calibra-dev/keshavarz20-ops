@@ -1,0 +1,14 @@
+{
+  "http_code": 400,
+  "request_file": "requests/20260903-category-974-thumbnail-v1-canary.json",
+  "response": {
+    "code": "k20_forbidden_fields",
+    "message": "One or more fields are not allowed.",
+    "data": {
+      "status": 400,
+      "fields": [
+        "thumbnail_id"
+      ]
+    }
+  }
+}
