@@ -1,0 +1,56 @@
+name: Keshavarz20 Category GSC Target Snapshot
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'category-gsc-target-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  snapshot:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - name: Read target categories
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p category-gsc-target-results
+          python3 - <<'PY'
+          import os,json,base64,urllib.request,re,html
+          from pathlib import Path
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          payload=json.dumps({'mode':'list','resource':'product_category','changes':{'per_page':100,'page':1}},ensure_ascii=False).encode()
+          r=urllib.request.Request(base+'/wp-json/keshavarz20-ops/v2/execute',data=payload,method='POST',headers={'Authorization':auth,'Content-Type':'application/json','Accept':'application/json','User-Agent':'Keshavarz20-GSC-Target-Snapshot/1.0'})
+          with urllib.request.urlopen(r,timeout=90) as x: obj=json.loads(x.read().decode('utf-8','replace'))
+          items=obj.get('items') or obj.get('response',{}).get('items') or []
+          wanted={'ایکس گرین (XGreen)','شیر توپی پلیمری','نشاء','لوله نخدار','بستر كشت','كودهای کشاورزی'}
+          out=[]
+          for v in items:
+              if (v.get('name') or '') in wanted:
+                  d=re.sub(r'<[^>]+>',' ',v.get('description') or ''); d=html.unescape(re.sub(r'\s+',' ',d)).strip()
+                  out.append({'id':v.get('id'),'name':v.get('name'),'slug':v.get('slug'),'parent':v.get('parent'),'count':v.get('count'),'url':v.get('url'),'yoast_title':v.get('yoast_title'),'yoast_metadesc':v.get('yoast_metadesc'),'yoast_focuskw':v.get('yoast_focuskw'),'description_chars':len(d),'description_excerpt':d[:420]})
+          Path('category-gsc-target-results/2026-09-03.json').write_text(json.dumps({'targets':out},ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+      - name: Commit report
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add category-gsc-target-results/
+          git commit -m 'seo: snapshot GSC target categories' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
