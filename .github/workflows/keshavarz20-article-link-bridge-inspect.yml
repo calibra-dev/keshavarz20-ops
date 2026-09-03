@@ -30,10 +30,10 @@ jobs:
           base=os.environ['WP_BASE_URL'].rstrip('/')
           auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
           ep=base+'/wp-json/keshavarz20-ops/v2/execute'
-          ids=[143699,132441,128690,143782]
+          ids=[143699,132441,128690,143782,143858]
           summary=[]
           def bridge(payload):
-              req=urllib.request.Request(ep,data=json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode('utf-8'),headers={'Authorization':auth,'Content-Type':'application/json','User-Agent':'Keshavarz20-Article-Link-Bridge-Inspect/1.1'})
+              req=urllib.request.Request(ep,data=json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode('utf-8'),headers={'Authorization':auth,'Content-Type':'application/json','User-Agent':'Keshavarz20-Article-Link-Bridge-Inspect/1.2'})
               with urllib.request.urlopen(req,timeout=120) as r:return r.getcode(),json.loads(r.read().decode('utf-8','replace'))
           for pid in ids:
               code,d=bridge({'mode':'inspect','resource':'post','id':pid,'changes':{}})
