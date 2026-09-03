@@ -1,0 +1,7 @@
+{
+  "batch_path": "k21-batches/2026-09-03-p426-p475-50products-k21.json",
+  "mode": "read-only",
+  "routing_version": "fertilizer-seed-pesticide-equipment-v5-strict",
+  "expected_count": 50,
+  "scope": "Strict authoritative P426-P475 preflight. Batch-embedded expected route counts must match exactly: 28 agronomic inputs, 1 equipment product, 19 seed products, 2 pesticide products, 0 other. Resolve 50 unique live products and perform no site writes."
+}
