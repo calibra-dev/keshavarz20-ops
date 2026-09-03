@@ -1,0 +1,9 @@
+{
+  "batch_path": "k21-batches/2026-09-03-p272-p325-50products-k21-safe-final.json",
+  "result_dir": "k21-fast-results/2026-09-03-p272-p325-50products-k21-safe-final",
+  "expected_count": 50,
+  "actual_product_priorities": "P272-P292 + P297-P325",
+  "skipped_non_product_priorities": [293,294,295,296],
+  "final_writer_guard": true,
+  "scope": "Final safe live rewrite after legacy overlap. Use dedicated agronomic-input path for fertilizer and plant-nutrition products, preserve protected commerce fields, and enforce live QA 50/50."
+}
