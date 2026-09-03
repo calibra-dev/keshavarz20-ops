@@ -1,0 +1,32 @@
+{
+  "me": {
+    "http": 200,
+    "body": {
+      "id": 195,
+      "name": "seo ops",
+      "slug": "seo-ops",
+      "roles": [
+        "keshavarz20_seo_operator"
+      ],
+      "capabilities": {
+        "read": true,
+        "keshavarz20_seo_ops": true,
+        "keshavarz20_content_ops": true,
+        "keshavarz20_seo_operator": true
+      },
+      "extra_capabilities": {
+        "keshavarz20_seo_operator": true
+      }
+    }
+  },
+  "plugins": {
+    "http": 403,
+    "body": {
+      "code": "rest_cannot_view_plugins",
+      "message": "با عرض پوزش، شما اجازهٔ مدیریت افزونه‌های این سایت را ندارید.",
+      "data": {
+        "status": 403
+      }
+    }
+  }
+}
