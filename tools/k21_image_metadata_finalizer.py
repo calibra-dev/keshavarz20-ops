@@ -25,7 +25,7 @@ def auth_header():
     return 'Basic '+base64.b64encode((USER+':'+PASS).encode()).decode()
 
 def req_json(url, method='GET', payload=None, auth=False, timeout=180):
-    data=None; headers={'User-Agent':'K20-K21-Image-Finalizer/1.0'}
+    data=None; headers={'User-Agent':'K20-K21-Image-Finalizer/1.1'}
     if payload is not None:
         data=json.dumps(payload,ensure_ascii=False).encode('utf-8')
         headers['Content-Type']='application/json; charset=utf-8'
@@ -41,8 +41,16 @@ def req_json(url, method='GET', payload=None, auth=False, timeout=180):
         except Exception: body={'raw':raw}
         return e.code,body
 
+def iri_to_uri(url):
+    p=urllib.parse.urlsplit(str(url or ''))
+    path=urllib.parse.quote(urllib.parse.unquote(p.path),safe='/%:@-._~!$&\'()*+,;=')
+    query=urllib.parse.quote(urllib.parse.unquote(p.query),safe='=&?/:;+,%@-._~')
+    fragment=urllib.parse.quote(urllib.parse.unquote(p.fragment),safe='')
+    return urllib.parse.urlunsplit((p.scheme,p.netloc,path,query,fragment))
+
 def download(url, timeout=180):
-    r=urllib.request.Request(url,headers={'User-Agent':'K20-K21-Image-Finalizer/1.0'})
+    safe_url=iri_to_uri(url)
+    r=urllib.request.Request(safe_url,headers={'User-Agent':'K20-K21-Image-Finalizer/1.1'})
     with urllib.request.urlopen(r,timeout=timeout) as h:
         data=h.read(12582913)
         if len(data)>12582912: raise RuntimeError('image exceeds 12 MiB')
@@ -103,9 +111,10 @@ def apply_attachment(aid,title):
 
 def create_attachment_from_existing(src,title,pid,priority):
     data,mime=download(src)
+    safe_path=urllib.parse.urlsplit(iri_to_uri(src)).path
     if not mime or mime=='application/octet-stream':
-        mime=mimetypes.guess_type(urllib.parse.urlsplit(src).path)[0] or 'image/jpeg'
-    ext=mimetypes.guess_extension(mime) or os.path.splitext(urllib.parse.urlsplit(src).path)[1] or '.jpg'
+        mime=mimetypes.guess_type(safe_path)[0] or 'image/jpeg'
+    ext=mimetypes.guess_extension(mime) or os.path.splitext(safe_path)[1] or '.jpg'
     if ext=='.jpe': ext='.jpg'
     alt,mt,cap,desc=image_copy(title)
     filename=f'k20-product-{pid}-p{priority}-featured{ext}'
@@ -125,7 +134,7 @@ def create_attachment_from_existing(src,title,pid,priority):
     return aid,{'alt':alt,'title':mt,'caption':cap,'description':desc,'filename':filename,'mime_type':mime,'bytes':len(data),'response':r}
 
 def set_featured_media(pid,aid):
-    c,r=bridge_v1({'mode':'apply','resource':'product','id':int(pid),'changes':{'featured_media':int(aid)}})
+    c,r=bridge_v2({'mode':'apply','resource':'product','id':int(pid),'changes':{'featured_media':int(aid)}})
     if c!=200 or not isinstance(r,dict) or not r.get('ok'): raise RuntimeError(f'featured_media apply product {pid}: HTTP {c} {r}')
     return r
 
