@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
-import json, os, sys
+import html, json, os, sys
 from pathlib import Path
 import k21_image_metadata_finalizer as f
+
+
+def human(value):
+    return html.unescape(f.norm(value))
 
 
 def main():
@@ -20,13 +24,14 @@ def main():
             aid=int(live.get('image_id') or 0)
             if not aid: raise RuntimeError('no featured image')
             meta=f.inspect_attachment(aid)
-            alt,mt,cap,desc=f.image_copy(live.get('name') or p.get('title'))
+            title=human(live.get('name') or p.get('title'))
+            alt,mt,cap,desc=f.image_copy(title)
             desired={'alt':alt,'title':mt,'caption':cap,'description':desc}
             preserved=p.get('preserved') or {}
             checks={
-              'metadata_complete':f.metadata_matches(meta,desired),
-              'alt_visible_store_api':f.norm(live.get('image_alt'))==f.norm(alt),
-              'title_preserved':f.norm(live.get('name'))==f.norm(p.get('title')),
+              'metadata_complete':all(human(meta.get(k))==human(desired.get(k)) for k in ('alt','title','caption','description')),
+              'alt_visible_store_api':human(live.get('image_alt'))==human(alt),
+              'title_preserved':human(live.get('name'))==human(p.get('title')),
               'url_preserved':f.canonical(live.get('url'))==f.canonical(p.get('url')) if hasattr(f,'canonical') else str(live.get('url','')).rstrip('/')==str(p.get('url','')).rstrip('/'),
               'price_preserved': True if not preserved.get('prices') else live.get('prices')==preserved.get('prices'),
               'stock_preserved': True if 'is_in_stock' not in preserved else live.get('is_in_stock')==preserved.get('is_in_stock'),
