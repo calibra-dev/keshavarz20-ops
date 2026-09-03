@@ -1,0 +1,153 @@
+name: Keshavarz20 Final Legacy Content Cleanup V2
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'final-legacy-cleanup-v2-trigger/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-final-legacy-cleanup-v2
+  cancel-in-progress: false
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Remove raw visible CSS and final broken links
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p final-legacy-cleanup-v2-results
+          python3 - <<'PY'
+          import os,json,re,html,base64,urllib.request,time
+          from pathlib import Path
+
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          ep=base+'/wp-json/keshavarz20-ops/v2/execute'
+          auth=base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          legacy_ids=[143871,143870,143869,143850,143849,143848,143790,143779,143700,143699,143698,143694,143691,143688,143680,143677,143666,143190,132458,132452,132441]
+          broken=[
+            'https://keshavarz20.com/%d8%ae%d9%88%d8%a7%d8%b5-%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86-%d8%a8%d8%b1%d8%a7%db%8c-%da%af%db%8c%d8%a7%d9%87%d8%a7%d9%86/',
+            'https://keshavarz20.com/layflat-hose-buying-guide/'
+          ]
+
+          def call(payload,retries=3):
+              body=json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode()
+              for a in range(retries):
+                  req=urllib.request.Request(ep,data=body,headers={'Content-Type':'application/json','Authorization':'Basic '+auth,'User-Agent':'keshavarz20-final-cleanup-v2/1.0'})
+                  try:
+                      with urllib.request.urlopen(req,timeout=180) as r:return json.loads(r.read().decode())
+                  except Exception:
+                      if a==retries-1:raise
+                      time.sleep(3+a*2)
+
+          def plain_text(c):
+              no_style=re.sub(r'<style\b[^>]*>.*?</style>',' ',c,flags=re.I|re.S)
+              return re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',no_style))).strip()
+
+          css_pat=re.compile(r'\.(?:k20|keshavarz20)[A-Za-z0-9_-]*(?:\s*,|\s*\{)[^<]{20,}',re.I)
+
+          def strip_raw_css(c):
+              original=c
+              c=re.sub(r'<style\b[^>]*>.*?</style>\s*','',c,flags=re.I|re.S)
+              # Raw CSS was exposed as text by sanitization. Remove a leading CSS program by balanced braces.
+              m=re.search(r'\.(?:k20|keshavarz20)[A-Za-z0-9_-]*(?=\s*[,\{])',c,re.I)
+              if m and m.start()<12000:
+                  start=m.start()
+                  first=c.find('{',start)
+                  if first!=-1:
+                      depth=0; seen=False; end=None; i=first
+                      while i<len(c):
+                          ch=c[i]
+                          if ch=='{': depth+=1; seen=True
+                          elif ch=='}' and seen:
+                              depth-=1
+                              if depth==0:
+                                  k=i+1
+                                  while k<len(c) and c[k].isspace(): k+=1
+                                  nxt=c[k:k+20].lower()
+                                  if k<len(c) and (c[k] in '.#' or nxt.startswith('@media') or nxt.startswith('@supports')):
+                                      i=k-1
+                                  else:
+                                      end=i+1; break
+                          i+=1
+                      if end:
+                          c=c[:start]+c[end:]
+              c=re.sub(r'<p\b[^>]*>\s*</p>\s*','',c,flags=re.I)
+              c=re.sub(r'(^|>)\s*(?:&nbsp;|\u00a0)+\s*(?=<|$)',r'\1',c,flags=re.I)
+              return c, c!=original
+
+          listing=call({'mode':'list','resource':'post','changes':{}})
+          published=[int(x['id']) for x in listing.get('items',[]) if x.get('status')=='publish']
+          reports=[]
+
+          # CSS repair only on the known 21 legacy posts.
+          for pid in legacy_ids:
+              before=call({'mode':'inspect','resource':'post','id':pid,'changes':{}}).get('before') or {}
+              c=before.get('content') or ''
+              newc,changed=strip_raw_css(c)
+              if changed:
+                  after=(call({'mode':'apply','resource':'post','id':pid,'changes':{'content':newc}}).get('after') or {})
+                  final=after.get('content') or newc
+              else:
+                  final=c
+              reports.append({'id':pid,'css_changed':changed,'css_left':bool(css_pat.search(plain_text(final)))})
+
+          # Remove the two exact dead hrefs wherever they still occur, preserving anchor text.
+          link_fixes=[]
+          for pid in published:
+              before=call({'mode':'inspect','resource':'post','id':pid,'changes':{}}).get('before') or {}
+              c=before.get('content') or ''; original=c; removed=0
+              for url in broken:
+                  pat=re.compile(r'<a\b([^>]*?)href=["\']'+re.escape(url)+r'["\']([^>]*)>(.*?)</a>',re.I|re.S)
+                  c,n=pat.subn(lambda m:m.group(3),c); removed+=n
+              if c!=original:
+                  call({'mode':'apply','resource':'post','id':pid,'changes':{'content':c}})
+                  link_fixes.append({'id':pid,'removed':removed})
+
+          # Hard verification from WordPress after writes.
+          css_left=[]; broken_left=[]
+          for pid in legacy_ids:
+              p=call({'mode':'inspect','resource':'post','id':pid,'changes':{}}).get('before') or {}
+              txt=plain_text(p.get('content') or '')
+              if css_pat.search(txt): css_left.append(pid)
+          for pid in published:
+              p=call({'mode':'inspect','resource':'post','id':pid,'changes':{}}).get('before') or {}
+              c=(p.get('content') or '').lower()
+              for url in broken:
+                  if url.lower() in c: broken_left.append({'id':pid,'url':url})
+
+          out={
+            'legacy_target_count':len(legacy_ids),
+            'published_post_count':len(published),
+            'css_changed_count':sum(1 for x in reports if x['css_changed']),
+            'css_left_count':len(css_left),
+            'css_left_ids':css_left,
+            'broken_link_fix_posts':link_fixes,
+            'broken_href_leftovers':broken_left,
+            'pass':not css_left and not broken_left
+          }
+          Path('final-legacy-cleanup-v2-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          if not out['pass']: raise SystemExit('Cleanup V2 verification failed')
+          PY
+      - name: Commit cleanup V2 report
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add final-legacy-cleanup-v2-results/ || true
+          git commit -m 'fix: remove raw legacy CSS and final dead links' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
