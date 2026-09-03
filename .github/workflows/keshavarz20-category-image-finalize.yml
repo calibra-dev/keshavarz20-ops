@@ -1,0 +1,84 @@
+name: Keshavarz20 Category Image Finalize
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'category-image-finalize-trigger/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-category-image-finalize
+  cancel-in-progress: false
+
+jobs:
+  finalize:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Apply and verify authentic child category images
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p category-image-finalize-results
+          python3 - <<'PY'
+          import os,json,base64,urllib.request,urllib.error,time
+          from pathlib import Path
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          def req(url,method='GET',payload=None,authn=True,timeout=60):
+              h={'User-Agent':'K20-Category-Image-Finalize/1.0','Accept':'application/json','Cache-Control':'no-cache','Pragma':'no-cache'}
+              if authn: h['Authorization']=auth
+              data=None
+              if payload is not None:
+                  data=json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode('utf-8'); h['Content-Type']='application/json'
+              r=urllib.request.Request(url,data=data,method=method,headers=h)
+              try:
+                  with urllib.request.urlopen(r,timeout=timeout) as x: return x.getcode(),x.read().decode('utf-8','replace')
+              except urllib.error.HTTPError as e: return e.code,e.read().decode('utf-8','replace')
+          expected={974:142972,1045:143045,874:142852}
+          applied=[]
+          for cid,mid in expected.items():
+              payload={'mode':'apply','resource':'product_category','id':cid,'changes':{'thumbnail_id':mid}}
+              code,body=req(base+'/wp-json/keshavarz20-ops/v2/execute','POST',payload)
+              applied.append({'category_id':cid,'media_id':mid,'http':code,'body_preview':body[:300]})
+              if not 200 <= code < 300: raise SystemExit('apply failed '+str(cid)+' '+str(code)+' '+body[:500])
+              time.sleep(1)
+          checks=[]
+          for cid,mid in expected.items():
+              code,body=req(base+'/wp-json/wc/store/v1/products/categories/'+str(cid),authn=False)
+              row={'category_id':cid,'expected_media_id':mid,'http':code,'pass':False}
+              if code==200:
+                  try:
+                      obj=json.loads(body); img=obj.get('image') or {}
+                      got=int(img.get('id') or 0) if isinstance(img,dict) else 0
+                      row.update({'name':obj.get('name'),'actual_media_id':got,'src':img.get('src') if isinstance(img,dict) else None,'pass':got==mid})
+                  except Exception as e: row['parse_error']=str(e)
+              checks.append(row); time.sleep(1)
+          report={'applied':applied,'checks':checks,'pass':all(x['pass'] for x in checks)}
+          Path('category-image-finalize-results/2026-09-03.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+          if not report['pass']: raise SystemExit('image verification failed')
+          PY
+      - name: Commit verification
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- category-image-finalize-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add category-image-finalize-results/
+          git commit -m 'qa: record final child category image verification' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
