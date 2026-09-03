@@ -1,0 +1,60 @@
+name: Keshavarz20 Content Hub Audit V2
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'content-hub-audit-trigger-v2/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - name: Audit four priority content category hubs
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+        run: |
+          set -euo pipefail
+          mkdir -p content-hub-audit-results-v2
+          python3 - <<'PY'
+          import os,json,re,html,urllib.request,urllib.error
+          from pathlib import Path
+          from urllib.parse import quote,urlsplit,urlunsplit,unquote
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          urls=[base+'/category/knowledge-center/fertilizer-plant-nutrition/',base+'/category/knowledge-center/fertilizer-plant-nutrition/iron-fertilizer/',base+'/category/knowledge-center/irrigation-equipment-guide/',base+'/category/knowledge-center/%D8%AA%D8%BA%D8%B0%DB%8C%D9%87-%DA%AF%DB%8C%D8%A7%D9%87-%D9%88-%DA%A9%D9%88%D8%AF-%D8%AF%D9%87%DB%8C/']
+          def safe(u):
+              p=urlsplit(u);return urlunsplit((p.scheme,p.netloc,quote(unquote(p.path),safe="/%:@!$&'()*+,;=-._~"),quote(unquote(p.query),safe="=&%:@!$'()*+,;/?-._~"),''))
+          def fetch(u):
+              req=urllib.request.Request(safe(u),headers={'User-Agent':'Mozilla/5.0 Keshavarz20-Hub-Audit/1.0','Cache-Control':'no-cache'})
+              try:
+                  with urllib.request.urlopen(req,timeout=35) as r:return r.getcode(),r.geturl(),r.read().decode('utf-8','replace')
+              except urllib.error.HTTPError as e:return e.code,safe(u),e.read().decode('utf-8','replace')
+              except Exception as e:return 0,safe(u),repr(e)
+          rows=[]
+          for u in urls:
+              c,f,b=fetch(u+'?hubaudit=20260903'); text=re.sub(r'<script.*?</script>|<style.*?</style>',' ',b,flags=re.I|re.S); text=re.sub('<[^>]+>',' ',text); text=' '.join(html.unescape(text).split())
+              def grab(p):
+                  m=re.search(p,b,re.I|re.S);return html.unescape(m.group(1)).strip() if m else ''
+              title=' '.join(re.sub('<[^>]+>',' ',grab(r'<title[^>]*>(.*?)</title>')).split())
+              canon=grab(r'<link[^>]+rel=["\']canonical["\'][^>]+href=["\']([^"\']+)') or grab(r'<link[^>]+href=["\']([^"\']+)["\'][^>]+rel=["\']canonical["\']')
+              meta=grab(r'<meta[^>]+name=["\']description["\'][^>]+content=["\']([^"\']*)') or grab(r'<meta[^>]+content=["\']([^"\']*)["\'][^>]+name=["\']description["\']')
+              rows.append({'requested':u,'http':c,'effective_url':f,'redirected':safe(f).rstrip('/').lower()!=safe(u).rstrip('/').lower(),'title':title,'meta_description':meta,'canonical':canon,'noindex':bool(re.search(r'<meta[^>]+name=["\']robots["\'][^>]+content=["\'][^"\']*noindex',b,re.I)),'article_cards':len(re.findall(r'<article\b',b,re.I)),'internal_links':len(set(re.findall(r'href=["\'](https?://keshavarz20\.com/[^"\'#?]+)',b,re.I))),'visible_text_chars':len(text),'has_faq':'پرسش' in text or 'سوال' in text})
+          out={'hubs':rows,'summary':{'count':len(rows),'http_200':sum(x['http']==200 for x in rows),'indexable':sum(x['http']==200 and not x['noindex'] for x in rows),'with_meta':sum(bool(x['meta_description']) for x in rows),'with_canonical':sum(bool(x['canonical']) for x in rows)}}
+          Path('content-hub-audit-results-v2/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+      - name: Commit report
+        shell: bash
+        run: |
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add content-hub-audit-results-v2/
+          git commit -m 'audit: record priority content hub status v2' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
