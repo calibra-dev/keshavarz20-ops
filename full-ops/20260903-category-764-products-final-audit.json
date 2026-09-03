@@ -1,0 +1,10 @@
+{
+  "mode": "list",
+  "resource": "product",
+  "changes": {
+    "per_page": 100,
+    "page": 1,
+    "category": 764,
+    "status": "publish"
+  }
+}
