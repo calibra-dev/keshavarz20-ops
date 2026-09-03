@@ -1,0 +1,1063 @@
+{
+  "ok": false,
+  "batch": "2026-09-03-p326-p375-50products-k21.json",
+  "requested": 50,
+  "resolved": 50,
+  "errors": [
+    {
+      "priority": 359,
+      "id": 142781,
+      "type": "agri_routed_as_equipment",
+      "title": "پودر کلات آهن 6% سکسترین 1 کیلو گرم (Cequesteerian Iron)",
+      "categories": [
+        "كودهای کشاورزی",
+        "متفرقه",
+        "نهاده های کشاورزی"
+      ]
+    }
+  ],
+  "warnings": [],
+  "resolver_diagnostics": {
+    "objects": 695,
+    "objects_with_id": 677,
+    "url_pairs": 677,
+    "slug_pairs": 677
+  },
+  "products": [
+    {
+      "priority": 326,
+      "id": 140742,
+      "url": "https://keshavarz20.com/product/%d8%b4%d8%a7%d9%84%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "title": "شالی ایکس گرین -1-لیتری",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "نهاده تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "ایکس گرین",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 327,
+      "id": 140934,
+      "url": "https://keshavarz20.com/product/%d8%b5%d8%a7%d8%a8%d9%88%d9%86-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85-room-%d9%82%d9%88%d8%b7%db%8c-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "title": "کود مایع صابون پتاسیم روم هلند 1 لیتری (SoaPhotash Room)",
+      "categories": [
+        "روم",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "1 لیتری",
+        "brand": "ROOM، Room",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 328,
+      "id": 140789,
+      "url": "https://keshavarz20.com/product/%d9%81%d8%b3%d9%81%db%8c%da%a9%d8%a7-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "title": "کود مایع فسفیت پتاسیم فسفی‌کا ایکس گرین ۱ لیتری با فسفیت و پتاسیم محلول (Phosphi-K XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "۱ لیتری",
+        "brand": "ایکس گرین، XGreen",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 329,
+      "id": 141693,
+      "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%da%a9%d9%88%d8%b1-%d8%a2%d9%87%d9%86%db%8c-3-%d8%a7%db%8c%d9%86%da%86/",
+      "title": "فلنچ کور آهنی 3 اینچ",
+      "categories": [
+        "اتصالات چدنی و آهنی",
+        "تجهیزات و لوازم کشاورزی"
+      ],
+      "family": "",
+      "profile": "تجهیز آبیاری و آب",
+      "facts": {
+        "sizes": "3 اینچ",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 330,
+      "id": 141694,
+      "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%da%a9%d9%88%d8%b1-%d8%a2%d9%87%d9%86%db%8c-4-%d8%a7%db%8c%d9%86%da%86/",
+      "title": "فلنچ کور آهنی 4 اینچ",
+      "categories": [
+        "اتصالات چدنی و آهنی",
+        "تجهیزات و لوازم کشاورزی"
+      ],
+      "family": "",
+      "profile": "تجهیز آبیاری و آب",
+      "facts": {
+        "sizes": "4 اینچ",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 331,
+      "id": 141695,
+      "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%da%a9%d9%88%d8%b1-%d8%a2%d9%87%d9%86%db%8c-5-%d8%a7%db%8c%d9%86%da%86/",
+      "title": "فلنچ کور آهنی 5 اینچ",
+      "categories": [
+        "اتصالات چدنی و آهنی",
+        "تجهیزات و لوازم کشاورزی"
+      ],
+      "family": "",
+      "profile": "تجهیز آبیاری و آب",
+      "facts": {
+        "sizes": "5 اینچ",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 332,
+      "id": 141696,
+      "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%da%a9%d9%88%d8%b1-%d8%a2%d9%87%d9%86%db%8c-6-%d8%a7%db%8c%d9%86%da%86/",
+      "title": "فلنچ کور آهنی 6 اینچ",
+      "categories": [
+        "اتصالات چدنی و آهنی",
+        "تجهیزات و لوازم کشاورزی"
+      ],
+      "family": "",
+      "profile": "تجهیز آبیاری و آب",
+      "facts": {
+        "sizes": "6 اینچ",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 333,
+      "id": 140767,
+      "url": "https://keshavarz20.com/product/%d9%81%d9%88%d9%84-%da%af%d9%84%d8%af-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "title": "فول گلد ایکس گرین",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "نهاده تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "ایکس گرین",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 334,
+      "id": 140807,
+      "url": "https://keshavarz20.com/product/%d9%81%db%8c%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "title": "سورفکتانت غیر یونی فیت ایکس گرین ۲۵۰ سی‌سی؛ مکمل پخش و چسبندگی کود و سم (Fit XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "ایکس گرین، XGreen، بن",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 335,
+      "id": 140792,
+      "url": "https://keshavarz20.com/product/%d9%81%db%8c%d9%86%d8%a7%d9%84-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "title": "کود کامل مایع 20-20-20 فینال ایکس گرین ۱ لیتری حاوی ریزمغذی و عصاره جلبک دریایی (Final XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "20-20-20، 20-20",
+        "package": "۱ لیتری",
+        "brand": "ایکس گرین، XGreen",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 336,
+      "id": 140733,
+      "url": "https://keshavarz20.com/product/%d9%81%db%8c%d9%86%db%8c%d8%b4-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "title": "کود کامل مایع NPK 25-25-25 فینیش ۱ لیتری (Finish XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "25-25-25، 25-25",
+        "package": "۱ لیتری",
+        "brand": "XGreen",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 337,
+      "id": 140820,
+      "url": "https://keshavarz20.com/product/%d9%85%d9%8e%da%af%d9%86%d9%88%d8%b3-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "title": "کود مایع منیزیم مگنوس ایکس گرین ۱ لیتری؛ رفع زردی و تقویت کلروفیل (Magnus XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "۱ لیتری",
+        "brand": "ایکس گرین، XGreen",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 338,
+      "id": 140818,
+      "url": "https://keshavarz20.com/product/%d9%85%db%8c%da%a9%d8%b1%d9%88%d8%aa%d8%a7%d9%be-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "title": "کود میکرو کامل مایع میکروتاپ ایکس گرین ۱ لیتری با آهن، روی و منگنز کلاته (Micro Top XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "۱ لیتری",
+        "brand": "ایکس گرین، XGreen",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 339,
+      "id": 140860,
+      "url": "https://keshavarz20.com/product/%d9%86%db%8c%d8%aa%d8%b1%d8%a7%d8%aa-%da%a9%d9%84%d8%b3%db%8c%d9%85-%d9%85%d8%a7%db%8c%d8%b9-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "title": "کود مایع نیترات کلسیم مایع ایکس گرین آمریکا 5 لیتری (Calcium Nitrate XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "5 لیتری",
+        "brand": "ایکس گرین، XGreen",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 340,
+      "id": 140816,
+      "url": "https://keshavarz20.com/product/%d9%87%d8%a7%d8%b1%d8%af-%da%a9%d8%a7%d9%84%db%8c-%da%a9%d8%b1%d8%a7%d9%be-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "title": "کود مایع کلسیم آمینواسید هارد کالی‌کراپ ایکس گرین ۱ لیتری با منیزیم و ریزمغذی (Hard calicrop XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "نهاده تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "۱ لیتری",
+        "brand": "ایکس گرین، XGreen",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 341,
+      "id": 140857,
+      "url": "https://keshavarz20.com/product/%d9%87%d8%a7%d8%b1%d8%af-%da%af%d9%84%d8%af-%da%a9%d8%a7%d9%84%db%8c-%da%a9%d8%b1%d8%a7%d9%be-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "title": "کود مایع کلسیم و آمینواسید هارد گلد ایکس گرین ۱ لیتری (Hard Calicrop Gold XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "نهاده تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "۱ لیتری",
+        "brand": "ایکس گرین، XGreen",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 342,
+      "id": 140805,
+      "url": "https://keshavarz20.com/product/%d9%87%d8%a7%d8%b1%d9%88%d8%b3%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "title": "کود مایع هاروست ۱۰-۲۰-۴۰ ایکس گرین ۱ لیتری؛ درشتی و رنگ‌آوری میوه (Harvest XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "۱۰-۲۰-۴۰، ۱۰-۲۰",
+        "package": "۱ لیتری",
+        "brand": "ایکس گرین، XGreen",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 343,
+      "id": 140774,
+      "url": "https://keshavarz20.com/product/%d9%87%d8%a7%db%8c%d9%be%d8%b1-%d9%86%db%8c%d8%aa%d8%b1%d8%a7%d8%aa-%da%a9%d9%84%d8%b3%db%8c%d9%85-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "title": "کود پودری نیترات کلسیم 24CaO+ 12-0-0 ده کیلویی (Hyper Calcium Nitrate XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "12-0-0، 12-0",
+        "package": "",
+        "brand": "XGreen",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 344,
+      "id": 140878,
+      "url": "https://keshavarz20.com/product/%d9%87%d8%a7%db%8c%d9%be%d8%b1-%db%b1%db%b0-%db%b1%db%b0-%db%b3%db%b0-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "title": "کود پودری هایپر ۱۰-۱۰-۳۰ ایکس گرین آمریکا 10 کیلویی (Hyper 30-10-10 XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "۱۰-۱۰-۳۰، 30-10-10، ۱۰-۱۰، 30-10",
+        "package": "10 کیلویی",
+        "brand": "ایکس گرین، XGreen",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 345,
+      "id": 140726,
+      "url": "https://keshavarz20.com/product/%d9%87%d8%a7%db%8c%d9%be%d8%b1-%db%b2%db%b0-%db%b2%db%b0-%db%b2%db%b0-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "title": "کود کامل پودری هایپر NPK 20-20-20 + TE ده کیلویی ایکس گرین (Hyper 20-20-20 XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "20-20-20، 20-20",
+        "package": "",
+        "brand": "ایکس گرین، XGreen",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 346,
+      "id": 140879,
+      "url": "https://keshavarz20.com/product/%d9%87%d8%a7%db%8c%d9%be%d8%b1-%db%b3%db%b0-%db%b5-%db%b1%db%b5-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "title": "کود کامل NPK پتاس بالا هایپر ۱۵-۵-۳۰ ایکس گرین ۱۰ کیلوگرمی (Hyper 15-5-30 XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "۱۵-۵-۳۰، 15-5-30، ۱۵-۵، 15-5",
+        "package": "۱۰ کیلوگرم",
+        "brand": "ایکس گرین، XGreen",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 347,
+      "id": 140877,
+      "url": "https://keshavarz20.com/product/%d9%87%d8%a7%db%8c%d9%be%d8%b1-%db%b4%db%b0-%db%b8-%db%b8-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "title": "کود کامل NPK پتاس بالا هایپر ۸-۸-۴۰ ایکس گرین ۱۰ کیلوگرمی (Hyper 8-8-40 XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "۸-۸-۴۰، 8-8-40، ۸-۸، 8-8",
+        "package": "۱۰ کیلوگرم",
+        "brand": "ایکس گرین، XGreen",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 348,
+      "id": 141220,
+      "url": "https://keshavarz20.com/product/%d9%87%d8%a7%db%8c%d9%be%d8%b1%d9%87%db%8c%d9%88%d9%85-%d9%85%d8%a7%db%8c%d8%b9-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-hyper-hum-xgreen/",
+      "title": "کود هایپرهیوم مایع 1 لیتری ایکس گرین آمریکا (Hyper Hum XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "1 لیتری",
+        "brand": "ایکس گرین، XGreen",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 349,
+      "id": 141221,
+      "url": "https://keshavarz20.com/product/%d9%87%d8%a7%db%8c%d9%be%d8%b1%d9%87%db%8c%d9%88%d9%85-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-hyper-hum-xgreen/",
+      "title": "کود هایپرهیوم پودری ایکس گرین آمریکا 1 کیلویی (Hyper Hum XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "1 کیلویی",
+        "brand": "ایکس گرین، XGreen",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 350,
+      "id": 141216,
+      "url": "https://keshavarz20.com/product/%d9%87%da%a9%d8%aa%d9%88%d8%b1-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-hector-xgreen/",
+      "title": "کود آهن کلاته EDDHA هکتور ایکس گرین ۱ کیلوگرمی (Hector XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "۱ کیلوگرم",
+        "brand": "ایکس گرین، XGreen",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 351,
+      "id": 141719,
+      "url": "https://keshavarz20.com/product/%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af-%d9%85%d8%ac%db%8c%da%a9-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-5-%d9%84%db%8c%d8%aa%d8%b1/",
+      "title": "هیومیک اسید مجیک ایکس گرین آمریکا 5 لیتری (Magic Humic XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "نهاده مدیریت خاک و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "5 لیتری",
+        "brand": "ایکس گرین، XGreen",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 352,
+      "id": 141720,
+      "url": "https://keshavarz20.com/product/%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af-%d9%85%d8%ac%db%8c%da%a9-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-5-%da%a9%db%8c%d9%84%d9%88/",
+      "title": "هیومیک اسید مجیک ایکس گرین آمریکا 5 کیلوگرم (Magic Humic XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "نهاده مدیریت خاک و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "5 کیلوگرم",
+        "brand": "ایکس گرین، XGreen",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 353,
+      "id": 140316,
+      "url": "https://keshavarz20.com/product/%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af-%d9%85%da%af%d8%a7%d9%87%d9%88%d9%85%d8%a7%d8%aa-%d8%a8%d9%86-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%87%db%8c%d9%88%d9%85%d8%a7%d8%aa-%d9%be/",
+      "title": "هیومیک اسید مگاهومات بن پودری (هیومات پتاسیم)",
+      "categories": [
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "نهاده مدیریت خاک و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "مگاهومات، بن",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 354,
+      "id": 140713,
+      "url": "https://keshavarz20.com/product/%d9%88%db%8c%d8%aa%d8%a7-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "title": "کود مایع ویتا ایکس گرین آمریکا 1 لیتری (Vita XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "1 لیتری",
+        "brand": "ایکس گرین، XGreen",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 355,
+      "id": 140720,
+      "url": "https://keshavarz20.com/product/%d9%be%d8%b1%d9%86%d8%b3-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "title": "کود مایع پرنس ایکس گرین آمریکا 1 لیتری (Prince XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "1 لیتری",
+        "brand": "ایکس گرین، XGreen",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 356,
+      "id": 140804,
+      "url": "https://keshavarz20.com/product/%d9%be%d9%8f%d9%84%db%8c-%d8%a7%d9%90%d8%b3-%d9%be%d9%84%db%8c%d8%b3-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "title": "محلول پلی‌اس ایکس گرین ۱ لیتری؛ گوگرد چندظرفیتی برای باغ و فضای سبز (Polys XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "نهاده تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "۱ لیتری",
+        "brand": "ایکس گرین، XGreen",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 357,
+      "id": 141684,
+      "url": "https://keshavarz20.com/product/%da%86%d9%87%d8%a7%d8%b1%d8%b1%d8%a7%d9%87-%d8%a2%d9%87%d9%86%db%8c-3/",
+      "title": "چهار راه فلنجدار مساوی آهنی 3 اینچ",
+      "categories": [
+        "اتصالات چدنی و آهنی",
+        "تجهیزات و لوازم کشاورزی"
+      ],
+      "family": "",
+      "profile": "تجهیز آبیاری و آب",
+      "facts": {
+        "sizes": "3 اینچ",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 358,
+      "id": 140855,
+      "url": "https://keshavarz20.com/product/%da%a9%d8%a7-%db%b4%db%b0-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "title": "کود مایع پتاسیم غلیظ K40 ایکس گرین ۱ لیتری (K40 XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "۱ لیتری",
+        "brand": "ایکس گرین، XGreen",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 359,
+      "id": 142781,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%84%d8%a7%d8%aa-%d8%a2%d9%87%d9%86-cequesteerian-%d9%be%d9%88%d8%af%d8%b1-6/",
+      "title": "پودر کلات آهن 6% سکسترین 1 کیلو گرم (Cequesteerian Iron)",
+      "categories": [
+        "كودهای کشاورزی",
+        "متفرقه",
+        "نهاده های کشاورزی"
+      ],
+      "family": "",
+      "profile": "تجهیز آبیاری و آب",
+      "facts": {
+        "sizes": "6، 1",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 360,
+      "id": 141010,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%84%d8%a7%d8%aa-%d8%a2%d9%87%d9%86-%d9%be%d9%88%d8%af%d8%b1%db%8c-room/",
+      "title": "کود پودری کلات آهن فروفرس 1 کیلویی روم هلند (Ferroforce Room)",
+      "categories": [
+        "روم",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "1 کیلویی",
+        "brand": "ROOM، Room",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 361,
+      "id": 142975,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-10-50-10-%d8%b4%d9%86%da%98%d9%86-%d9%85%d8%af%d9%84-%d9%81%d8%b3%d9%81%d8%b1-%d8%a8%d8%a7%d9%84%d8%a7-%d9%88%d8%b2%d9%86-10-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85/",
+      "title": "کود 10-50-10 شنژن مدل فسفر بالا وزن 10 کیلوگرم",
+      "categories": [
+        "شنژن (shenzhen)",
+        "كودهای کشاورزی",
+        "محصولات کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "10-50-10، 10-50",
+        "package": "10 کیلوگرم",
+        "brand": "شنژن",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 362,
+      "id": 141027,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-20-20-20-room/",
+      "title": "کود پودری ماکرو 20-20-20 روم هلند 10 کیلویی (Macro Room 20-20-20+TE)",
+      "categories": [
+        "روم",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "20-20-20، 20-20",
+        "package": "10 کیلویی",
+        "brand": "ROOM، Room",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 363,
+      "id": 142874,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-20-20-20-%d8%a8%d9%84%d9%88%d9%86%d8%a7-%d8%a7%db%8c%d8%aa%d8%a7%d9%84%db%8c%d8%a7%db%8c%db%8c-bellona/",
+      "title": "کود کامل NPK 20-20-20 بلونا ایتالیا 2 کیلویی (Bellona)",
+      "categories": [
+        "بلونا (BELLONA)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "20-20-20، 20-20",
+        "package": "2 کیلویی",
+        "brand": "بلونا، Bellona",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 364,
+      "id": 141028,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-30-05-15-room/",
+      "title": "کود پودری ماکرو 30-05-15 روم هلند 10 کیلویی (Macro Room 15-05-30+TE)",
+      "categories": [
+        "روم",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "30-05-15، 15-05-30، 30-05، 15-05",
+        "package": "10 کیلویی",
+        "brand": "ROOM، Room",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 365,
+      "id": 143169,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-34-52-0-%da%86%db%8c%d9%86%db%8c-%da%a9%db%8c%d8%b3%d9%87-25-%da%a9%db%8c%d9%84%d9%88%db%8c%db%8c/",
+      "title": "کود 34-52-0 چینی کیسه 25 کیلویی",
+      "categories": [
+        "بیدار رشد",
+        "كودهای کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "34-52-0، 34-52",
+        "package": "25 کیلویی",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 366,
+      "id": 141029,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-36-12-12-room/",
+      "title": "کود پودری ماکرو 36-12-12 روم هلند 10 کیلویی (Macro Room 12-12-36+TE)",
+      "categories": [
+        "روم",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "36-12-12، 12-12-36، 36-12، 12-12",
+        "package": "10 کیلویی",
+        "brand": "ROOM، Room",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 367,
+      "id": 142978,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-36-12-12-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85-%d8%a8%d8%a7%d9%84%d8%a7-%d8%b4%d9%86%da%98%d9%86-%d9%88%d8%b2%d9%86-10-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85/",
+      "title": "کود 36-12-12 پتاسیم بالا شنژن وزن 10 کیلوگرم",
+      "categories": [
+        "شنژن (shenzhen)",
+        "كودهای کشاورزی",
+        "محصولات کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "36-12-12، 36-12",
+        "package": "10 کیلوگرم",
+        "brand": "شنژن",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 368,
+      "id": 142965,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86-6-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona-%d9%88%d8%b2%d9%86-1-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85/",
+      "title": "کود آهن 6% بلونا (Bellona) وزن 1 کیلوگرم",
+      "categories": [
+        "بلونا (BELLONA)",
+        "كودهای کشاورزی",
+        "محصولات کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "1 کیلوگرم",
+        "brand": "بلونا، Bellona",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 369,
+      "id": 142787,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86-%d8%a7%d9%88%d8%b1%d8%aa%d9%88%d9%81%d8%b1-%d8%a7%d8%b3%d9%be%d8%a7%d9%86%db%8c%d8%a7/",
+      "title": "کود آهن 6% اورتوفر اسپانیا 1 کیلویی (Ortofer)",
+      "categories": [
+        "كودهای کشاورزی",
+        "متفرقه",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "1 کیلویی",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 370,
+      "id": 142767,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86-%da%af%d8%b1%db%8c%d9%86%d8%b3%db%8c%d8%aa-%d8%a7%d8%b1%d8%aa%d9%88-%d8%a7%d8%b1%d8%aa%d9%88-%db%b4-%db%b8/",
+      "title": "کود آهن 6% گرینسیت 1 کیلو گرم (ارتو – ارتو ۴/۸) (Grincit)",
+      "categories": [
+        "كودهای کشاورزی",
+        "متفرقه"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 371,
+      "id": 140944,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%a7%d8%b3%db%8c%d8%af-%d8%a2%d9%85%db%8c%d9%86%d9%87-%d8%b1%d9%88%d9%85%db%8c%d9%86%d9%88-room-%d9%82%d9%88%d8%b7%db%8c-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "title": "کود مایع اسید آمینه رومینو روم هلند 1 لیتری (Romino Room)",
+      "categories": [
+        "روم",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "نهاده تخصصی کشاورزی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "1 لیتری",
+        "brand": "ROOM، Room",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 372,
+      "id": 143020,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%a7%d9%86-%d9%be%db%8c-%da%a9%d8%a7-10-50-10-%d8%a8%db%8c%d9%88%d9%81%d8%a7%d8%b1%d9%85-beau-farm/",
+      "title": "کود ان پی کا 10-50-10 بیوفارم (beau farm)",
+      "categories": [
+        "بیوفارم (beau farm)",
+        "كودهای کشاورزی",
+        "محصولات کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "10-50-10، 10-50",
+        "package": "",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 373,
+      "id": 143029,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%a7%d9%86-%d9%be%db%8c-%da%a9%d8%a7-36-12-12-%d8%a8%db%8c%d9%88%d9%81%d8%a7%d8%b1%d9%85-beau-farm/",
+      "title": "کود ان پی کا 36-12-12 بیوفارم (beau farm)",
+      "categories": [
+        "بیوفارم (beau farm)",
+        "كودهای کشاورزی",
+        "محصولات کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "36-12-12، 36-12",
+        "package": "",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 374,
+      "id": 143119,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%a7%d9%88%d8%b1%d9%87-%d9%81%d8%b3%d9%81%d8%a7%d8%aa-0-44-17-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona-17-44-0/",
+      "title": "کود اوره فسفات 0-44-17 بلونا (Bellona 17-44-0)",
+      "categories": [
+        "بلونا (BELLONA)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "0-44-17، 17-44-0، 0-44، 17-44",
+        "package": "",
+        "brand": "بلونا، Bellona",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    },
+    {
+      "priority": 375,
+      "id": 142809,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%ac%d9%84%d8%a8%da%a9-%d8%af%d8%b1%db%8c%d8%a7%db%8c%db%8c-%d8%b4%d9%86%da%98%d9%86-shenzhen-algae-plus/",
+      "title": "کود جلبک دریایی شنژن 500 گرمی (Shenzhen Algae Plus )",
+      "categories": [
+        "شنژن (shenzhen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "500 گرمی",
+        "brand": "شنژن",
+        "material": ""
+      },
+      "resolver_source": "audit"
+    }
+  ]
+}
