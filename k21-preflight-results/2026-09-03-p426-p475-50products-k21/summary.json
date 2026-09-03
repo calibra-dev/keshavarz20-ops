@@ -1,0 +1,1367 @@
+{
+  "ok": true,
+  "batch": "2026-09-03-p426-p475-50products-k21.json",
+  "requested": 50,
+  "resolved": 50,
+  "errors": [],
+  "warnings": [],
+  "resolver_diagnostics": {
+    "objects": 695,
+    "objects_with_id": 677,
+    "url_pairs": 677,
+    "slug_pairs": 677,
+    "resolver_mode": "audit-live"
+  },
+  "route_counts": {
+    "equipment": 0,
+    "agri_input": 28,
+    "seed_input": 19,
+    "pesticide_input": 2,
+    "other": 1
+  },
+  "specialty_route_guard_ok": true,
+  "duplicate_product_ids": [],
+  "products": [
+    {
+      "priority": 426,
+      "id": 142797,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85-%d9%88%d9%84%da%af%d8%b1%d9%88-%d8%b1%d8%af-welgro-red/",
+      "title": "کود پتاسیم ولگرو رد (WELGRO-RED)",
+      "categories": [
+        "كودهای کشاورزی",
+        "متفرقه",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 427,
+      "id": 142960,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%b3%d9%87-%da%af%d8%a7%d9%86%d9%87-fe-zn-mn-%d8%b4%d9%86%da%98%d9%86-shenzhen/",
+      "title": "کود پودری سه گانه Fe Zn Mn شنژن (Shenzhen)",
+      "categories": [
+        "شنژن (shenzhen)",
+        "كودهای کشاورزی",
+        "محصولات کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 428,
+      "id": 140221,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b3-10-50-10-%d9%be%d9%84%d8%a7%d8%b3-%d9%81%d8%b3%d9%81%d8%b1-%d8%a8%d8%a7%d9%84%d8%a7-%d8%a8%d9%86/",
+      "title": "کود پودری فرتینوکس 10-50-10 پلاس (فسفر بالا) بنیز",
+      "categories": [
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "10-50-10، 10-50",
+        "package": "",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 429,
+      "id": 140290,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b3-13-40-13-%d9%be%d9%84%d8%a7%d8%b3/",
+      "title": "کود پودری فرتینوکس 13-40-13 پلاس",
+      "categories": [
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "13-40-13، 13-40",
+        "package": "",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 430,
+      "id": 140215,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b3-20-20-20-%d9%be%d9%84%d8%a7%d8%b3-%d8%a8%d9%86%db%8c%d8%b2/",
+      "title": "کود پودری فرتینوکس 20-20-20 پلاس بنیز",
+      "categories": [
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "20-20-20، 20-20",
+        "package": "",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 431,
+      "id": 140216,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b3-30-05-15-%d9%be%d8%aa%d8%a7%d8%b3-%d8%a8%d8%a7%d9%84%d8%a7-%d8%a8%d9%86%db%8c%d8%b2/",
+      "title": "کود پودری فرتینوکس 30-05-15 (پتاس بالا) بنیز",
+      "categories": [
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "30-05-15، 30-05",
+        "package": "",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 432,
+      "id": 140217,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b3-30-08-18-%d9%be%d9%84%d8%a7%d8%b3-%d9%be%d8%aa%d8%a7%d8%b3-%d8%a8%d8%a7%d9%84%d8%a7-%d8%a8%d9%86/",
+      "title": "کود پودری فرتینوکس 30-08-18 پلاس (پتاس بالا) بنیز",
+      "categories": [
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "30-08-18، 30-08",
+        "package": "",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 433,
+      "id": 140305,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b3-36-12-12/",
+      "title": "کود پودری فرتینوکس 36-12-12",
+      "categories": [
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "36-12-12، 36-12",
+        "package": "",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 434,
+      "id": 140289,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b3-44-04-10-%d9%be%d9%84%d8%a7%d8%b3/",
+      "title": "کود پودری فرتینوکس 44-04-10 پلاس",
+      "categories": [
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "44-04-10، 44-04",
+        "package": "",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 435,
+      "id": 140302,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b351-0-0-%d8%b3%d9%88%d9%84%d9%81%d8%a7%d8%aa-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85/",
+      "title": "کود پودری فرتینوکس51-0-0 (سولفات پتاسیم)",
+      "categories": [
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "51-0-0، 51-0",
+        "package": "",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 436,
+      "id": 142940,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona/",
+      "title": "کود پودری هیومیک اسید بلونا | BELLONA",
+      "categories": [
+        "بلونا (BELLONA)",
+        "كودهای کشاورزی",
+        "محصولات کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "نهاده مدیریت خاک و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 437,
+      "id": 143041,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%da%a9%d8%a7-%db%b5%db%b0-k50-%d9%85%d8%a7%db%8c%d8%b9-%d8%a8%db%8c%d8%af%d8%a7%d8%b1-%d8%b1%d8%b4%d8%af-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "title": "کود کا ۵۰ (K50) مایع بیدار رشد 1 لیتری",
+      "categories": [
+        "بیدار رشد",
+        "كودهای کشاورزی",
+        "محصولات کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "1 لیتری",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 438,
+      "id": 142923,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%da%a9%d8%a7%d9%85%d9%84-20-20-20-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona/",
+      "title": "کود کامل NPK 20-20-20 بلونا 10 کیلویی (20-20-20 BELLONA)",
+      "categories": [
+        "بلونا (BELLONA)",
+        "كودهای کشاورزی",
+        "محصولات کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "20-20-20، 20-20",
+        "package": "10 کیلویی",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 439,
+      "id": 140940,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%da%a9%d9%84%d8%a7%d8%aa-%d8%a2%d9%87%d9%86-8-room/",
+      "title": "کود مایع کلات آهن اف ای 8 روم هلند 1 لیتری (Fe8 Room)",
+      "categories": [
+        "روم",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "1 لیتری",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 440,
+      "id": 140943,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%da%a9%d9%84%d8%a7%d8%aa-%d8%a8%d9%88%d8%b1-14-room-%d9%82%d9%88%d8%b7%db%8c-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "title": "کود مایع کلات بور 14 روم هلند 1 لیتری (B14 Room)",
+      "categories": [
+        "روم",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "1 لیتری",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 441,
+      "id": 140942,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%da%a9%d9%84%d8%a7%d8%aa-%d8%b1%d9%88%db%8c-11-room/",
+      "title": "کود مایع کلات روی 11 روم هلند (Zn11 Room)",
+      "categories": [
+        "روم",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 442,
+      "id": 143037,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%da%a9%d9%84%d8%a7%d8%aa-%d8%b1%d9%88%db%8c-zinc-%d9%85%d8%a7%db%8c%d8%b9-7-%d8%a8%db%8c%d8%af%d8%a7%d8%b1-%d8%b1%d8%b4%d8%af-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "title": "کود کلات روی (ZINC) مایع 7% بیدار رشد 1 لیتری",
+      "categories": [
+        "بیدار رشد",
+        "كودهای کشاورزی",
+        "محصولات کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "1 لیتری",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 443,
+      "id": 140941,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%da%a9%d9%84%d8%a7%d8%aa-%d9%85%d9%86%da%af%d9%86%d8%b2-8-%d9%85%db%8c%d9%86%db%8c-room/",
+      "title": "کود مایع کلات منگنز 8 روم هلند 1 لیتری (Mn8 Room)",
+      "categories": [
+        "روم",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "1 لیتری",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 444,
+      "id": 142073,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%da%a9%d9%84%d8%a7%d8%aa-%da%a9%d9%84%d8%b3%db%8c%d9%85-34-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%b3%d8%a8%d8%b2%da%af%d9%84-1-%da%a9%db%8c%d9%84%d9%88%db%8c%db%8c-c/",
+      "title": "کود کلات کلسیم ۳۴٪ ایکس گرین ۱ کیلوگرمی (Ca 34% XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "۱ کیلوگرم",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 445,
+      "id": 141804,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%da%a9%db%8c%d9%86%da%af-%d9%85%d8%a7%db%8c%d8%b9-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-king-xgree/",
+      "title": "کود مایع فسفیت پتاسیم کینگ ایکس گرین ۱ لیتری (King XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "۱ لیتری",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 446,
+      "id": 142851,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%db%8c%d9%88%d9%86%db%8c-%da%86%d9%85-%d8%a7%d9%85%d8%a7%d8%b1%d8%a7%d8%aa-50-0-0-uni-chem/",
+      "title": "کود سولوپتاس یونی چم 25 کیلو ای امارات 50-0-0 (Uni Chem)",
+      "categories": [
+        "كودهای کشاورزی",
+        "متفرقه",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "50-0-0، 50-0",
+        "package": "",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 447,
+      "id": 141030,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af10-52-10-room/",
+      "title": "کود پودری ماکرو 10-52-10 روم هلند 10 کیلویی (macro Room 10-52-10+TE)",
+      "categories": [
+        "روم",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "10-52-10، 10-52",
+        "package": "10 کیلویی",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 448,
+      "id": 141222,
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%db%8c%db%8c%d9%86-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-pk-0-40-80/",
+      "title": "کود مایع کوئین ایکس گرین آمریکا 1 لیتری (Queen XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "1 لیتری",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 449,
+      "id": 141218,
+      "url": "https://keshavarz20.com/product/%da%a9%db%8c%d9%86%da%af-%da%af%d9%84%d8%af-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-king-gold-xgreen/",
+      "title": "کود آمینوفسفیت پتاسیم کینگ گلد ایکس گرین ۱ لیتری (King Gold XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "نهاده تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "۱ لیتری",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 450,
+      "id": 140781,
+      "url": "https://keshavarz20.com/product/%da%af%d8%a7%d8%b1%d8%af-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "title": "کود مایع پتاسیم و گوگرد گارد ۱ لیتری (Guard XGreen)",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "۱ لیتری",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 451,
+      "id": 140735,
+      "url": "https://keshavarz20.com/product/%da%af%d8%b1%d8%a7%d9%86%d9%88%d9%84-%db%b5-%db%b5-%db%b5-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "title": "گرانول ۵-۵-۵ ایکس گرین",
+      "categories": [
+        "ایکس گرین (XGreen)",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "نهاده تغذیه گیاهی",
+      "facts": {
+        "sizes": "",
+        "analysis": "۵-۵-۵، ۵-۵",
+        "package": "",
+        "brand": "ایکس گرین",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 452,
+      "id": 140937,
+      "url": "https://keshavarz20.com/product/%da%af%d9%88%da%af%d8%b1%d8%af-%d8%b3%d9%88%d8%b3%d9%be%d8%a7%d9%86%d8%b3%db%8c%d9%88%d9%86-80-room-%da%af%d8%a7%d9%84%d9%86-5-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "title": "گوگرد سوسپانسیون 80 Room گالن 5 لیتری",
+      "categories": [
+        "روم",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "80، 5",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 453,
+      "id": 140938,
+      "url": "https://keshavarz20.com/product/%da%af%d9%88%da%af%d8%b1%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%88-%da%af%d9%88%da%af%d8%b1%d8%af-%d8%a8%d9%86%d8%aa%d9%88%d9%86%db%8c%d8%aa-%d8%af%d8%a7%d8%b1-room-%da%a9%db%8c%d8%b3%d9%87-25/",
+      "title": "گوگرد پودری و گوگرد بنتونیت دار Room کیسه 25 کیلو گرمی",
+      "categories": [
+        "روم",
+        "كودهای کشاورزی",
+        "نهاده های کشاورزی"
+      ],
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
+      "facts": {
+        "sizes": "25",
+        "brand": "",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": true,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 454,
+      "id": 140448,
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%a7%d8%a8%d9%84%d8%b1-%d9%82%d8%a7%d8%b1%da%86%db%8c-%d8%a8%d8%b2%d8%b1%da%af-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
+      "title": "بابلر قارچی بزرگ زلال رود",
+      "categories": [
+        "آبیاری قطره‌ای",
+        "تجهیزات و لوازم کشاورزی",
+        "لوازم آبیاری"
+      ],
+      "family": "",
+      "profile": "تجهیز آبیاری و آب",
+      "facts": {
+        "sizes": "",
+        "brand": "زلال",
+        "material": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": true,
+        "agri_like": false,
+        "seed_like": false,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 455,
+      "id": 136179,
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%a7%d9%81%d8%b1%d8%a7-%d8%aa%d8%a7%d9%8a%d9%84%d9%86%d8%af/",
+      "title": "بذر گوجه افرا تايلند",
+      "categories": [
+        "نهاده های کشاورزی"
+      ],
+      "family": "seed_input",
+      "profile": "بذر و مواد تکثیری",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": "",
+        "formulation": "",
+        "percent": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": false,
+        "seed_like": true,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 456,
+      "id": 136182,
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%a7%d9%81%d8%b1%d8%a7-%d9%be%d8%b1%d9%88/",
+      "title": "بذر گوجه افرا پرو",
+      "categories": [
+        "نهاده های کشاورزی"
+      ],
+      "family": "seed_input",
+      "profile": "بذر و مواد تکثیری",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": "",
+        "formulation": "",
+        "percent": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": false,
+        "seed_like": true,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 457,
+      "id": 136346,
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%a7%d9%84%d9%8a%d8%b3%d8%a7-%d8%aa%d8%a7%d9%8a%d9%84%d9%86%d8%af/",
+      "title": "بذر گوجه اليسا تايلند",
+      "categories": [
+        "نهاده های کشاورزی"
+      ],
+      "family": "seed_input",
+      "profile": "بذر و مواد تکثیری",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": "",
+        "formulation": "",
+        "percent": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": false,
+        "seed_like": true,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 458,
+      "id": 136172,
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%aa%d9%8a-%d8%af%d9%8a/",
+      "title": "بذر گوجه تي دي",
+      "categories": [
+        "نهاده های کشاورزی"
+      ],
+      "family": "seed_input",
+      "profile": "بذر و مواد تکثیری",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": "",
+        "formulation": "",
+        "percent": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": false,
+        "seed_like": true,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 459,
+      "id": 136225,
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%aa%d9%8a%d9%88%d8%a7/",
+      "title": "بذر گوجه تيوا",
+      "categories": [
+        "نهاده های کشاورزی"
+      ],
+      "family": "seed_input",
+      "profile": "بذر و مواد تکثیری",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": "",
+        "formulation": "",
+        "percent": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": false,
+        "seed_like": true,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 460,
+      "id": 136343,
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%af%d9%88%d8%b1%d8%aa%d8%a7/",
+      "title": "بذر گوجه دورتا",
+      "categories": [
+        "نهاده های کشاورزی"
+      ],
+      "family": "seed_input",
+      "profile": "بذر و مواد تکثیری",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": "",
+        "formulation": "",
+        "percent": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": false,
+        "seed_like": true,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 461,
+      "id": 136185,
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%b3%d8%a7%d9%86%d8%b3%d9%8a%d8%af-6189/",
+      "title": "بذر گوجه سانسيد 6189",
+      "categories": [
+        "نهاده های کشاورزی"
+      ],
+      "family": "seed_input",
+      "profile": "بذر و مواد تکثیری",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": "",
+        "formulation": "",
+        "percent": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": false,
+        "seed_like": true,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 462,
+      "id": 136234,
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%b3%d8%b1%d9%8a%d9%86-%d8%af%d9%86%d9%81%d9%84%d8%af/",
+      "title": "بذر گوجه سرين دنفلد",
+      "categories": [
+        "نهاده های کشاورزی"
+      ],
+      "family": "seed_input",
+      "profile": "بذر و مواد تکثیری",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": "",
+        "formulation": "",
+        "percent": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": false,
+        "seed_like": true,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 463,
+      "id": 136258,
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%b3%d8%b1%d9%8a%d9%86-%d8%b3%d9%8a%d9%86%d8%ac%d9%8a%d9%86%d8%aa%d8%a7/",
+      "title": "بذر گوجه سرين سينجينتا",
+      "categories": [
+        "نهاده های کشاورزی"
+      ],
+      "family": "seed_input",
+      "profile": "بذر و مواد تکثیری",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": "",
+        "formulation": "",
+        "percent": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": false,
+        "seed_like": true,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 464,
+      "id": 136278,
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%b3%d9%87%d9%86%d8%af/",
+      "title": "بذر گوجه سهند",
+      "categories": [
+        "نهاده های کشاورزی"
+      ],
+      "family": "seed_input",
+      "profile": "بذر و مواد تکثیری",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": "",
+        "formulation": "",
+        "percent": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": false,
+        "seed_like": true,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 465,
+      "id": 136230,
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%b3%d9%8a%d9%85%d9%8a%d9%86%d8%b3-8320-%d9%82%d9%88%d8%b7%d9%8a-%d9%87%d9%86%d8%af/",
+      "title": "بذر گوجه سيمينس 8320 قوطي هند",
+      "categories": [
+        "نهاده های کشاورزی"
+      ],
+      "family": "seed_input",
+      "profile": "بذر و مواد تکثیری",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": "",
+        "formulation": "",
+        "percent": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": false,
+        "seed_like": true,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 466,
+      "id": 136227,
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%b3%d9%8a%d9%85%d9%8a%d9%86%d8%b3-8320-%d9%be%d8%a7%d9%83%d8%aa-%d9%87%d9%86%d8%af/",
+      "title": "بذر گوجه سيمينس 8320 پاكت هند",
+      "categories": [
+        "نهاده های کشاورزی"
+      ],
+      "family": "seed_input",
+      "profile": "بذر و مواد تکثیری",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": "",
+        "formulation": "",
+        "percent": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": false,
+        "seed_like": true,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 467,
+      "id": 136215,
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%b3%d9%8a%d9%85%d9%8a%d9%86%d8%b3-%d8%a8%d8%af%d8%b1%d9%88-%d8%aa%d8%a7%d9%8a%d9%84%d9%86%d8%af/",
+      "title": "بذر گوجه سيمينس بدرو تايلند",
+      "categories": [
+        "نهاده های کشاورزی"
+      ],
+      "family": "seed_input",
+      "profile": "بذر و مواد تکثیری",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": "",
+        "formulation": "",
+        "percent": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": false,
+        "seed_like": true,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 468,
+      "id": 136212,
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%b3%d9%8a%d9%85%d9%8a%d9%86%d8%b3-%d8%a8%d8%af%d8%b1%d9%88-%d9%87%d9%86%d8%af/",
+      "title": "بذر گوجه سيمينس بدرو هند",
+      "categories": [
+        "نهاده های کشاورزی"
+      ],
+      "family": "seed_input",
+      "profile": "بذر و مواد تکثیری",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": "",
+        "formulation": "",
+        "percent": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": false,
+        "seed_like": true,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 469,
+      "id": 136187,
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%b3%d9%8a%d9%85%d9%8a%d9%86%d8%b3-%d8%a8%d8%b1%d9%86%d8%aa%d8%a7-%d8%aa%d8%a7%d9%8a%d9%84%d9%86%d8%af/",
+      "title": "بذر گوجه سيمينس برنتا تايلند",
+      "categories": [
+        "نهاده های کشاورزی"
+      ],
+      "family": "seed_input",
+      "profile": "بذر و مواد تکثیری",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": "",
+        "formulation": "",
+        "percent": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": false,
+        "seed_like": true,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 470,
+      "id": 136220,
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%b3%d9%8a%d9%85%d9%8a%d9%86%d8%b3-%d8%a8%d8%b1%d9%8a%d9%88%d9%8a%d9%88-%d8%aa%d8%a7%d9%8a%d9%84%d9%86%d8%af/",
+      "title": "بذر گوجه سيمينس بريويو تايلند",
+      "categories": [
+        "نهاده های کشاورزی"
+      ],
+      "family": "seed_input",
+      "profile": "بذر و مواد تکثیری",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": "",
+        "formulation": "",
+        "percent": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": false,
+        "seed_like": true,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 471,
+      "id": 136218,
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d8%b3%d9%8a%d9%85%d9%8a%d9%86%d8%b3-%d8%a8%d8%b1%d9%8a%d9%88%d9%8a%d9%88-%d9%87%d9%86%d8%af/",
+      "title": "بذر گوجه سيمينس بريويو هند",
+      "categories": [
+        "نهاده های کشاورزی"
+      ],
+      "family": "seed_input",
+      "profile": "بذر و مواد تکثیری",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": "",
+        "formulation": "",
+        "percent": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": false,
+        "seed_like": true,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 472,
+      "id": 136292,
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d9%81%d9%84%d8%a7%d8%aa-%d9%88%d8%a7%d9%8a/",
+      "title": "بذر گوجه فلات واي",
+      "categories": [
+        "نهاده های کشاورزی"
+      ],
+      "family": "seed_input",
+      "profile": "بذر و مواد تکثیری",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": "",
+        "formulation": "",
+        "percent": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": false,
+        "seed_like": true,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 473,
+      "id": 136304,
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b0%d8%b1-%da%af%d9%88%d8%ac%d9%87-%d9%86%d8%b1%d9%88/",
+      "title": "بذر گوجه نرو",
+      "categories": [
+        "نهاده های کشاورزی"
+      ],
+      "family": "seed_input",
+      "profile": "بذر و مواد تکثیری",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "",
+        "brand": "",
+        "material": "",
+        "formulation": "",
+        "percent": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": false,
+        "seed_like": true,
+        "pesticide_like": false
+      }
+    },
+    {
+      "priority": 474,
+      "id": 142031,
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%d8%ad%d8%b4%d8%b1%d9%87-%da%a9%d8%b4-%d8%a2%d8%a8%d8%a7%d9%85%da%a9%d8%aa%db%8c%d9%86-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d9%86-%d8%b4%db%8c%d9%85%db%8c-500-%d8%b3%db%8c-%d8%b3%db%8c/",
+      "title": "سم حشره کش آبامکتین سازگان شیمی 500 سی سی",
+      "categories": [
+        "سم های کشاورزی"
+      ],
+      "family": "pesticide_input",
+      "profile": "محصول حفاظت گیاه",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "500 سی سی",
+        "brand": "",
+        "material": "",
+        "formulation": "",
+        "percent": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": false,
+        "seed_like": false,
+        "pesticide_like": true
+      }
+    },
+    {
+      "priority": 475,
+      "id": 142039,
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%d8%ad%d8%b4%d8%b1%d9%87-%da%a9%d8%b4-%d8%af%d9%88%d8%b1%d8%b3%d8%a8%d8%a7%d9%86-%da%a9%d9%84%d8%b1%d9%88%d9%be%db%8c%d8%b1%db%8c%d9%81%d9%88%d8%b3-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d9%86/",
+      "title": "سم حشره کش دورسبان (کلروپیریفوس) سازگان شیمی 1 لیتری",
+      "categories": [
+        "سم های کشاورزی"
+      ],
+      "family": "pesticide_input",
+      "profile": "محصول حفاظت گیاه",
+      "facts": {
+        "sizes": "",
+        "analysis": "",
+        "package": "1 لیتری",
+        "brand": "",
+        "material": "",
+        "formulation": "",
+        "percent": ""
+      },
+      "resolver_source": "audit",
+      "evidence": {
+        "equipment_like": false,
+        "agri_like": false,
+        "seed_like": false,
+        "pesticide_like": true
+      }
+    }
+  ]
+}
