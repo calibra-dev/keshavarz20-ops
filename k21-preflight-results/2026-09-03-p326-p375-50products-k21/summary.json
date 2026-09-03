@@ -1,21 +1,9 @@
 {
-  "ok": false,
+  "ok": true,
   "batch": "2026-09-03-p326-p375-50products-k21.json",
   "requested": 50,
   "resolved": 50,
-  "errors": [
-    {
-      "priority": 359,
-      "id": 142781,
-      "type": "agri_routed_as_equipment",
-      "title": "پودر کلات آهن 6% سکسترین 1 کیلو گرم (Cequesteerian Iron)",
-      "categories": [
-        "كودهای کشاورزی",
-        "متفرقه",
-        "نهاده های کشاورزی"
-      ]
-    }
-  ],
+  "errors": [],
   "warnings": [],
   "resolver_diagnostics": {
     "objects": 695,
@@ -61,7 +49,7 @@
         "sizes": "",
         "analysis": "",
         "package": "1 لیتری",
-        "brand": "ROOM، Room",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -82,7 +70,7 @@
         "sizes": "",
         "analysis": "",
         "package": "۱ لیتری",
-        "brand": "ایکس گرین، XGreen",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -196,7 +184,7 @@
         "sizes": "",
         "analysis": "",
         "package": "",
-        "brand": "ایکس گرین، XGreen، بن",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -217,7 +205,7 @@
         "sizes": "",
         "analysis": "20-20-20، 20-20",
         "package": "۱ لیتری",
-        "brand": "ایکس گرین، XGreen",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -238,7 +226,7 @@
         "sizes": "",
         "analysis": "25-25-25، 25-25",
         "package": "۱ لیتری",
-        "brand": "XGreen",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -259,7 +247,7 @@
         "sizes": "",
         "analysis": "",
         "package": "۱ لیتری",
-        "brand": "ایکس گرین، XGreen",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -280,7 +268,7 @@
         "sizes": "",
         "analysis": "",
         "package": "۱ لیتری",
-        "brand": "ایکس گرین، XGreen",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -301,7 +289,7 @@
         "sizes": "",
         "analysis": "",
         "package": "5 لیتری",
-        "brand": "ایکس گرین، XGreen",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -322,7 +310,7 @@
         "sizes": "",
         "analysis": "",
         "package": "۱ لیتری",
-        "brand": "ایکس گرین، XGreen",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -343,7 +331,7 @@
         "sizes": "",
         "analysis": "",
         "package": "۱ لیتری",
-        "brand": "ایکس گرین، XGreen",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -364,7 +352,7 @@
         "sizes": "",
         "analysis": "۱۰-۲۰-۴۰، ۱۰-۲۰",
         "package": "۱ لیتری",
-        "brand": "ایکس گرین، XGreen",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -385,7 +373,7 @@
         "sizes": "",
         "analysis": "12-0-0، 12-0",
         "package": "",
-        "brand": "XGreen",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -406,7 +394,7 @@
         "sizes": "",
         "analysis": "۱۰-۱۰-۳۰، 30-10-10، ۱۰-۱۰، 30-10",
         "package": "10 کیلویی",
-        "brand": "ایکس گرین، XGreen",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -427,7 +415,7 @@
         "sizes": "",
         "analysis": "20-20-20، 20-20",
         "package": "",
-        "brand": "ایکس گرین، XGreen",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -448,7 +436,7 @@
         "sizes": "",
         "analysis": "۱۵-۵-۳۰، 15-5-30، ۱۵-۵، 15-5",
         "package": "۱۰ کیلوگرم",
-        "brand": "ایکس گرین، XGreen",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -469,7 +457,7 @@
         "sizes": "",
         "analysis": "۸-۸-۴۰، 8-8-40، ۸-۸، 8-8",
         "package": "۱۰ کیلوگرم",
-        "brand": "ایکس گرین، XGreen",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -490,7 +478,7 @@
         "sizes": "",
         "analysis": "",
         "package": "1 لیتری",
-        "brand": "ایکس گرین، XGreen",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -511,7 +499,7 @@
         "sizes": "",
         "analysis": "",
         "package": "1 کیلویی",
-        "brand": "ایکس گرین، XGreen",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -532,7 +520,7 @@
         "sizes": "",
         "analysis": "",
         "package": "۱ کیلوگرم",
-        "brand": "ایکس گرین، XGreen",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -594,7 +582,7 @@
         "sizes": "",
         "analysis": "",
         "package": "",
-        "brand": "مگاهومات، بن",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -615,7 +603,7 @@
         "sizes": "",
         "analysis": "",
         "package": "1 لیتری",
-        "brand": "ایکس گرین، XGreen",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -636,7 +624,7 @@
         "sizes": "",
         "analysis": "",
         "package": "1 لیتری",
-        "brand": "ایکس گرین، XGreen",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -696,7 +684,7 @@
         "sizes": "",
         "analysis": "",
         "package": "۱ لیتری",
-        "brand": "ایکس گرین، XGreen",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -711,10 +699,12 @@
         "متفرقه",
         "نهاده های کشاورزی"
       ],
-      "family": "",
-      "profile": "تجهیز آبیاری و آب",
+      "family": "agri_input",
+      "profile": "کود و تغذیه گیاهی",
       "facts": {
-        "sizes": "6، 1",
+        "sizes": "",
+        "analysis": "",
+        "package": "1 کیلو گرم",
         "brand": "",
         "material": ""
       },
@@ -736,7 +726,7 @@
         "sizes": "",
         "analysis": "",
         "package": "1 کیلویی",
-        "brand": "ROOM، Room",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -758,7 +748,7 @@
         "sizes": "",
         "analysis": "10-50-10، 10-50",
         "package": "10 کیلوگرم",
-        "brand": "شنژن",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -779,7 +769,7 @@
         "sizes": "",
         "analysis": "20-20-20، 20-20",
         "package": "10 کیلویی",
-        "brand": "ROOM، Room",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -800,7 +790,7 @@
         "sizes": "",
         "analysis": "20-20-20، 20-20",
         "package": "2 کیلویی",
-        "brand": "بلونا، Bellona",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -821,7 +811,7 @@
         "sizes": "",
         "analysis": "30-05-15، 15-05-30، 30-05، 15-05",
         "package": "10 کیلویی",
-        "brand": "ROOM، Room",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -862,7 +852,7 @@
         "sizes": "",
         "analysis": "36-12-12، 12-12-36، 36-12، 12-12",
         "package": "10 کیلویی",
-        "brand": "ROOM، Room",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -884,7 +874,7 @@
         "sizes": "",
         "analysis": "36-12-12، 36-12",
         "package": "10 کیلوگرم",
-        "brand": "شنژن",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -906,7 +896,7 @@
         "sizes": "",
         "analysis": "",
         "package": "1 کیلوگرم",
-        "brand": "بلونا، Bellona",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -946,7 +936,7 @@
       "facts": {
         "sizes": "",
         "analysis": "",
-        "package": "",
+        "package": "1 کیلو گرم",
         "brand": "",
         "material": ""
       },
@@ -968,7 +958,7 @@
         "sizes": "",
         "analysis": "",
         "package": "1 لیتری",
-        "brand": "ROOM، Room",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -1033,7 +1023,7 @@
         "sizes": "",
         "analysis": "0-44-17، 17-44-0، 0-44، 17-44",
         "package": "",
-        "brand": "بلونا، Bellona",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
@@ -1054,7 +1044,7 @@
         "sizes": "",
         "analysis": "",
         "package": "500 گرمی",
-        "brand": "شنژن",
+        "brand": "",
         "material": ""
       },
       "resolver_source": "audit"
