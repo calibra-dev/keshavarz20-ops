@@ -1,0 +1,119 @@
+name: Keshavarz20 Final Legacy Cleanup Fast
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'final-legacy-cleanup-fast-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fast parallel cleanup and verification
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p final-legacy-cleanup-fast-results
+          python3 - <<'PY'
+          import os,json,re,html,base64,urllib.request,time
+          from concurrent.futures import ThreadPoolExecutor,as_completed
+          from pathlib import Path
+          base=os.environ['WP_BASE_URL'].rstrip('/'); ep=base+'/wp-json/keshavarz20-ops/v2/execute'
+          auth=base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          legacy=[143871,143870,143869,143850,143849,143848,143790,143779,143700,143699,143698,143694,143691,143688,143680,143677,143666,143190,132458,132452,132441]
+          broken=[
+            'https://keshavarz20.com/%d8%ae%d9%88%d8%a7%d8%b5-%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86-%d8%a8%d8%b1%d8%a7%db%8c-%da%af%db%8c%d8%a7%d9%87%d8%a7%d9%86/',
+            'https://keshavarz20.com/layflat-hose-buying-guide/'
+          ]
+          def call(p):
+              d=json.dumps(p,ensure_ascii=False,separators=(',',':')).encode()
+              req=urllib.request.Request(ep,data=d,headers={'Content-Type':'application/json','Authorization':'Basic '+auth,'User-Agent':'keshavarz20-fast-cleanup/1.0'})
+              try:
+                  with urllib.request.urlopen(req,timeout=65) as r:return json.loads(r.read().decode())
+              except Exception:
+                  time.sleep(2)
+                  req=urllib.request.Request(ep,data=d,headers={'Content-Type':'application/json','Authorization':'Basic '+auth,'User-Agent':'keshavarz20-fast-cleanup/1.0'})
+                  with urllib.request.urlopen(req,timeout=65) as r:return json.loads(r.read().decode())
+          def inspect(pid): return call({'mode':'inspect','resource':'post','id':pid,'changes':{}}).get('before') or {}
+          def apply(pid,c): return call({'mode':'apply','resource':'post','id':pid,'changes':{'content':c}}).get('after') or {}
+          def clean_prefix(c):
+              # Sanitization stripped <style> tags but left stylesheet text before the article wrapper.
+              art=re.search(r'<article\b',c,re.I)
+              prefix=c[:art.start()] if art else c[:12000]
+              if ('.k20-' in prefix or '.keshavarz20' in prefix) and ('{' in prefix and '}' in prefix):
+                  if art: return c[art.start():], True
+                  # Fallback: remove CSS program ending at the last closing brace before first real heading/paragraph.
+                  cut=prefix.rfind('}')
+                  if cut>=0: return c[cut+1:].lstrip(), True
+              return c,False
+          # Parallel inspect legacy posts.
+          legacy_data={}
+          with ThreadPoolExecutor(max_workers=8) as ex:
+              fs={ex.submit(inspect,p):p for p in legacy}
+              for f in as_completed(fs): legacy_data[fs[f]]=f.result()
+          css_rep=[]
+          with ThreadPoolExecutor(max_workers=6) as ex:
+              writes={}
+              for pid,p in legacy_data.items():
+                  c=p.get('content') or ''; nc,ch=clean_prefix(c)
+                  if ch: writes[ex.submit(apply,pid,nc)]=(pid,nc)
+                  else: css_rep.append({'id':pid,'changed':False})
+              for f in as_completed(writes):
+                  pid,_=writes[f]; f.result(); css_rep.append({'id':pid,'changed':True})
+          # List all published posts, inspect in parallel, remove exact dead hrefs only.
+          listing=call({'mode':'list','resource':'post','changes':{}})
+          ids=[int(x['id']) for x in listing.get('items',[]) if x.get('status')=='publish']
+          pdata={}
+          with ThreadPoolExecutor(max_workers=10) as ex:
+              fs={ex.submit(inspect,p):p for p in ids}
+              for f in as_completed(fs): pdata[fs[f]]=f.result()
+          link_changes=[]
+          with ThreadPoolExecutor(max_workers=6) as ex:
+              writes={}
+              for pid,p in pdata.items():
+                  c=p.get('content') or ''; orig=c; nall=0
+                  for u in broken:
+                      pat=re.compile(r'<a\b([^>]*?)href=["\']'+re.escape(u)+r'["\']([^>]*)>(.*?)</a>',re.I|re.S)
+                      c,n=pat.subn(lambda m:m.group(3),c); nall+=n
+                  if c!=orig: writes[ex.submit(apply,pid,c)]=(pid,nall)
+              for f in as_completed(writes):
+                  pid,n=writes[f]; f.result(); link_changes.append({'id':pid,'removed':n})
+          # Fresh verification.
+          verify_ids=sorted(set(ids)|set(legacy)); fresh={}
+          with ThreadPoolExecutor(max_workers=10) as ex:
+              fs={ex.submit(inspect,p):p for p in verify_ids}
+              for f in as_completed(fs): fresh[fs[f]]=f.result()
+          css_left=[]
+          for pid in legacy:
+              c=fresh[pid].get('content') or ''; art=re.search(r'<article\b',c,re.I); prefix=c[:art.start()] if art else c[:12000]
+              if ('.k20-' in prefix or '.keshavarz20' in prefix) and '{' in prefix and '}' in prefix: css_left.append(pid)
+          link_left=[]
+          for pid in ids:
+              c=(fresh[pid].get('content') or '').lower()
+              for u in broken:
+                  if u.lower() in c: link_left.append({'id':pid,'url':u})
+          out={'legacy_target_count':len(legacy),'published_count':len(ids),'css_changed_count':sum(1 for x in css_rep if x['changed']),'css_left_count':len(css_left),'css_left_ids':css_left,'link_changes':link_changes,'broken_href_leftovers':link_left,'pass':not css_left and not link_left}
+          Path('final-legacy-cleanup-fast-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          if not out['pass']: raise SystemExit('fast cleanup blockers remain')
+          PY
+      - name: Commit fast cleanup report
+        if: always()
+        shell: bash
+        run: |
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add final-legacy-cleanup-fast-results/ || true
+          git commit -m 'fix: finish legacy CSS and dead-link cleanup fast' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
