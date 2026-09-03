@@ -1,0 +1,167 @@
+name: Keshavarz20 Brand Hub Internal Link Audit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'brand-hub-internal-link-audit-trigger/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-brand-hub-internal-link-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Audit 10 healthy Brand Hubs and their internal discovery paths
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+        run: |
+          set -euo pipefail
+          mkdir -p brand-hub-internal-link-audit-results
+          python3 - <<'PY'
+          import json,re,html,urllib.request,urllib.error,concurrent.futures,time
+          from pathlib import Path
+          from urllib.parse import urlparse,unquote,quote,urljoin
+
+          base=__import__('os').environ['WP_BASE_URL'].rstrip('/')
+          source_path=Path('coverage-brand-archive-audit-results/2026-09-04.json')
+          source=json.loads(source_path.read_text(encoding='utf-8'))
+          healthy_keys=set(source.get('summary',{}).get('healthy_indexable',[]))
+          hubs=[r for r in source.get('rows',[]) if r.get('key') in healthy_keys]
+
+          def safe_url(url): return quote(url,safe=':/?=&%#[]@!$&\'()*+,;~-._')
+          def req(url,timeout=70):
+              request=urllib.request.Request(safe_url(url),headers={'User-Agent':'Keshavarz20-Brand-Hub-Audit/1.0','Cache-Control':'no-cache, no-store','Pragma':'no-cache','Accept':'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'})
+              try:
+                  with urllib.request.urlopen(request,timeout=timeout) as x:
+                      return x.getcode(),x.read().decode('utf-8','replace'),dict(x.headers),x.geturl()
+              except urllib.error.HTTPError as e:
+                  return e.code,e.read().decode('utf-8','replace'),dict(e.headers),safe_url(url)
+              except Exception as e:
+                  return 0,str(e),{},safe_url(url)
+
+          def norm(u):
+              if not u: return ''
+              p=urlparse(unquote(html.unescape(u)))
+              scheme=(p.scheme or 'https').lower(); host=(p.netloc or urlparse(base).netloc).lower()
+              path=p.path.rstrip('/') or '/'
+              return scheme+'://'+host+path
+
+          def extract_links(body,page_url):
+              out=[]
+              for m in re.finditer(r'<a\b[^>]*href\s*=\s*["\']([^"\']+)',body,re.I):
+                  href=html.unescape(m.group(1)).strip()
+                  if not href or href.startswith(('#','mailto:','tel:','javascript:')): continue
+                  out.append(urljoin(page_url,href))
+              return out
+
+          def seo(body,headers):
+              robots=' '.join(re.findall(r'<meta[^>]+name=["\']robots["\'][^>]*>',body,re.I))+' '+str(headers.get('X-Robots-Tag',''))
+              noindex='noindex' in robots.lower()
+              cm=(re.search(r'<link[^>]+rel=["\']canonical["\'][^>]+href=["\']([^"\']+)',body,re.I) or re.search(r'<link[^>]+href=["\']([^"\']+)["\'][^>]+rel=["\']canonical["\']',body,re.I))
+              canonical=html.unescape(cm.group(1)).strip() if cm else ''
+              h1=[re.sub('<[^>]+>',' ',x) for x in re.findall(r'<h1\b[^>]*>(.*?)</h1>',body,re.I|re.S)]
+              h1=[' '.join(html.unescape(x).split()) for x in h1 if ' '.join(html.unescape(x).split())]
+              return noindex,canonical,h1
+
+          stamp=str(int(time.time()))
+          bsc,bsb,_,_=req(base+'/product_brand-sitemap.xml?brandhubaudit='+stamp)
+          bnorm=unquote(html.unescape(bsb)).lower()
+          psc,psb,_,_=req(base+'/product_cat-sitemap.xml?brandhubaudit='+stamp)
+          cat_urls=re.findall(r'<loc>(.*?)</loc>',psb,re.I|re.S) if psc==200 else []
+          discovery_urls=[base+'/',base+'/shop/']+cat_urls
+
+          # Fetch all discovery pages once and create normalized outbound-link sets.
+          discovery_pages={}
+          def fetch_discovery(u):
+              c,b,h,f=req(u)
+              links={norm(x) for x in extract_links(b,f or u)} if c==200 else set()
+              return u,{'http':c,'final_url':f,'links':links}
+          with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
+              for u,data in ex.map(fetch_discovery,discovery_urls): discovery_pages[u]=data
+
+          rows=[]
+          for hub in hubs:
+              u=hub['historical_url']; target_norm=norm(u)
+              hc,hb,hh,hf=req(u+'?brandhubaudit=20260904')
+              ni,ca,h1=seo(hb,hh)
+              links=extract_links(hb,hf or u) if hc==200 else []
+              product_links=[x for x in links if '/product/' in unquote(urlparse(x).path)]
+              # Find inbound links from homepage/shop/category pages.
+              inbound=[]
+              for src,d in discovery_pages.items():
+                  if target_norm in d['links']: inbound.append(src)
+              # Sample up to 5 linked products and see whether product page links back to this Brand Hub.
+              samples=[]
+              def check_product(pu):
+                  pc,pb,ph,pf=req(pu+'?brandbacklinkaudit=20260904')
+                  backlinks={norm(x) for x in extract_links(pb,pf or pu)} if pc==200 else set()
+                  return {'url':pu,'http':pc,'links_back_to_brand_hub':target_norm in backlinks}
+              unique=[]
+              seen=set()
+              for x in product_links:
+                  nx=norm(x)
+                  if nx not in seen:
+                      seen.add(nx); unique.append(x)
+              with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
+                  samples=list(ex.map(check_product,unique[:5]))
+              backlink_count=sum(1 for x in samples if x['links_back_to_brand_hub'])
+              in_sitemap=unquote(u).lower().rstrip('/') in bnorm
+              self_canonical=bool(ca and norm(ca)==target_norm)
+              healthy=(hc==200 and not ni and self_canonical and bool(h1) and in_sitemap and len(product_links)>0)
+              discovery_ok=bool(inbound) or backlink_count>0
+              rows.append({
+                  'key':hub['key'],'url':u,'http':hc,'final_url':hf,'noindex':ni,'canonical':ca,'self_canonical':self_canonical,'h1':h1,
+                  'in_product_brand_sitemap':in_sitemap,'product_links_count':len({norm(x) for x in product_links}),
+                  'inbound_from_home_shop_or_categories_count':len(inbound),'inbound_sources':inbound[:20],
+                  'sampled_product_backlinks':samples,'sampled_product_backlink_count':backlink_count,
+                  'healthy_indexable':healthy,'internal_discovery_ok':discovery_ok,
+                  'action':'none' if (healthy and discovery_ok) else ('strengthen_internal_links' if healthy else 'technical_fix')
+              })
+
+          summary={
+              'hub_count':len(rows),
+              'healthy_indexable_count':sum(1 for r in rows if r['healthy_indexable']),
+              'internal_discovery_ok_count':sum(1 for r in rows if r['internal_discovery_ok']),
+              'needs_internal_link_strengthening':[r['key'] for r in rows if r['healthy_indexable'] and not r['internal_discovery_ok']],
+              'technical_failures':[r['key'] for r in rows if not r['healthy_indexable']],
+              'category_pages_scanned':len(cat_urls),
+              'discovery_pages_scanned':len(discovery_urls),
+              'product_brand_sitemap_http':bsc,
+              'product_cat_sitemap_http':psc,
+          }
+          report={'date':'2026-09-04','source':'10 healthy indexable Brand Hubs from Coverage audit','summary':summary,'rows':rows}
+          Path('brand-hub-internal-link-audit-results/2026-09-04.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+          print(json.dumps(summary,ensure_ascii=False))
+          # Do not fail merely for weak internal linking; only fail if inventory/source is broken.
+          if len(rows)!=10 or bsc!=200 or psc!=200: raise SystemExit('Brand Hub audit inventory/sitemap precondition failed')
+          PY
+
+      - name: Commit report conflict-safe
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- brand-hub-internal-link-audit-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add brand-hub-internal-link-audit-results/
+          git commit -m 'seo: record Brand Hub internal-link audit' || exit 0
+          for attempt in 1 2 3 4; do
+            git fetch origin main
+            if git rebase origin/main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort || true
+            sleep $((attempt*2))
+          done
+          exit 1
