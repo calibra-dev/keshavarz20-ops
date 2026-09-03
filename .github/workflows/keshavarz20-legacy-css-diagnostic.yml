@@ -1,0 +1,67 @@
+name: Keshavarz20 Legacy CSS Diagnostic
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'legacy-css-diagnostic-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inspect visible CSS only on 21 legacy posts
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p legacy-css-diagnostic-results
+          python3 - <<'PY'
+          import os,json,re,html,base64,urllib.request,time
+          from pathlib import Path
+          base=os.environ['WP_BASE_URL'].rstrip('/'); ep=base+'/wp-json/keshavarz20-ops/v2/execute'
+          auth=base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          ids=[143871,143870,143869,143850,143849,143848,143790,143779,143700,143699,143698,143694,143691,143688,143680,143677,143666,143190,132458,132452,132441]
+          def call(p):
+              d=json.dumps(p,ensure_ascii=False,separators=(',',':')).encode()
+              req=urllib.request.Request(ep,data=d,headers={'Content-Type':'application/json','Authorization':'Basic '+auth,'User-Agent':'Keshavarz20-CSS-Diagnostic/1.0'})
+              for a in range(3):
+                  try:
+                      with urllib.request.urlopen(req,timeout=180) as r:return json.loads(r.read().decode())
+                  except Exception:
+                      if a==2: raise
+                      time.sleep(2+a*2)
+          rows=[]
+          rx=re.compile(r'\.(?:k20|keshavarz20)[A-Za-z0-9_-]*(?:\s*,|\s*\{)[^<]{20,}',re.I)
+          for pid in ids:
+              p=call({'mode':'inspect','resource':'post','id':pid,'changes':{}}).get('before') or {}
+              c=p.get('content') or ''
+              no_style=re.sub(r'<style\b[^>]*>.*?</style>',' ',c,flags=re.I|re.S)
+              plain=html.unescape(re.sub(r'<[^>]+>',' ',no_style)); plain=re.sub(r'\s+',' ',plain).strip()
+              m=rx.search(plain)
+              snippet=''
+              if m:
+                  s=max(0,m.start()-160); e=min(len(plain),m.end()+260); snippet=plain[s:e]
+              rows.append({'id':pid,'title':p.get('title'),'url':p.get('url'),'visible_css_garbage':bool(m),'snippet':snippet,'style_tag_count':len(re.findall(r'<style\b',c,re.I))})
+          out={'target_count':len(rows),'visible_css_count':sum(1 for r in rows if r['visible_css_garbage']),'style_tag_count':sum(r['style_tag_count'] for r in rows),'posts':rows}
+          Path('legacy-css-diagnostic-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+      - name: Commit diagnostic report
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add legacy-css-diagnostic-results/
+          git diff --cached --quiet && exit 0
+          git commit -m 'qa: record exact legacy visible CSS diagnostics'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
