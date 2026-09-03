@@ -1,0 +1,83 @@
+name: Keshavarz20 Final Public Quick QA
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'final-public-quick-qa-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify 37 published article public signals quickly
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p final-public-quick-qa-results
+          python3 - <<'PY'
+          import os,json,re,base64,urllib.request,urllib.error,time
+          from pathlib import Path
+          from concurrent.futures import ThreadPoolExecutor,as_completed
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          ep=base+'/wp-json/keshavarz20-ops/v2/execute'
+          auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          def call(payload):
+              r=urllib.request.Request(ep,data=json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode(),headers={'Authorization':auth,'Content-Type':'application/json','User-Agent':'K20-Quick-QA/1.0'})
+              with urllib.request.urlopen(r,timeout=120) as x:return json.loads(x.read().decode())
+          def get(u):
+              sep='&' if '?' in u else '?'; url=u+sep+'k20quick=20260903'
+              req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0 K20-Public-Quick-QA/1.0','Cache-Control':'no-cache'})
+              try:
+                  with urllib.request.urlopen(req,timeout=25) as r:
+                      body=r.read().decode('utf-8','replace'); headers=dict(r.headers)
+                      robots=' '.join(re.findall(r'<meta[^>]+name=["\']robots["\'][^>]*>',body,re.I))
+                      return {'url':u,'http':r.getcode(),'noindex':('noindex' in robots.lower() or 'noindex' in str(headers.get('X-Robots-Tag','')).lower()),'canonical':bool(re.search(r'<link[^>]+rel=["\']canonical["\']',body,re.I) or re.search(r'<link[^>]+href=["\'][^"\']+["\'][^>]+rel=["\']canonical["\']',body,re.I)),'refresh_public':('data-k20-refresh="2026-09"' in body),'review_public':('آخرین بازبینی محتوایی' in body)}
+              except Exception as e:return {'url':u,'http':0,'error':repr(e),'noindex':False,'canonical':False,'refresh_public':False,'review_public':False}
+          listing=call({'mode':'list','resource':'post','changes':{}})
+          items=[x for x in listing.get('items',[]) if x.get('status')=='publish']
+          rows=[]
+          for x in items:
+              p=(call({'mode':'inspect','resource':'post','id':int(x['id']),'changes':{}}).get('before') or {})
+              rows.append({'id':int(x['id']),'title':p.get('title'),'url':p.get('url'),'stored_refresh':('data-k20-refresh="2026-09"' in (p.get('content') or '')),'featured_media':p.get('featured_media') or 0,'yoast_title':p.get('yoast_title') or '','yoast_metadesc':p.get('yoast_metadesc') or ''})
+          checks=[]
+          with ThreadPoolExecutor(max_workers=12) as ex:
+              futs={ex.submit(get,r['url']):r for r in rows if r.get('url')}
+              for f in as_completed(futs):
+                  c=f.result(); src=futs[f]; c['id']=src['id']; c['title']=src['title']; checks.append(c)
+          issues=[]
+          byid={r['id']:r for r in rows}
+          for c in checks:
+              src=byid[c['id']]; x=[]
+              if c['http']!=200:x.append('http')
+              if c['noindex']:x.append('noindex')
+              if not c['canonical']:x.append('canonical')
+              if not src['stored_refresh']:x.append('stored_refresh')
+              if not c['refresh_public']:x.append('public_refresh')
+              if int(src['featured_media'])<=0:x.append('featured_media')
+              if not src['yoast_title']:x.append('yoast_title')
+              if not src['yoast_metadesc']:x.append('yoast_metadesc')
+              if x:issues.append({'id':c['id'],'title':c['title'],'issues':x})
+          out={'post_count':len(rows),'public_checked':len(checks),'http_200':sum(1 for c in checks if c['http']==200),'indexable':sum(1 for c in checks if c['http']==200 and not c['noindex']),'canonical':sum(1 for c in checks if c['canonical']),'stored_refresh':sum(1 for r in rows if r['stored_refresh']),'public_refresh':sum(1 for c in checks if c['refresh_public']),'issue_count':len(issues),'issues':issues}
+          Path('final-public-quick-qa-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+      - name: Commit quick QA
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add final-public-quick-qa-results/
+          git commit -m 'qa: record final 37-article public quick QA' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
