@@ -1,0 +1,58 @@
+name: Keshavarz20 Suspect Links Recheck
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'suspect-links-recheck-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recheck seven previously suspected Persian URLs safely
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p suspect-links-recheck-results
+          python3 - <<'PY'
+          import json,urllib.request,urllib.error
+          from pathlib import Path
+          from urllib.parse import urlsplit,urlunsplit,quote,unquote
+          urls=[
+            'https://keshavarz20.com/بذرهای-کشاورزی/',
+            'https://keshavarz20.com/سمهای-کشاورزی/',
+            'https://keshavarz20.com/کودهای-کشاورزی/',
+            'https://keshavarz20.com/بهترین-کود-آهن-برای-درختان-میوه/',
+            'https://keshavarz20.com/product-category/نهاده-های-کشاورزی/كودهای-کشاورزی/',
+            'https://keshavarz20.com/راهنمای-جامع-اختلاط-کود-آهن-با-سایر-کود/',
+            'https://keshavarz20.com/product-category/نهاده-های-کشاورزی/'
+          ]
+          def safe(u):
+              p=urlsplit(u);return urlunsplit((p.scheme,p.netloc,quote(unquote(p.path),safe="/%:@!$&'()*+,;=-._~"),quote(unquote(p.query),safe="=&%:@!$'()*+,;/?-._~"),''))
+          rows=[]
+          for u in urls:
+              su=safe(u);req=urllib.request.Request(su,headers={'User-Agent':'Mozilla/5.0 Keshavarz20-Suspect-Link-Recheck/1.0','Cache-Control':'no-cache'})
+              try:
+                  with urllib.request.urlopen(req,timeout=35) as r:rows.append({'url':u,'safe_url':su,'http':r.getcode(),'final':r.geturl()})
+              except urllib.error.HTTPError as e:rows.append({'url':u,'safe_url':su,'http':e.code,'final':su})
+              except Exception as e:rows.append({'url':u,'safe_url':su,'http':0,'error':repr(e)})
+          out={'rows':rows,'broken':[x for x in rows if x['http']==0 or x['http']>=400]}
+          Path('suspect-links-recheck-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+      - name: Commit report
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add suspect-links-recheck-results/
+          git commit -m 'qa: recheck previously suspected Persian internal links' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
