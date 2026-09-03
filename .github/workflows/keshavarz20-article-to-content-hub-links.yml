@@ -1,0 +1,97 @@
+name: Keshavarz20 Article To Content Hub Links
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'article-to-content-hub-links-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  link:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add six contextual links from established articles to priority content hubs
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p article-to-content-hub-links-results article-to-content-hub-links-backups
+          python3 - <<'PY'
+          import os,json,re,time,subprocess,urllib.request,urllib.error
+          from pathlib import Path
+          from urllib.parse import quote,urlsplit,urlunsplit,unquote
+          base=os.environ['WP_BASE_URL'].rstrip('/'); user=os.environ['WP_USERNAME']; pw=os.environ['WP_APP_PASSWORD']
+          hubs={
+            'fert':base+'/category/knowledge-center/fertilizer-plant-nutrition/',
+            'iron':base+'/category/knowledge-center/fertilizer-plant-nutrition/iron-fertilizer/',
+            'irr':base+'/category/knowledge-center/irrigation-equipment-guide/',
+            'nutrition':base+'/category/knowledge-center/%D8%AA%D8%BA%D8%B0%DB%8C%D9%87-%DA%AF%DB%8C%D8%A7%D9%87-%D9%88-%DA%A9%D9%88%D8%AF-%D8%AF%D9%87%DB%8C/'
+          }
+          plans={
+            143790:('fert','برای دیدن مجموعه راهنماهای انتخاب کود و تغذیه گیاه، به مرکز راهنمای کود و تغذیه گیاه بروید.','راهنمای کود و تغذیه گیاه'),
+            143916:('fert','اگر می‌خواهید موضوعات مکمل درباره انتخاب کود، زمان مصرف و مدیریت تغذیه را یکجا دنبال کنید، مرکز راهنمای کود و تغذیه گیاه را ببینید.','مرکز راهنمای کود و تغذیه گیاه'),
+            142956:('iron','برای تشخیص کمبود، انتخاب نوع کود آهن و مطالعه راهنماهای مرتبط، مجموعه راهنمای کود آهن را ببینید.','راهنمای کود آهن'),
+            142952:('nutrition','برای ارتباط دادن علائم تغذیه‌ای با آزمون خاک و آب و برنامه کوددهی، مجموعه تغذیه گیاه و کوددهی را هم بررسی کنید.','تغذیه گیاه و کوددهی'),
+            143699:('irr','برای ادامه مسیر انتخاب لوله، نوار تیپ، فیلتر، شیرآلات و اتصالات، مجموعه راهنمای خرید تجهیزات آبیاری را ببینید.','راهنمای خرید تجهیزات آبیاری'),
+            143871:('irr','برای بررسی راهنماهای مکمل طراحی و انتخاب اجزای شبکه، مجموعه راهنمای خرید تجهیزات آبیاری را هم ببینید.','راهنمای خرید تجهیزات آبیاری')
+          }
+          marker='keshavarz20-article-hub-link-20260903'
+          def safe(u):
+              p=urlsplit(u);return urlunsplit((p.scheme,p.netloc,quote(unquote(p.path),safe="/%:@!$&'()*+,;=-._~"),quote(unquote(p.query),safe="=&%:@!$'()*+,;/?-._~"),''))
+          def get(u):
+              req=urllib.request.Request(safe(u),headers={'User-Agent':'Mozilla/5.0 Keshavarz20-Hub-Link/1.0','Cache-Control':'no-cache'})
+              try:
+                  with urllib.request.urlopen(req,timeout=40) as r:return r.getcode(),r.geturl(),r.read().decode('utf-8','replace')
+              except urllib.error.HTTPError as e:return e.code,safe(u),e.read().decode('utf-8','replace')
+              except Exception as e:return 0,safe(u),repr(e)
+          def bridge(payload):
+              Path('/tmp/payload.json').write_text(json.dumps(payload,ensure_ascii=False),encoding='utf-8')
+              out=subprocess.check_output(['curl','-fsS','--user',f'{user}:{pw}','-H','Content-Type: application/json','--data-binary','@/tmp/payload.json',base+'/wp-json/keshavarz20-ops/v2/execute'],text=True)
+              return json.loads(out)
+          # Exact 200 and no redirect preflight for all target hubs.
+          for name,u in hubs.items():
+              c,f,_=get(u)
+              if c!=200 or safe(f).split('?',1)[0].rstrip('/').lower()!=safe(u).rstrip('/').lower():raise SystemExit(f'hub preflight failed {name} {c} {f}')
+          rows=[]
+          for pid,(key,sentence,anchor) in plans.items():
+              target=hubs[key];ins=bridge({'mode':'inspect','resource':'post','id':pid,'changes':{}});b=ins['before'];before=b['content'];url=b['url'];title=b['title']
+              Path(f'article-to-content-hub-links-backups/{pid}.html').write_text(before,encoding='utf-8')
+              if target in before:
+                  rows.append({'id':pid,'title':title,'target':target,'status':'already_linked','pass':True});continue
+              text=sentence.replace(anchor,f'<a href="{target}">{anchor}</a>')
+              block=f'\n<!-- {marker} --><p style="direction:rtl;text-align:right;margin:16px 0;padding:11px 14px;border-right:4px solid #17643a;background:#f7faf8"><strong>مسیر مرتبط:</strong> {text}</p>\n'
+              m=re.search(r'<h2[^>]*>\s*(?:پرسش|سوال|منابع|جمع‌بندی)',before,flags=re.I)
+              if m:after=before[:m.start()]+block+before[m.start():]
+              elif '</article>' in before.lower():
+                  pos=before.lower().rfind('</article>');after=before[:pos]+block+before[pos:]
+              else:after=before+block
+              bridge({'mode':'apply','resource':'post','id':pid,'changes':{'content':after}});time.sleep(.5)
+              c,f,body=get(url+'?hubbacklink=20260903')
+              ok=c==200 and target in body and 'noindex' not in body.lower() and 'canonical' in body.lower()
+              rolled=False
+              if not ok:
+                  bridge({'mode':'apply','resource':'post','id':pid,'changes':{'content':before}});rolled=True
+              rows.append({'id':pid,'title':title,'target':target,'public_http':c,'link_visible':target in body,'canonical':'canonical' in body.lower(),'noindex':'noindex' in body.lower(),'rolled_back':rolled,'pass':ok})
+          out={'posts':rows,'passed':sum(x.get('pass') for x in rows),'rolled_back':sum(x.get('rolled_back',False) for x in rows),'pass':all(x.get('pass') for x in rows)}
+          Path('article-to-content-hub-links-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          if not out['pass']:raise SystemExit('article to hub linking failed QA')
+          PY
+      - name: Commit backups and report
+        if: always()
+        shell: bash
+        run: |
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add article-to-content-hub-links-results/ article-to-content-hub-links-backups/
+          git commit -m 'seo: add contextual article links to content hubs' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
