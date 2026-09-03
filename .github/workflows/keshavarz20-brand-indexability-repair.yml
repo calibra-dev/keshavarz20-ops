@@ -1,0 +1,75 @@
+name: Keshavarz20 Brand Indexability Repair
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'brand-indexability-repair-trigger/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-brand-indexability-repair
+  cancel-in-progress: false
+
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set explicit Yoast index state on four rebuilt brand articles
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p brand-indexability-repair-results
+          python3 - <<'PY'
+          import os,json,re,time,xmlrpc.client,urllib.request,urllib.error
+          from pathlib import Path
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          user=os.environ['WP_USERNAME']; password=os.environ['WP_APP_PASSWORD']
+          ids=[128681,128684,128687,128690]
+          server=xmlrpc.client.ServerProxy(base+'/xmlrpc.php',allow_none=True)
+          rows=[]
+          for pid in ids:
+              ok=False; err=''
+              try:
+                  ok=bool(server.wp.editPost(0,user,password,pid,{
+                    'custom_fields':[{'key':'_yoast_wpseo_meta-robots-noindex','value':'2'}]
+                  }))
+              except Exception as e:
+                  err=type(e).__name__+': '+str(e)[:300]
+              rows.append({'id':pid,'xmlrpc_edit_ok':ok,'error':err})
+              time.sleep(1)
+          # Verify only public indexability signals; never emit credentials or private metadata.
+          for row in rows:
+              pid=row['id']
+              try:
+                  req=urllib.request.Request(base+f'/?p={pid}',headers={'User-Agent':'Mozilla/5.0 K20-Indexability-Repair/1.0'})
+                  with urllib.request.urlopen(req,timeout=60) as r:
+                      body=r.read().decode('utf-8','replace'); row['http']=r.getcode(); row['final_url']=r.geturl()
+              except Exception as e:
+                  body=''; row['http']=0; row['final_url']=''; row['public_error']=type(e).__name__
+              row['noindex']=bool(re.search(r'<meta[^>]+name=["\']robots["\'][^>]+content=["\'][^"\']*noindex',body,re.I))
+              row['canonical']=bool(re.search(r'<link[^>]+rel=["\']canonical["\']',body,re.I) or re.search(r'<link[^>]+href=["\'][^"\']+["\'][^>]+rel=["\']canonical["\']',body,re.I))
+          out={'rows':rows,'pass':all(x.get('xmlrpc_edit_ok') and x.get('http')==200 and not x.get('noindex') and x.get('canonical') for x in rows)}
+          Path('brand-indexability-repair-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          if not out['pass']: raise SystemExit('Brand indexability repair verification failed')
+          PY
+      - name: Commit repair report
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add brand-indexability-repair-results/ || true
+          git commit -m 'seo: record brand indexability repair verification' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
