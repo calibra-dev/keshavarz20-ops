@@ -1,0 +1,93 @@
+{
+  "priority": 386,
+  "id": 142931,
+  "title": "کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر",
+  "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%a2%d9%85%db%8c%d9%86%d9%88%d8%a7%d8%b3%db%8c%d8%af-%d8%a8%d9%84%d9%88%d9%86%d8%a7-%d9%85%d8%af%d9%84-amino-%d8%ad%d8%ac%d9%85-1-%d9%84%db%8c%d8%aa%d8%b1/",
+  "profile": "نهاده تغذیه گیاهی",
+  "body_word_count": 1508,
+  "short_word_count": 95,
+  "seo_title": "خرید کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر | کشاورز بیست",
+  "meta_description": "کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز…",
+  "focus_keyword": "کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر",
+  "faq_count": 8,
+  "related": [
+    {
+      "id": 140979,
+      "title": "کود مایع فروت ست روم هلند 1 لیتری (Bloom Set Room)",
+      "url": "https://keshavarz20.com/product/کود-فروت-ست-room/"
+    },
+    {
+      "id": 142790,
+      "title": "کود فروت ست اسیدآمینه گرومور (GROW-MORE)",
+      "url": "https://keshavarz20.com/product/کود-فروت-ست-اسیدآمینه-گرومور-grow-more/"
+    },
+    {
+      "id": 142737,
+      "title": "محلول تنظیم‌کننده pH و اصلاح‌کننده آب ارنج ایکس گرین ۱ لیتری (Arrange XGreen)",
+      "url": "https://keshavarz20.com/product/کود-مایع-ارنج-ایکس-گرین-آمریکا-1-لیتری-َarra/"
+    },
+    {
+      "id": 142467,
+      "title": "کود مایع فروت ست تی تی 1 لیتری لرد سبزگل (TT Fruit Set Lord)",
+      "url": "https://keshavarz20.com/product/کود-مایع-فروت-ست-تی-تی-1-لیتری-لرد-سبزگل-tt-fruit/"
+    }
+  ],
+  "media": {
+    "ok": true,
+    "extended": false,
+    "attachment_id": 142932,
+    "alt": "تصویر محصول کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر",
+    "fallback_http": 200,
+    "direct_media_http": 403
+  },
+  "public_health": {
+    "http_200": true,
+    "indexable_meta": true,
+    "product_schema": true,
+    "canonical_ok": true,
+    "title_present": true
+  },
+  "checks": {
+    "inspect_http_200": true,
+    "title_preserved": true,
+    "url_preserved": true,
+    "slug_preserved": true,
+    "price_preserved": true,
+    "stock_preserved": true,
+    "status_preserved": true,
+    "content_updated": true,
+    "short_updated": true,
+    "faq_8": true,
+    "internal_links": true,
+    "yoast_title": true,
+    "yoast_meta": true,
+    "focuskw": true,
+    "image_alt": true,
+    "public_http_200": true,
+    "public_indexable": true,
+    "public_canonical": true,
+    "public_product_schema": true,
+    "public_title_present": true
+  },
+  "validation_passed": true,
+  "warnings": [],
+  "preserved": {
+    "name": "کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر",
+    "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%a2%d9%85%db%8c%d9%86%d9%88%d8%a7%d8%b3%db%8c%d8%af-%d8%a8%d9%84%d9%88%d9%86%d8%a7-%d9%85%d8%af%d9%84-amino-%d8%ad%d8%ac%d9%85-1-%d9%84%db%8c%d8%aa%d8%b1/",
+    "prices": {
+      "price": "1010625",
+      "regular_price": "1031250",
+      "sale_price": "1010625",
+      "price_range": null,
+      "currency_code": "IRT",
+      "currency_symbol": "تومان",
+      "currency_minor_unit": 0,
+      "currency_decimal_separator": ",",
+      "currency_thousand_separator": ",",
+      "currency_prefix": "",
+      "currency_suffix": " تومان"
+    },
+    "is_in_stock": true,
+    "status": "publish"
+  }
+}

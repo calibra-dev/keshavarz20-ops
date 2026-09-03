@@ -1,0 +1,95 @@
+{
+  "priority": 408,
+  "id": 140300,
+  "title": "کود مایع میکرونوا",
+  "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%85%db%8c%da%a9%d8%b1%d9%88%d9%86%d9%88%d8%a7/",
+  "profile": "کود و تغذیه گیاهی",
+  "body_word_count": 1458,
+  "short_word_count": 89,
+  "seo_title": "خرید کود مایع میکرونوا | کشاورز بیست",
+  "meta_description": "کود مایع میکرونوا؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیست بررسی کنید.",
+  "focus_keyword": "کود مایع میکرونوا",
+  "faq_count": 8,
+  "related": [
+    {
+      "id": 142962,
+      "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+      "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+    },
+    {
+      "id": 142417,
+      "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+      "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+    },
+    {
+      "id": 142807,
+      "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b1%db%8c%d8%b4%d9%87-%d8%b2%d8%a7%db%8c-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona-ice-berg/"
+    },
+    {
+      "id": 141042,
+      "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+      "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+    }
+  ],
+  "media": {
+    "ok": true,
+    "extended": false,
+    "attachment_id": 140314,
+    "alt": "تصویر محصول کود مایع میکرونوا",
+    "fallback_http": 200,
+    "direct_media_http": 403
+  },
+  "public_health": {
+    "http_200": true,
+    "indexable_meta": true,
+    "product_schema": false,
+    "canonical_ok": true,
+    "title_present": true
+  },
+  "checks": {
+    "inspect_http_200": true,
+    "title_preserved": true,
+    "url_preserved": true,
+    "slug_preserved": true,
+    "price_preserved": true,
+    "stock_preserved": true,
+    "status_preserved": true,
+    "content_updated": true,
+    "short_updated": true,
+    "faq_8": true,
+    "internal_links": true,
+    "yoast_title": true,
+    "yoast_meta": true,
+    "focuskw": true,
+    "image_alt": true,
+    "public_http_200": true,
+    "public_indexable": true,
+    "public_canonical": true,
+    "public_product_schema": false,
+    "public_title_present": true
+  },
+  "validation_passed": true,
+  "warnings": [
+    "public_product_schema"
+  ],
+  "preserved": {
+    "name": "کود مایع میکرونوا",
+    "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%85%db%8c%da%a9%d8%b1%d9%88%d9%86%d9%88%d8%a7/",
+    "prices": {
+      "price": "0",
+      "regular_price": "0",
+      "sale_price": "0",
+      "price_range": null,
+      "currency_code": "IRT",
+      "currency_symbol": "تومان",
+      "currency_minor_unit": 0,
+      "currency_decimal_separator": ",",
+      "currency_thousand_separator": ",",
+      "currency_prefix": "",
+      "currency_suffix": " تومان"
+    },
+    "is_in_stock": true,
+    "status": "publish"
+  }
+}

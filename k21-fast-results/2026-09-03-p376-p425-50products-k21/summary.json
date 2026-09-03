@@ -1,0 +1,4765 @@
+{
+  "ok": true,
+  "batch": "2026-09-03-p376-p425-50products-k21.json",
+  "requested": 50,
+  "processed": 50,
+  "passed": 50,
+  "errors": [],
+  "missing_priorities": [],
+  "unexpected_priorities": [],
+  "image_alt_ok": 50,
+  "extended_media_metadata_ok": 0,
+  "public_http_200": 50,
+  "public_indexable": 50,
+  "public_canonical_ok": 50,
+  "product_schema_detected": 33,
+  "title_preserved": 50,
+  "url_preserved": 50,
+  "price_preserved": 50,
+  "stock_preserved": 50,
+  "status_preserved": 50,
+  "faq_8": 50,
+  "internal_links_ok": 50,
+  "yoast_title_ok": 50,
+  "yoast_meta_ok": 50,
+  "focuskw_ok": 50,
+  "warnings": {
+    "381": [
+      "public_product_schema"
+    ],
+    "387": [
+      "public_product_schema"
+    ],
+    "390": [
+      "public_product_schema"
+    ],
+    "392": [
+      "public_product_schema"
+    ],
+    "394": [
+      "public_product_schema"
+    ],
+    "395": [
+      "public_product_schema"
+    ],
+    "398": [
+      "public_product_schema"
+    ],
+    "404": [
+      "public_product_schema"
+    ],
+    "405": [
+      "public_product_schema"
+    ],
+    "406": [
+      "public_product_schema"
+    ],
+    "408": [
+      "public_product_schema"
+    ],
+    "409": [
+      "public_product_schema"
+    ],
+    "411": [
+      "public_product_schema"
+    ],
+    "412": [
+      "public_product_schema"
+    ],
+    "416": [
+      "public_product_schema"
+    ],
+    "423": [
+      "public_product_schema"
+    ],
+    "424": [
+      "public_product_schema"
+    ]
+  },
+  "products": [
+    {
+      "priority": 376,
+      "id": 142962,
+      "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%ac%d9%84%d8%a8%da%a9-%d8%b3%d9%88%d9%be%d8%b1-algae-super-%d8%b4%d9%86%da%98%d9%86-shenzhen/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1488,
+      "short_word_count": 93,
+      "seo_title": "خرید کود جلبک سوپر (Algae Super) شنژن (Shenzhen) | کشاورز بیست",
+      "meta_description": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بی…",
+      "focus_keyword": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        },
+        {
+          "id": 140978,
+          "title": "کود مایع سه گانه تریانگل 1 لیتری روم هلند (Triangle Room)",
+          "url": "https://keshavarz20.com/product/کود-سه-گانه-تریانگل-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142966,
+        "alt": "تصویر محصول کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%ac%d9%84%d8%a8%da%a9-%d8%b3%d9%88%d9%be%d8%b1-algae-super-%d8%b4%d9%86%da%98%d9%86-shenzhen/",
+        "prices": {
+          "price": "1760937",
+          "regular_price": "1796875",
+          "sale_price": "1760937",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 377,
+      "id": 142417,
+      "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b1%da%a9%d9%88%d8%b1%d8%af-%d9%84%d8%b1%d8%af-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%b3%d8%a8%d8%b2%da%af%d9%84-record-lord/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1486,
+      "short_word_count": 94,
+      "seo_title": "خرید کود رکورد 1 لیتری لرد سبزگل (Record Lord) | کشاورز بیست",
+      "meta_description": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیست…",
+      "focus_keyword": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        },
+        {
+          "id": 140978,
+          "title": "کود مایع سه گانه تریانگل 1 لیتری روم هلند (Triangle Room)",
+          "url": "https://keshavarz20.com/product/کود-سه-گانه-تریانگل-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142435,
+        "alt": "تصویر محصول کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b1%da%a9%d9%88%d8%b1%d8%af-%d9%84%d8%b1%d8%af-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%b3%d8%a8%d8%b2%da%af%d9%84-record-lord/",
+        "prices": {
+          "price": "530000",
+          "regular_price": "530000",
+          "sale_price": "530000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 378,
+      "id": 142807,
+      "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b1%db%8c%d8%b4%d9%87-%d8%b2%d8%a7%db%8c-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona-ice-berg/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1505,
+      "short_word_count": 97,
+      "seo_title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg) | کشاورز بیست",
+      "meta_description": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در…",
+      "focus_keyword": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        },
+        {
+          "id": 140978,
+          "title": "کود مایع سه گانه تریانگل 1 لیتری روم هلند (Triangle Room)",
+          "url": "https://keshavarz20.com/product/کود-سه-گانه-تریانگل-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142808,
+        "alt": "تصویر محصول کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b1%db%8c%d8%b4%d9%87-%d8%b2%d8%a7%db%8c-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona-ice-berg/",
+        "prices": {
+          "price": "1684375",
+          "regular_price": "1718750",
+          "sale_price": "1684375",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 379,
+      "id": 141042,
+      "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b3%d8%a7%d9%88%d8%a7%d9%86%d8%a7-0-0-32-room/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1515,
+      "short_word_count": 98,
+      "seo_title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Roo | کشاورز بیست",
+      "meta_description": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را…",
+      "focus_keyword": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 140978,
+          "title": "کود مایع سه گانه تریانگل 1 لیتری روم هلند (Triangle Room)",
+          "url": "https://keshavarz20.com/product/کود-سه-گانه-تریانگل-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141046,
+        "alt": "تصویر محصول کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b3%d8%a7%d9%88%d8%a7%d9%86%d8%a7-0-0-32-room/",
+        "prices": {
+          "price": "1390620",
+          "regular_price": "1390620",
+          "sale_price": "1390620",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 380,
+      "id": 140978,
+      "title": "کود مایع سه گانه تریانگل 1 لیتری روم هلند (Triangle Room)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b3%d9%87-%da%af%d8%a7%d9%86%d9%87-%d8%aa%d8%b1%db%8c%d8%a7%d9%86%da%af%d9%84-room/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1501,
+      "short_word_count": 97,
+      "seo_title": "کود مایع سه گانه تریانگل 1 لیتری روم هلند (Triangle Ro | کشاورز بیست",
+      "meta_description": "کود مایع سه گانه تریانگل 1 لیتری روم هلند (Triangle Room)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول ر…",
+      "focus_keyword": "کود مایع سه گانه تریانگل 1 لیتری روم هلند (Triangle Room)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140981,
+        "alt": "تصویر محصول کود مایع سه گانه تریانگل 1 لیتری روم هلند (Triangle Room)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع سه گانه تریانگل 1 لیتری روم هلند (Triangle Room)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b3%d9%87-%da%af%d8%a7%d9%86%d9%87-%d8%aa%d8%b1%db%8c%d8%a7%d9%86%da%af%d9%84-room/",
+        "prices": {
+          "price": "443520",
+          "regular_price": "443520",
+          "sale_price": "443520",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 381,
+      "id": 140293,
+      "title": "کود فرتینوکس 40-5-5 پلاس",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b3-40-5-5-%d9%be%d9%84%d8%a7%d8%b3/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1481,
+      "short_word_count": 92,
+      "seo_title": "خرید کود فرتینوکس 40-5-5 پلاس | کشاورز بیست",
+      "meta_description": "کود فرتینوکس 40-5-5 پلاس؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "کود فرتینوکس 40-5-5 پلاس",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%ac%d9%84%d8%a8%da%a9-%d8%b3%d9%88%d9%be%d8%b1-algae-super-%d8%b4%d9%86%da%98%d9%86-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140299,
+        "alt": "تصویر محصول کود فرتینوکس 40-5-5 پلاس",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "کود فرتینوکس 40-5-5 پلاس",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b3-40-5-5-%d9%be%d9%84%d8%a7%d8%b3/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 382,
+      "id": 140979,
+      "title": "کود مایع فروت ست روم هلند 1 لیتری (Bloom Set Room)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%81%d8%b1%d9%88%d8%aa-%d8%b3%d8%aa-room/",
+      "profile": "نهاده تغذیه گیاهی",
+      "body_word_count": 1506,
+      "short_word_count": 97,
+      "seo_title": "کود مایع فروت ست روم هلند 1 لیتری (Bloom Set Room) | کشاورز بیست",
+      "meta_description": "کود مایع فروت ست روم هلند 1 لیتری (Bloom Set Room)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کش…",
+      "focus_keyword": "کود مایع فروت ست روم هلند 1 لیتری (Bloom Set Room)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142790,
+          "title": "کود فروت ست اسیدآمینه گرومور (GROW-MORE)",
+          "url": "https://keshavarz20.com/product/کود-فروت-ست-اسیدآمینه-گرومور-grow-more/"
+        },
+        {
+          "id": 142931,
+          "title": "کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر",
+          "url": "https://keshavarz20.com/product/کود-مایع-آمینواسید-بلونا-مدل-amino-حجم-1-لیتر/"
+        },
+        {
+          "id": 142737,
+          "title": "محلول تنظیم‌کننده pH و اصلاح‌کننده آب ارنج ایکس گرین ۱ لیتری (Arrange XGreen)",
+          "url": "https://keshavarz20.com/product/کود-مایع-ارنج-ایکس-گرین-آمریکا-1-لیتری-َarra/"
+        },
+        {
+          "id": 142467,
+          "title": "کود مایع فروت ست تی تی 1 لیتری لرد سبزگل (TT Fruit Set Lord)",
+          "url": "https://keshavarz20.com/product/کود-مایع-فروت-ست-تی-تی-1-لیتری-لرد-سبزگل-tt-fruit/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140980,
+        "alt": "تصویر محصول کود مایع فروت ست روم هلند 1 لیتری (Bloom Set Room)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع فروت ست روم هلند 1 لیتری (Bloom Set Room)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%81%d8%b1%d9%88%d8%aa-%d8%b3%d8%aa-room/",
+        "prices": {
+          "price": "367752",
+          "regular_price": "367752",
+          "sale_price": "367752",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 383,
+      "id": 142790,
+      "title": "کود فروت ست اسیدآمینه گرومور (GROW-MORE)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%81%d8%b1%d9%88%d8%aa-%d8%b3%d8%aa-%d8%a7%d8%b3%db%8c%d8%af%d8%a2%d9%85%db%8c%d9%86%d9%87-%da%af%d8%b1%d9%88%d9%85%d9%88%d8%b1-grow-more/",
+      "profile": "نهاده تغذیه گیاهی",
+      "body_word_count": 1485,
+      "short_word_count": 93,
+      "seo_title": "خرید کود فروت ست اسیدآمینه گرومور (GROW-MORE) | کشاورز بیست",
+      "meta_description": "کود فروت ست اسیدآمینه گرومور (GROW-MORE)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیست…",
+      "focus_keyword": "کود فروت ست اسیدآمینه گرومور (GROW-MORE)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140979,
+          "title": "کود مایع فروت ست روم هلند 1 لیتری (Bloom Set Room)",
+          "url": "https://keshavarz20.com/product/کود-فروت-ست-room/"
+        },
+        {
+          "id": 142931,
+          "title": "کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر",
+          "url": "https://keshavarz20.com/product/کود-مایع-آمینواسید-بلونا-مدل-amino-حجم-1-لیتر/"
+        },
+        {
+          "id": 142737,
+          "title": "محلول تنظیم‌کننده pH و اصلاح‌کننده آب ارنج ایکس گرین ۱ لیتری (Arrange XGreen)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%a7%d8%b1%d9%86%d8%ac-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%8earra/"
+        },
+        {
+          "id": 142467,
+          "title": "کود مایع فروت ست تی تی 1 لیتری لرد سبزگل (TT Fruit Set Lord)",
+          "url": "https://keshavarz20.com/product/کود-مایع-فروت-ست-تی-تی-1-لیتری-لرد-سبزگل-tt-fruit/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142795,
+        "alt": "تصویر محصول کود فروت ست اسیدآمینه گرومور (GROW-MORE)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود فروت ست اسیدآمینه گرومور (GROW-MORE)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%81%d8%b1%d9%88%d8%aa-%d8%b3%d8%aa-%d8%a7%d8%b3%db%8c%d8%af%d8%a2%d9%85%db%8c%d9%86%d9%87-%da%af%d8%b1%d9%88%d9%85%d9%88%d8%b1-grow-more/",
+        "prices": {
+          "price": "1760000",
+          "regular_price": "1760000",
+          "sale_price": "1760000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 384,
+      "id": 140936,
+      "title": "کود مایع فسفیت پتاسیم روم هلند 1 لیتری (Fos-K Room)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%81%d8%b3%d9%81%db%8c%d8%aa-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85-room-%d9%82%d9%88%d8%b7%db%8c-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1501,
+      "short_word_count": 97,
+      "seo_title": "کود مایع فسفیت پتاسیم روم هلند 1 لیتری (Fos-K Room) | کشاورز بیست",
+      "meta_description": "کود مایع فسفیت پتاسیم روم هلند 1 لیتری (Fos-K Room)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در ک…",
+      "focus_keyword": "کود مایع فسفیت پتاسیم روم هلند 1 لیتری (Fos-K Room)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b3%d8%a7%d9%88%d8%a7%d9%86%d8%a7-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140959,
+        "alt": "تصویر محصول کود مایع فسفیت پتاسیم روم هلند 1 لیتری (Fos-K Room)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع فسفیت پتاسیم روم هلند 1 لیتری (Fos-K Room)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%81%d8%b3%d9%81%db%8c%d8%aa-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85-room-%d9%82%d9%88%d8%b7%db%8c-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+        "prices": {
+          "price": "776160",
+          "regular_price": "776160",
+          "sale_price": "776160",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 385,
+      "id": 143039,
+      "title": "کود فوسکا (PHOS K) مایع بیدار رشد 1 لیتری",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%81%d9%88%d8%b3%da%a9%d8%a7-phos-k-%d9%85%d8%a7%db%8c%d8%b9-%d8%a8%db%8c%d8%af%d8%a7%d8%b1-%d8%b1%d8%b4%d8%af-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1499,
+      "short_word_count": 95,
+      "seo_title": "خرید کود فوسکا (PHOS K) مایع بیدار رشد 1 لیتری | کشاورز بیست",
+      "meta_description": "کود فوسکا (PHOS K) مایع بیدار رشد 1 لیتری؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیست…",
+      "focus_keyword": "کود فوسکا (PHOS K) مایع بیدار رشد 1 لیتری",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 143040,
+        "alt": "تصویر محصول کود فوسکا (PHOS K) مایع بیدار رشد 1 لیتری",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود فوسکا (PHOS K) مایع بیدار رشد 1 لیتری",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%81%d9%88%d8%b3%da%a9%d8%a7-phos-k-%d9%85%d8%a7%db%8c%d8%b9-%d8%a8%db%8c%d8%af%d8%a7%d8%b1-%d8%b1%d8%b4%d8%af-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+        "prices": {
+          "price": "478800",
+          "regular_price": "504000",
+          "sale_price": "478800",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 386,
+      "id": 142931,
+      "title": "کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%a2%d9%85%db%8c%d9%86%d9%88%d8%a7%d8%b3%db%8c%d8%af-%d8%a8%d9%84%d9%88%d9%86%d8%a7-%d9%85%d8%af%d9%84-amino-%d8%ad%d8%ac%d9%85-1-%d9%84%db%8c%d8%aa%d8%b1/",
+      "profile": "نهاده تغذیه گیاهی",
+      "body_word_count": 1508,
+      "short_word_count": 95,
+      "seo_title": "خرید کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر | کشاورز بیست",
+      "meta_description": "کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز…",
+      "focus_keyword": "کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140979,
+          "title": "کود مایع فروت ست روم هلند 1 لیتری (Bloom Set Room)",
+          "url": "https://keshavarz20.com/product/کود-فروت-ست-room/"
+        },
+        {
+          "id": 142790,
+          "title": "کود فروت ست اسیدآمینه گرومور (GROW-MORE)",
+          "url": "https://keshavarz20.com/product/کود-فروت-ست-اسیدآمینه-گرومور-grow-more/"
+        },
+        {
+          "id": 142737,
+          "title": "محلول تنظیم‌کننده pH و اصلاح‌کننده آب ارنج ایکس گرین ۱ لیتری (Arrange XGreen)",
+          "url": "https://keshavarz20.com/product/کود-مایع-ارنج-ایکس-گرین-آمریکا-1-لیتری-َarra/"
+        },
+        {
+          "id": 142467,
+          "title": "کود مایع فروت ست تی تی 1 لیتری لرد سبزگل (TT Fruit Set Lord)",
+          "url": "https://keshavarz20.com/product/کود-مایع-فروت-ست-تی-تی-1-لیتری-لرد-سبزگل-tt-fruit/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142932,
+        "alt": "تصویر محصول کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%a2%d9%85%db%8c%d9%86%d9%88%d8%a7%d8%b3%db%8c%d8%af-%d8%a8%d9%84%d9%88%d9%86%d8%a7-%d9%85%d8%af%d9%84-amino-%d8%ad%d8%ac%d9%85-1-%d9%84%db%8c%d8%aa%d8%b1/",
+        "prices": {
+          "price": "1010625",
+          "regular_price": "1031250",
+          "sale_price": "1010625",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 387,
+      "id": 140227,
+      "title": "کود مایع آهن ترینوکس بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%a2%d9%87%d9%86-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%a8%d9%86%db%8c%d8%b2/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1466,
+      "short_word_count": 91,
+      "seo_title": "خرید کود مایع آهن ترینوکس بنیز | کشاورز بیست",
+      "meta_description": "کود مایع آهن ترینوکس بنیز؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "کود مایع آهن ترینوکس بنیز",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b1%da%a9%d9%88%d8%b1%d8%af-%d9%84%d8%b1%d8%af-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%b3%d8%a8%d8%b2%da%af%d9%84-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140236,
+        "alt": "تصویر محصول کود مایع آهن ترینوکس بنیز",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "کود مایع آهن ترینوکس بنیز",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%a2%d9%87%d9%86-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%a8%d9%86%db%8c%d8%b2/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 388,
+      "id": 142737,
+      "title": "محلول تنظیم‌کننده pH و اصلاح‌کننده آب ارنج ایکس گرین ۱ لیتری (Arrange XGreen)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%a7%d8%b1%d9%86%d8%ac-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%8earra/",
+      "profile": "نهاده تغذیه گیاهی",
+      "body_word_count": 1534,
+      "short_word_count": 101,
+      "seo_title": "محلول تنظیم‌کننده pH و اصلاح‌کننده آب ارنج ایکس گرین ۱ | کشاورز بیست",
+      "meta_description": "محلول تنظیم‌کننده pH و اصلاح‌کننده آب ارنج ایکس گرین ۱ لیتری (Arrange XGreen)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات…",
+      "focus_keyword": "محلول تنظیم‌کننده pH و اصلاح‌کننده آب ارنج ایکس گرین ۱ لیتری (Arrange XGreen)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140979,
+          "title": "کود مایع فروت ست روم هلند 1 لیتری (Bloom Set Room)",
+          "url": "https://keshavarz20.com/product/کود-فروت-ست-room/"
+        },
+        {
+          "id": 142790,
+          "title": "کود فروت ست اسیدآمینه گرومور (GROW-MORE)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%81%d8%b1%d9%88%d8%aa-%d8%b3%d8%aa-%d8%a7%d8%b3%db%8c%d8%af%d8%a2%d9%85%db%8c%d9%86%d9%87-%da%af%d8%b1%d9%88%d9%85%d9%88%d8%b1-grow-more/"
+        },
+        {
+          "id": 142931,
+          "title": "کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر",
+          "url": "https://keshavarz20.com/product/کود-مایع-آمینواسید-بلونا-مدل-amino-حجم-1-لیتر/"
+        },
+        {
+          "id": 142467,
+          "title": "کود مایع فروت ست تی تی 1 لیتری لرد سبزگل (TT Fruit Set Lord)",
+          "url": "https://keshavarz20.com/product/کود-مایع-فروت-ست-تی-تی-1-لیتری-لرد-سبزگل-tt-fruit/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140779,
+        "alt": "تصویر محصول محلول تنظیم‌کننده pH و اصلاح‌کننده آب ارنج ایکس گرین ۱ لیتری (Arrange XGreen)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "محلول تنظیم‌کننده pH و اصلاح‌کننده آب ارنج ایکس گرین ۱ لیتری (Arrange XGreen)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%a7%d8%b1%d9%86%d8%ac-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%8earra/",
+        "prices": {
+          "price": "355000",
+          "regular_price": "355000",
+          "sale_price": "355000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 389,
+      "id": 142472,
+      "title": "کود مایع بالانس 1 لیتری لرد سبزگل (Balance Lord)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%a8%d8%a7%d9%84%d8%a7%d9%86%d8%b3-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-balance-lord/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1493,
+      "short_word_count": 95,
+      "seo_title": "خرید کود مایع بالانس 1 لیتری لرد سبزگل (Balance Lord) | کشاورز بیست",
+      "meta_description": "کود مایع بالانس 1 لیتری لرد سبزگل (Balance Lord)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاو…",
+      "focus_keyword": "کود مایع بالانس 1 لیتری لرد سبزگل (Balance Lord)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b3%d8%a7%d9%88%d8%a7%d9%86%d8%a7-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142474,
+        "alt": "تصویر محصول کود مایع بالانس 1 لیتری لرد سبزگل (Balance Lord)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع بالانس 1 لیتری لرد سبزگل (Balance Lord)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%a8%d8%a7%d9%84%d8%a7%d9%86%d8%b3-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-balance-lord/",
+        "prices": {
+          "price": "440000",
+          "regular_price": "440000",
+          "sale_price": "440000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 390,
+      "id": 140229,
+      "title": "کود مایع بور ( ترینوکس بور ) بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%a8%d9%88%d8%b1-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%a8%d9%88%d8%b1-%d8%a8%d9%86%db%8c%d8%b2/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1468,
+      "short_word_count": 92,
+      "seo_title": "خرید کود مایع بور ( ترینوکس بور ) بنیز | کشاورز بیست",
+      "meta_description": "کود مایع بور ( ترینوکس بور ) بنیز؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیست بررسی ک…",
+      "focus_keyword": "کود مایع بور ( ترینوکس بور ) بنیز",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140232,
+        "alt": "تصویر محصول کود مایع بور ( ترینوکس بور ) بنیز",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "کود مایع بور ( ترینوکس بور ) بنیز",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%a8%d9%88%d8%b1-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%a8%d9%88%d8%b1-%d8%a8%d9%86%db%8c%d8%b2/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 391,
+      "id": 142470,
+      "title": "کود مایع بورن 1 لیتری لرد سبزگل (Boron Lord)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%a8%d9%88%d8%b1%d9%86-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-boron-lord/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1493,
+      "short_word_count": 95,
+      "seo_title": "خرید کود مایع بورن 1 لیتری لرد سبزگل (Boron Lord) | کشاورز بیست",
+      "meta_description": "کود مایع بورن 1 لیتری لرد سبزگل (Boron Lord)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز ب…",
+      "focus_keyword": "کود مایع بورن 1 لیتری لرد سبزگل (Boron Lord)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%ac%d9%84%d8%a8%da%a9-%d8%b3%d9%88%d9%be%d8%b1-algae-super-%d8%b4%d9%86%da%98%d9%86-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142471,
+        "alt": "تصویر محصول کود مایع بورن 1 لیتری لرد سبزگل (Boron Lord)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع بورن 1 لیتری لرد سبزگل (Boron Lord)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%a8%d9%88%d8%b1%d9%86-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-boron-lord/",
+        "prices": {
+          "price": "450000",
+          "regular_price": "450000",
+          "sale_price": "450000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 392,
+      "id": 140320,
+      "title": "کود مایع ترینوکس کلسیم و نیتروژن",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%da%a9%d9%84%d8%b3%db%8c%d9%85-%d9%88-%d9%86%db%8c%d8%aa%d8%b1%d9%88%da%98%d9%86/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1470,
+      "short_word_count": 92,
+      "seo_title": "خرید کود مایع ترینوکس کلسیم و نیتروژن | کشاورز بیست",
+      "meta_description": "کود مایع ترینوکس کلسیم و نیتروژن؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "کود مایع ترینوکس کلسیم و نیتروژن",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b1%da%a9%d9%88%d8%b1%d8%af-%d9%84%d8%b1%d8%af-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%b3%d8%a8%d8%b2%da%af%d9%84-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140323,
+        "alt": "تصویر محصول کود مایع ترینوکس کلسیم و نیتروژن",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "کود مایع ترینوکس کلسیم و نیتروژن",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%da%a9%d9%84%d8%b3%db%8c%d9%85-%d9%88-%d9%86%db%8c%d8%aa%d8%b1%d9%88%da%98%d9%86/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 393,
+      "id": 141298,
+      "title": "کود مایع جت ایکس گرین آمریکا 5 لیتری (Jet XGreen)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%ac%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-5-%d9%84%db%8c%d8%aa%d8%b1%db%8c-jet-xgreen-%da%a9/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1503,
+      "short_word_count": 96,
+      "seo_title": "خرید کود مایع جت ایکس گرین آمریکا 5 لیتری (Jet XGreen) | کشاورز بیست",
+      "meta_description": "کود مایع جت ایکس گرین آمریکا 5 لیتری (Jet XGreen)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشا…",
+      "focus_keyword": "کود مایع جت ایکس گرین آمریکا 5 لیتری (Jet XGreen)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b1%db%8c%d8%b4%d9%87-%d8%b2%d8%a7%db%8c-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141340,
+        "alt": "تصویر محصول کود مایع جت ایکس گرین آمریکا 5 لیتری (Jet XGreen)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع جت ایکس گرین آمریکا 5 لیتری (Jet XGreen)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%ac%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-5-%d9%84%db%8c%d8%aa%d8%b1%db%8c-jet-xgreen-%da%a9/",
+        "prices": {
+          "price": "2175000",
+          "regular_price": "2175000",
+          "sale_price": "2175000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 394,
+      "id": 140218,
+      "title": "کود مایع روى و بور ( زیبونوکس ) بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%b1%d9%88%d9%89-%d9%88-%d8%a8%d9%88%d8%b1-%d8%b2%db%8c%d8%a8%d9%88%d9%86%d9%88%da%a9%d8%b3-%d8%a8%d9%86%db%8c%d8%b2/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1474,
+      "short_word_count": 93,
+      "seo_title": "خرید کود مایع روى و بور ( زیبونوکس ) بنیز | کشاورز بیست",
+      "meta_description": "کود مایع روى و بور ( زیبونوکس ) بنیز؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیست بررس…",
+      "focus_keyword": "کود مایع روى و بور ( زیبونوکس ) بنیز",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b3%d8%a7%d9%88%d8%a7%d9%86%d8%a7-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140251,
+        "alt": "تصویر محصول کود مایع روى و بور ( زیبونوکس ) بنیز",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "کود مایع روى و بور ( زیبونوکس ) بنیز",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%b1%d9%88%d9%89-%d9%88-%d8%a8%d9%88%d8%b1-%d8%b2%db%8c%d8%a8%d9%88%d9%86%d9%88%da%a9%d8%b3-%d8%a8%d9%86%db%8c%d8%b2/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 395,
+      "id": 140222,
+      "title": "کود مایع روی ( ترینوکس روی ) بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%b1%d9%88%db%8c-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%b1%d9%88%db%8c-%d8%a8%d9%86%db%8c%d8%b2/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1470,
+      "short_word_count": 92,
+      "seo_title": "خرید کود مایع روی ( ترینوکس روی ) بنیز | کشاورز بیست",
+      "meta_description": "کود مایع روی ( ترینوکس روی ) بنیز؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیست بررسی ک…",
+      "focus_keyword": "کود مایع روی ( ترینوکس روی ) بنیز",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140245,
+        "alt": "تصویر محصول کود مایع روی ( ترینوکس روی ) بنیز",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "کود مایع روی ( ترینوکس روی ) بنیز",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%b1%d9%88%db%8c-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%b1%d9%88%db%8c-%d8%a8%d9%86%db%8c%d8%b2/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 396,
+      "id": 141664,
+      "title": "کود مایع سولجر ایکس گرین آمریکا 1 لیتری (Soldier XGreen)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%b3%d9%88%d9%84%d8%ac%d8%b1-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-sold/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1503,
+      "short_word_count": 96,
+      "seo_title": "کود مایع سولجر ایکس گرین آمریکا 1 لیتری (Soldier XGree | کشاورز بیست",
+      "meta_description": "کود مایع سولجر ایکس گرین آمریکا 1 لیتری (Soldier XGreen)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را…",
+      "focus_keyword": "کود مایع سولجر ایکس گرین آمریکا 1 لیتری (Soldier XGreen)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%ac%d9%84%d8%a8%da%a9-%d8%b3%d9%88%d9%be%d8%b1-algae-super-%d8%b4%d9%86%da%98%d9%86-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141788,
+        "alt": "تصویر محصول کود مایع سولجر ایکس گرین آمریکا 1 لیتری (Soldier XGreen)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع سولجر ایکس گرین آمریکا 1 لیتری (Soldier XGreen)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%b3%d9%88%d9%84%d8%ac%d8%b1-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-sold/",
+        "prices": {
+          "price": "1960000",
+          "regular_price": "1960000",
+          "sale_price": "1960000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 397,
+      "id": 142439,
+      "title": "کود مایع سولفورد 1 لیتری لرد سبز گل (Sulford Lord)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%b3%d9%88%d9%84%d9%81%d9%88%d8%b1%d8%af-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2-%da%af%d9%84-sulford-lord/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1497,
+      "short_word_count": 96,
+      "seo_title": "کود مایع سولفورد 1 لیتری لرد سبز گل (Sulford Lord) | کشاورز بیست",
+      "meta_description": "کود مایع سولفورد 1 لیتری لرد سبز گل (Sulford Lord)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کش…",
+      "focus_keyword": "کود مایع سولفورد 1 لیتری لرد سبز گل (Sulford Lord)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b1%da%a9%d9%88%d8%b1%d8%af-%d9%84%d8%b1%d8%af-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%b3%d8%a8%d8%b2%da%af%d9%84-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142441,
+        "alt": "تصویر محصول کود مایع سولفورد 1 لیتری لرد سبز گل (Sulford Lord)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع سولفورد 1 لیتری لرد سبز گل (Sulford Lord)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%b3%d9%88%d9%84%d9%81%d9%88%d8%b1%d8%af-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2-%da%af%d9%84-sulford-lord/",
+        "prices": {
+          "price": "70000",
+          "regular_price": "70000",
+          "sale_price": "70000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 398,
+      "id": 140219,
+      "title": "کود مایع سیلیسیم و پتاسیم ( سیلینوکس ) بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%b3%db%8c%d9%84%db%8c%d8%b3%db%8c%d9%85-%d9%88-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85-%d8%b3%db%8c%d9%84%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%a8%d9%86/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1474,
+      "short_word_count": 93,
+      "seo_title": "خرید کود مایع سیلیسیم و پتاسیم ( سیلینوکس ) بنیز | کشاورز بیست",
+      "meta_description": "کود مایع سیلیسیم و پتاسیم ( سیلینوکس ) بنیز؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بی…",
+      "focus_keyword": "کود مایع سیلیسیم و پتاسیم ( سیلینوکس ) بنیز",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b1%db%8c%d8%b4%d9%87-%d8%b2%d8%a7%db%8c-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140250,
+        "alt": "تصویر محصول کود مایع سیلیسیم و پتاسیم ( سیلینوکس ) بنیز",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "کود مایع سیلیسیم و پتاسیم ( سیلینوکس ) بنیز",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%b3%db%8c%d9%84%db%8c%d8%b3%db%8c%d9%85-%d9%88-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85-%d8%b3%db%8c%d9%84%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%a8%d9%86/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 399,
+      "id": 142465,
+      "title": "کود مایع فرمولا 1 لرد سبزگل 1 لیتری (Formula 1 Lord)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%81%d8%b1%d9%85%d9%88%d9%84%d8%a7-1-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-formula-1-lord/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1501,
+      "short_word_count": 97,
+      "seo_title": "کود مایع فرمولا 1 لرد سبزگل 1 لیتری (Formula 1 Lord) | کشاورز بیست",
+      "meta_description": "کود مایع فرمولا 1 لرد سبزگل 1 لیتری (Formula 1 Lord)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در…",
+      "focus_keyword": "کود مایع فرمولا 1 لرد سبزگل 1 لیتری (Formula 1 Lord)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b3%d8%a7%d9%88%d8%a7%d9%86%d8%a7-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142473,
+        "alt": "تصویر محصول کود مایع فرمولا 1 لرد سبزگل 1 لیتری (Formula 1 Lord)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع فرمولا 1 لرد سبزگل 1 لیتری (Formula 1 Lord)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%81%d8%b1%d9%85%d9%88%d9%84%d8%a7-1-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-formula-1-lord/",
+        "prices": {
+          "price": "200000",
+          "regular_price": "200000",
+          "sale_price": "200000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 400,
+      "id": 142467,
+      "title": "کود مایع فروت ست تی تی 1 لیتری لرد سبزگل (TT Fruit Set Lord)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%81%d8%b1%d9%88%d8%aa-%d8%b3%d8%aa-%d8%aa%db%8c-%d8%aa%db%8c-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-tt-fruit/",
+      "profile": "نهاده تغذیه گیاهی",
+      "body_word_count": 1515,
+      "short_word_count": 100,
+      "seo_title": "کود مایع فروت ست تی تی 1 لیتری لرد سبزگل (TT Fruit Set | کشاورز بیست",
+      "meta_description": "کود مایع فروت ست تی تی 1 لیتری لرد سبزگل (TT Fruit Set Lord)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصو…",
+      "focus_keyword": "کود مایع فروت ست تی تی 1 لیتری لرد سبزگل (TT Fruit Set Lord)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140979,
+          "title": "کود مایع فروت ست روم هلند 1 لیتری (Bloom Set Room)",
+          "url": "https://keshavarz20.com/product/کود-فروت-ست-room/"
+        },
+        {
+          "id": 142790,
+          "title": "کود فروت ست اسیدآمینه گرومور (GROW-MORE)",
+          "url": "https://keshavarz20.com/product/کود-فروت-ست-اسیدآمینه-گرومور-grow-more/"
+        },
+        {
+          "id": 142931,
+          "title": "کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر",
+          "url": "https://keshavarz20.com/product/کود-مایع-آمینواسید-بلونا-مدل-amino-حجم-1-لیتر/"
+        },
+        {
+          "id": 142737,
+          "title": "محلول تنظیم‌کننده pH و اصلاح‌کننده آب ارنج ایکس گرین ۱ لیتری (Arrange XGreen)",
+          "url": "https://keshavarz20.com/product/کود-مایع-ارنج-ایکس-گرین-آمریکا-1-لیتری-َarra/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142469,
+        "alt": "تصویر محصول کود مایع فروت ست تی تی 1 لیتری لرد سبزگل (TT Fruit Set Lord)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع فروت ست تی تی 1 لیتری لرد سبزگل (TT Fruit Set Lord)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%81%d8%b1%d9%88%d8%aa-%d8%b3%d8%aa-%d8%aa%db%8c-%d8%aa%db%8c-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-tt-fruit/",
+        "prices": {
+          "price": "370000",
+          "regular_price": "370000",
+          "sale_price": "370000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 401,
+      "id": 142817,
+      "title": "کود مایع فوگوبیس گرومور 1 لیتری (GROW-MORE)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%81%d9%88%da%af%d9%88%d8%a8%db%8c%d8%b3-%da%af%d8%b1%d9%88%d9%85%d9%88%d8%b1-grow-more/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1489,
+      "short_word_count": 94,
+      "seo_title": "خرید کود مایع فوگوبیس گرومور 1 لیتری (GROW-MORE) | کشاورز بیست",
+      "meta_description": "کود مایع فوگوبیس گرومور 1 لیتری (GROW-MORE)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بی…",
+      "focus_keyword": "کود مایع فوگوبیس گرومور 1 لیتری (GROW-MORE)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%ac%d9%84%d8%a8%da%a9-%d8%b3%d9%88%d9%be%d8%b1-algae-super-%d8%b4%d9%86%da%98%d9%86-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142821,
+        "alt": "تصویر محصول کود مایع فوگوبیس گرومور 1 لیتری (GROW-MORE)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع فوگوبیس گرومور 1 لیتری (GROW-MORE)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%81%d9%88%da%af%d9%88%d8%a8%db%8c%d8%b3-%da%af%d8%b1%d9%88%d9%85%d9%88%d8%b1-grow-more/",
+        "prices": {
+          "price": "1320000",
+          "regular_price": "1320000",
+          "sale_price": "1320000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 402,
+      "id": 141868,
+      "title": "سورفکتانت غیر یونی و خیس‌کننده فیت ایکس گرین ۲۵۰ سی‌سی (Fit XGreen)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%81%db%8c%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-250-%d8%b3%db%8c-%d8%b3%db%8c-fit-xgreen/",
+      "profile": "نهاده تغذیه گیاهی",
+      "body_word_count": 1522,
+      "short_word_count": 100,
+      "seo_title": "سورفکتانت غیر یونی و خیس‌کننده فیت ایکس گرین ۲۵۰ سی‌سی | کشاورز بیست",
+      "meta_description": "سورفکتانت غیر یونی و خیس‌کننده فیت ایکس گرین ۲۵۰ سی‌سی (Fit XGreen)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخص…",
+      "focus_keyword": "سورفکتانت غیر یونی و خیس‌کننده فیت ایکس گرین ۲۵۰ سی‌سی (Fit XGreen)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140979,
+          "title": "کود مایع فروت ست روم هلند 1 لیتری (Bloom Set Room)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%81%d8%b1%d9%88%d8%aa-%d8%b3%d8%aa-room/"
+        },
+        {
+          "id": 142790,
+          "title": "کود فروت ست اسیدآمینه گرومور (GROW-MORE)",
+          "url": "https://keshavarz20.com/product/کود-فروت-ست-اسیدآمینه-گرومور-grow-more/"
+        },
+        {
+          "id": 142931,
+          "title": "کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر",
+          "url": "https://keshavarz20.com/product/کود-مایع-آمینواسید-بلونا-مدل-amino-حجم-1-لیتر/"
+        },
+        {
+          "id": 142737,
+          "title": "محلول تنظیم‌کننده pH و اصلاح‌کننده آب ارنج ایکس گرین ۱ لیتری (Arrange XGreen)",
+          "url": "https://keshavarz20.com/product/کود-مایع-ارنج-ایکس-گرین-آمریکا-1-لیتری-َarra/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141899,
+        "alt": "تصویر محصول سورفکتانت غیر یونی و خیس‌کننده فیت ایکس گرین ۲۵۰ سی‌سی (Fit XGreen)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سورفکتانت غیر یونی و خیس‌کننده فیت ایکس گرین ۲۵۰ سی‌سی (Fit XGreen)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%81%db%8c%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-250-%d8%b3%db%8c-%d8%b3%db%8c-fit-xgreen/",
+        "prices": {
+          "price": "265000",
+          "regular_price": "265000",
+          "sale_price": "265000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 403,
+      "id": 142415,
+      "title": "کود مایع سون 250 سی سی لرد سبز گل (Seven Lord)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%84%d8%b1%d8%af-250-%d8%b3%db%8c-%d8%b3%db%8c-%d8%b3%d8%a8%d8%b2-%da%af%d9%84-seven-lord/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1486,
+      "short_word_count": 97,
+      "seo_title": "خرید کود مایع سون 250 سی سی لرد سبز گل (Seven Lord) | کشاورز بیست",
+      "meta_description": "کود مایع سون 250 سی سی لرد سبز گل (Seven Lord)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز…",
+      "focus_keyword": "کود مایع سون 250 سی سی لرد سبز گل (Seven Lord)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b1%db%8c%d8%b4%d9%87-%d8%b2%d8%a7%db%8c-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142434,
+        "alt": "تصویر محصول کود مایع سون 250 سی سی لرد سبز گل (Seven Lord)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع سون 250 سی سی لرد سبز گل (Seven Lord)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%84%d8%b1%d8%af-250-%d8%b3%db%8c-%d8%b3%db%8c-%d8%b3%d8%a8%d8%b2-%da%af%d9%84-seven-lord/",
+        "prices": {
+          "price": "100000",
+          "regular_price": "100000",
+          "sale_price": "100000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 404,
+      "id": 142985,
+      "title": "کود مایع مرغی بیوفارم (beau farm) 20 لیتری",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%85%d8%b1%d8%ba%db%8c-%d8%a8%db%8c%d9%88%d9%81%d8%a7%d8%b1%d9%85-beau-farm-20-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1499,
+      "short_word_count": 94,
+      "seo_title": "خرید کود مایع مرغی بیوفارم (beau farm) 20 لیتری | کشاورز بیست",
+      "meta_description": "کود مایع مرغی بیوفارم (beau farm) 20 لیتری؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیس…",
+      "focus_keyword": "کود مایع مرغی بیوفارم (beau farm) 20 لیتری",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b3%d8%a7%d9%88%d8%a7%d9%86%d8%a7-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142986,
+        "alt": "تصویر محصول کود مایع مرغی بیوفارم (beau farm) 20 لیتری",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "کود مایع مرغی بیوفارم (beau farm) 20 لیتری",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%85%d8%b1%d8%ba%db%8c-%d8%a8%db%8c%d9%88%d9%81%d8%a7%d8%b1%d9%85-beau-farm-20-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 405,
+      "id": 140224,
+      "title": "کود مایع مس ( ترینوکس مس ) بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%85%d8%b3-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d9%85%d8%b3-%d8%a8%d9%86%db%8c%d8%b2/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1470,
+      "short_word_count": 92,
+      "seo_title": "خرید کود مایع مس ( ترینوکس مس ) بنیز | کشاورز بیست",
+      "meta_description": "کود مایع مس ( ترینوکس مس ) بنیز؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "کود مایع مس ( ترینوکس مس ) بنیز",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140241,
+        "alt": "تصویر محصول کود مایع مس ( ترینوکس مس ) بنیز",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "کود مایع مس ( ترینوکس مس ) بنیز",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%85%d8%b3-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d9%85%d8%b3-%d8%a8%d9%86%db%8c%d8%b2/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 406,
+      "id": 140225,
+      "title": "کود مایع منگنز ( ترینوکس منگنز ) بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%85%d9%86%da%af%d9%86%d8%b2-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d9%85%d9%86%da%af%d9%86%d8%b2-%d8%a8%d9%86%db%8c%d8%b2/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1470,
+      "short_word_count": 92,
+      "seo_title": "خرید کود مایع منگنز ( ترینوکس منگنز ) بنیز | کشاورز بیست",
+      "meta_description": "کود مایع منگنز ( ترینوکس منگنز ) بنیز؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیست برر…",
+      "focus_keyword": "کود مایع منگنز ( ترینوکس منگنز ) بنیز",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%ac%d9%84%d8%a8%da%a9-%d8%b3%d9%88%d9%be%d8%b1-algae-super-%d8%b4%d9%86%da%98%d9%86-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140239,
+        "alt": "تصویر محصول کود مایع منگنز ( ترینوکس منگنز ) بنیز",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "کود مایع منگنز ( ترینوکس منگنز ) بنیز",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%85%d9%86%da%af%d9%86%d8%b2-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d9%85%d9%86%da%af%d9%86%d8%b2-%d8%a8%d9%86%db%8c%d8%b2/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 407,
+      "id": 142844,
+      "title": "کود مایع مولتی پورپلکس گرومور آمریکا 1 لیتری (Multi Purplex)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%85%d9%88%d9%84%d8%aa%db%8c-%d9%be%d9%88%d8%b1%d9%be%d9%84%da%a9%d8%b3-%da%af%d8%b1%d9%88%d9%85%d9%88%d8%b1-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-multi-p/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1497,
+      "short_word_count": 96,
+      "seo_title": "کود مایع مولتی پورپلکس گرومور آمریکا 1 لیتری (Multi Pu | کشاورز بیست",
+      "meta_description": "کود مایع مولتی پورپلکس گرومور آمریکا 1 لیتری (Multi Purplex)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصو…",
+      "focus_keyword": "کود مایع مولتی پورپلکس گرومور آمریکا 1 لیتری (Multi Purplex)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b1%da%a9%d9%88%d8%b1%d8%af-%d9%84%d8%b1%d8%af-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%b3%d8%a8%d8%b2%da%af%d9%84-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142847,
+        "alt": "تصویر محصول کود مایع مولتی پورپلکس گرومور آمریکا 1 لیتری (Multi Purplex)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع مولتی پورپلکس گرومور آمریکا 1 لیتری (Multi Purplex)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%85%d9%88%d9%84%d8%aa%db%8c-%d9%be%d9%88%d8%b1%d9%be%d9%84%da%a9%d8%b3-%da%af%d8%b1%d9%88%d9%85%d9%88%d8%b1-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-multi-p/",
+        "prices": {
+          "price": "1210000",
+          "regular_price": "1210000",
+          "sale_price": "1210000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 408,
+      "id": 140300,
+      "title": "کود مایع میکرونوا",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%85%db%8c%da%a9%d8%b1%d9%88%d9%86%d9%88%d8%a7/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1458,
+      "short_word_count": 89,
+      "seo_title": "خرید کود مایع میکرونوا | کشاورز بیست",
+      "meta_description": "کود مایع میکرونوا؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "کود مایع میکرونوا",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b1%db%8c%d8%b4%d9%87-%d8%b2%d8%a7%db%8c-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140314,
+        "alt": "تصویر محصول کود مایع میکرونوا",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "کود مایع میکرونوا",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%85%db%8c%da%a9%d8%b1%d9%88%d9%86%d9%88%d8%a7/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 409,
+      "id": 140228,
+      "title": "کود مایع نیتروژن و گوگرد ( ترینوکس اوره سولفات ) بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%86%db%8c%d8%aa%d8%b1%d9%88%da%98%d9%86-%d9%88-%da%af%d9%88%da%af%d8%b1%d8%af-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%a7%d9%88%d8%b1%d9%87/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1482,
+      "short_word_count": 95,
+      "seo_title": "کود مایع نیتروژن و گوگرد ( ترینوکس اوره سولفات ) بنیز | کشاورز بیست",
+      "meta_description": "کود مایع نیتروژن و گوگرد ( ترینوکس اوره سولفات ) بنیز؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در…",
+      "focus_keyword": "کود مایع نیتروژن و گوگرد ( ترینوکس اوره سولفات ) بنیز",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b3%d8%a7%d9%88%d8%a7%d9%86%d8%a7-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140234,
+        "alt": "تصویر محصول کود مایع نیتروژن و گوگرد ( ترینوکس اوره سولفات ) بنیز",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "کود مایع نیتروژن و گوگرد ( ترینوکس اوره سولفات ) بنیز",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%86%db%8c%d8%aa%d8%b1%d9%88%da%98%d9%86-%d9%88-%da%af%d9%88%da%af%d8%b1%d8%af-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%a7%d9%88%d8%b1%d9%87/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 410,
+      "id": 142466,
+      "title": "کود مایع هیومی 1 لیتری لرد سبزگل (Humi lord)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%87%db%8c%d9%88%d9%85%db%8c-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-humi-lord/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1493,
+      "short_word_count": 95,
+      "seo_title": "خرید کود مایع هیومی 1 لیتری لرد سبزگل (Humi lord) | کشاورز بیست",
+      "meta_description": "کود مایع هیومی 1 لیتری لرد سبزگل (Humi lord)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز ب…",
+      "focus_keyword": "کود مایع هیومی 1 لیتری لرد سبزگل (Humi lord)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142468,
+        "alt": "تصویر محصول کود مایع هیومی 1 لیتری لرد سبزگل (Humi lord)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع هیومی 1 لیتری لرد سبزگل (Humi lord)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%87%db%8c%d9%88%d9%85%db%8c-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-humi-lord/",
+        "prices": {
+          "price": "100000",
+          "regular_price": "100000",
+          "sale_price": "100000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 411,
+      "id": 140230,
+      "title": "کود مایع پتاسیم پتانوا (K45) بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85-%d9%be%d8%aa%d8%a7%d9%86%d9%88%d8%a7-k45-%d8%a8%d9%86%db%8c%d8%b2/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1468,
+      "short_word_count": 92,
+      "seo_title": "خرید کود مایع پتاسیم پتانوا (K45) بنیز | کشاورز بیست",
+      "meta_description": "کود مایع پتاسیم پتانوا (K45) بنیز؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیست بررسی ک…",
+      "focus_keyword": "کود مایع پتاسیم پتانوا (K45) بنیز",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%ac%d9%84%d8%a8%da%a9-%d8%b3%d9%88%d9%be%d8%b1-algae-super-%d8%b4%d9%86%da%98%d9%86-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140231,
+        "alt": "تصویر محصول کود مایع پتاسیم پتانوا (K45) بنیز",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "کود مایع پتاسیم پتانوا (K45) بنیز",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85-%d9%be%d8%aa%d8%a7%d9%86%d9%88%d8%a7-k45-%d8%a8%d9%86%db%8c%d8%b2/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 412,
+      "id": 140306,
+      "title": "کود مایع کالبونوکس (کلسیم+بور)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%da%a9%d8%a7%d9%84%d8%a8%d9%88%d9%86%d9%88%da%a9%d8%b3-%da%a9%d9%84%d8%b3%db%8c%d9%85%d8%a8%d9%88%d8%b1/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1466,
+      "short_word_count": 91,
+      "seo_title": "خرید کود مایع کالبونوکس (کلسیم+بور) | کشاورز بیست",
+      "meta_description": "کود مایع کالبونوکس (کلسیم+بور)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "کود مایع کالبونوکس (کلسیم+بور)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b1%da%a9%d9%88%d8%b1%d8%af-%d9%84%d8%b1%d8%af-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%b3%d8%a8%d8%b2%da%af%d9%84-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140308,
+        "alt": "تصویر محصول کود مایع کالبونوکس (کلسیم+بور)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "کود مایع کالبونوکس (کلسیم+بور)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%da%a9%d8%a7%d9%84%d8%a8%d9%88%d9%86%d9%88%da%a9%d8%b3-%da%a9%d9%84%d8%b3%db%8c%d9%85%d8%a8%d9%88%d8%b1/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 413,
+      "id": 142452,
+      "title": "کود مایع کلسی 1 لیتری لرد سبزگل (Calsi Lord)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%da%a9%d9%84%d8%b3%db%8c-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-calsi-lord/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1493,
+      "short_word_count": 95,
+      "seo_title": "خرید کود مایع کلسی 1 لیتری لرد سبزگل (Calsi Lord) | کشاورز بیست",
+      "meta_description": "کود مایع کلسی 1 لیتری لرد سبزگل (Calsi Lord)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز ب…",
+      "focus_keyword": "کود مایع کلسی 1 لیتری لرد سبزگل (Calsi Lord)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b1%db%8c%d8%b4%d9%87-%d8%b2%d8%a7%db%8c-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142453,
+        "alt": "تصویر محصول کود مایع کلسی 1 لیتری لرد سبزگل (Calsi Lord)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع کلسی 1 لیتری لرد سبزگل (Calsi Lord)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%da%a9%d9%84%d8%b3%db%8c-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-calsi-lord/",
+        "prices": {
+          "price": "220000",
+          "regular_price": "220000",
+          "sale_price": "220000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 414,
+      "id": 142442,
+      "title": "کود مایع کلسیم نیترات 20 لیتری ایکس گرین سبزگل (NitroCal XGreen)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%da%a9%d9%84%d8%b3%db%8c%d9%85-%d9%86%db%8c%d8%aa%d8%b1%d8%a7%d8%aa-20-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-nit/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1499,
+      "short_word_count": 97,
+      "seo_title": "کود مایع کلسیم نیترات 20 لیتری ایکس گرین سبزگل (NitroC | کشاورز بیست",
+      "meta_description": "کود مایع کلسیم نیترات 20 لیتری ایکس گرین سبزگل (NitroCal XGreen)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات…",
+      "focus_keyword": "کود مایع کلسیم نیترات 20 لیتری ایکس گرین سبزگل (NitroCal XGreen)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b3%d8%a7%d9%88%d8%a7%d9%86%d8%a7-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142444,
+        "alt": "تصویر محصول کود مایع کلسیم نیترات 20 لیتری ایکس گرین سبزگل (NitroCal XGreen)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع کلسیم نیترات 20 لیتری ایکس گرین سبزگل (NitroCal XGreen)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%da%a9%d9%84%d8%b3%db%8c%d9%85-%d9%86%db%8c%d8%aa%d8%b1%d8%a7%d8%aa-20-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-nit/",
+        "prices": {
+          "price": "4000000",
+          "regular_price": "4000000",
+          "sale_price": "4000000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 415,
+      "id": 142450,
+      "title": "کود مایع کیپر 1 لیتری لرد سبزگل (Keeper Lord)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%da%a9%db%8c%d9%be%d8%b1-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-keeper-lord/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1493,
+      "short_word_count": 95,
+      "seo_title": "خرید کود مایع کیپر 1 لیتری لرد سبزگل (Keeper Lord) | کشاورز بیست",
+      "meta_description": "کود مایع کیپر 1 لیتری لرد سبزگل (Keeper Lord)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز…",
+      "focus_keyword": "کود مایع کیپر 1 لیتری لرد سبزگل (Keeper Lord)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142451,
+        "alt": "تصویر محصول کود مایع کیپر 1 لیتری لرد سبزگل (Keeper Lord)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع کیپر 1 لیتری لرد سبزگل (Keeper Lord)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%da%a9%db%8c%d9%be%d8%b1-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-keeper-lord/",
+        "prices": {
+          "price": "260000",
+          "regular_price": "260000",
+          "sale_price": "260000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 416,
+      "id": 140223,
+      "title": "کود مایع گوگرد ( ترینوکس گوگرد ) بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%da%af%d9%88%da%af%d8%b1%d8%af-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%da%af%d9%88%da%af%d8%b1%d8%af-%d8%a8%d9%86%db%8c%d8%b2/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1470,
+      "short_word_count": 92,
+      "seo_title": "خرید کود مایع گوگرد ( ترینوکس گوگرد ) بنیز | کشاورز بیست",
+      "meta_description": "کود مایع گوگرد ( ترینوکس گوگرد ) بنیز؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیست برر…",
+      "focus_keyword": "کود مایع گوگرد ( ترینوکس گوگرد ) بنیز",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%ac%d9%84%d8%a8%da%a9-%d8%b3%d9%88%d9%be%d8%b1-algae-super-%d8%b4%d9%86%da%98%d9%86-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140243,
+        "alt": "تصویر محصول کود مایع گوگرد ( ترینوکس گوگرد ) بنیز",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "کود مایع گوگرد ( ترینوکس گوگرد ) بنیز",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%da%af%d9%88%da%af%d8%b1%d8%af-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%da%af%d9%88%da%af%d8%b1%d8%af-%d8%a8%d9%86%db%8c%d8%b2/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 417,
+      "id": 143044,
+      "title": "کود مجیشن (MAGICIN) مایع بیدار رشد 1 لیتری",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%ac%db%8c%d8%b4%d9%86-magicin-%d9%85%d8%a7%db%8c%d8%b9-%d8%a8%db%8c%d8%af%d8%a7%d8%b1-%d8%b1%d8%b4%d8%af-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1495,
+      "short_word_count": 94,
+      "seo_title": "خرید کود مجیشن (MAGICIN) مایع بیدار رشد 1 لیتری | کشاورز بیست",
+      "meta_description": "کود مجیشن (MAGICIN) مایع بیدار رشد 1 لیتری؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیس…",
+      "focus_keyword": "کود مجیشن (MAGICIN) مایع بیدار رشد 1 لیتری",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b1%da%a9%d9%88%d8%b1%d8%af-%d9%84%d8%b1%d8%af-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%b3%d8%a8%d8%b2%da%af%d9%84-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 143045,
+        "alt": "تصویر محصول کود مجیشن (MAGICIN) مایع بیدار رشد 1 لیتری",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مجیشن (MAGICIN) مایع بیدار رشد 1 لیتری",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%ac%db%8c%d8%b4%d9%86-magicin-%d9%85%d8%a7%db%8c%d8%b9-%d8%a8%db%8c%d8%af%d8%a7%d8%b1-%d8%b1%d8%b4%d8%af-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+        "prices": {
+          "price": "249375",
+          "regular_price": "262500",
+          "sale_price": "249375",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 418,
+      "id": 142023,
+      "title": "کود مرغی مایع چیکو ایکس گرین ۲۰ لیتری (Chicko XGreen)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%b1%d8%ba%db%8c-%da%86%db%8c%da%a9%d9%88-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%b3%d8%a8%d8%b2-%da%af%d9%84-20-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1503,
+      "short_word_count": 96,
+      "seo_title": "کود مرغی مایع چیکو ایکس گرین ۲۰ لیتری (Chicko XGreen) | کشاورز بیست",
+      "meta_description": "کود مرغی مایع چیکو ایکس گرین ۲۰ لیتری (Chicko XGreen)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در…",
+      "focus_keyword": "کود مرغی مایع چیکو ایکس گرین ۲۰ لیتری (Chicko XGreen)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b1%db%8c%d8%b4%d9%87-%d8%b2%d8%a7%db%8c-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142027,
+        "alt": "تصویر محصول کود مرغی مایع چیکو ایکس گرین ۲۰ لیتری (Chicko XGreen)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مرغی مایع چیکو ایکس گرین ۲۰ لیتری (Chicko XGreen)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%b1%d8%ba%db%8c-%da%86%db%8c%da%a9%d9%88-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%b3%d8%a8%d8%b2-%da%af%d9%84-20-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+        "prices": {
+          "price": "3470000",
+          "regular_price": "3470000",
+          "sale_price": "3470000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 419,
+      "id": 140977,
+      "title": "کود مایع میکرو کلات کامل میکرو میکس 1 لیتری روم هلند (Micromix Room)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%db%8c%da%a9%d8%b1%d9%88-%d9%85%db%8c%da%a9%d8%b3-room/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1509,
+      "short_word_count": 99,
+      "seo_title": "کود مایع میکرو کلات کامل میکرو میکس 1 لیتری روم هلند ( | کشاورز بیست",
+      "meta_description": "کود مایع میکرو کلات کامل میکرو میکس 1 لیتری روم هلند (Micromix Room)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخ…",
+      "focus_keyword": "کود مایع میکرو کلات کامل میکرو میکس 1 لیتری روم هلند (Micromix Room)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b3%d8%a7%d9%88%d8%a7%d9%86%d8%a7-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140982,
+        "alt": "تصویر محصول کود مایع میکرو کلات کامل میکرو میکس 1 لیتری روم هلند (Micromix Room)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع میکرو کلات کامل میکرو میکس 1 لیتری روم هلند (Micromix Room)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%db%8c%da%a9%d8%b1%d9%88-%d9%85%db%8c%da%a9%d8%b3-room/",
+        "prices": {
+          "price": "445060",
+          "regular_price": "445060",
+          "sale_price": "445060",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 420,
+      "id": 142945,
+      "title": "کود میکرو میکس پلاس شنژن (shenzhen) 1Kg",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%db%8c%da%a9%d8%b1%d9%88-%d9%85%db%8c%da%a9%d8%b3-%d9%be%d9%84%d8%a7%d8%b3-%d8%b4%d9%86%da%98%d9%86-shenzhen-1kg/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1484,
+      "short_word_count": 93,
+      "seo_title": "خرید کود میکرو میکس پلاس شنژن (shenzhen) 1Kg | کشاورز بیست",
+      "meta_description": "کود میکرو میکس پلاس شنژن (shenzhen) 1Kg؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیست ب…",
+      "focus_keyword": "کود میکرو میکس پلاس شنژن (shenzhen) 1Kg",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142946,
+        "alt": "تصویر محصول کود میکرو میکس پلاس شنژن (shenzhen) 1Kg",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود میکرو میکس پلاس شنژن (shenzhen) 1Kg",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%db%8c%da%a9%d8%b1%d9%88-%d9%85%db%8c%da%a9%d8%b3-%d9%be%d9%84%d8%a7%d8%b3-%d8%b4%d9%86%da%98%d9%86-shenzhen-1kg/",
+        "prices": {
+          "price": "1310137",
+          "regular_price": "1336875",
+          "sale_price": "1310137",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 421,
+      "id": 142934,
+      "title": "کود میکرو میکس پودری بلونا(bellona) 10کیلوگرم",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%db%8c%da%a9%d8%b1%d9%88-%d9%85%db%8c%da%a9%d8%b3-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a8%d9%84%d9%88%d9%86%d8%a7bellona-10%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1493,
+      "short_word_count": 93,
+      "seo_title": "خرید کود میکرو میکس پودری بلونا(bellona) 10کیلوگرم | کشاورز بیست",
+      "meta_description": "کود میکرو میکس پودری بلونا(bellona) 10کیلوگرم؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز…",
+      "focus_keyword": "کود میکرو میکس پودری بلونا(bellona) 10کیلوگرم",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%ac%d9%84%d8%a8%da%a9-%d8%b3%d9%88%d9%be%d8%b1-algae-super-%d8%b4%d9%86%da%98%d9%86-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142944,
+        "alt": "تصویر محصول کود میکرو میکس پودری بلونا(bellona) 10کیلوگرم",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود میکرو میکس پودری بلونا(bellona) 10کیلوگرم",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%db%8c%da%a9%d8%b1%d9%88-%d9%85%db%8c%da%a9%d8%b3-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a8%d9%84%d9%88%d9%86%d8%a7bellona-10%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85/",
+        "prices": {
+          "price": "3301375",
+          "regular_price": "3368750",
+          "sale_price": "3301375",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 422,
+      "id": 142971,
+      "title": "کود میکرومیکس بلونا (Bellona Micro Mix Plus) 1کیلوگرم",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%db%8c%da%a9%d8%b1%d9%88%d9%85%db%8c%da%a9%d8%b3-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona-micro-mix-plus-1%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1497,
+      "short_word_count": 94,
+      "seo_title": "کود میکرومیکس بلونا (Bellona Micro Mix Plus) 1کیلوگرم | کشاورز بیست",
+      "meta_description": "کود میکرومیکس بلونا (Bellona Micro Mix Plus) 1کیلوگرم؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در…",
+      "focus_keyword": "کود میکرومیکس بلونا (Bellona Micro Mix Plus) 1کیلوگرم",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b1%da%a9%d9%88%d8%b1%d8%af-%d9%84%d8%b1%d8%af-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%b3%d8%a8%d8%b2%da%af%d9%84-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/کود-ریشه-زای-بلونا-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142972,
+        "alt": "تصویر محصول کود میکرومیکس بلونا (Bellona Micro Mix Plus) 1کیلوگرم",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود میکرومیکس بلونا (Bellona Micro Mix Plus) 1کیلوگرم",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%db%8c%da%a9%d8%b1%d9%88%d9%85%db%8c%da%a9%d8%b3-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona-micro-mix-plus-1%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85/",
+        "prices": {
+          "price": "882613",
+          "regular_price": "900625",
+          "sale_price": "882613",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 423,
+      "id": 141726,
+      "title": "کود هایپرهیوم مایع 20 لیتری ایکس گرین آمریکا (Hyper Hum XGreen)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%87%d8%a7%db%8c%d9%be%d8%b1%d9%87%db%8c%d9%88%d9%85-%d9%85%d8%a7%db%8c%d8%b9-20-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1507,
+      "short_word_count": 97,
+      "seo_title": "کود هایپرهیوم مایع 20 لیتری ایکس گرین آمریکا (Hyper Hu | کشاورز بیست",
+      "meta_description": "کود هایپرهیوم مایع 20 لیتری ایکس گرین آمریکا (Hyper Hum XGreen)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات م…",
+      "focus_keyword": "کود هایپرهیوم مایع 20 لیتری ایکس گرین آمریکا (Hyper Hum XGreen)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142962,
+          "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+          "url": "https://keshavarz20.com/product/کود-جلبک-سوپر-algae-super-شنژن-shenzhen/"
+        },
+        {
+          "id": 142417,
+          "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+          "url": "https://keshavarz20.com/product/کود-رکورد-لرد-1-لیتری-سبزگل-record-lord/"
+        },
+        {
+          "id": 142807,
+          "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b1%db%8c%d8%b4%d9%87-%d8%b2%d8%a7%db%8c-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona-ice-berg/"
+        },
+        {
+          "id": 141042,
+          "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+          "url": "https://keshavarz20.com/product/کود-ساوانا-0-0-32-room/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141748,
+        "alt": "تصویر محصول کود هایپرهیوم مایع 20 لیتری ایکس گرین آمریکا (Hyper Hum XGreen)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "کود هایپرهیوم مایع 20 لیتری ایکس گرین آمریکا (Hyper Hum XGreen)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%87%d8%a7%db%8c%d9%be%d8%b1%d9%87%db%8c%d9%88%d9%85-%d9%85%d8%a7%db%8c%d8%b9-20-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 424,
+      "id": 142980,
+      "title": "کود هیومیک اسید پودری بیوفارم (beau farm) 3کیلوگرمی",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a8%db%8c%d9%88%d9%81%d8%a7%d8%b1%d9%85-beau-farm/",
+      "profile": "نهاده مدیریت خاک و تغذیه گیاهی",
+      "body_word_count": 1506,
+      "short_word_count": 94,
+      "seo_title": "کود هیومیک اسید پودری بیوفارم (beau farm) 3کیلوگرمی | کشاورز بیست",
+      "meta_description": "کود هیومیک اسید پودری بیوفارم (beau farm) 3کیلوگرمی؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در ک…",
+      "focus_keyword": "کود هیومیک اسید پودری بیوفارم (beau farm) 3کیلوگرمی",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 141726,
+          "title": "کود هایپرهیوم مایع 20 لیتری ایکس گرین آمریکا (Hyper Hum XGreen)",
+          "url": "https://keshavarz20.com/product/کود-هایپرهیوم-مایع-20-لیتری-ایکس-گرین-آم/"
+        },
+        {
+          "id": 142928,
+          "title": "کود کامل پتاس بالا 30-05-15 بلونا حاوی آمینو اسید (30-05-15 BELLONA)",
+          "url": "https://keshavarz20.com/product/کود-پتاس-بالا-30-05-15-بلونا-حاوی-آمینو-اسید/"
+        },
+        {
+          "id": 142971,
+          "title": "کود میکرومیکس بلونا (Bellona Micro Mix Plus) 1کیلوگرم",
+          "url": "https://keshavarz20.com/product/کود-میکرومیکس-بلونا-bellona-micro-mix-plus-1کیلوگرم/"
+        },
+        {
+          "id": 142934,
+          "title": "کود میکرو میکس پودری بلونا(bellona) 10کیلوگرم",
+          "url": "https://keshavarz20.com/product/کود-میکرو-میکس-پودری-بلوناbellona-10کیلوگرم/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142981,
+        "alt": "تصویر محصول کود هیومیک اسید پودری بیوفارم (beau farm) 3کیلوگرمی",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "کود هیومیک اسید پودری بیوفارم (beau farm) 3کیلوگرمی",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a8%db%8c%d9%88%d9%81%d8%a7%d8%b1%d9%85-beau-farm/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 425,
+      "id": 142928,
+      "title": "کود کامل پتاس بالا 30-05-15 بلونا حاوی آمینو اسید (30-05-15 BELLONA)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d8%aa%d8%a7%d8%b3-%d8%a8%d8%a7%d9%84%d8%a7-30-05-15-%d8%a8%d9%84%d9%88%d9%86%d8%a7-%d8%ad%d8%a7%d9%88%db%8c-%d8%a2%d9%85%db%8c%d9%86%d9%88-%d8%a7%d8%b3%db%8c%d8%af/",
+      "profile": "نهاده تغذیه گیاهی",
+      "body_word_count": 1529,
+      "short_word_count": 101,
+      "seo_title": "کود کامل پتاس بالا 30-05-15 بلونا حاوی آمینو اسید (30 | کشاورز بیست",
+      "meta_description": "کود کامل پتاس بالا 30-05-15 بلونا حاوی آمینو اسید (30-05-15 BELLONA)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخ…",
+      "focus_keyword": "کود کامل پتاس بالا 30-05-15 بلونا حاوی آمینو اسید (30-05-15 BELLONA)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140979,
+          "title": "کود مایع فروت ست روم هلند 1 لیتری (Bloom Set Room)",
+          "url": "https://keshavarz20.com/product/کود-فروت-ست-room/"
+        },
+        {
+          "id": 142790,
+          "title": "کود فروت ست اسیدآمینه گرومور (GROW-MORE)",
+          "url": "https://keshavarz20.com/product/کود-فروت-ست-اسیدآمینه-گرومور-grow-more/"
+        },
+        {
+          "id": 142931,
+          "title": "کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر",
+          "url": "https://keshavarz20.com/product/کود-مایع-آمینواسید-بلونا-مدل-amino-حجم-1-لیتر/"
+        },
+        {
+          "id": 142737,
+          "title": "محلول تنظیم‌کننده pH و اصلاح‌کننده آب ارنج ایکس گرین ۱ لیتری (Arrange XGreen)",
+          "url": "https://keshavarz20.com/product/کود-مایع-ارنج-ایکس-گرین-آمریکا-1-لیتری-َarra/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142929,
+        "alt": "تصویر محصول کود کامل پتاس بالا 30-05-15 بلونا حاوی آمینو اسید (30-05-15 BELLONA)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود کامل پتاس بالا 30-05-15 بلونا حاوی آمینو اسید (30-05-15 BELLONA)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d8%aa%d8%a7%d8%b3-%d8%a8%d8%a7%d9%84%d8%a7-30-05-15-%d8%a8%d9%84%d9%88%d9%86%d8%a7-%d8%ad%d8%a7%d9%88%db%8c-%d8%a2%d9%85%db%8c%d9%86%d9%88-%d8%a7%d8%b3%db%8c%d8%af/",
+        "prices": {
+          "price": "5187875",
+          "regular_price": "5293750",
+          "sale_price": "5187875",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    }
+  ]
+}
