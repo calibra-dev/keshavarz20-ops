@@ -6,6 +6,7 @@ import k21_specialty_input_patch as specialty_patch
 import k21_pesticide_alias_patch as pesticide_alias_patch
 import k21_hardware_patch as hardware_patch
 import k21_plant_material_patch as plant_material_patch
+import k21_nursery_equipment_patch as nursery_equipment_patch
 import k21_spray_adjuvant_patch as spray_adjuvant_patch
 
 
@@ -97,19 +98,14 @@ def install_patch(b):
     pesticide_alias_patch.install_patch(b)
     hardware_patch.install_patch(b)
     plant_material_patch.install_patch(b)
-
-    # The legacy nursery-equipment patch still uses the retired two-argument
-    # seo_fields(title, profile) contract and a three-value render return. Do not
-    # install it into the current runner. A contract-safe nursery route is added
-    # separately before any batch that actually contains nursery equipment.
+    nursery_equipment_patch.install_patch(b)
 
     # Explicit "صابون محلول‌پاشی" evidence overrides legacy fertilizer/pesticide
     # category placement and gets a neutral adjuvant decision path.
     spray_adjuvant_patch.install_patch(b)
 
-    # The spray route's main article already clears the long-content gate. Extend
-    # only its short description so it also clears the builder's >=70-word gate,
-    # without inventing composition, dose, efficacy, registration or compatibility.
+    # Extend only the spray-adjuvant excerpt to clear the builder's >=70-word
+    # gate without inventing composition, dose, efficacy or compatibility.
     spray_render = b.render_product
 
     def render_product_with_safe_spray_excerpt(item, resolved):
