@@ -15,11 +15,13 @@ AGRI_TITLE_TERMS = (
 )
 EQUIPMENT_TITLE_TERMS = (
     'فلنج', 'فلنچ', 'لوله', 'شیر', 'کمربند', 'سوپاپ', 'سر شلنگی', 'سرشلنگی',
-    'چهارراه آهنی', 'چهار راه آهنی', 'تبدیل آهنی', 'مغزی', 'چپقی', 'کورکن', 'کپ رزوه',
-    'بابلر', 'قطره چکان', 'قطره‌چکان', 'آبپاش', 'فیلتر', 'اتصال', 'انشعاب', 'بست',
+    'چهارراه آهنی', 'چهار راه آهنی', 'تبدیل آهنی', 'تبدیل دنده', 'مغزی', 'چپقی', 'کورکن', 'کپ رزوه',
+    'بابلر', 'قطره چکان', 'قطره‌چکان', 'دریپر', 'دريپر', 'آبپاش', 'فیلتر', 'اتصال', 'انشعاب', 'بست',
+    'سر شیلنگ', 'سر شيلنگ', 'سرشلنگ', 'رایزر', 'رايزر', 'درپوش', 'سوپاپ',
     'پمپ', 'موتور برق', 'موتور جوش', 'ست کنترل', 'درایور', 'پیچگوشتی', 'پیچ گوشتی',
-    'دریل', 'مته', 'ابزار'
+    'دریل', 'مته', 'ابزار', 'سینی نشاء', 'سینی نشا', 'سيني نشاء', 'سيني نشا'
 )
+NURSERY_EQUIPMENT_TERMS = ('سینی نشاء', 'سینی نشا', 'سيني نشاء', 'سيني نشا')
 
 
 def norm(x):
@@ -52,8 +54,6 @@ def main():
     if len(products) != 50:
         raise RuntimeError(f'expected exactly 50 products, got {len(products)}')
 
-    # A preflight is a fresh, read-only gate. Never recycle a prior preflight
-    # snapshot here; snapshots are consumed only by the later write workflow.
     resolved, diagnostics = runner._audit_live_resolve(batch)
     errors = []
     warnings = []
@@ -67,13 +67,14 @@ def main():
         categories = item.get('categories') or []
         is_seed = seed_like(title)
         is_pesticide = pesticide_like(title)
-        is_nursery = nursery_like(categories)
+        nursery_equipment_like = any(term in t for term in NURSERY_EQUIPMENT_TERMS)
+        is_nursery = nursery_like(categories) and not nursery_equipment_like
         equipment_like = any(term in t for term in EQUIPMENT_TITLE_TERMS) and not is_seed and not is_pesticide and not is_nursery
-        agri_like = any(term in t for term in AGRI_TITLE_TERMS) and not is_seed and not is_pesticide and not is_nursery
+        agri_like = any(term in t for term in AGRI_TITLE_TERMS) and not is_seed and not is_pesticide and not is_nursery and not nursery_equipment_like
 
         if family in ('agri_input', 'seed_input', 'pesticide_input', 'plant_material'):
             counts[family] += 1
-        elif equipment_like:
+        elif family == 'nursery_equipment' or equipment_like:
             counts['equipment'] += 1
         else:
             counts['other'] += 1
@@ -84,12 +85,14 @@ def main():
             errors.append({'priority': item['priority'], 'id': item['id'], 'type': 'pesticide_route_mismatch', 'title': title, 'family': family, 'categories': categories})
         if is_nursery and family != 'plant_material':
             errors.append({'priority': item['priority'], 'id': item['id'], 'type': 'nursery_route_mismatch', 'title': title, 'family': family, 'categories': categories})
+        if nursery_equipment_like and family != 'nursery_equipment':
+            errors.append({'priority': item['priority'], 'id': item['id'], 'type': 'nursery_equipment_route_mismatch', 'title': title, 'family': family, 'categories': categories})
         if equipment_like and family in ('agri_input', 'seed_input', 'pesticide_input', 'plant_material'):
             errors.append({'priority': item['priority'], 'id': item['id'], 'type': 'equipment_routed_as_agricultural_input', 'title': title, 'family': family, 'categories': categories})
         if agri_like and family != 'agri_input':
             errors.append({'priority': item['priority'], 'id': item['id'], 'type': 'fertilizer_route_mismatch', 'title': title, 'family': family, 'categories': categories})
 
-        recognized = is_seed or is_pesticide or is_nursery or equipment_like or agri_like
+        recognized = is_seed or is_pesticide or is_nursery or nursery_equipment_like or equipment_like or agri_like
         if not recognized:
             warnings.append({'priority': item['priority'], 'id': item['id'], 'type': 'classification_relies_on_live_category_or_generic_title', 'title': title, 'family': family, 'categories': categories})
 
@@ -97,7 +100,11 @@ def main():
             'priority': item['priority'], 'id': item['id'], 'url': item['url'], 'title': title,
             'categories': categories, 'family': family, 'profile': (item.get('profile') or {}).get('label'),
             'facts': item.get('facts') or {}, 'resolver_source': item.get('resolver_source'),
-            'evidence': {'equipment_like': equipment_like, 'agri_like': agri_like, 'seed_like': is_seed, 'pesticide_like': is_pesticide, 'nursery_like': is_nursery},
+            'evidence': {
+                'equipment_like': equipment_like, 'agri_like': agri_like, 'seed_like': is_seed,
+                'pesticide_like': is_pesticide, 'nursery_like': is_nursery,
+                'nursery_equipment_like': nursery_equipment_like
+            },
         })
 
     duplicate_ids = sorted({x['id'] for x in rows if sum(1 for y in rows if y['id'] == x['id']) > 1})
@@ -120,7 +127,8 @@ def main():
         'route_counts': counts, 'expected_routes': expected_routes, 'route_counts_match': route_counts_match,
         'specialty_route_guard_ok': not any(e.get('type') in (
             'seed_route_mismatch', 'pesticide_route_mismatch', 'nursery_route_mismatch',
-            'equipment_routed_as_agricultural_input', 'fertilizer_route_mismatch', 'expected_route_counts_mismatch') for e in errors),
+            'nursery_equipment_route_mismatch', 'equipment_routed_as_agricultural_input',
+            'fertilizer_route_mismatch', 'expected_route_counts_mismatch') for e in errors),
         'duplicate_product_ids': duplicate_ids, 'products': rows,
     }
     Path(out_path).parent.mkdir(parents=True, exist_ok=True)
