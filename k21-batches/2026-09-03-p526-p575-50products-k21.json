@@ -1,8 +1,17 @@
 {
   "batch": "2026-09-03-p526-p575-50products-k21",
-  "scope": "Next 50 authoritative Product rows after P525 from the 2026-09-02 priority workbook. Mixed irrigation fittings, drippers, risers, one live nursery plant, nursery equipment, foliar-soap/agricultural inputs and PE weld flanges. Fresh read-only live preflight is mandatory before route counts or any writes.",
+  "scope": "Next 50 authoritative Product rows after P525 from the 2026-09-02 priority workbook. Mixed irrigation fittings, drippers, risers, one live nursery plant, one nursery-equipment product, three explicit spray-adjuvant soaps, one agricultural input and PE weld flanges. Fresh read-only live preflight with exact route counts is mandatory before any writes.",
   "scheduled_on": "2026-09-03",
   "source": "keshavarz20-indexing-priority-2026-09-02.xlsx / Priority 1-630",
+  "expected_routes": {
+    "equipment": 45,
+    "agri_input": 1,
+    "seed_input": 0,
+    "pesticide_input": 0,
+    "plant_material": 1,
+    "spray_adjuvant": 3,
+    "other": 0
+  },
   "products": [
     {"priority":526,"url":"https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-1-اینچ-32-میلیمتر/"},
     {"priority":527,"url":"https://keshavarz20.com/product/بست-و-قلاب-اهرمی-سایز-۲-اینچ/"},
