@@ -1,0 +1,8 @@
+{
+  "mode": "list",
+  "resource": "product_category",
+  "changes": {
+    "per_page": 100,
+    "page": 1
+  }
+}
