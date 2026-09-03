@@ -1,0 +1,117 @@
+name: Keshavarz20 Product Discovery Batch 2
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'product-discovery-batch2-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add tightly relevant product discovery links with backup and rollback
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p product-discovery-batch2-results product-discovery-batch2-backups
+          python3 - <<'PY'
+          import os,json,subprocess,html,re,time,urllib.request,urllib.error
+          from pathlib import Path
+          from urllib.parse import quote,urlsplit,urlunsplit,unquote
+
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          user=os.environ['WP_USERNAME']; pw=os.environ['WP_APP_PASSWORD']
+          marker='keshavarz20-product-discovery-batch2-20260903'
+          plans={
+            143699:[
+              ('آبپاش آلومینیومی تمام‌دور پایا','https://keshavarz20.com/product/آبپاش-آلومینیوم-تمام-دور-پایا/'),
+              ('آبپاش پلیمری تمام‌دور ۱ اینچ ویسپار','https://keshavarz20.com/product/آبپاش-پلیمری-تمام-دور-1-اینچ-ویسپار/'),
+              ('آبپاش پلیمری تمام‌دور ۳/۴ اینچ ویسپار','https://keshavarz20.com/product/آبپاش-پلیمری-تمام-دور-3-4-اینچ-ویسپار/'),
+              ('آبپاش پلیمری تنظیمی ۱ اینچ ویسپار','https://keshavarz20.com/product/آبپاش-پلیمری-تنظیمی-1-اینچ-ویسپار/'),
+              ('آبپاش پلیمری تنظیمی ۳/۴ اینچ ویسپار','https://keshavarz20.com/product/آبپاش-پلیمری-تنظیمی-3-4-اینچ-ویسپار/')],
+            132441:[
+              ('آچار اتصالات ۵۰ تا ۱۲۵','https://keshavarz20.com/product/آچار-اتصالات-125-50-2/'),
+              ('آچار اتصالات ۲۰ تا ۵۰','https://keshavarz20.com/product/آچار-اتصالات-50-20-2/'),
+              ('زانو مساوی ۹۰ درجه آبلوله ۲۰ میلی‌متر','https://keshavarz20.com/product/اتصال-زانو-مساوی-90-آبلوله-20/'),
+              ('زانو مساوی ۹۰ درجه آبلوله ۲۵ میلی‌متر','https://keshavarz20.com/product/اتصال-زانو-مساوی-90-آبلوله-25/'),
+              ('زانو مساوی ۹۰ درجه آبلوله ۳۲ میلی‌متر','https://keshavarz20.com/product/اتصال-زانو-مساوی-90-آبلوله-32/')],
+            143700:[
+              ('شیر انشعاب ۱۶ به ۱/۲','https://keshavarz20.com/product/شیر-انشعاب-16-به-1-2/'),
+              ('شیر انشعاب ۱۶ به تیپ فرات پلیمر','https://keshavarz20.com/product/شیر-انشعاب-16-به-تیپ-فرات-پلیمر/'),
+              ('شیر انشعاب ۲۰ به تیپ پیچی','https://keshavarz20.com/product/شیر-انشعاب-20-به-تیپ-پیچی/'),
+              ('شیر انشعاب رزوه ۱/۲ به نوار تیپ ویسپار','https://keshavarz20.com/product/شیر-انشعاب-رزوه-1-2-به-نوار-تیپ-ویسپار/'),
+              ('شیر انشعاب لی‌فلت به تیپ','https://keshavarz20.com/product/شیر-انشعاب-لی-فلت-به-تیپ/')]
+          }
+          def safe(u):
+              p=urlsplit(u);return urlunsplit((p.scheme,p.netloc,quote(unquote(p.path),safe="/%:@!$&'()*+,;=-._~"),quote(unquote(p.query),safe="=&%:@!$'()*+,;/?-._~"),''))
+          def get(u):
+              req=urllib.request.Request(safe(u),headers={'User-Agent':'Mozilla/5.0 Keshavarz20-Product-Discovery/2.0','Cache-Control':'no-cache'})
+              try:
+                  with urllib.request.urlopen(req,timeout=35) as r:return r.getcode(),r.geturl(),r.read().decode('utf-8','replace')
+              except urllib.error.HTTPError as e:return e.code,safe(u),e.read().decode('utf-8','replace')
+              except Exception as e:return 0,safe(u),repr(e)
+          def bridge(payload):
+              Path('/tmp/payload.json').write_text(json.dumps(payload,ensure_ascii=False),encoding='utf-8')
+              out=subprocess.check_output(['curl','-fsS','--user',f'{user}:{pw}','-H','Content-Type: application/json','--data-binary','@/tmp/payload.json',base+'/wp-json/keshavarz20-ops/v2/execute'],text=True)
+              return json.loads(out)
+          valid={}
+          for pid,links in plans.items():
+              keep=[]
+              for label,u in links:
+                  c,f,_=get(u)
+                  if c==200 and safe(f).rstrip('/').lower()==safe(u).rstrip('/').lower(): keep.append((label,u))
+              valid[pid]=keep
+          report=[]
+          for pid,links in valid.items():
+              ins=bridge({'mode':'inspect','resource':'post','id':pid,'changes':{}})
+              before=ins['before']['content']; title=ins['before']['title']; url=ins['before']['url']
+              Path(f'product-discovery-batch2-backups/{pid}.html').write_text(before,encoding='utf-8')
+              if marker in before or len(links)<3:
+                  report.append({'id':pid,'title':title,'url':url,'status':'skipped','valid_targets':len(links),'reason':'already_done_or_too_few_exact_targets'})
+                  continue
+              lis=''.join(f'<li style="margin:7px 0"><a href="{html.escape(u,quote=True)}">{html.escape(label)}</a></li>' for label,u in links)
+              block=(f'\n<!-- {marker} -->\n<section aria-label="محصولات مرتبط برای بررسی" style="direction:rtl;text-align:right;margin:30px 0;padding:18px 20px;border:1px solid #d9e7df;border-radius:14px;background:#f7fbf8">'
+                     f'<h2 style="font-size:21px;line-height:1.7;margin:0 0 10px;color:#145a36">محصولات مرتبط برای بررسی</h2>'
+                     f'<p style="margin:0 0 10px">برای تکمیل انتخاب، این گزینه‌های مرتبط را نیز بررسی کنید. قبل از سفارش، سایز، نوع اتصال، شرایط نصب و مشخصات درج‌شده در صفحه هر محصول را با نیاز واقعی مزرعه تطبیق دهید.</p>'
+                     f'<ul style="margin:0;padding-right:22px">{lis}</ul></section>\n')
+              points=[m.start() for m in re.finditer(r'<h2[^>]*>\s*(?:پرسش|سوال|منابع|جمع‌بندی)',before,flags=re.I)]
+              if points: after=before[:points[0]]+block+before[points[0]:]
+              elif '</article>' in before.lower():
+                  pos=before.lower().rfind('</article>');after=before[:pos]+block+before[pos:]
+              else: after=before+block
+              bridge({'mode':'apply','resource':'post','id':pid,'changes':{'content':after}})
+              time.sleep(1)
+              c,f,b=get(url+'?productdiscovery=20260903')
+              low=b.lower()
+              ok=(c==200 and 'noindex' not in low and 'canonical' in low and all(label in b for label,_ in links))
+              rolled=False
+              if not ok:
+                  bridge({'mode':'apply','resource':'post','id':pid,'changes':{'content':before}});rolled=True
+              report.append({'id':pid,'title':title,'url':url,'status':'applied' if ok else 'rolled_back','targets':[u for _,u in links],'target_count':len(links),'public_http':c,'canonical':'canonical' in low,'noindex':'noindex' in low,'links_visible':all(label in b for label,_ in links),'rolled_back':rolled,'pass':ok})
+          out={'posts':report,'applied':sum(x.get('status')=='applied' for x in report),'rolled_back':sum(x.get('rolled_back',False) for x in report),'skipped':sum(x.get('status')=='skipped' for x in report),'linked_products':sum(x.get('target_count',0) for x in report if x.get('status')=='applied')}
+          out['pass']=out['rolled_back']==0 and out['applied']>=2 and out['linked_products']>=10
+          Path('product-discovery-batch2-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          if not out['pass']:raise SystemExit('Product discovery batch 2 did not meet safety threshold')
+          PY
+      - name: Commit backups and report
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add product-discovery-batch2-results/ product-discovery-batch2-backups/
+          git commit -m 'seo: link second controlled product discovery batch' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
