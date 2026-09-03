@@ -1,0 +1,41 @@
+{
+  "health_http": 200,
+  "list_http": 200,
+  "total": 62,
+  "category_fail_count": 0,
+  "category_failures": [],
+  "public_checks": [
+    {
+      "id": 848,
+      "http": 200,
+      "marker": true,
+      "rendered_structure": true,
+      "canonical": true,
+      "noindex": false,
+      "expected_indexable": true,
+      "pass": true
+    },
+    {
+      "id": 764,
+      "http": 200,
+      "marker": true,
+      "rendered_structure": true,
+      "canonical": true,
+      "noindex": false,
+      "expected_indexable": true,
+      "pass": true
+    },
+    {
+      "id": 824,
+      "http": 200,
+      "marker": true,
+      "rendered_structure": true,
+      "canonical": true,
+      "noindex": false,
+      "expected_indexable": false,
+      "pass": true
+    }
+  ],
+  "all_public_pass": true,
+  "pass": true
+}
