@@ -1,0 +1,1365 @@
+{
+  "ok": true,
+  "requested": 50,
+  "processed": 50,
+  "passed": 50,
+  "errors": [],
+  "catalog_products_scanned": 677,
+  "cloned_for_shared_attachment": 8,
+  "updated_in_place_unique_attachment": 42,
+  "full_metadata_verified": 50,
+  "stable_alt_verified": 50,
+  "protected_fields_verified": 50,
+  "products": [
+    {
+      "priority": 172,
+      "id": 140373,
+      "title": "اتصال ماده آبلوله 110 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139860,
+      "final_attachment": 139860,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول اتصال ماده آبلوله 110 میلیمتر",
+        "title": "اتصال ماده آبلوله 110 میلیمتر",
+        "caption": "تصویر محصول اتصال ماده آبلوله 110 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول اتصال ماده آبلوله 110 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 173,
+      "id": 135499,
+      "title": "اتصال ماده آبلوله 2 × 75",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-2-75/",
+      "original_attachment": 139865,
+      "final_attachment": 144085,
+      "original_global_usage_count": 2,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول اتصال ماده آبلوله 2 × 75",
+        "title": "اتصال ماده آبلوله 2 × 75",
+        "caption": "تصویر محصول اتصال ماده آبلوله 2 × 75 در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول اتصال ماده آبلوله 2 × 75 در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 174,
+      "id": 135483,
+      "title": "اتصال ماده آبلوله 25 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-25-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-2/",
+      "original_attachment": 139861,
+      "final_attachment": 139861,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول اتصال ماده آبلوله 25 میلیمتر",
+        "title": "اتصال ماده آبلوله 25 میلیمتر",
+        "caption": "تصویر محصول اتصال ماده آبلوله 25 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول اتصال ماده آبلوله 25 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 175,
+      "id": 134980,
+      "title": "اتصال ماده آبلوله 32 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-32-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139862,
+      "final_attachment": 139862,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول اتصال ماده آبلوله 32 میلیمتر",
+        "title": "اتصال ماده آبلوله 32 میلیمتر",
+        "caption": "تصویر محصول اتصال ماده آبلوله 32 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول اتصال ماده آبلوله 32 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 176,
+      "id": 140374,
+      "title": "اتصال ماده آبلوله 3× 90",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d9%85%d8%a7%d8%af%d9%87-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-3-x-90/",
+      "original_attachment": 139865,
+      "final_attachment": 144086,
+      "original_global_usage_count": 2,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول اتصال ماده آبلوله 3× 90",
+        "title": "اتصال ماده آبلوله 3× 90",
+        "caption": "تصویر محصول اتصال ماده آبلوله 3× 90 در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول اتصال ماده آبلوله 3× 90 در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 177,
+      "id": 135098,
+      "title": "درپوش رزوه ای پلیمری 2 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2-%d8%a7%db%8c%d9%86%da%86/",
+      "original_attachment": 139951,
+      "final_attachment": 144087,
+      "original_global_usage_count": 2,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول درپوش رزوه ای پلیمری 2 اینچ",
+        "title": "درپوش رزوه ای پلیمری 2 اینچ",
+        "caption": "تصویر محصول درپوش رزوه ای پلیمری 2 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول درپوش رزوه ای پلیمری 2 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 178,
+      "id": 140429,
+      "title": "درپوش رزوه ای پلیمری 3 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-3-%d8%a7%db%8c%d9%86%da%86-%da%a9%d9%be%db%8c/",
+      "original_attachment": 139951,
+      "final_attachment": 144088,
+      "original_global_usage_count": 2,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول درپوش رزوه ای پلیمری 3 اینچ",
+        "title": "درپوش رزوه ای پلیمری 3 اینچ",
+        "caption": "تصویر محصول درپوش رزوه ای پلیمری 3 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول درپوش رزوه ای پلیمری 3 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 179,
+      "id": 135507,
+      "title": "رابط تبدیل آبلوله 20 × 32 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%a2%d8%a8%d9%84%d9%88%d9%84-20-32/",
+      "original_attachment": 139852,
+      "final_attachment": 139852,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول رابط تبدیل آبلوله 20 × 32 میلیمتر",
+        "title": "رابط تبدیل آبلوله 20 × 32 میلیمتر",
+        "caption": "تصویر محصول رابط تبدیل آبلوله 20 × 32 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول رابط تبدیل آبلوله 20 × 32 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 180,
+      "id": 135511,
+      "title": "رابط تبدیل آبلوله 32 × 50 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-32-50-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139264,
+      "final_attachment": 139264,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول رابط تبدیل آبلوله 32 × 50 میلیمتر",
+        "title": "رابط تبدیل آبلوله 32 × 50 میلیمتر",
+        "caption": "تصویر محصول رابط تبدیل آبلوله 32 × 50 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول رابط تبدیل آبلوله 32 × 50 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 181,
+      "id": 135128,
+      "title": "رابط لوله نخدار (فلت) 100×100",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%84%d9%88%d9%84%d9%87-%d9%86%d8%ae%d8%af%d8%a7%d8%b1-%d9%81%d9%84%d8%aa-100x100/",
+      "original_attachment": 139943,
+      "final_attachment": 139943,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول رابط لوله نخدار (فلت) 100×100",
+        "title": "رابط لوله نخدار (فلت) 100×100",
+        "caption": "تصویر محصول رابط لوله نخدار (فلت) 100×100 در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول رابط لوله نخدار (فلت) 100×100 در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 182,
+      "id": 135124,
+      "title": "رابط لوله نخدار (فلت) 50×50",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%84%d9%88%d9%84%d9%87-%d9%86%d8%ae%d8%af%d8%a7%d8%b1-%d9%81%d9%84%d8%aa/",
+      "original_attachment": 139945,
+      "final_attachment": 139945,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول رابط لوله نخدار (فلت) 50×50",
+        "title": "رابط لوله نخدار (فلت) 50×50",
+        "caption": "تصویر محصول رابط لوله نخدار (فلت) 50×50 در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول رابط لوله نخدار (فلت) 50×50 در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 183,
+      "id": 135126,
+      "title": "رابط لوله نخدار (فلت) 75×75",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%84%d9%88%d9%84%d9%87-%d9%86%d8%ae%d8%af%d8%a7%d8%b1-%d9%81%d9%84%d8%aa-75x75/",
+      "original_attachment": 139944,
+      "final_attachment": 139944,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول رابط لوله نخدار (فلت) 75×75",
+        "title": "رابط لوله نخدار (فلت) 75×75",
+        "caption": "تصویر محصول رابط لوله نخدار (فلت) 75×75 در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول رابط لوله نخدار (فلت) 75×75 در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 184,
+      "id": 135114,
+      "title": "سر شلنگی و رابط پلیمری 2 اینچ (2*63 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%84%d9%86%da%af%db%8c-%d9%88-%d8%b1%d8%a7%d8%a8%d8%b7-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2-%d8%a7%db%8c%d9%86%da%86-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139950,
+      "final_attachment": 139950,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سر شلنگی و رابط پلیمری 2 اینچ (2*63 میلیمتر)",
+        "title": "سر شلنگی و رابط پلیمری 2 اینچ (2*63 میلیمتر)",
+        "caption": "تصویر محصول سر شلنگی و رابط پلیمری 2 اینچ (2*63 میلیمتر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سر شلنگی و رابط پلیمری 2 اینچ (2*63 میلیمتر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 185,
+      "id": 135116,
+      "title": "سر شلنگی و رابط پلیمری 2.1/2 اینچ (2.1/2*75 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%84%d9%86%da%af%db%8c-%d9%88-%d8%b1%d8%a7%d8%a8%d8%b7-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2-1-2-%d8%a7%db%8c%d9%86%da%86-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139949,
+      "final_attachment": 139949,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سر شلنگی و رابط پلیمری 2.1/2 اینچ (2.1/2*75 میلیمتر)",
+        "title": "سر شلنگی و رابط پلیمری 2.1/2 اینچ (2.1/2*75 میلیمتر)",
+        "caption": "تصویر محصول سر شلنگی و رابط پلیمری 2.1/2 اینچ (2.1/2*75 میلیمتر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سر شلنگی و رابط پلیمری 2.1/2 اینچ (2.1/2*75 میلیمتر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 186,
+      "id": 135118,
+      "title": "سر شلنگی و رابط پلیمری 3 اینچ (3*90 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%84%d9%86%da%af%db%8c-%d9%88-%d8%b1%d8%a7%d8%a8%d8%b7-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-3-%d8%a7%db%8c%d9%86%da%86-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139948,
+      "final_attachment": 139948,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سر شلنگی و رابط پلیمری 3 اینچ (3*90 میلیمتر)",
+        "title": "سر شلنگی و رابط پلیمری 3 اینچ (3*90 میلیمتر)",
+        "caption": "تصویر محصول سر شلنگی و رابط پلیمری 3 اینچ (3*90 میلیمتر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سر شلنگی و رابط پلیمری 3 اینچ (3*90 میلیمتر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 187,
+      "id": 135523,
+      "title": "اتصال زانو مساوی آبلوله پلی اتیلن 20 میلیمتر (1/2 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d8%b2%d8%a7%d9%86%d9%88-%d9%85%d8%b3%d8%a7%d9%88%db%8c-90-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-20/",
+      "original_attachment": 139267,
+      "final_attachment": 139267,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول اتصال زانو مساوی آبلوله پلی اتیلن 20 میلیمتر (1/2 اینچ)",
+        "title": "اتصال زانو مساوی آبلوله پلی اتیلن 20 میلیمتر (1/2 اینچ)",
+        "caption": "تصویر محصول اتصال زانو مساوی آبلوله پلی اتیلن 20 میلیمتر (1/2 اینچ) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول اتصال زانو مساوی آبلوله پلی اتیلن 20 میلیمتر (1/2 اینچ) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 188,
+      "id": 135525,
+      "title": "اتصال زانو مساوی آبلوله پلی اتیلن 25 میلیمتر (3/4 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d8%b2%d8%a7%d9%86%d9%88-%d9%85%d8%b3%d8%a7%d9%88%db%8c-90-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-25/",
+      "original_attachment": 139268,
+      "final_attachment": 139268,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول اتصال زانو مساوی آبلوله پلی اتیلن 25 میلیمتر (3/4 اینچ)",
+        "title": "اتصال زانو مساوی آبلوله پلی اتیلن 25 میلیمتر (3/4 اینچ)",
+        "caption": "تصویر محصول اتصال زانو مساوی آبلوله پلی اتیلن 25 میلیمتر (3/4 اینچ) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول اتصال زانو مساوی آبلوله پلی اتیلن 25 میلیمتر (3/4 اینچ) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 189,
+      "id": 135531,
+      "title": "اتصال زانو مساوی آبلوله پلی اتیلن 63 میلیمتر (2 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d8%b2%d8%a7%d9%86%d9%88-%d9%85%d8%b3%d8%a7%d9%88%db%8c-90-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-63/",
+      "original_attachment": 139271,
+      "final_attachment": 139271,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول اتصال زانو مساوی آبلوله پلی اتیلن 63 میلیمتر (2 اینچ)",
+        "title": "اتصال زانو مساوی آبلوله پلی اتیلن 63 میلیمتر (2 اینچ)",
+        "caption": "تصویر محصول اتصال زانو مساوی آبلوله پلی اتیلن 63 میلیمتر (2 اینچ) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول اتصال زانو مساوی آبلوله پلی اتیلن 63 میلیمتر (2 اینچ) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 190,
+      "id": 135529,
+      "title": "اتصال زانو مساوی پلی اتیلن 50 میلیمتر (1.1/2 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d8%b2%d8%a7%d9%86%d9%88-%d9%85%d8%b3%d8%a7%d9%88%db%8c-90-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-50/",
+      "original_attachment": 139272,
+      "final_attachment": 139272,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول اتصال زانو مساوی پلی اتیلن 50 میلیمتر (1.1/2 اینچ)",
+        "title": "اتصال زانو مساوی پلی اتیلن 50 میلیمتر (1.1/2 اینچ)",
+        "caption": "تصویر محصول اتصال زانو مساوی پلی اتیلن 50 میلیمتر (1.1/2 اینچ) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول اتصال زانو مساوی پلی اتیلن 50 میلیمتر (1.1/2 اینچ) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 191,
+      "id": 135533,
+      "title": "اتصال زانو مساوی پلی اتیلن 90 میلیمتر (3 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d8%b2%d8%a7%d9%86%d9%88-%d9%85%d8%b3%d8%a7%d9%88%db%8c-90-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-90/",
+      "original_attachment": 139270,
+      "final_attachment": 139270,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول اتصال زانو مساوی پلی اتیلن 90 میلیمتر (3 اینچ)",
+        "title": "اتصال زانو مساوی پلی اتیلن 90 میلیمتر (3 اینچ)",
+        "caption": "تصویر محصول اتصال زانو مساوی پلی اتیلن 90 میلیمتر (3 اینچ) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول اتصال زانو مساوی پلی اتیلن 90 میلیمتر (3 اینچ) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 192,
+      "id": 135527,
+      "title": "اتصال زانو مساوی پلی اتیلن سایز 32 میلیمتر (1 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84-%d8%b2%d8%a7%d9%86%d9%88-%d9%85%d8%b3%d8%a7%d9%88%db%8c-90-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-32/",
+      "original_attachment": 139269,
+      "final_attachment": 139269,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول اتصال زانو مساوی پلی اتیلن سایز 32 میلیمتر (1 اینچ)",
+        "title": "اتصال زانو مساوی پلی اتیلن سایز 32 میلیمتر (1 اینچ)",
+        "caption": "تصویر محصول اتصال زانو مساوی پلی اتیلن سایز 32 میلیمتر (1 اینچ) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول اتصال زانو مساوی پلی اتیلن سایز 32 میلیمتر (1 اینچ) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 193,
+      "id": 139234,
+      "title": "زانو 90 درجه جوشی سایز 160 میلیمتر – 6بار",
+      "url": "https://keshavarz20.com/product/%d8%b2%d8%a7%d9%86%d9%88-90-%d8%af%d8%b1%d8%ac%d9%87-%d8%ac%d9%88%d8%b4%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-160-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139247,
+      "final_attachment": 139247,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول زانو 90 درجه جوشی سایز 160 میلیمتر – 6بار",
+        "title": "زانو 90 درجه جوشی سایز 160 میلیمتر – 6بار",
+        "caption": "تصویر محصول زانو 90 درجه جوشی سایز 160 میلیمتر – 6بار در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول زانو 90 درجه جوشی سایز 160 میلیمتر – 6بار در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 194,
+      "id": 139235,
+      "title": "زانو 90 درجه جوشی سایز 180 میلیمتر – 6بار",
+      "url": "https://keshavarz20.com/product/%d8%b2%d8%a7%d9%86%d9%88-90-%d8%af%d8%b1%d8%ac%d9%87-%d8%ac%d9%88%d8%b4%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-180-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139246,
+      "final_attachment": 139246,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول زانو 90 درجه جوشی سایز 180 میلیمتر – 6بار",
+        "title": "زانو 90 درجه جوشی سایز 180 میلیمتر – 6بار",
+        "caption": "تصویر محصول زانو 90 درجه جوشی سایز 180 میلیمتر – 6بار در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول زانو 90 درجه جوشی سایز 180 میلیمتر – 6بار در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 195,
+      "id": 139228,
+      "title": "زانو 90 درجه جوشی سایز 2.1/2 اینچ (75 میلیمتر) – 6بار",
+      "url": "https://keshavarz20.com/product/%d8%b2%d8%a7%d9%86%d9%88-90-%d8%af%d8%b1%d8%ac%d9%87-%d8%ac%d9%88%d8%b4%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-2-1-2-%d8%a7%db%8c%d9%86%da%86-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139251,
+      "final_attachment": 139251,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول زانو 90 درجه جوشی سایز 2.1/2 اینچ (75 میلیمتر) – 6بار",
+        "title": "زانو 90 درجه جوشی سایز 2.1/2 اینچ (75 میلیمتر) – 6بار",
+        "caption": "تصویر محصول زانو 90 درجه جوشی سایز 2.1/2 اینچ (75 میلیمتر) – 6بار در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول زانو 90 درجه جوشی سایز 2.1/2 اینچ (75 میلیمتر) – 6بار در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 196,
+      "id": 139236,
+      "title": "زانو 90 درجه جوشی سایز 200 میلیمتر – 6بار",
+      "url": "https://keshavarz20.com/product/%d8%b2%d8%a7%d9%86%d9%88-90-%d8%af%d8%b1%d8%ac%d9%87-%d8%ac%d9%88%d8%b4%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-200-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139245,
+      "final_attachment": 139245,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول زانو 90 درجه جوشی سایز 200 میلیمتر – 6بار",
+        "title": "زانو 90 درجه جوشی سایز 200 میلیمتر – 6بار",
+        "caption": "تصویر محصول زانو 90 درجه جوشی سایز 200 میلیمتر – 6بار در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول زانو 90 درجه جوشی سایز 200 میلیمتر – 6بار در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 197,
+      "id": 139241,
+      "title": "زانو 90 درجه جوشی سایز 250 میلیمتر – 6بار",
+      "url": "https://keshavarz20.com/product/%d8%b2%d8%a7%d9%86%d9%88-90-%d8%af%d8%b1%d8%ac%d9%87-%d8%ac%d9%88%d8%b4%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-250-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139244,
+      "final_attachment": 139244,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول زانو 90 درجه جوشی سایز 250 میلیمتر – 6بار",
+        "title": "زانو 90 درجه جوشی سایز 250 میلیمتر – 6بار",
+        "caption": "تصویر محصول زانو 90 درجه جوشی سایز 250 میلیمتر – 6بار در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول زانو 90 درجه جوشی سایز 250 میلیمتر – 6بار در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 198,
+      "id": 139231,
+      "title": "زانو 90 درجه جوشی سایز 3 اینچ (90 میلیمتر) – 6بار",
+      "url": "https://keshavarz20.com/product/%d8%b2%d8%a7%d9%86%d9%88-90-%d8%af%d8%b1%d8%ac%d9%87-%d8%ac%d9%88%d8%b4%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-3-%d8%a7%db%8c%d9%86%da%86-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139248,
+      "final_attachment": 139248,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول زانو 90 درجه جوشی سایز 3 اینچ (90 میلیمتر) – 6بار",
+        "title": "زانو 90 درجه جوشی سایز 3 اینچ (90 میلیمتر) – 6بار",
+        "caption": "تصویر محصول زانو 90 درجه جوشی سایز 3 اینچ (90 میلیمتر) – 6بار در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول زانو 90 درجه جوشی سایز 3 اینچ (90 میلیمتر) – 6بار در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 199,
+      "id": 139232,
+      "title": "زانو 90 درجه جوشی سایز 4 اینچ (110 میلیمتر) – 6بار",
+      "url": "https://keshavarz20.com/product/%d8%b2%d8%a7%d9%86%d9%88-90-%d8%af%d8%b1%d8%ac%d9%87-%d8%ac%d9%88%d8%b4%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-4-%d8%a7%db%8c%d9%86%da%86-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139249,
+      "final_attachment": 139249,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول زانو 90 درجه جوشی سایز 4 اینچ (110 میلیمتر) – 6بار",
+        "title": "زانو 90 درجه جوشی سایز 4 اینچ (110 میلیمتر) – 6بار",
+        "caption": "تصویر محصول زانو 90 درجه جوشی سایز 4 اینچ (110 میلیمتر) – 6بار در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول زانو 90 درجه جوشی سایز 4 اینچ (110 میلیمتر) – 6بار در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 200,
+      "id": 139233,
+      "title": "زانو 90 درجه جوشی سایز 5 اینچ (125 میلیمتر) – 6بار",
+      "url": "https://keshavarz20.com/product/%d8%b2%d8%a7%d9%86%d9%88-90-%d8%af%d8%b1%d8%ac%d9%87-%d8%ac%d9%88%d8%b4%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-5-%d8%a7%db%8c%d9%86%da%86-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139250,
+      "final_attachment": 139250,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول زانو 90 درجه جوشی سایز 5 اینچ (125 میلیمتر) – 6بار",
+        "title": "زانو 90 درجه جوشی سایز 5 اینچ (125 میلیمتر) – 6بار",
+        "caption": "تصویر محصول زانو 90 درجه جوشی سایز 5 اینچ (125 میلیمتر) – 6بار در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول زانو 90 درجه جوشی سایز 5 اینچ (125 میلیمتر) – 6بار در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 201,
+      "id": 140489,
+      "title": "زانو دو سر نر پلیمری رزوه ای 2 اینچ (63 میلیمتر) زلال رود",
+      "url": "https://keshavarz20.com/product/%d8%b2%d8%a7%d9%86%d9%88-%d8%af%d9%88-%d8%b3%d8%b1-%d9%86%d8%b1-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-2-%d8%a7%db%8c%d9%86%da%86-63-%d9%85%db%8c%d9%84%db%8c%d9%85/",
+      "original_attachment": 140492,
+      "final_attachment": 140492,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول زانو دو سر نر پلیمری رزوه ای 2 اینچ (63 میلیمتر) زلال رود",
+        "title": "زانو دو سر نر پلیمری رزوه ای 2 اینچ (63 میلیمتر) زلال رود",
+        "caption": "تصویر محصول زانو دو سر نر پلیمری رزوه ای 2 اینچ (63 میلیمتر) زلال رود در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول زانو دو سر نر پلیمری رزوه ای 2 اینچ (63 میلیمتر) زلال رود در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 202,
+      "id": 140010,
+      "title": "زانو دو سر نر پلیمری ۲ اینچ ۶۳ میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%b2%d8%a7%d9%86%d9%88-%d8%af%d9%88-%d8%b3%d8%b1-%d9%86%d8%b1-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%db%b2-%d8%a7%db%8c%d9%86%da%86-%db%b6%db%b3-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 140011,
+      "final_attachment": 140011,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول زانو دو سر نر پلیمری ۲ اینچ ۶۳ میلیمتر",
+        "title": "زانو دو سر نر پلیمری ۲ اینچ ۶۳ میلیمتر",
+        "caption": "تصویر محصول زانو دو سر نر پلیمری ۲ اینچ ۶۳ میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول زانو دو سر نر پلیمری ۲ اینچ ۶۳ میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 203,
+      "id": 140490,
+      "title": "زانو ماده پلیمری رزوه ای 2 اینچ (63 میلیمتر) زلال رود",
+      "url": "https://keshavarz20.com/product/%d8%b2%d8%a7%d9%86%d9%88-%d9%85%d8%a7%d8%af%d9%87-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-2-%d8%a7%db%8c%d9%86%da%86-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 140491,
+      "final_attachment": 140491,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول زانو ماده پلیمری رزوه ای 2 اینچ (63 میلیمتر) زلال رود",
+        "title": "زانو ماده پلیمری رزوه ای 2 اینچ (63 میلیمتر) زلال رود",
+        "caption": "تصویر محصول زانو ماده پلیمری رزوه ای 2 اینچ (63 میلیمتر) زلال رود در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول زانو ماده پلیمری رزوه ای 2 اینچ (63 میلیمتر) زلال رود در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 204,
+      "id": 140006,
+      "title": "زانو پلیمری دوسر ماده پایا 1.1/2 اینچ 50 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%b2%d8%a7%d9%86%d9%88-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%af%d9%88%d8%b3%d8%b1-%d9%85%d8%a7%d8%af%d9%87-%d9%be%d8%a7%db%8c%d8%a7-1-1-2-%d8%a7%db%8c%d9%86%da%86-50-%d9%85%db%8c%d9%84%db%8c/",
+      "original_attachment": 135664,
+      "final_attachment": 144089,
+      "original_global_usage_count": 7,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول زانو پلیمری دوسر ماده پایا 1.1/2 اینچ 50 میلیمتر",
+        "title": "زانو پلیمری دوسر ماده پایا 1.1/2 اینچ 50 میلیمتر",
+        "caption": "تصویر محصول زانو پلیمری دوسر ماده پایا 1.1/2 اینچ 50 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول زانو پلیمری دوسر ماده پایا 1.1/2 اینچ 50 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 205,
+      "id": 140007,
+      "title": "زانو پلیمری دوسر ماده پایا 2 اینچ 63 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%b2%d8%a7%d9%86%d9%88-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%af%d9%88%d8%b3%d8%b1-%d9%85%d8%a7%d8%af%d9%87-%d9%be%d8%a7%db%8c%d8%a7-2-%d8%a7%db%8c%d9%86%da%86-63-%d9%85%db%8c%d9%84%db%8c%d9%85/",
+      "original_attachment": 135664,
+      "final_attachment": 144090,
+      "original_global_usage_count": 7,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول زانو پلیمری دوسر ماده پایا 2 اینچ 63 میلیمتر",
+        "title": "زانو پلیمری دوسر ماده پایا 2 اینچ 63 میلیمتر",
+        "caption": "تصویر محصول زانو پلیمری دوسر ماده پایا 2 اینچ 63 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول زانو پلیمری دوسر ماده پایا 2 اینچ 63 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 206,
+      "id": 140009,
+      "title": "زانو پلیمری دوسر ماده پایا 3 اینچ 90 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d8%b2%d8%a7%d9%86%d9%88-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%af%d9%88%d8%b3%d8%b1-%d9%85%d8%a7%d8%af%d9%87-%d9%be%d8%a7%db%8c%d8%a7-3-%d8%a7%db%8c%d9%86%da%86-90-%d9%85%db%8c%d9%84%db%8c%d9%85/",
+      "original_attachment": 135664,
+      "final_attachment": 144091,
+      "original_global_usage_count": 7,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول زانو پلیمری دوسر ماده پایا 3 اینچ 90 میلیمتر",
+        "title": "زانو پلیمری دوسر ماده پایا 3 اینچ 90 میلیمتر",
+        "caption": "تصویر محصول زانو پلیمری دوسر ماده پایا 3 اینچ 90 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول زانو پلیمری دوسر ماده پایا 3 اینچ 90 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 207,
+      "id": 135122,
+      "title": "سه راه انشعاب “100×2/5×2",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-100x2-5x2/",
+      "original_attachment": 139946,
+      "final_attachment": 139946,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سه راه انشعاب “100×2/5×2",
+        "title": "سه راه انشعاب “100×2/5×2",
+        "caption": "تصویر محصول سه راه انشعاب “100×2/5×2 در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سه راه انشعاب “100×2/5×2 در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 208,
+      "id": 135571,
+      "title": "سه راه جوشی 125 میلیمتر 6 بار",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d8%ac%d9%88%d8%b4%db%8c-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-6-%d8%a8%d8%a7%d8%b1/",
+      "original_attachment": 139818,
+      "final_attachment": 139818,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سه راه جوشی 125 میلیمتر 6 بار",
+        "title": "سه راه جوشی 125 میلیمتر 6 بار",
+        "caption": "تصویر محصول سه راه جوشی 125 میلیمتر 6 بار در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سه راه جوشی 125 میلیمتر 6 بار در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 209,
+      "id": 135577,
+      "title": "سه راه جوشی 250 میلیمتر 6 بار",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d8%ac%d9%88%d8%b4%db%8c-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-250-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-6-%d8%a8%d8%a7%d8%b1/",
+      "original_attachment": 139816,
+      "final_attachment": 139816,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سه راه جوشی 250 میلیمتر 6 بار",
+        "title": "سه راه جوشی 250 میلیمتر 6 بار",
+        "caption": "تصویر محصول سه راه جوشی 250 میلیمتر 6 بار در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سه راه جوشی 250 میلیمتر 6 بار در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 210,
+      "id": 139223,
+      "title": "سه راه ماده پلیمری u-pvc سایز 1 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%a7%d8%af%d9%87-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-u-pvc-%d8%b3%d8%a7%db%8c%d8%b2-1-%d8%a7%db%8c%d9%86%da%86/",
+      "original_attachment": 139256,
+      "final_attachment": 139256,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سه راه ماده پلیمری u-pvc سایز 1 اینچ",
+        "title": "سه راه ماده پلیمری u-pvc سایز 1 اینچ",
+        "caption": "تصویر محصول سه راه ماده پلیمری u-pvc سایز 1 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سه راه ماده پلیمری u-pvc سایز 1 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 211,
+      "id": 139224,
+      "title": "سه راه ماده پلیمری u-pvc سایز 1.1/2 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%a7%d8%af%d9%87-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-u-pvc-%d8%b3%d8%a7%db%8c%d8%b2-1-1-2-%d8%a7%db%8c%d9%86%da%86/",
+      "original_attachment": 139255,
+      "final_attachment": 139255,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سه راه ماده پلیمری u-pvc سایز 1.1/2 اینچ",
+        "title": "سه راه ماده پلیمری u-pvc سایز 1.1/2 اینچ",
+        "caption": "تصویر محصول سه راه ماده پلیمری u-pvc سایز 1.1/2 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سه راه ماده پلیمری u-pvc سایز 1.1/2 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 212,
+      "id": 139225,
+      "title": "سه راه ماده پلیمری u-pvc سایز 2 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%a7%d8%af%d9%87-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-u-pvc-%d8%b3%d8%a7%db%8c%d8%b2-2-%d8%a7%db%8c%d9%86%da%86/",
+      "original_attachment": 139253,
+      "final_attachment": 139253,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سه راه ماده پلیمری u-pvc سایز 2 اینچ",
+        "title": "سه راه ماده پلیمری u-pvc سایز 2 اینچ",
+        "caption": "تصویر محصول سه راه ماده پلیمری u-pvc سایز 2 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سه راه ماده پلیمری u-pvc سایز 2 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 213,
+      "id": 139226,
+      "title": "سه راه ماده پلیمری u-pvc سایز 2.1/2 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%a7%d8%af%d9%87-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-u-pvc-%d8%b3%d8%a7%db%8c%d8%b2-2-1-2-%d8%a7%db%8c%d9%86%da%86/",
+      "original_attachment": 139254,
+      "final_attachment": 139254,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سه راه ماده پلیمری u-pvc سایز 2.1/2 اینچ",
+        "title": "سه راه ماده پلیمری u-pvc سایز 2.1/2 اینچ",
+        "caption": "تصویر محصول سه راه ماده پلیمری u-pvc سایز 2.1/2 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سه راه ماده پلیمری u-pvc سایز 2.1/2 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 214,
+      "id": 139227,
+      "title": "سه راه ماده پلیمری u-pvc سایز 3 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%a7%d8%af%d9%87-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-u-pvc-%d8%b3%d8%a7%db%8c%d8%b2-3-%d8%a7%db%8c%d9%86%da%86/",
+      "original_attachment": 139252,
+      "final_attachment": 139252,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سه راه ماده پلیمری u-pvc سایز 3 اینچ",
+        "title": "سه راه ماده پلیمری u-pvc سایز 3 اینچ",
+        "caption": "تصویر محصول سه راه ماده پلیمری u-pvc سایز 3 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سه راه ماده پلیمری u-pvc سایز 3 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 215,
+      "id": 139221,
+      "title": "سه راه ماده پلیمری u-pvc سایز 3/4 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%a7%d8%af%d9%87-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-u-pvc-%d8%b3%d8%a7%db%8c%d8%b2-3-4-%d8%a7%db%8c%d9%86%da%86/",
+      "original_attachment": 139257,
+      "final_attachment": 139257,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سه راه ماده پلیمری u-pvc سایز 3/4 اینچ",
+        "title": "سه راه ماده پلیمری u-pvc سایز 3/4 اینچ",
+        "caption": "تصویر محصول سه راه ماده پلیمری u-pvc سایز 3/4 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سه راه ماده پلیمری u-pvc سایز 3/4 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 216,
+      "id": 135627,
+      "title": "سه راه ماده پلیمری پایا 2 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%a7%d8%af%d9%87-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d9%be%d8%a7%db%8c%d8%a7-2-%d8%a7%db%8c%d9%86%da%86/",
+      "original_attachment": 139802,
+      "final_attachment": 139802,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سه راه ماده پلیمری پایا 2 اینچ",
+        "title": "سه راه ماده پلیمری پایا 2 اینچ",
+        "caption": "تصویر محصول سه راه ماده پلیمری پایا 2 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سه راه ماده پلیمری پایا 2 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 217,
+      "id": 140540,
+      "title": "سه راه نر پلیمری زلال رود 2 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%86%d8%b1-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af-2-%d8%a7%db%8c%d9%86%da%86/",
+      "original_attachment": 140543,
+      "final_attachment": 140543,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سه راه نر پلیمری زلال رود 2 اینچ",
+        "title": "سه راه نر پلیمری زلال رود 2 اینچ",
+        "caption": "تصویر محصول سه راه نر پلیمری زلال رود 2 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سه راه نر پلیمری زلال رود 2 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 218,
+      "id": 140538,
+      "title": "سه راه نر پلیمری پایا 2 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%86%d8%b1-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d9%be%d8%a7%db%8c%d8%a7-2-%d8%a7%db%8c%d9%86%da%86/",
+      "original_attachment": 140542,
+      "final_attachment": 140542,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سه راه نر پلیمری پایا 2 اینچ",
+        "title": "سه راه نر پلیمری پایا 2 اینچ",
+        "caption": "تصویر محصول سه راه نر پلیمری پایا 2 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سه راه نر پلیمری پایا 2 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 219,
+      "id": 135325,
+      "title": "شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱ و ۱/۴ اینچ (۴۰ میلی‌متر)",
+      "url": "https://keshavarz20.com/product/%d8%b4%db%8c%d8%b1%d8%aa%d9%88%d9%be%db%8c-%d8%aa%da%a9-%d8%b6%d8%b1%d8%a8-%d8%af%d8%b3%d8%aa%d9%87-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-1-1-4-%d8%a7%db%8c%d9%86/",
+      "original_attachment": 141090,
+      "final_attachment": 141090,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱ و ۱/۴ اینچ (۴۰ میلی‌متر)",
+        "title": "شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱ و ۱/۴ اینچ (۴۰ میلی‌متر)",
+        "caption": "تصویر محصول شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱ و ۱/۴ اینچ (۴۰ میلی‌متر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱ و ۱/۴ اینچ (۴۰ میلی‌متر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 220,
+      "id": 135643,
+      "title": "کمربند انشعاب پلی اتیلن “1/2 × 110 آبلوله",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-16-x110-%d8%a7%d8%a8%d9%84%d9%88%d9%84%d9%87/",
+      "original_attachment": 139792,
+      "final_attachment": 144120,
+      "original_global_usage_count": 2,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول کمربند انشعاب پلی اتیلن “1/2 × 110 آبلوله",
+        "title": "کمربند انشعاب پلی اتیلن “1/2 × 110 آبلوله",
+        "caption": "تصویر محصول کمربند انشعاب پلی اتیلن “1/2 × 110 آبلوله در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول کمربند انشعاب پلی اتیلن “1/2 × 110 آبلوله در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 221,
+      "id": 135195,
+      "title": "کمربند انشعاب پلی اتیلن 40 × 63 پلی رود",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-40-x-63-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af__trashed/",
+      "original_attachment": 139785,
+      "final_attachment": 139785,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کمربند انشعاب پلی اتیلن 40 × 63 پلی رود",
+        "title": "کمربند انشعاب پلی اتیلن 40 × 63 پلی رود",
+        "caption": "تصویر محصول کمربند انشعاب پلی اتیلن 40 × 63 پلی رود در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول کمربند انشعاب پلی اتیلن 40 × 63 پلی رود در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    }
+  ]
+}
