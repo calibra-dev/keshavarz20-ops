@@ -1,0 +1,11 @@
+{
+  "http_code": 404,
+  "request_file": "bridge-v2-ops/2026-09-03-inspect-p297-overlap-state.json",
+  "response": {
+    "code": "k20_post_not_found",
+    "message": "Content item not found.",
+    "data": {
+      "status": 404
+    }
+  }
+}
