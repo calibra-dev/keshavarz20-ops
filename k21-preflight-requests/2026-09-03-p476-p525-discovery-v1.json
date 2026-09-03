@@ -1,0 +1,7 @@
+{
+  "batch_path": "k21-batches/2026-09-03-p476-p525-50products-k21.json",
+  "mode": "read-only",
+  "routing_version": "pesticide-alias-tools-pumps-discovery-v1",
+  "expected_count": 50,
+  "scope": "Read-only discovery gate for P476-P525. Verify 8 pesticide rows including P483 explicit 'علف‌کش' without literal 'سم'; classify tools/pumps and irrigation fittings as equipment; surface ambiguous live identity for P502 numeric slug and P507 'بابونه'. Do not write to the site and do not set strict expected route counts until live identities are reviewed."
+}
