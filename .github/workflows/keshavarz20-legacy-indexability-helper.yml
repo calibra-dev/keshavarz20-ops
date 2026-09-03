@@ -1,0 +1,113 @@
+name: Keshavarz20 Legacy Indexability Helper
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'legacy-indexability-repair-trigger/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-legacy-indexability-helper
+  cancel-in-progress: false
+
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Repair and verify four legacy brand posts
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p legacy-indexability-repair-results
+          python3 - <<'PY'
+          import os,json,re,base64,urllib.request,urllib.error,time,html
+          from pathlib import Path
+          from urllib.parse import unquote
+
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          health=base+'/wp-json/keshavarz20-indexability/v1/health'
+          repair=base+'/wp-json/keshavarz20-indexability/v1/repair'
+
+          def request(url, method='GET', payload=None, ua='K20-Legacy-Indexability-QA/1.0'):
+              data=None if payload is None else json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode()
+              req=urllib.request.Request(url,data=data,method=method,headers={'Authorization':auth,'Content-Type':'application/json','User-Agent':ua,'Cache-Control':'no-cache'})
+              try:
+                  with urllib.request.urlopen(req,timeout=90) as r:
+                      return r.getcode(),r.read().decode('utf-8','replace'),dict(r.headers),r.geturl()
+              except urllib.error.HTTPError as e:
+                  return e.code,e.read().decode('utf-8','replace'),dict(e.headers),url
+
+          hcode,hbody,_,_=request(health)
+          try: hjson=json.loads(hbody)
+          except Exception: hjson={'raw':hbody[:1000]}
+          if hcode!=200:
+              raise SystemExit(f'Helper health failed: {hcode} {hbody[:500]}')
+
+          rcode,rbody,_,_=request(repair,'POST',{'confirm':'repair-legacy-brand-indexability'})
+          try: rjson=json.loads(rbody)
+          except Exception: rjson={'raw':rbody[:1000]}
+          if rcode!=200 or not rjson.get('ok'):
+              raise SystemExit(f'Repair failed: {rcode} {rbody[:1000]}')
+
+          time.sleep(5)
+          targets=[]
+          for row in rjson.get('rows',[]):
+              if row.get('id') and row.get('url'):
+                  targets.append((int(row['id']),row['url']))
+
+          sitemap_code,sitemap_body,_,_=request(base+'/post-sitemap.xml? k20=20260903'.replace(' ',''),ua='Mozilla/5.0 K20-Sitemap-Verify/1.0')
+          norm_sitemap=unquote(html.unescape(sitemap_body)).lower()
+          page_checks=[]
+          for pid,url in targets:
+              sep='&' if '?' in url else '?'
+              code,body,headers,final=request(url+sep+'k20index=20260903',ua='Mozilla/5.0 K20-Public-Verify/1.0')
+              low=body.lower()
+              robots_meta=' '.join(re.findall(r'<meta[^>]+name=["\']robots["\'][^>]*>',body,re.I))
+              noindex=('noindex' in robots_meta.lower()) or ('noindex' in str(headers.get('X-Robots-Tag','')).lower())
+              canonical=bool(re.search(r'<link[^>]+rel=["\']canonical["\'][^>]+href=["\'][^"\']+',body,re.I) or re.search(r'<link[^>]+href=["\'][^"\']+["\'][^>]+rel=["\']canonical["\']',body,re.I))
+              in_sitemap=unquote(html.unescape(url)).lower() in norm_sitemap
+              page_checks.append({'id':pid,'http':code,'noindex':noindex,'canonical':canonical,'in_sitemap':in_sitemap,'final_url':final})
+
+          # Also recheck the already-updated ethephon article after targeted cache purge.
+          ethephon_url=base+'/?p=142587'
+          ecode,ebody,_,efinal=request(ethephon_url+'&k20fresh=20260903',ua='Mozilla/5.0 K20-Freshness-Verify/1.1')
+          ethephon_public=('به‌روزرسانی شهریور ۱۴۰۵' in ebody and 'آخرین بازبینی محتوایی' in ebody)
+
+          out={
+            'helper_health_http':hcode,
+            'repair_http':rcode,
+            'repair':rjson,
+            'sitemap_http':sitemap_code,
+            'page_checks':page_checks,
+            'ethephon_http':ecode,
+            'ethephon_final_url':efinal,
+            'ethephon_freshness_public':ethephon_public,
+          }
+          out['pass']=len(page_checks)==4 and sitemap_code==200 and all(x['http']==200 and not x['noindex'] and x['canonical'] and x['in_sitemap'] for x in page_checks)
+          Path('legacy-indexability-repair-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          if not out['pass']:
+              raise SystemExit('Legacy indexability verification failed')
+          PY
+      - name: Commit report
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- legacy-indexability-repair-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add legacy-indexability-repair-results/
+          git commit -m 'seo: record legacy indexability repair verification' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
