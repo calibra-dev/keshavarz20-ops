@@ -1,0 +1,60 @@
+name: Keshavarz20 Article Link Bridge Inspect
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'article-link-bridge-inspect-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inspect source articles with the restricted WordPress bridge
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p article-link-bridge-inspect-results
+          python3 - <<'PY'
+          import os,json,base64,urllib.request
+          from pathlib import Path
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          ep=base+'/wp-json/keshavarz20-ops/v2/execute'
+          ids=[143699,132441]
+          summary=[]
+          def bridge(payload):
+              req=urllib.request.Request(ep,data=json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode('utf-8'),headers={'Authorization':auth,'Content-Type':'application/json','User-Agent':'Keshavarz20-Article-Link-Bridge-Inspect/1.0'})
+              with urllib.request.urlopen(req,timeout=120) as r:return r.getcode(),json.loads(r.read().decode('utf-8','replace'))
+          for pid in ids:
+              code,d=bridge({'mode':'inspect','resource':'post','id':pid,'changes':{}})
+              before=d.get('before') or {}
+              content=before.get('content') or ''
+              Path(f'article-link-bridge-inspect-results/{pid}.html').write_text(content,encoding='utf-8')
+              summary.append({'id':pid,'http':code,'title':before.get('title'),'url':before.get('url'),'content_len':len(content)})
+          Path('article-link-bridge-inspect-results/2026-09-03.json').write_text(json.dumps({'posts':summary},ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+      - name: Commit inspect result
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add article-link-bridge-inspect-results/
+          git commit -m 'seo: record bridge article link placement inspect' || exit 0
+          for attempt in 1 2 3 4; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((attempt * 2))
+          done
+          exit 1
