@@ -25,7 +25,7 @@ def auth_header():
     return 'Basic '+base64.b64encode((USER+':'+PASS).encode()).decode()
 
 def req_json(url, method='GET', payload=None, auth=False, timeout=180):
-    data=None; headers={'User-Agent':'K20-K21-Image-Finalizer/1.1'}
+    data=None; headers={'User-Agent':'K20-K21-Image-Finalizer/1.2'}
     if payload is not None:
         data=json.dumps(payload,ensure_ascii=False).encode('utf-8')
         headers['Content-Type']='application/json; charset=utf-8'
@@ -46,11 +46,11 @@ def iri_to_uri(url):
     path=urllib.parse.quote(urllib.parse.unquote(p.path),safe='/%:@-._~!$&\'()*+,;=')
     query=urllib.parse.quote(urllib.parse.unquote(p.query),safe='=&?/:;+,%@-._~')
     fragment=urllib.parse.quote(urllib.parse.unquote(p.fragment),safe='')
-    return urllib.parse.urlunsplit((p.scheme,p.netloc,path,query,fragment))
+    return urllib.parse.urlunsplit((p.scheme,p.netloc,path,p.query if False else query,fragment))
 
 def download(url, timeout=180):
     safe_url=iri_to_uri(url)
-    r=urllib.request.Request(safe_url,headers={'User-Agent':'K20-K21-Image-Finalizer/1.1'})
+    r=urllib.request.Request(safe_url,headers={'User-Agent':'K20-K21-Image-Finalizer/1.2'})
     with urllib.request.urlopen(r,timeout=timeout) as h:
         data=h.read(12582913)
         if len(data)>12582912: raise RuntimeError('image exceeds 12 MiB')
@@ -89,13 +89,35 @@ def catalog_image_usage():
         if page>100: raise RuntimeError('catalog pagination safety stop')
     return usage,total
 
+def _canon_fa(value):
+    return norm(value).lower().replace('ك','ک').replace('ي','ی').replace('ى','ی')
+
+def _looks_agri(title):
+    t=_canon_fa(title)
+    tokens=(
+      'کود','نهاده','ایکس گرین','xgreen','بلونا','bellona','شنژن','shenzhen','room','روم',
+      'هیومیک','آمینو','کلات','نیترات','فسفیت','پتاسیم','جلبک','ریز مغذی','ریزمغذی',
+      'میکرو','منیزیم','فروت ست','فروت‌ست','مگاهومات','بیوفارم','beau farm','گرومور','grow more'
+    )
+    return any(x in t for x in tokens)
+
 def image_copy(title):
+    title=norm(title)
     alt=f'تصویر محصول {title}'
     if len(alt)>125: alt=alt[:122].rstrip(' ،-')+'…'
     media_title=title
-    caption=f'تصویر محصول {title} در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.'
-    description=(f'تصویر اصلی محصول {title} در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. '
-                 'برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست.')
+    if _looks_agri(title):
+        caption=f'تصویر اصلی {title} در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.'
+        description=(
+          f'تصویر اصلی محصول {title} در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. '
+          'برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید.'
+        )
+    else:
+        caption=f'تصویر اصلی {title} در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.'
+        description=(
+          f'تصویر اصلی محصول {title} در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. '
+          'برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست.'
+        )
     return alt,media_title,caption,description
 
 def inspect_attachment(aid):
