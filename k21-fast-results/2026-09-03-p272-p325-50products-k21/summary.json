@@ -1,0 +1,4705 @@
+{
+  "ok": true,
+  "batch": "2026-09-03-p272-p325-50products-k21.json",
+  "requested": 50,
+  "processed": 50,
+  "passed": 50,
+  "errors": [],
+  "missing_priorities": [],
+  "unexpected_priorities": [],
+  "image_alt_ok": 50,
+  "extended_media_metadata_ok": 0,
+  "public_http_200": 50,
+  "public_indexable": 50,
+  "public_canonical_ok": 50,
+  "product_schema_detected": 45,
+  "title_preserved": 50,
+  "url_preserved": 50,
+  "price_preserved": 50,
+  "stock_preserved": 50,
+  "status_preserved": 50,
+  "faq_8": 50,
+  "internal_links_ok": 50,
+  "yoast_title_ok": 50,
+  "yoast_meta_ok": 50,
+  "focuskw_ok": 50,
+  "warnings": {
+    "297": [
+      "public_product_schema"
+    ],
+    "299": [
+      "public_product_schema"
+    ],
+    "304": [
+      "public_product_schema"
+    ],
+    "305": [
+      "public_product_schema"
+    ],
+    "306": [
+      "public_product_schema"
+    ]
+  },
+  "products": [
+    {
+      "priority": 272,
+      "id": 140605,
+      "title": "کمربند پلیمری 125 × 2 اینچ",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1415,
+      "short_word_count": 114,
+      "seo_title": "خرید کمربند پلیمری 125 × 2 اینچ | کشاورز بیست",
+      "meta_description": "کمربند پلیمری 125 × 2 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "کمربند پلیمری 125 × 2 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        },
+        {
+          "id": 140579,
+          "title": "کمربند پلی‌اتیلن ۱۶۰ × ۱ اینچ | انشعاب لوله ۳۲ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-1160mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139368,
+        "alt": "نمای محصول کمربند پلیمری 125 × 2 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کمربند پلیمری 125 × 2 اینچ",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/",
+        "prices": {
+          "price": "588900",
+          "regular_price": "588900",
+          "sale_price": "588900",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 273,
+      "id": 140602,
+      "title": "کمربند پلیمری 125 × 2 اینچ",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1414,
+      "short_word_count": 114,
+      "seo_title": "خرید کمربند پلیمری 125 × 2 اینچ | کشاورز بیست",
+      "meta_description": "کمربند پلیمری 125 × 2 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "کمربند پلیمری 125 × 2 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        },
+        {
+          "id": 140579,
+          "title": "کمربند پلی‌اتیلن ۱۶۰ × ۱ اینچ | انشعاب لوله ۳۲ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-1160mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139368,
+        "alt": "نمای محصول کمربند پلیمری 125 × 2 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کمربند پلیمری 125 × 2 اینچ",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/",
+        "prices": {
+          "price": "588900",
+          "regular_price": "588900",
+          "sale_price": "588900",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 274,
+      "id": 140613,
+      "title": "کمربند پلیمری آبافرین “2*90mm",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1413,
+      "short_word_count": 114,
+      "seo_title": "خرید کمربند پلیمری آبافرین “2*90mm | کشاورز بیست",
+      "meta_description": "کمربند پلیمری آبافرین “2*90mm؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "کمربند پلیمری آبافرین “2*90mm",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        },
+        {
+          "id": 140579,
+          "title": "کمربند پلی‌اتیلن ۱۶۰ × ۱ اینچ | انشعاب لوله ۳۲ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-1160mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139370,
+        "alt": "نمای محصول کمربند پلیمری آبافرین “2*90mm",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کمربند پلیمری آبافرین &#8220;2*90mm",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/",
+        "prices": {
+          "price": "426900",
+          "regular_price": "426900",
+          "sale_price": "426900",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 275,
+      "id": 135066,
+      "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1433,
+      "short_word_count": 120,
+      "seo_title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌مت | کشاورز بیست",
+      "meta_description": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش د…",
+      "focus_keyword": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 140579,
+          "title": "کمربند پلی‌اتیلن ۱۶۰ × ۱ اینچ | انشعاب لوله ۳۲ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-1160mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139369,
+        "alt": "نمای محصول کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/",
+        "prices": {
+          "price": "475000",
+          "regular_price": "475000",
+          "sale_price": "475000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 276,
+      "id": 140579,
+      "title": "کمربند پلی‌اتیلن ۱۶۰ × ۱ اینچ | انشعاب لوله ۳۲ میلی‌متر",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-1160mm/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1434,
+      "short_word_count": 120,
+      "seo_title": "کمربند پلی‌اتیلن ۱۶۰ × ۱ اینچ | انشعاب لوله ۳۲ میلی‌مت | کشاورز بیست",
+      "meta_description": "کمربند پلی‌اتیلن ۱۶۰ × ۱ اینچ | انشعاب لوله ۳۲ میلی‌متر؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش د…",
+      "focus_keyword": "کمربند پلی‌اتیلن ۱۶۰ × ۱ اینچ | انشعاب لوله ۳۲ میلی‌متر",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139368,
+        "alt": "نمای محصول کمربند پلی‌اتیلن ۱۶۰ × ۱ اینچ | انشعاب لوله ۳۲ میلی‌متر",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کمربند پلی‌اتیلن ۱۶۰ × ۱ اینچ | انشعاب لوله ۳۲ میلی‌متر",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-1160mm/",
+        "prices": {
+          "price": "1085000",
+          "regular_price": "1085000",
+          "sale_price": "1085000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 277,
+      "id": 135050,
+      "title": "کمربند پلی‌اتیلن ۴۰ × ۱/۲ اینچ | انشعاب لوله ۲۰ میلی‌متر",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-140mm/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1440,
+      "short_word_count": 121,
+      "seo_title": "کمربند پلی‌اتیلن ۴۰ × ۱/۲ اینچ | انشعاب لوله ۲۰ میلی‌م | کشاورز بیست",
+      "meta_description": "کمربند پلی‌اتیلن ۴۰ × ۱/۲ اینچ | انشعاب لوله ۲۰ میلی‌متر؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش…",
+      "focus_keyword": "کمربند پلی‌اتیلن ۴۰ × ۱/۲ اینچ | انشعاب لوله ۲۰ میلی‌متر",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139377,
+        "alt": "نمای محصول کمربند پلی‌اتیلن ۴۰ × ۱/۲ اینچ | انشعاب لوله ۲۰ میلی‌متر",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کمربند پلی‌اتیلن ۴۰ × ۱/۲ اینچ | انشعاب لوله ۲۰ میلی‌متر",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-140mm/",
+        "prices": {
+          "price": "139900",
+          "regular_price": "139900",
+          "sale_price": "139900",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 278,
+      "id": 135060,
+      "title": "کمربند پلی‌اتیلن ۶۳ × ۱ اینچ | انشعاب لوله ۳۲ میلی‌متر",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-163mm/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1434,
+      "short_word_count": 120,
+      "seo_title": "کمربند پلی‌اتیلن ۶۳ × ۱ اینچ | انشعاب لوله ۳۲ میلی‌متر | کشاورز بیست",
+      "meta_description": "کمربند پلی‌اتیلن ۶۳ × ۱ اینچ | انشعاب لوله ۳۲ میلی‌متر؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در…",
+      "focus_keyword": "کمربند پلی‌اتیلن ۶۳ × ۱ اینچ | انشعاب لوله ۳۲ میلی‌متر",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139372,
+        "alt": "نمای محصول کمربند پلی‌اتیلن ۶۳ × ۱ اینچ | انشعاب لوله ۳۲ میلی‌متر",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کمربند پلی‌اتیلن ۶۳ × ۱ اینچ | انشعاب لوله ۳۲ میلی‌متر",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-163mm/",
+        "prices": {
+          "price": "297900",
+          "regular_price": "297900",
+          "sale_price": "297900",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 279,
+      "id": 140601,
+      "title": "کمربند پلیمری 110 × 2 اینچ",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-2110mm/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1408,
+      "short_word_count": 114,
+      "seo_title": "خرید کمربند پلیمری 110 × 2 اینچ | کشاورز بیست",
+      "meta_description": "کمربند پلیمری 110 × 2 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "کمربند پلیمری 110 × 2 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139368,
+        "alt": "نمای محصول کمربند پلیمری 110 × 2 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کمربند پلیمری 110 × 2 اینچ",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-2110mm/",
+        "prices": {
+          "price": "534900",
+          "regular_price": "534900",
+          "sale_price": "534900",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 280,
+      "id": 140607,
+      "title": "کمربند پلیمری 160 × 2 اینچ",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-2160mm/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1409,
+      "short_word_count": 114,
+      "seo_title": "خرید کمربند پلیمری 160 × 2 اینچ | کشاورز بیست",
+      "meta_description": "کمربند پلیمری 160 × 2 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "کمربند پلیمری 160 × 2 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139368,
+        "alt": "نمای محصول کمربند پلیمری 160 × 2 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کمربند پلیمری 160 × 2 اینچ",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-2160mm/",
+        "prices": {
+          "price": "1085000",
+          "regular_price": "1085000",
+          "sale_price": "1085000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 281,
+      "id": 140612,
+      "title": "کمربند پلیمری 90 × 2 اینچ",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-290mm/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1408,
+      "short_word_count": 114,
+      "seo_title": "خرید کمربند پلیمری 90 × 2 اینچ | کشاورز بیست",
+      "meta_description": "کمربند پلیمری 90 × 2 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "کمربند پلیمری 90 × 2 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139370,
+        "alt": "نمای محصول کمربند پلیمری 90 × 2 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کمربند پلیمری 90 × 2 اینچ",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-290mm/",
+        "prices": {
+          "price": "426900",
+          "regular_price": "426900",
+          "sale_price": "426900",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 282,
+      "id": 140618,
+      "title": "کمربند پلیمری 50 × 3/4 اینچ",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-3-450mm/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1414,
+      "short_word_count": 115,
+      "seo_title": "خرید کمربند پلیمری 50 × 3/4 اینچ | کشاورز بیست",
+      "meta_description": "کمربند پلیمری 50 × 3/4 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "کمربند پلیمری 50 × 3/4 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139375,
+        "alt": "نمای محصول کمربند پلیمری 50 × 3/4 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کمربند پلیمری 50 × 3/4 اینچ",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-3-450mm/",
+        "prices": {
+          "price": "217900",
+          "regular_price": "217900",
+          "sale_price": "217900",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 283,
+      "id": 140622,
+      "title": "کمربند پلیمری 90 × 3/4 اینچ",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-3-490mm/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1414,
+      "short_word_count": 115,
+      "seo_title": "خرید کمربند پلیمری 90 × 3/4 اینچ | کشاورز بیست",
+      "meta_description": "کمربند پلیمری 90 × 3/4 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "کمربند پلیمری 90 × 3/4 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139370,
+        "alt": "نمای محصول کمربند پلیمری 90 × 3/4 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کمربند پلیمری 90 × 3/4 اینچ",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-3-490mm/",
+        "prices": {
+          "price": "426900",
+          "regular_price": "426900",
+          "sale_price": "426900",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 284,
+      "id": 135052,
+      "title": "کمربند پلی‌اتیلن ۵۰ × ۱/۲ اینچ | انشعاب لوله ۲۰ میلی‌متر",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a7%d8%a8%d9%84%d9%88%d9%84%d9%87-1-250mm/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1440,
+      "short_word_count": 121,
+      "seo_title": "کمربند پلی‌اتیلن ۵۰ × ۱/۲ اینچ | انشعاب لوله ۲۰ میلی‌م | کشاورز بیست",
+      "meta_description": "کمربند پلی‌اتیلن ۵۰ × ۱/۲ اینچ | انشعاب لوله ۲۰ میلی‌متر؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش…",
+      "focus_keyword": "کمربند پلی‌اتیلن ۵۰ × ۱/۲ اینچ | انشعاب لوله ۲۰ میلی‌متر",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139376,
+        "alt": "نمای محصول کمربند پلی‌اتیلن ۵۰ × ۱/۲ اینچ | انشعاب لوله ۲۰ میلی‌متر",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کمربند پلی‌اتیلن ۵۰ × ۱/۲ اینچ | انشعاب لوله ۲۰ میلی‌متر",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a7%d8%a8%d9%84%d9%88%d9%84%d9%87-1-250mm/",
+        "prices": {
+          "price": "217900",
+          "regular_price": "217900",
+          "sale_price": "217900",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 285,
+      "id": 140342,
+      "title": "کمربند پلی‌اتیلن رینگ‌فلزی ۱۲۵ × ۱۱۰ میلی‌متر | انشعاب لوله ۱۱۰ میلی‌متر",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a8%d8%a7-%d8%b1%db%8c%d9%86%da%af-%d9%81%d9%84%d8%b2%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-110125-%d9%85%db%8c/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1449,
+      "short_word_count": 123,
+      "seo_title": "کمربند پلی‌اتیلن رینگ‌فلزی ۱۲۵ × ۱۱۰ میلی‌متر | انشعاب | کشاورز بیست",
+      "meta_description": "کمربند پلی‌اتیلن رینگ‌فلزی ۱۲۵ × ۱۱۰ میلی‌متر | انشعاب لوله ۱۱۰ میلی‌متر؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن…",
+      "focus_keyword": "کمربند پلی‌اتیلن رینگ‌فلزی ۱۲۵ × ۱۱۰ میلی‌متر | انشعاب لوله ۱۱۰ میلی‌متر",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140344,
+        "alt": "نمای محصول کمربند پلی‌اتیلن رینگ‌فلزی ۱۲۵ × ۱۱۰ میلی‌متر | انشعاب لوله ۱۱۰ میلی‌متر",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کمربند پلی‌اتیلن رینگ‌فلزی ۱۲۵ × ۱۱۰ میلی‌متر | انشعاب لوله ۱۱۰ میلی‌متر",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a8%d8%a7-%d8%b1%db%8c%d9%86%da%af-%d9%81%d9%84%d8%b2%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-110125-%d9%85%db%8c/",
+        "prices": {
+          "price": "734878",
+          "regular_price": "773556",
+          "sale_price": "734878",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 286,
+      "id": 140343,
+      "title": "کمربند پلی‌اتیلن رینگ‌فلزی ۱۱۰ × ۹۰ میلی‌متر | انشعاب لوله ۹۰ میلی‌متر",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a8%d8%a7-%d8%b1%db%8c%d9%86%da%af-%d9%81%d9%84%d8%b2%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-90110-%d9%85%db%8c/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1449,
+      "short_word_count": 123,
+      "seo_title": "کمربند پلی‌اتیلن رینگ‌فلزی ۱۱۰ × ۹۰ میلی‌متر | انشعاب | کشاورز بیست",
+      "meta_description": "کمربند پلی‌اتیلن رینگ‌فلزی ۱۱۰ × ۹۰ میلی‌متر | انشعاب لوله ۹۰ میلی‌متر؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌ت…",
+      "focus_keyword": "کمربند پلی‌اتیلن رینگ‌فلزی ۱۱۰ × ۹۰ میلی‌متر | انشعاب لوله ۹۰ میلی‌متر",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140344,
+        "alt": "نمای محصول کمربند پلی‌اتیلن رینگ‌فلزی ۱۱۰ × ۹۰ میلی‌متر | انشعاب لوله ۹۰ میلی‌متر",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کمربند پلی‌اتیلن رینگ‌فلزی ۱۱۰ × ۹۰ میلی‌متر | انشعاب لوله ۹۰ میلی‌متر",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a8%d8%a7-%d8%b1%db%8c%d9%86%da%af-%d9%81%d9%84%d8%b2%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-90110-%d9%85%db%8c/",
+        "prices": {
+          "price": "627335",
+          "regular_price": "660353",
+          "sale_price": "627335",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 287,
+      "id": 140341,
+      "title": "کمربند پلی‌اتیلن رینگ‌فلزی ۱۲۵ × ۹۰ میلی‌متر | انشعاب لوله ۹۰ میلی‌متر",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a8%d8%a7-%d8%b1%db%8c%d9%86%da%af-%d9%81%d9%84%d8%b2%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-90125-%d9%85%db%8c/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1449,
+      "short_word_count": 123,
+      "seo_title": "کمربند پلی‌اتیلن رینگ‌فلزی ۱۲۵ × ۹۰ میلی‌متر | انشعاب | کشاورز بیست",
+      "meta_description": "کمربند پلی‌اتیلن رینگ‌فلزی ۱۲۵ × ۹۰ میلی‌متر | انشعاب لوله ۹۰ میلی‌متر؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌ت…",
+      "focus_keyword": "کمربند پلی‌اتیلن رینگ‌فلزی ۱۲۵ × ۹۰ میلی‌متر | انشعاب لوله ۹۰ میلی‌متر",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140344,
+        "alt": "نمای محصول کمربند پلی‌اتیلن رینگ‌فلزی ۱۲۵ × ۹۰ میلی‌متر | انشعاب لوله ۹۰ میلی‌متر",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کمربند پلی‌اتیلن رینگ‌فلزی ۱۲۵ × ۹۰ میلی‌متر | انشعاب لوله ۹۰ میلی‌متر",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a8%d8%a7-%d8%b1%db%8c%d9%86%da%af-%d9%81%d9%84%d8%b2%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-90125-%d9%85%db%8c/",
+        "prices": {
+          "price": "734878",
+          "regular_price": "773556",
+          "sale_price": "734878",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 288,
+      "id": 140589,
+      "title": "کمربند پلیمری پلی رود “1/2*40mm",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-1-240mm/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1418,
+      "short_word_count": 116,
+      "seo_title": "خرید کمربند پلیمری پلی رود “1/2*40mm | کشاورز بیست",
+      "meta_description": "کمربند پلیمری پلی رود “1/2*40mm؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "کمربند پلیمری پلی رود “1/2*40mm",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 144075,
+        "alt": "نمای محصول کمربند پلیمری پلی رود “1/2*40mm",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کمربند پلیمری پلی رود &#8220;1/2*40mm",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-1-240mm/",
+        "prices": {
+          "price": "139900",
+          "regular_price": "139900",
+          "sale_price": "139900",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 289,
+      "id": 140583,
+      "title": "کمربند پلی‌اتیلن ۵۰ × ۱ اینچ | انشعاب لوله ۳۲ میلی‌متر",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-50mm/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1435,
+      "short_word_count": 120,
+      "seo_title": "کمربند پلی‌اتیلن ۵۰ × ۱ اینچ | انشعاب لوله ۳۲ میلی‌متر | کشاورز بیست",
+      "meta_description": "کمربند پلی‌اتیلن ۵۰ × ۱ اینچ | انشعاب لوله ۳۲ میلی‌متر؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در…",
+      "focus_keyword": "کمربند پلی‌اتیلن ۵۰ × ۱ اینچ | انشعاب لوله ۳۲ میلی‌متر",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139379,
+        "alt": "نمای محصول کمربند پلی‌اتیلن ۵۰ × ۱ اینچ | انشعاب لوله ۳۲ میلی‌متر",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کمربند پلی‌اتیلن ۵۰ × ۱ اینچ | انشعاب لوله ۳۲ میلی‌متر",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-50mm/",
+        "prices": {
+          "price": "217900",
+          "regular_price": "217900",
+          "sale_price": "217900",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 290,
+      "id": 135766,
+      "title": "کورکن کلیدی لوله ۱۶ میلی‌متر پلی‌اتیلن",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%b1%da%a9%d9%86-%da%a9%d9%84%db%8c%d8%af%db%8c-%d9%84%d9%88%d9%84%d9%87-16-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-2/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1414,
+      "short_word_count": 117,
+      "seo_title": "خرید کورکن کلیدی لوله ۱۶ میلی‌متر پلی‌اتیلن | کشاورز بیست",
+      "meta_description": "کورکن کلیدی لوله ۱۶ میلی‌متر پلی‌اتیلن؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست برر…",
+      "focus_keyword": "کورکن کلیدی لوله ۱۶ میلی‌متر پلی‌اتیلن",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139970,
+        "alt": "نمای محصول کورکن کلیدی لوله ۱۶ میلی‌متر پلی‌اتیلن",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کورکن کلیدی لوله ۱۶ میلی‌متر پلی‌اتیلن",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%b1%da%a9%d9%86-%da%a9%d9%84%db%8c%d8%af%db%8c-%d9%84%d9%88%d9%84%d9%87-16-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-2/",
+        "prices": {
+          "price": "3200",
+          "regular_price": "3200",
+          "sale_price": "3200",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 291,
+      "id": 140572,
+      "title": "کپ رزوه ای u-pvc ویسپار سایز 1.1/2 اینچ (50 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%be-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-u-pvc-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-1-1-2-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1436,
+      "short_word_count": 122,
+      "seo_title": "کپ رزوه ای u-pvc ویسپار سایز 1.1/2 اینچ (50 میلیمتر) | کشاورز بیست",
+      "meta_description": "کپ رزوه ای u-pvc ویسپار سایز 1.1/2 اینچ (50 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در ک…",
+      "focus_keyword": "کپ رزوه ای u-pvc ویسپار سایز 1.1/2 اینچ (50 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140573,
+        "alt": "نمای محصول کپ رزوه ای u-pvc ویسپار سایز 1.1/2 اینچ (50 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کپ رزوه ای u-pvc ویسپار سایز 1.1/2 اینچ (50 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%be-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-u-pvc-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-1-1-2-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "92904",
+          "regular_price": "94800",
+          "sale_price": "92904",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 292,
+      "id": 140574,
+      "title": "کپ رزوه ای u-pvc ویسپار سایز 2 اینچ (63 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%be-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-u-pvc-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-2-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1424,
+      "short_word_count": 120,
+      "seo_title": "خرید کپ رزوه ای u-pvc ویسپار سایز 2 اینچ (63 میلیمتر) | کشاورز بیست",
+      "meta_description": "کپ رزوه ای u-pvc ویسپار سایز 2 اینچ (63 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاور…",
+      "focus_keyword": "کپ رزوه ای u-pvc ویسپار سایز 2 اینچ (63 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140573,
+        "alt": "نمای محصول کپ رزوه ای u-pvc ویسپار سایز 2 اینچ (63 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کپ رزوه ای u-pvc ویسپار سایز 2 اینچ (63 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%da%a9%d9%be-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-u-pvc-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-2-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "111720",
+          "regular_price": "114000",
+          "sale_price": "111720",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 297,
+      "id": 140773,
+      "title": "کود مایع هایپر هیوم ایکس گرین آمریکا 5 لیتری (Hyper Hum XGreen)",
+      "url": "https://keshavarz20.com/product/mkp-0-52-34-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1533,
+      "short_word_count": 98,
+      "seo_title": "کود مایع هایپر هیوم ایکس گرین آمریکا 5 لیتری (Hyper Hu | کشاورز بیست",
+      "meta_description": "کود مایع هایپر هیوم ایکس گرین آمریکا 5 لیتری (Hyper Hum XGreen)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات م…",
+      "focus_keyword": "کود مایع هایپر هیوم ایکس گرین آمریکا 5 لیتری (Hyper Hum XGreen)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142973,
+          "title": "کود 20-20-20 شنژن ( SHENZHEN) 10 کیلوگرمی",
+          "url": "https://keshavarz20.com/product/shenzhen-%da%a9%d9%88%d8%af-20-20-20-%d8%b4%d9%86%da%98%d9%86/"
+        },
+        {
+          "id": 140892,
+          "title": "کود پودری SOP 0-0-52 ایکس گرین آمریکا (Sop 0-0-52 XGreen)",
+          "url": "https://keshavarz20.com/product/sop-0-0-52-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140817,
+          "title": "کود آهن مایع ۷ درصد آلفرد ایکس گرین ۱ لیتری با نیتروژن (Alfered XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%84%d9%81%d8%b1%d8%af-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 142927,
+          "title": "کود کامل پتاس بالا 36- 12- 12 بلونا 10 کیلویی (36-12-12 BELLONA)",
+          "url": "https://keshavarz20.com/product/%d8%a7%d9%86-%d9%be%db%8c-%da%a9%d8%a7-36-12-12-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141246,
+        "alt": "تصویر محصول کود مایع هایپر هیوم ایکس گرین آمریکا 5 لیتری (Hyper Hum XGreen)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "کود مایع هایپر هیوم ایکس گرین آمریکا 5 لیتری (Hyper Hum XGreen)",
+        "url": "https://keshavarz20.com/product/mkp-0-52-34-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 298,
+      "id": 142973,
+      "title": "کود 20-20-20 شنژن ( SHENZHEN) 10 کیلوگرمی",
+      "url": "https://keshavarz20.com/product/shenzhen-%da%a9%d9%88%d8%af-20-20-20-%d8%b4%d9%86%da%98%d9%86/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1530,
+      "short_word_count": 94,
+      "seo_title": "خرید کود 20-20-20 شنژن ( SHENZHEN) 10 کیلوگرمی | کشاورز بیست",
+      "meta_description": "کود 20-20-20 شنژن ( SHENZHEN) 10 کیلوگرمی؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیست…",
+      "focus_keyword": "کود 20-20-20 شنژن ( SHENZHEN) 10 کیلوگرمی",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140773,
+          "title": "کود مایع هایپر هیوم ایکس گرین آمریکا 5 لیتری (Hyper Hum XGreen)",
+          "url": "https://keshavarz20.com/product/mkp-0-52-34-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140892,
+          "title": "کود پودری SOP 0-0-52 ایکس گرین آمریکا (Sop 0-0-52 XGreen)",
+          "url": "https://keshavarz20.com/product/sop-0-0-52-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140817,
+          "title": "کود آهن مایع ۷ درصد آلفرد ایکس گرین ۱ لیتری با نیتروژن (Alfered XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%84%d9%81%d8%b1%d8%af-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 142927,
+          "title": "کود کامل پتاس بالا 36- 12- 12 بلونا 10 کیلویی (36-12-12 BELLONA)",
+          "url": "https://keshavarz20.com/product/%d8%a7%d9%86-%d9%be%db%8c-%da%a9%d8%a7-36-12-12-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142974,
+        "alt": "تصویر محصول کود 20-20-20 شنژن ( SHENZHEN) 10 کیلوگرمی",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود 20-20-20 شنژن ( SHENZHEN) 10 کیلوگرمی",
+        "url": "https://keshavarz20.com/product/shenzhen-%da%a9%d9%88%d8%af-20-20-20-%d8%b4%d9%86%da%98%d9%86/",
+        "prices": {
+          "price": "7677687",
+          "regular_price": "7834375",
+          "sale_price": "7677687",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 299,
+      "id": 140892,
+      "title": "کود پودری SOP 0-0-52 ایکس گرین آمریکا (Sop 0-0-52 XGreen)",
+      "url": "https://keshavarz20.com/product/sop-0-0-52-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1541,
+      "short_word_count": 100,
+      "seo_title": "کود پودری SOP 0-0-52 ایکس گرین آمریکا (Sop 0-0-52 XGre | کشاورز بیست",
+      "meta_description": "کود پودری SOP 0-0-52 ایکس گرین آمریکا (Sop 0-0-52 XGreen)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول ر…",
+      "focus_keyword": "کود پودری SOP 0-0-52 ایکس گرین آمریکا (Sop 0-0-52 XGreen)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140773,
+          "title": "کود مایع هایپر هیوم ایکس گرین آمریکا 5 لیتری (Hyper Hum XGreen)",
+          "url": "https://keshavarz20.com/product/mkp-0-52-34-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 142973,
+          "title": "کود 20-20-20 شنژن ( SHENZHEN) 10 کیلوگرمی",
+          "url": "https://keshavarz20.com/product/shenzhen-%da%a9%d9%88%d8%af-20-20-20-%d8%b4%d9%86%da%98%d9%86/"
+        },
+        {
+          "id": 140817,
+          "title": "کود آهن مایع ۷ درصد آلفرد ایکس گرین ۱ لیتری با نیتروژن (Alfered XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%84%d9%81%d8%b1%d8%af-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 142927,
+          "title": "کود کامل پتاس بالا 36- 12- 12 بلونا 10 کیلویی (36-12-12 BELLONA)",
+          "url": "https://keshavarz20.com/product/%d8%a7%d9%86-%d9%be%db%8c-%da%a9%d8%a7-36-12-12-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140898,
+        "alt": "تصویر محصول کود پودری SOP 0-0-52 ایکس گرین آمریکا (Sop 0-0-52 XGreen)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "کود پودری SOP 0-0-52 ایکس گرین آمریکا (Sop 0-0-52 XGreen)",
+        "url": "https://keshavarz20.com/product/sop-0-0-52-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 300,
+      "id": 140817,
+      "title": "کود آهن مایع ۷ درصد آلفرد ایکس گرین ۱ لیتری با نیتروژن (Alfered XGreen)",
+      "url": "https://keshavarz20.com/product/%d8%a2%d9%84%d9%81%d8%b1%d8%af-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1539,
+      "short_word_count": 100,
+      "seo_title": "کود آهن مایع ۷ درصد آلفرد ایکس گرین ۱ لیتری با نیتروژن | کشاورز بیست",
+      "meta_description": "کود آهن مایع ۷ درصد آلفرد ایکس گرین ۱ لیتری با نیتروژن (Alfered XGreen)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف.…",
+      "focus_keyword": "کود آهن مایع ۷ درصد آلفرد ایکس گرین ۱ لیتری با نیتروژن (Alfered XGreen)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140773,
+          "title": "کود مایع هایپر هیوم ایکس گرین آمریکا 5 لیتری (Hyper Hum XGreen)",
+          "url": "https://keshavarz20.com/product/mkp-0-52-34-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 142973,
+          "title": "کود 20-20-20 شنژن ( SHENZHEN) 10 کیلوگرمی",
+          "url": "https://keshavarz20.com/product/shenzhen-%da%a9%d9%88%d8%af-20-20-20-%d8%b4%d9%86%da%98%d9%86/"
+        },
+        {
+          "id": 140892,
+          "title": "کود پودری SOP 0-0-52 ایکس گرین آمریکا (Sop 0-0-52 XGreen)",
+          "url": "https://keshavarz20.com/product/sop-0-0-52-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 142927,
+          "title": "کود کامل پتاس بالا 36- 12- 12 بلونا 10 کیلویی (36-12-12 BELLONA)",
+          "url": "https://keshavarz20.com/product/%d8%a7%d9%86-%d9%be%db%8c-%da%a9%d8%a7-36-12-12-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141998,
+        "alt": "تصویر محصول کود آهن مایع ۷ درصد آلفرد ایکس گرین ۱ لیتری با نیتروژن (Alfered XGreen)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود آهن مایع ۷ درصد آلفرد ایکس گرین ۱ لیتری با نیتروژن (Alfered XGreen)",
+        "url": "https://keshavarz20.com/product/%d8%a2%d9%84%d9%81%d8%b1%d8%af-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+        "prices": {
+          "price": "1000000",
+          "regular_price": "1000000",
+          "sale_price": "1000000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 301,
+      "id": 140837,
+      "title": "کود مایع فروت ست ایکس گرین ۱ لیتری؛ روی ۱۵٪ و بور ۳٪ برای گلدهی و تشکیل میوه (Fruit Set XGreen)",
+      "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%d8%a8%d9%88%d8%b1%d9%88%d9%86-%d8%b2%db%8c%d9%86%da%a9-%d9%81%d8%b1%d9%88%d8%aa-%d8%b3%d9%90%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "profile": "نهاده تغذیه گیاهی",
+      "body_word_count": 1567,
+      "short_word_count": 107,
+      "seo_title": "کود مایع فروت ست ایکس گرین ۱ لیتری؛ روی ۱۵٪ و بور ۳٪ ب | کشاورز بیست",
+      "meta_description": "کود مایع فروت ست ایکس گرین ۱ لیتری؛ روی ۱۵٪ و بور ۳٪ برای گلدهی و تشکیل میوه (Fruit Set XGreen)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهان…",
+      "focus_keyword": "کود مایع فروت ست ایکس گرین ۱ لیتری؛ روی ۱۵٪ و بور ۳٪ برای گلدهی و تشکیل میوه (Fruit Set XGreen)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140811,
+          "title": "کود مایع آمینو روی زینک کراپ ایکس گرین ۱ لیتری با روی کمپلکس‌شده ۲۰ درصد (Zinc Crop XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%d8%b1%d9%88%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140836,
+          "title": "کود مایع آمینو کلسیم بور ایکس گرین ۱ لیتری؛ تقویت گلدهی و استحکام میوه (Amino CaBoron XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%da%a9%d9%84%d8%a8%d8%b1-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 141217,
+          "title": "کود آمینوتاپ مایع 1 لیتری ایکس گرین آمریکا (AminoTop XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88%d8%aa%d8%a7%d9%be-%d9%85%d8%a7%db%8c%d8%b9-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-aminotop-xgreen/"
+        },
+        {
+          "id": 140750,
+          "title": "آمینوتاپ پودری ایکس گرین",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88%d8%aa%d8%a7%d9%be-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141860,
+        "alt": "تصویر محصول کود مایع فروت ست ایکس گرین ۱ لیتری؛ روی ۱۵٪ و بور ۳٪ برای گلدهی و تشکیل میوه (Fruit Set XGreen)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع فروت ست ایکس گرین ۱ لیتری؛ روی ۱۵٪ و بور ۳٪ برای گلدهی و تشکیل میوه (Fruit Set XGreen)",
+        "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%d8%a8%d9%88%d8%b1%d9%88%d9%86-%d8%b2%db%8c%d9%86%da%a9-%d9%81%d8%b1%d9%88%d8%aa-%d8%b3%d9%90%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+        "prices": {
+          "price": "1200000",
+          "regular_price": "1200000",
+          "sale_price": "1200000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 302,
+      "id": 140811,
+      "title": "کود مایع آمینو روی زینک کراپ ایکس گرین ۱ لیتری با روی کمپلکس‌شده ۲۰ درصد (Zinc Crop XGreen)",
+      "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%d8%b1%d9%88%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "profile": "نهاده تغذیه گیاهی",
+      "body_word_count": 1561,
+      "short_word_count": 105,
+      "seo_title": "کود مایع آمینو روی زینک کراپ ایکس گرین ۱ لیتری با روی | کشاورز بیست",
+      "meta_description": "کود مایع آمینو روی زینک کراپ ایکس گرین ۱ لیتری با روی کمپلکس‌شده ۲۰ درصد (Zinc Crop XGreen)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، س…",
+      "focus_keyword": "کود مایع آمینو روی زینک کراپ ایکس گرین ۱ لیتری با روی کمپلکس‌شده ۲۰ درصد (Zinc Crop XGreen)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140837,
+          "title": "کود مایع فروت ست ایکس گرین ۱ لیتری؛ روی ۱۵٪ و بور ۳٪ برای گلدهی و تشکیل میوه (Fruit Set XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%d8%a8%d9%88%d8%b1%d9%88%d9%86-%d8%b2%db%8c%d9%86%da%a9-%d9%81%d8%b1%d9%88%d8%aa-%d8%b3%d9%90%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140836,
+          "title": "کود مایع آمینو کلسیم بور ایکس گرین ۱ لیتری؛ تقویت گلدهی و استحکام میوه (Amino CaBoron XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%da%a9%d9%84%d8%a8%d8%b1-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 141217,
+          "title": "کود آمینوتاپ مایع 1 لیتری ایکس گرین آمریکا (AminoTop XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88%d8%aa%d8%a7%d9%be-%d9%85%d8%a7%db%8c%d8%b9-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-aminotop-xgreen/"
+        },
+        {
+          "id": 140750,
+          "title": "آمینوتاپ پودری ایکس گرین",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88%d8%aa%d8%a7%d9%be-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141876,
+        "alt": "تصویر محصول کود مایع آمینو روی زینک کراپ ایکس گرین ۱ لیتری با روی کمپلکس‌شده ۲۰ درصد (Zinc Crop XGreen)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع آمینو روی زینک کراپ ایکس گرین ۱ لیتری با روی کمپلکس‌شده ۲۰ درصد (Zinc Crop XGreen)",
+        "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%d8%b1%d9%88%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+        "prices": {
+          "price": "1020000",
+          "regular_price": "1020000",
+          "sale_price": "1020000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 303,
+      "id": 140836,
+      "title": "کود مایع آمینو کلسیم بور ایکس گرین ۱ لیتری؛ تقویت گلدهی و استحکام میوه (Amino CaBoron XGreen)",
+      "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%da%a9%d9%84%d8%a8%d8%b1-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "profile": "نهاده تغذیه گیاهی",
+      "body_word_count": 1555,
+      "short_word_count": 103,
+      "seo_title": "کود مایع آمینو کلسیم بور ایکس گرین ۱ لیتری؛ تقویت گلده | کشاورز بیست",
+      "meta_description": "کود مایع آمینو کلسیم بور ایکس گرین ۱ لیتری؛ تقویت گلدهی و استحکام میوه (Amino CaBoron XGreen)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه…",
+      "focus_keyword": "کود مایع آمینو کلسیم بور ایکس گرین ۱ لیتری؛ تقویت گلدهی و استحکام میوه (Amino CaBoron XGreen)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140837,
+          "title": "کود مایع فروت ست ایکس گرین ۱ لیتری؛ روی ۱۵٪ و بور ۳٪ برای گلدهی و تشکیل میوه (Fruit Set XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%d8%a8%d9%88%d8%b1%d9%88%d9%86-%d8%b2%db%8c%d9%86%da%a9-%d9%81%d8%b1%d9%88%d8%aa-%d8%b3%d9%90%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140811,
+          "title": "کود مایع آمینو روی زینک کراپ ایکس گرین ۱ لیتری با روی کمپلکس‌شده ۲۰ درصد (Zinc Crop XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%d8%b1%d9%88%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 141217,
+          "title": "کود آمینوتاپ مایع 1 لیتری ایکس گرین آمریکا (AminoTop XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88%d8%aa%d8%a7%d9%be-%d9%85%d8%a7%db%8c%d8%b9-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-aminotop-xgreen/"
+        },
+        {
+          "id": 140750,
+          "title": "آمینوتاپ پودری ایکس گرین",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88%d8%aa%d8%a7%d9%be-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141856,
+        "alt": "تصویر محصول کود مایع آمینو کلسیم بور ایکس گرین ۱ لیتری؛ تقویت گلدهی و استحکام میوه (Amino CaBoron XGreen)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع آمینو کلسیم بور ایکس گرین ۱ لیتری؛ تقویت گلدهی و استحکام میوه (Amino CaBoron XGreen)",
+        "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%da%a9%d9%84%d8%a8%d8%b1-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+        "prices": {
+          "price": "625000",
+          "regular_price": "625000",
+          "sale_price": "625000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 304,
+      "id": 141217,
+      "title": "کود آمینوتاپ مایع 1 لیتری ایکس گرین آمریکا (AminoTop XGreen)",
+      "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88%d8%aa%d8%a7%d9%be-%d9%85%d8%a7%db%8c%d8%b9-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-aminotop-xgreen/",
+      "profile": "نهاده تغذیه گیاهی",
+      "body_word_count": 1534,
+      "short_word_count": 96,
+      "seo_title": "کود آمینوتاپ مایع 1 لیتری ایکس گرین آمریکا (AminoTop X | کشاورز بیست",
+      "meta_description": "کود آمینوتاپ مایع 1 لیتری ایکس گرین آمریکا (AminoTop XGreen)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصو…",
+      "focus_keyword": "کود آمینوتاپ مایع 1 لیتری ایکس گرین آمریکا (AminoTop XGreen)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140837,
+          "title": "کود مایع فروت ست ایکس گرین ۱ لیتری؛ روی ۱۵٪ و بور ۳٪ برای گلدهی و تشکیل میوه (Fruit Set XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%d8%a8%d9%88%d8%b1%d9%88%d9%86-%d8%b2%db%8c%d9%86%da%a9-%d9%81%d8%b1%d9%88%d8%aa-%d8%b3%d9%90%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140811,
+          "title": "کود مایع آمینو روی زینک کراپ ایکس گرین ۱ لیتری با روی کمپلکس‌شده ۲۰ درصد (Zinc Crop XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%d8%b1%d9%88%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140836,
+          "title": "کود مایع آمینو کلسیم بور ایکس گرین ۱ لیتری؛ تقویت گلدهی و استحکام میوه (Amino CaBoron XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%da%a9%d9%84%d8%a8%d8%b1-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140750,
+          "title": "آمینوتاپ پودری ایکس گرین",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88%d8%aa%d8%a7%d9%be-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141349,
+        "alt": "تصویر محصول کود آمینوتاپ مایع 1 لیتری ایکس گرین آمریکا (AminoTop XGreen)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "کود آمینوتاپ مایع 1 لیتری ایکس گرین آمریکا (AminoTop XGreen)",
+        "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88%d8%aa%d8%a7%d9%be-%d9%85%d8%a7%db%8c%d8%b9-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-aminotop-xgreen/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 305,
+      "id": 140750,
+      "title": "آمینوتاپ پودری ایکس گرین",
+      "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88%d8%aa%d8%a7%d9%be-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "profile": "نهاده تغذیه گیاهی",
+      "body_word_count": 1505,
+      "short_word_count": 90,
+      "seo_title": "خرید آمینوتاپ پودری ایکس گرین | کشاورز بیست",
+      "meta_description": "آمینوتاپ پودری ایکس گرین؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "آمینوتاپ پودری ایکس گرین",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140837,
+          "title": "کود مایع فروت ست ایکس گرین ۱ لیتری؛ روی ۱۵٪ و بور ۳٪ برای گلدهی و تشکیل میوه (Fruit Set XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%d8%a8%d9%88%d8%b1%d9%88%d9%86-%d8%b2%db%8c%d9%86%da%a9-%d9%81%d8%b1%d9%88%d8%aa-%d8%b3%d9%90%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140811,
+          "title": "کود مایع آمینو روی زینک کراپ ایکس گرین ۱ لیتری با روی کمپلکس‌شده ۲۰ درصد (Zinc Crop XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%d8%b1%d9%88%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140836,
+          "title": "کود مایع آمینو کلسیم بور ایکس گرین ۱ لیتری؛ تقویت گلدهی و استحکام میوه (Amino CaBoron XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%da%a9%d9%84%d8%a8%d8%b1-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 141217,
+          "title": "کود آمینوتاپ مایع 1 لیتری ایکس گرین آمریکا (AminoTop XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88%d8%aa%d8%a7%d9%be-%d9%85%d8%a7%db%8c%d8%b9-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-aminotop-xgreen/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140755,
+        "alt": "تصویر محصول آمینوتاپ پودری ایکس گرین",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "آمینوتاپ پودری ایکس گرین",
+        "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88%d8%aa%d8%a7%d9%be-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 306,
+      "id": 140315,
+      "title": "اسید هیومیک مایع مگاهومات بن",
+      "url": "https://keshavarz20.com/product/%d8%a7%d8%b3%db%8c%d8%af-%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9-%d9%85%d8%a7%db%8c%d8%b9-%d9%85%da%af%d8%a7%d9%87%d9%88%d9%85%d8%a7%d8%aa-%d8%a8%d9%86/",
+      "profile": "نهاده مدیریت خاک و تغذیه گیاهی",
+      "body_word_count": 1473,
+      "short_word_count": 91,
+      "seo_title": "خرید اسید هیومیک مایع مگاهومات بن | کشاورز بیست",
+      "meta_description": "اسید هیومیک مایع مگاهومات بن؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "اسید هیومیک مایع مگاهومات بن",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140750,
+          "title": "آمینوتاپ پودری ایکس گرین",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88%d8%aa%d8%a7%d9%be-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140712,
+          "title": "المپیک ایکس گرین-20-لیتر",
+          "url": "https://keshavarz20.com/product/%d8%a7%d9%84%d9%85%d9%be%db%8c%da%a9-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 141217,
+          "title": "کود آمینوتاپ مایع 1 لیتری ایکس گرین آمریکا (AminoTop XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88%d8%aa%d8%a7%d9%be-%d9%85%d8%a7%db%8c%d8%b9-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-aminotop-xgreen/"
+        },
+        {
+          "id": 142927,
+          "title": "کود کامل پتاس بالا 36- 12- 12 بلونا 10 کیلویی (36-12-12 BELLONA)",
+          "url": "https://keshavarz20.com/product/%d8%a7%d9%86-%d9%be%db%8c-%da%a9%d8%a7-36-12-12-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140318,
+        "alt": "تصویر محصول اسید هیومیک مایع مگاهومات بن",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "اسید هیومیک مایع مگاهومات بن",
+        "url": "https://keshavarz20.com/product/%d8%a7%d8%b3%db%8c%d8%af-%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9-%d9%85%d8%a7%db%8c%d8%b9-%d9%85%da%af%d8%a7%d9%87%d9%88%d9%85%d8%a7%d8%aa-%d8%a8%d9%86/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 307,
+      "id": 140712,
+      "title": "المپیک ایکس گرین-20-لیتر",
+      "url": "https://keshavarz20.com/product/%d8%a7%d9%84%d9%85%d9%be%db%8c%da%a9-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "profile": "نهاده تغذیه گیاهی",
+      "body_word_count": 1509,
+      "short_word_count": 91,
+      "seo_title": "خرید المپیک ایکس گرین-20-لیتر | کشاورز بیست",
+      "meta_description": "المپیک ایکس گرین-20-لیتر؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "المپیک ایکس گرین-20-لیتر",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140837,
+          "title": "کود مایع فروت ست ایکس گرین ۱ لیتری؛ روی ۱۵٪ و بور ۳٪ برای گلدهی و تشکیل میوه (Fruit Set XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%d8%a8%d9%88%d8%b1%d9%88%d9%86-%d8%b2%db%8c%d9%86%da%a9-%d9%81%d8%b1%d9%88%d8%aa-%d8%b3%d9%90%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140811,
+          "title": "کود مایع آمینو روی زینک کراپ ایکس گرین ۱ لیتری با روی کمپلکس‌شده ۲۰ درصد (Zinc Crop XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%d8%b1%d9%88%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140836,
+          "title": "کود مایع آمینو کلسیم بور ایکس گرین ۱ لیتری؛ تقویت گلدهی و استحکام میوه (Amino CaBoron XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%da%a9%d9%84%d8%a8%d8%b1-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 141217,
+          "title": "کود آمینوتاپ مایع 1 لیتری ایکس گرین آمریکا (AminoTop XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88%d8%aa%d8%a7%d9%be-%d9%85%d8%a7%db%8c%d8%b9-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-aminotop-xgreen/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141654,
+        "alt": "تصویر محصول المپیک ایکس گرین-20-لیتر",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "المپیک ایکس گرین-20-لیتر",
+        "url": "https://keshavarz20.com/product/%d8%a7%d9%84%d9%85%d9%be%db%8c%da%a9-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+        "prices": {
+          "price": "2410000",
+          "regular_price": "2410000",
+          "sale_price": "2410000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 308,
+      "id": 142927,
+      "title": "کود کامل پتاس بالا 36- 12- 12 بلونا 10 کیلویی (36-12-12 BELLONA)",
+      "url": "https://keshavarz20.com/product/%d8%a7%d9%86-%d9%be%db%8c-%da%a9%d8%a7-36-12-12-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1550,
+      "short_word_count": 100,
+      "seo_title": "کود کامل پتاس بالا 36- 12- 12 بلونا 10 کیلویی (36-12-1 | کشاورز بیست",
+      "meta_description": "کود کامل پتاس بالا 36- 12- 12 بلونا 10 کیلویی (36-12-12 BELLONA)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات…",
+      "focus_keyword": "کود کامل پتاس بالا 36- 12- 12 بلونا 10 کیلویی (36-12-12 BELLONA)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140773,
+          "title": "کود مایع هایپر هیوم ایکس گرین آمریکا 5 لیتری (Hyper Hum XGreen)",
+          "url": "https://keshavarz20.com/product/mkp-0-52-34-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 142973,
+          "title": "کود 20-20-20 شنژن ( SHENZHEN) 10 کیلوگرمی",
+          "url": "https://keshavarz20.com/product/shenzhen-%da%a9%d9%88%d8%af-20-20-20-%d8%b4%d9%86%da%98%d9%86/"
+        },
+        {
+          "id": 140892,
+          "title": "کود پودری SOP 0-0-52 ایکس گرین آمریکا (Sop 0-0-52 XGreen)",
+          "url": "https://keshavarz20.com/product/sop-0-0-52-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140817,
+          "title": "کود آهن مایع ۷ درصد آلفرد ایکس گرین ۱ لیتری با نیتروژن (Alfered XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%84%d9%81%d8%b1%d8%af-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142926,
+        "alt": "تصویر محصول کود کامل پتاس بالا 36- 12- 12 بلونا 10 کیلویی (36-12-12 BELLONA)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود کامل پتاس بالا 36- 12- 12 بلونا 10 کیلویی  (36-12-12 BELLONA)",
+        "url": "https://keshavarz20.com/product/%d8%a7%d9%86-%d9%be%db%8c-%da%a9%d8%a7-36-12-12-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona/",
+        "prices": {
+          "price": "6468000",
+          "regular_price": "6600000",
+          "sale_price": "6468000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 309,
+      "id": 140790,
+      "title": "کود مایع پتاسیم بالا NK60 ایکس گرین ۱ لیتری با نیتروژن و آمینواسید(NK60 XGreen)",
+      "url": "https://keshavarz20.com/product/%d8%a7%d9%86-%da%a9%d8%a7-%db%b6%db%b0-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "profile": "نهاده تغذیه گیاهی",
+      "body_word_count": 1560,
+      "short_word_count": 101,
+      "seo_title": "کود مایع پتاسیم بالا NK60 ایکس گرین ۱ لیتری با نیتروژن | کشاورز بیست",
+      "meta_description": "کود مایع پتاسیم بالا NK60 ایکس گرین ۱ لیتری با نیتروژن و آمینواسید(NK60 XGreen)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکا…",
+      "focus_keyword": "کود مایع پتاسیم بالا NK60 ایکس گرین ۱ لیتری با نیتروژن و آمینواسید(NK60 XGreen)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140837,
+          "title": "کود مایع فروت ست ایکس گرین ۱ لیتری؛ روی ۱۵٪ و بور ۳٪ برای گلدهی و تشکیل میوه (Fruit Set XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%d8%a8%d9%88%d8%b1%d9%88%d9%86-%d8%b2%db%8c%d9%86%da%a9-%d9%81%d8%b1%d9%88%d8%aa-%d8%b3%d9%90%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140811,
+          "title": "کود مایع آمینو روی زینک کراپ ایکس گرین ۱ لیتری با روی کمپلکس‌شده ۲۰ درصد (Zinc Crop XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%d8%b1%d9%88%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140836,
+          "title": "کود مایع آمینو کلسیم بور ایکس گرین ۱ لیتری؛ تقویت گلدهی و استحکام میوه (Amino CaBoron XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%da%a9%d9%84%d8%a8%d8%b1-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 141217,
+          "title": "کود آمینوتاپ مایع 1 لیتری ایکس گرین آمریکا (AminoTop XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88%d8%aa%d8%a7%d9%be-%d9%85%d8%a7%db%8c%d8%b9-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-aminotop-xgreen/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140796,
+        "alt": "تصویر محصول کود مایع پتاسیم بالا NK60 ایکس گرین ۱ لیتری با نیتروژن و آمینواسید(NK60 XGreen)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع پتاسیم بالا NK60 ایکس گرین ۱ لیتری با نیتروژن و آمینواسید(NK60 XGreen)",
+        "url": "https://keshavarz20.com/product/%d8%a7%d9%86-%da%a9%d8%a7-%db%b6%db%b0-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+        "prices": {
+          "price": "1135000",
+          "regular_price": "1135000",
+          "sale_price": "1135000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 310,
+      "id": 140808,
+      "title": "کود مایع آمینواسید توربو انرژی ایکس گرین ۱ لیتری؛ ضدتنش و محرک رشد (Energy XGreen)",
+      "url": "https://keshavarz20.com/product/%d8%a7%d9%86%d8%b1%da%98%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "profile": "نهاده تغذیه گیاهی",
+      "body_word_count": 1560,
+      "short_word_count": 101,
+      "seo_title": "کود مایع آمینواسید توربو انرژی ایکس گرین ۱ لیتری؛ ضدتن | کشاورز بیست",
+      "meta_description": "کود مایع آمینواسید توربو انرژی ایکس گرین ۱ لیتری؛ ضدتنش و محرک رشد (Energy XGreen)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و…",
+      "focus_keyword": "کود مایع آمینواسید توربو انرژی ایکس گرین ۱ لیتری؛ ضدتنش و محرک رشد (Energy XGreen)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140837,
+          "title": "کود مایع فروت ست ایکس گرین ۱ لیتری؛ روی ۱۵٪ و بور ۳٪ برای گلدهی و تشکیل میوه (Fruit Set XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%d8%a8%d9%88%d8%b1%d9%88%d9%86-%d8%b2%db%8c%d9%86%da%a9-%d9%81%d8%b1%d9%88%d8%aa-%d8%b3%d9%90%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140811,
+          "title": "کود مایع آمینو روی زینک کراپ ایکس گرین ۱ لیتری با روی کمپلکس‌شده ۲۰ درصد (Zinc Crop XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%d8%b1%d9%88%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140836,
+          "title": "کود مایع آمینو کلسیم بور ایکس گرین ۱ لیتری؛ تقویت گلدهی و استحکام میوه (Amino CaBoron XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%da%a9%d9%84%d8%a8%d8%b1-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 141217,
+          "title": "کود آمینوتاپ مایع 1 لیتری ایکس گرین آمریکا (AminoTop XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88%d8%aa%d8%a7%d9%be-%d9%85%d8%a7%db%8c%d8%b9-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-aminotop-xgreen/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141996,
+        "alt": "تصویر محصول کود مایع آمینواسید توربو انرژی ایکس گرین ۱ لیتری؛ ضدتنش و محرک رشد (Energy XGreen)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع آمینواسید توربو انرژی ایکس گرین ۱ لیتری؛ ضدتنش و محرک رشد (Energy XGreen)",
+        "url": "https://keshavarz20.com/product/%d8%a7%d9%86%d8%b1%da%98%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+        "prices": {
+          "price": "2375000",
+          "regular_price": "2500000",
+          "sale_price": "2375000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 311,
+      "id": 140935,
+      "title": "کود مایع انفوریک اسید اورآز روم سطل 20 لیتری (Ureas Room)",
+      "url": "https://keshavarz20.com/product/%d8%a7%d9%86%d9%81%d9%88%d8%b1%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af-%d8%a7%d9%88%d8%b1%d8%a2%d8%b2-room-%d8%b3%d8%b7%d9%84-20-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "profile": "نهاده تخصصی کشاورزی",
+      "body_word_count": 1523,
+      "short_word_count": 97,
+      "seo_title": "کود مایع انفوریک اسید اورآز روم سطل 20 لیتری (Ureas Ro | کشاورز بیست",
+      "meta_description": "کود مایع انفوریک اسید اورآز روم سطل 20 لیتری (Ureas Room)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول ر…",
+      "focus_keyword": "کود مایع انفوریک اسید اورآز روم سطل 20 لیتری (Ureas Room)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140808,
+          "title": "کود مایع آمینواسید توربو انرژی ایکس گرین ۱ لیتری؛ ضدتنش و محرک رشد (Energy XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a7%d9%86%d8%b1%da%98%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140775,
+          "title": "کود مایع اَرِنج ایکس گرین آمریکا 1 لیتری (َArrange XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a7%d9%8e%d8%b1%d9%90%d9%86%d8%ac-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140790,
+          "title": "کود مایع پتاسیم بالا NK60 ایکس گرین ۱ لیتری با نیتروژن و آمینواسید(NK60 XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a7%d9%86-%da%a9%d8%a7-%db%b6%db%b0-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 142927,
+          "title": "کود کامل پتاس بالا 36- 12- 12 بلونا 10 کیلویی (36-12-12 BELLONA)",
+          "url": "https://keshavarz20.com/product/%d8%a7%d9%86-%d9%be%db%8c-%da%a9%d8%a7-36-12-12-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140966,
+        "alt": "تصویر محصول کود مایع انفوریک اسید اورآز روم سطل 20 لیتری (Ureas Room)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع انفوریک اسید اورآز روم سطل 20 لیتری (Ureas Room)",
+        "url": "https://keshavarz20.com/product/%d8%a7%d9%86%d9%81%d9%88%d8%b1%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af-%d8%a7%d9%88%d8%b1%d8%a2%d8%b2-room-%d8%b3%d8%b7%d9%84-20-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+        "prices": {
+          "price": "1441440",
+          "regular_price": "1441440",
+          "sale_price": "1441440",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 312,
+      "id": 140775,
+      "title": "کود مایع اَرِنج ایکس گرین آمریکا 1 لیتری (َArrange XGreen)",
+      "url": "https://keshavarz20.com/product/%d8%a7%d9%8e%d8%b1%d9%90%d9%86%d8%ac-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1523,
+      "short_word_count": 96,
+      "seo_title": "کود مایع اَرِنج ایکس گرین آمریکا 1 لیتری (َArrange XGr | کشاورز بیست",
+      "meta_description": "کود مایع اَرِنج ایکس گرین آمریکا 1 لیتری (َArrange XGreen)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول…",
+      "focus_keyword": "کود مایع اَرِنج ایکس گرین آمریکا 1 لیتری (َArrange XGreen)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140773,
+          "title": "کود مایع هایپر هیوم ایکس گرین آمریکا 5 لیتری (Hyper Hum XGreen)",
+          "url": "https://keshavarz20.com/product/mkp-0-52-34-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 142973,
+          "title": "کود 20-20-20 شنژن ( SHENZHEN) 10 کیلوگرمی",
+          "url": "https://keshavarz20.com/product/shenzhen-%da%a9%d9%88%d8%af-20-20-20-%d8%b4%d9%86%da%98%d9%86/"
+        },
+        {
+          "id": 140892,
+          "title": "کود پودری SOP 0-0-52 ایکس گرین آمریکا (Sop 0-0-52 XGreen)",
+          "url": "https://keshavarz20.com/product/sop-0-0-52-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140817,
+          "title": "کود آهن مایع ۷ درصد آلفرد ایکس گرین ۱ لیتری با نیتروژن (Alfered XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%84%d9%81%d8%b1%d8%af-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140779,
+        "alt": "تصویر محصول کود مایع اَرِنج ایکس گرین آمریکا 1 لیتری (َArrange XGreen)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع اَرِنج ایکس گرین آمریکا 1 لیتری (َArrange XGreen)",
+        "url": "https://keshavarz20.com/product/%d8%a7%d9%8e%d8%b1%d9%90%d9%86%d8%ac-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+        "prices": {
+          "price": "365000",
+          "regular_price": "365000",
+          "sale_price": "365000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 313,
+      "id": 141590,
+      "title": "تبدیل آهنی فلنچدار سایز 3*4 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%a2%d9%87%d9%86%db%8c-%d9%81%d9%84%d9%86%da%86%d8%af%d8%a7%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-4-3-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تبدیل سایز آبیاری",
+      "body_word_count": 1358,
+      "short_word_count": 103,
+      "seo_title": "خرید تبدیل آهنی فلنچدار سایز 3*4 اینچ | کشاورز بیست",
+      "meta_description": "تبدیل آهنی فلنچدار سایز 3*4 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "تبدیل آهنی فلنچدار سایز 3*4 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 141591,
+          "title": "تبدیل آهنی فلنچدار سایز 5*6 اینچ",
+          "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%a2%d9%87%d9%86%db%8c-%d9%81%d9%84%d9%86%da%86%d8%af%d8%a7%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-5-6-%d8%a7%db%8c%d9%86%da%86/"
+        },
+        {
+          "id": 141592,
+          "title": "تبدیل آهنی فلنچدار سایز 4*5 اینچ",
+          "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%a2%d9%87%d9%86%db%8c-%d9%81%d9%84%d9%86%da%86%d8%af%d8%a7%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-5-%d8%a7%db%8c%d9%86%da%86/"
+        },
+        {
+          "id": 140775,
+          "title": "کود مایع اَرِنج ایکس گرین آمریکا 1 لیتری (َArrange XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a7%d9%8e%d8%b1%d9%90%d9%86%d8%ac-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140935,
+          "title": "کود مایع انفوریک اسید اورآز روم سطل 20 لیتری (Ureas Room)",
+          "url": "https://keshavarz20.com/product/%d8%a7%d9%86%d9%81%d9%88%d8%b1%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af-%d8%a7%d9%88%d8%b1%d8%a2%d8%b2-room-%d8%b3%d8%b7%d9%84-20-%d9%84%db%8c%d8%aa%d8%b1%db%8c/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141593,
+        "alt": "نمای محصول تبدیل آهنی فلنچدار سایز 3*4 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "تبدیل آهنی فلنچدار سایز 3*4 اینچ",
+        "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%a2%d9%87%d9%86%db%8c-%d9%81%d9%84%d9%86%da%86%d8%af%d8%a7%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-4-3-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "700000",
+          "regular_price": "700000",
+          "sale_price": "700000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 314,
+      "id": 141591,
+      "title": "تبدیل آهنی فلنچدار سایز 5*6 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%a2%d9%87%d9%86%db%8c-%d9%81%d9%84%d9%86%da%86%d8%af%d8%a7%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-5-6-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تبدیل سایز آبیاری",
+      "body_word_count": 1362,
+      "short_word_count": 103,
+      "seo_title": "خرید تبدیل آهنی فلنچدار سایز 5*6 اینچ | کشاورز بیست",
+      "meta_description": "تبدیل آهنی فلنچدار سایز 5*6 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "تبدیل آهنی فلنچدار سایز 5*6 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 141590,
+          "title": "تبدیل آهنی فلنچدار سایز 3*4 اینچ",
+          "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%a2%d9%87%d9%86%db%8c-%d9%81%d9%84%d9%86%da%86%d8%af%d8%a7%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-4-3-%d8%a7%db%8c%d9%86%da%86/"
+        },
+        {
+          "id": 141592,
+          "title": "تبدیل آهنی فلنچدار سایز 4*5 اینچ",
+          "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%a2%d9%87%d9%86%db%8c-%d9%81%d9%84%d9%86%da%86%d8%af%d8%a7%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-5-%d8%a7%db%8c%d9%86%da%86/"
+        },
+        {
+          "id": 140775,
+          "title": "کود مایع اَرِنج ایکس گرین آمریکا 1 لیتری (َArrange XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a7%d9%8e%d8%b1%d9%90%d9%86%d8%ac-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140840,
+          "title": "کود مایع جت ایکس گرین ۱ لیتری؛ نیتروژن ۴۰٪ برای رشد رویشی سریع (Jet XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%ac%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141595,
+        "alt": "نمای محصول تبدیل آهنی فلنچدار سایز 5*6 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "تبدیل آهنی فلنچدار سایز 5*6 اینچ",
+        "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%a2%d9%87%d9%86%db%8c-%d9%81%d9%84%d9%86%da%86%d8%af%d8%a7%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-5-6-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "950000",
+          "regular_price": "950000",
+          "sale_price": "950000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 315,
+      "id": 141592,
+      "title": "تبدیل آهنی فلنچدار سایز 4*5 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%a2%d9%87%d9%86%db%8c-%d9%81%d9%84%d9%86%da%86%d8%af%d8%a7%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-5-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تبدیل سایز آبیاری",
+      "body_word_count": 1363,
+      "short_word_count": 103,
+      "seo_title": "خرید تبدیل آهنی فلنچدار سایز 4*5 اینچ | کشاورز بیست",
+      "meta_description": "تبدیل آهنی فلنچدار سایز 4*5 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "تبدیل آهنی فلنچدار سایز 4*5 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 141590,
+          "title": "تبدیل آهنی فلنچدار سایز 3*4 اینچ",
+          "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%a2%d9%87%d9%86%db%8c-%d9%81%d9%84%d9%86%da%86%d8%af%d8%a7%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-4-3-%d8%a7%db%8c%d9%86%da%86/"
+        },
+        {
+          "id": 141591,
+          "title": "تبدیل آهنی فلنچدار سایز 5*6 اینچ",
+          "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%a2%d9%87%d9%86%db%8c-%d9%81%d9%84%d9%86%da%86%d8%af%d8%a7%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-5-6-%d8%a7%db%8c%d9%86%da%86/"
+        },
+        {
+          "id": 140840,
+          "title": "کود مایع جت ایکس گرین ۱ لیتری؛ نیتروژن ۴۰٪ برای رشد رویشی سریع (Jet XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%ac%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140748,
+          "title": "کود مایع نیتروژن بالا جت گلد ۱ لیتری (Jet Gold XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%ac%d8%aa-%da%af%d9%84%d8%af-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141594,
+        "alt": "نمای محصول تبدیل آهنی فلنچدار سایز 4*5 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "تبدیل آهنی فلنچدار سایز 4*5 اینچ",
+        "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%a2%d9%87%d9%86%db%8c-%d9%81%d9%84%d9%86%da%86%d8%af%d8%a7%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-5-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "800000",
+          "regular_price": "800000",
+          "sale_price": "800000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 316,
+      "id": 140840,
+      "title": "کود مایع جت ایکس گرین ۱ لیتری؛ نیتروژن ۴۰٪ برای رشد رویشی سریع (Jet XGreen)",
+      "url": "https://keshavarz20.com/product/%d8%ac%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1543,
+      "short_word_count": 101,
+      "seo_title": "کود مایع جت ایکس گرین ۱ لیتری؛ نیتروژن ۴۰٪ برای رشد رو | کشاورز بیست",
+      "meta_description": "کود مایع جت ایکس گرین ۱ لیتری؛ نیتروژن ۴۰٪ برای رشد رویشی سریع (Jet XGreen)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مص…",
+      "focus_keyword": "کود مایع جت ایکس گرین ۱ لیتری؛ نیتروژن ۴۰٪ برای رشد رویشی سریع (Jet XGreen)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140773,
+          "title": "کود مایع هایپر هیوم ایکس گرین آمریکا 5 لیتری (Hyper Hum XGreen)",
+          "url": "https://keshavarz20.com/product/mkp-0-52-34-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 142973,
+          "title": "کود 20-20-20 شنژن ( SHENZHEN) 10 کیلوگرمی",
+          "url": "https://keshavarz20.com/product/shenzhen-%da%a9%d9%88%d8%af-20-20-20-%d8%b4%d9%86%da%98%d9%86/"
+        },
+        {
+          "id": 140892,
+          "title": "کود پودری SOP 0-0-52 ایکس گرین آمریکا (Sop 0-0-52 XGreen)",
+          "url": "https://keshavarz20.com/product/sop-0-0-52-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140817,
+          "title": "کود آهن مایع ۷ درصد آلفرد ایکس گرین ۱ لیتری با نیتروژن (Alfered XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%84%d9%81%d8%b1%d8%af-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141864,
+        "alt": "تصویر محصول کود مایع جت ایکس گرین ۱ لیتری؛ نیتروژن ۴۰٪ برای رشد رویشی سریع (Jet XGreen)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع جت ایکس گرین ۱ لیتری؛ نیتروژن ۴۰٪ برای رشد رویشی سریع (Jet XGreen)",
+        "url": "https://keshavarz20.com/product/%d8%ac%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+        "prices": {
+          "price": "555000",
+          "regular_price": "555000",
+          "sale_price": "555000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 317,
+      "id": 140748,
+      "title": "کود مایع نیتروژن بالا جت گلد ۱ لیتری (Jet Gold XGreen)",
+      "url": "https://keshavarz20.com/product/%d8%ac%d8%aa-%da%af%d9%84%d8%af-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1523,
+      "short_word_count": 97,
+      "seo_title": "کود مایع نیتروژن بالا جت گلد ۱ لیتری (Jet Gold XGreen) | کشاورز بیست",
+      "meta_description": "کود مایع نیتروژن بالا جت گلد ۱ لیتری (Jet Gold XGreen)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را د…",
+      "focus_keyword": "کود مایع نیتروژن بالا جت گلد ۱ لیتری (Jet Gold XGreen)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140773,
+          "title": "کود مایع هایپر هیوم ایکس گرین آمریکا 5 لیتری (Hyper Hum XGreen)",
+          "url": "https://keshavarz20.com/product/mkp-0-52-34-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 142973,
+          "title": "کود 20-20-20 شنژن ( SHENZHEN) 10 کیلوگرمی",
+          "url": "https://keshavarz20.com/product/shenzhen-%da%a9%d9%88%d8%af-20-20-20-%d8%b4%d9%86%da%98%d9%86/"
+        },
+        {
+          "id": 140892,
+          "title": "کود پودری SOP 0-0-52 ایکس گرین آمریکا (Sop 0-0-52 XGreen)",
+          "url": "https://keshavarz20.com/product/sop-0-0-52-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140817,
+          "title": "کود آهن مایع ۷ درصد آلفرد ایکس گرین ۱ لیتری با نیتروژن (Alfered XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%84%d9%81%d8%b1%d8%af-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140753,
+        "alt": "تصویر محصول کود مایع نیتروژن بالا جت گلد ۱ لیتری (Jet Gold XGreen)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع نیتروژن بالا جت گلد ۱ لیتری (Jet Gold XGreen)",
+        "url": "https://keshavarz20.com/product/%d8%ac%d8%aa-%da%af%d9%84%d8%af-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+        "prices": {
+          "price": "1080000",
+          "regular_price": "1080000",
+          "sale_price": "1080000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 318,
+      "id": 140766,
+      "title": "صابون کشاورزی و کمک‌محلول‌پاش دوئل ۲۵۰ سی‌سی (Duel XGreen)",
+      "url": "https://keshavarz20.com/product/%d8%af%d9%88%d8%a6%d9%84-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "profile": "نهاده تغذیه گیاهی",
+      "body_word_count": 1535,
+      "short_word_count": 98,
+      "seo_title": "صابون کشاورزی و کمک‌محلول‌پاش دوئل ۲۵۰ سی‌سی (Duel XGr | کشاورز بیست",
+      "meta_description": "صابون کشاورزی و کمک‌محلول‌پاش دوئل ۲۵۰ سی‌سی (Duel XGreen)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول…",
+      "focus_keyword": "صابون کشاورزی و کمک‌محلول‌پاش دوئل ۲۵۰ سی‌سی (Duel XGreen)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140837,
+          "title": "کود مایع فروت ست ایکس گرین ۱ لیتری؛ روی ۱۵٪ و بور ۳٪ برای گلدهی و تشکیل میوه (Fruit Set XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%d8%a8%d9%88%d8%b1%d9%88%d9%86-%d8%b2%db%8c%d9%86%da%a9-%d9%81%d8%b1%d9%88%d8%aa-%d8%b3%d9%90%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140811,
+          "title": "کود مایع آمینو روی زینک کراپ ایکس گرین ۱ لیتری با روی کمپلکس‌شده ۲۰ درصد (Zinc Crop XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%d8%b1%d9%88%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140836,
+          "title": "کود مایع آمینو کلسیم بور ایکس گرین ۱ لیتری؛ تقویت گلدهی و استحکام میوه (Amino CaBoron XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88-%da%a9%d9%84%d8%a8%d8%b1-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 141217,
+          "title": "کود آمینوتاپ مایع 1 لیتری ایکس گرین آمریکا (AminoTop XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%85%db%8c%d9%86%d9%88%d8%aa%d8%a7%d9%be-%d9%85%d8%a7%db%8c%d8%b9-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-aminotop-xgreen/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140770,
+        "alt": "تصویر محصول صابون کشاورزی و کمک‌محلول‌پاش دوئل ۲۵۰ سی‌سی (Duel XGreen)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "صابون کشاورزی و کمک‌محلول‌پاش دوئل ۲۵۰ سی‌سی (Duel XGreen)",
+        "url": "https://keshavarz20.com/product/%d8%af%d9%88%d8%a6%d9%84-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+        "prices": {
+          "price": "210000",
+          "regular_price": "210000",
+          "sale_price": "210000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 319,
+      "id": 141199,
+      "title": "سر شلنگی فلزی سایز 2.1/2 اینچ (75 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%84%d9%86%da%af%db%8c-%d9%81%d9%84%d8%b2%db%8c-%d8%a2%d9%87%d9%86%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-2-1-2-%d8%a7%db%8c%d9%86%da%86-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1419,
+      "short_word_count": 119,
+      "seo_title": "خرید سر شلنگی فلزی سایز 2.1/2 اینچ (75 میلیمتر) | کشاورز بیست",
+      "meta_description": "سر شلنگی فلزی سایز 2.1/2 اینچ (75 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست…",
+      "focus_keyword": "سر شلنگی فلزی سایز 2.1/2 اینچ (75 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141499,
+        "alt": "نمای محصول سر شلنگی فلزی سایز 2.1/2 اینچ (75 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سر شلنگی فلزی سایز 2.1/2 اینچ (75 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%84%d9%86%da%af%db%8c-%d9%81%d9%84%d8%b2%db%8c-%d8%a2%d9%87%d9%86%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-2-1-2-%d8%a7%db%8c%d9%86%da%86-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "350000",
+          "regular_price": "350000",
+          "sale_price": "350000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 320,
+      "id": 141201,
+      "title": "سر شلنگی فلزی سایز 5 اینچ (125 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%84%d9%86%da%af%db%8c-%d9%81%d9%84%d8%b2%db%8c-%d8%a2%d9%87%d9%86%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-5-%d8%a7%db%8c%d9%86%da%86-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1407,
+      "short_word_count": 117,
+      "seo_title": "خرید سر شلنگی فلزی سایز 5 اینچ (125 میلیمتر) | کشاورز بیست",
+      "meta_description": "سر شلنگی فلزی سایز 5 اینچ (125 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بر…",
+      "focus_keyword": "سر شلنگی فلزی سایز 5 اینچ (125 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141500,
+        "alt": "نمای محصول سر شلنگی فلزی سایز 5 اینچ (125 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سر شلنگی فلزی سایز 5 اینچ (125 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%84%d9%86%da%af%db%8c-%d9%81%d9%84%d8%b2%db%8c-%d8%a2%d9%87%d9%86%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-5-%d8%a7%db%8c%d9%86%da%86-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "1100000",
+          "regular_price": "1100000",
+          "sale_price": "1100000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 321,
+      "id": 141202,
+      "title": "سر شلنگی فلزی سایز 6 اینچ (160 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%84%d9%86%da%af%db%8c-%d9%81%d9%84%d8%b2%db%8c-%d8%a2%d9%87%d9%86%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-6-%d8%a7%db%8c%d9%86%da%86-160-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1403,
+      "short_word_count": 117,
+      "seo_title": "خرید سر شلنگی فلزی سایز 6 اینچ (160 میلیمتر) | کشاورز بیست",
+      "meta_description": "سر شلنگی فلزی سایز 6 اینچ (160 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بر…",
+      "focus_keyword": "سر شلنگی فلزی سایز 6 اینچ (160 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141501,
+        "alt": "نمای محصول سر شلنگی فلزی سایز 6 اینچ (160 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سر شلنگی فلزی سایز 6 اینچ (160 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%b3%d8%b1-%d8%b4%d9%84%d9%86%da%af%db%8c-%d9%81%d9%84%d8%b2%db%8c-%d8%a2%d9%87%d9%86%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-6-%d8%a7%db%8c%d9%86%da%86-160-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "1400000",
+          "regular_price": "1400000",
+          "sale_price": "1400000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 322,
+      "id": 141525,
+      "title": "سوپاپ آهنی 2 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%88%d9%be%d8%a7%d9%be-%d8%a2%d9%87%d9%86%db%8c-2-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1379,
+      "short_word_count": 113,
+      "seo_title": "خرید سوپاپ آهنی 2 اینچ | کشاورز بیست",
+      "meta_description": "سوپاپ آهنی 2 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "سوپاپ آهنی 2 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141575,
+        "alt": "نمای محصول سوپاپ آهنی 2 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سوپاپ آهنی 2 اینچ",
+        "url": "https://keshavarz20.com/product/%d8%b3%d9%88%d9%be%d8%a7%d9%be-%d8%a2%d9%87%d9%86%db%8c-2-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "1100000",
+          "regular_price": "1100000",
+          "sale_price": "1100000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 323,
+      "id": 141526,
+      "title": "سوپاپ آهنی 3 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%88%d9%be%d8%a7%d9%be-%d8%a2%d9%87%d9%86%db%8c-3-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1379,
+      "short_word_count": 113,
+      "seo_title": "خرید سوپاپ آهنی 3 اینچ | کشاورز بیست",
+      "meta_description": "سوپاپ آهنی 3 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "سوپاپ آهنی 3 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141576,
+        "alt": "نمای محصول سوپاپ آهنی 3 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سوپاپ آهنی 3 اینچ",
+        "url": "https://keshavarz20.com/product/%d8%b3%d9%88%d9%be%d8%a7%d9%be-%d8%a2%d9%87%d9%86%db%8c-3-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "1400000",
+          "regular_price": "1400000",
+          "sale_price": "1400000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 324,
+      "id": 141529,
+      "title": "سوپاپ آهنی 6 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%88%d9%be%d8%a7%d9%be-%d8%a2%d9%87%d9%86%db%8c-6-%d8%a7%db%8c%d9%86%da%86/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1379,
+      "short_word_count": 113,
+      "seo_title": "خرید سوپاپ آهنی 6 اینچ | کشاورز بیست",
+      "meta_description": "سوپاپ آهنی 6 اینچ؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "سوپاپ آهنی 6 اینچ",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140605,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2125mm/"
+        },
+        {
+          "id": 140602,
+          "title": "کمربند پلیمری 125 × 2 اینچ",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-2125mm/"
+        },
+        {
+          "id": 140613,
+          "title": "کمربند پلیمری آبافرین “2*90mm",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm-2/"
+        },
+        {
+          "id": 135066,
+          "title": "کمربند پلی‌اتیلن ۹۰ × ۲½ اینچ | انشعاب لوله ۷۵ میلی‌متر",
+          "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-290mm/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141579,
+        "alt": "نمای محصول سوپاپ آهنی 6 اینچ",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سوپاپ آهنی 6 اینچ",
+        "url": "https://keshavarz20.com/product/%d8%b3%d9%88%d9%be%d8%a7%d9%be-%d8%a2%d9%87%d9%86%db%8c-6-%d8%a7%db%8c%d9%86%da%86/",
+        "prices": {
+          "price": "2900000",
+          "regular_price": "2900000",
+          "sale_price": "2900000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 325,
+      "id": 140933,
+      "title": "کود مایع سیلیگارد روم هلند 1 لیتری (SiliGuard Room)",
+      "url": "https://keshavarz20.com/product/%d8%b3%db%8c%d9%84%db%8c%da%af%d8%a7%d8%b1%d8%af-room-%d9%82%d9%88%d8%b7%db%8c-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1511,
+      "short_word_count": 95,
+      "seo_title": "کود مایع سیلیگارد روم هلند 1 لیتری (SiliGuard Room) | کشاورز بیست",
+      "meta_description": "کود مایع سیلیگارد روم هلند 1 لیتری (SiliGuard Room)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخصات محصول را در ک…",
+      "focus_keyword": "کود مایع سیلیگارد روم هلند 1 لیتری (SiliGuard Room)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140773,
+          "title": "کود مایع هایپر هیوم ایکس گرین آمریکا 5 لیتری (Hyper Hum XGreen)",
+          "url": "https://keshavarz20.com/product/mkp-0-52-34-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 142973,
+          "title": "کود 20-20-20 شنژن ( SHENZHEN) 10 کیلوگرمی",
+          "url": "https://keshavarz20.com/product/shenzhen-%da%a9%d9%88%d8%af-20-20-20-%d8%b4%d9%86%da%98%d9%86/"
+        },
+        {
+          "id": 140892,
+          "title": "کود پودری SOP 0-0-52 ایکس گرین آمریکا (Sop 0-0-52 XGreen)",
+          "url": "https://keshavarz20.com/product/sop-0-0-52-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        },
+        {
+          "id": 140817,
+          "title": "کود آهن مایع ۷ درصد آلفرد ایکس گرین ۱ لیتری با نیتروژن (Alfered XGreen)",
+          "url": "https://keshavarz20.com/product/%d8%a2%d9%84%d9%81%d8%b1%d8%af-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140969,
+        "alt": "تصویر محصول کود مایع سیلیگارد روم هلند 1 لیتری (SiliGuard Room)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع سیلیگارد روم هلند 1 لیتری (SiliGuard Room)",
+        "url": "https://keshavarz20.com/product/%d8%b3%db%8c%d9%84%db%8c%da%af%d8%a7%d8%b1%d8%af-room-%d9%82%d9%88%d8%b7%db%8c-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+        "prices": {
+          "price": "541464",
+          "regular_price": "541464",
+          "sale_price": "541464",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    }
+  ]
+}
