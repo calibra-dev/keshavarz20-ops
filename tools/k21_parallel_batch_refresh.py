@@ -9,6 +9,11 @@ from pathlib import Path
 # Python places `tools/` itself on sys.path. Import sibling helpers directly.
 import priority72_121_refresh_builder as b
 import resolve_priority_product_catalog as r
+import k21_agri_input_patch as agri_patch
+
+# Keep the proven equipment builder unchanged while installing a dedicated
+# agronomic-input content path for fertilizer / plant-nutrition products.
+agri_patch.install_patch(b)
 
 AUDIT = os.environ.get('K20_AUDIT', 'catalog-audit-results/2026-09-02-full-published-products-fast.json')
 
@@ -37,15 +42,16 @@ def resolve_all(batch):
         title = b.norm(current['name'])
         if not title:
             raise RuntimeError(f'empty title for product {pid}')
+        categories = current.get('categories') or []
         resolved.append({
             'priority': int(spec['priority']),
             'id': int(pid),
             'url': current['url'],
             'title': title,
             'sku': current.get('sku', ''),
-            'categories': current.get('categories') or [],
+            'categories': categories,
             'image_id': current.get('image_id') or 0,
-            'profile': b.infer_profile(title),
+            'profile': b.infer_profile(title, categories),
             'facts': b.explicit_facts(title),
             'resolver_source': source,
         })
