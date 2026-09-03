@@ -1,0 +1,1365 @@
+{
+  "ok": true,
+  "requested": 50,
+  "processed": 50,
+  "passed": 50,
+  "errors": [],
+  "catalog_products_scanned": 677,
+  "cloned_for_shared_attachment": 12,
+  "updated_in_place_unique_attachment": 38,
+  "full_metadata_verified": 50,
+  "stable_alt_verified": 50,
+  "protected_fields_verified": 50,
+  "products": [
+    {
+      "priority": 222,
+      "id": 135345,
+      "title": "شیر توپی تک‌ضرب دسته فلزی ویسپار ۱ اینچ (۳۲ میلی‌متر)",
+      "url": "https://keshavarz20.com/product/%d8%b4%db%8c%d8%b1%d8%aa%d9%88%d9%be%db%8c-%d8%aa%da%a9-%d8%b6%d8%b1%d8%a8-%d8%af%d8%b3%d8%aa%d9%87-%d9%81%d9%84%d8%b2%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-1-%d8%a7%db%8c%d9%86%da%86-32-%d9%85/",
+      "original_attachment": 141067,
+      "final_attachment": 141067,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول شیر توپی تک‌ضرب دسته فلزی ویسپار ۱ اینچ (۳۲ میلی‌متر)",
+        "title": "شیر توپی تک‌ضرب دسته فلزی ویسپار ۱ اینچ (۳۲ میلی‌متر)",
+        "caption": "تصویر محصول شیر توپی تک‌ضرب دسته فلزی ویسپار ۱ اینچ (۳۲ میلی‌متر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول شیر توپی تک‌ضرب دسته فلزی ویسپار ۱ اینچ (۳۲ میلی‌متر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 223,
+      "id": 135351,
+      "title": "شیر توپی تک‌ضرب دسته فلزی ویسپار ۲ و ۱/۲ اینچ (۷۵ میلی‌متر)",
+      "url": "https://keshavarz20.com/product/%d8%b4%db%8c%d8%b1%d8%aa%d9%88%d9%be%db%8c-%d8%aa%da%a9-%d8%b6%d8%b1%d8%a8-%d8%af%d8%b3%d8%aa%d9%87-%d9%81%d9%84%d8%b2%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-2-1-2-%d8%a7%db%8c%d9%86%da%86-75/",
+      "original_attachment": 141073,
+      "final_attachment": 141073,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول شیر توپی تک‌ضرب دسته فلزی ویسپار ۲ و ۱/۲ اینچ (۷۵ میلی‌متر)",
+        "title": "شیر توپی تک‌ضرب دسته فلزی ویسپار ۲ و ۱/۲ اینچ (۷۵ میلی‌متر)",
+        "caption": "تصویر محصول شیر توپی تک‌ضرب دسته فلزی ویسپار ۲ و ۱/۲ اینچ (۷۵ میلی‌متر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول شیر توپی تک‌ضرب دسته فلزی ویسپار ۲ و ۱/۲ اینچ (۷۵ میلی‌متر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 224,
+      "id": 140654,
+      "title": "شیر توپی تک‌ضرب دسته فلزی ویسپار ۳/۴ اینچ (۲۵ میلی‌متر)",
+      "url": "https://keshavarz20.com/product/%d8%b4%db%8c%d8%b1%d8%aa%d9%88%d9%be%db%8c-%d8%aa%da%a9-%d8%b6%d8%b1%d8%a8-%d8%af%d8%b3%d8%aa%d9%87-%d9%81%d9%84%d8%b2%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-3-4-%d8%a7%db%8c%d9%86%da%86-25/",
+      "original_attachment": 141065,
+      "final_attachment": 141065,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول شیر توپی تک‌ضرب دسته فلزی ویسپار ۳/۴ اینچ (۲۵ میلی‌متر)",
+        "title": "شیر توپی تک‌ضرب دسته فلزی ویسپار ۳/۴ اینچ (۲۵ میلی‌متر)",
+        "caption": "تصویر محصول شیر توپی تک‌ضرب دسته فلزی ویسپار ۳/۴ اینچ (۲۵ میلی‌متر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول شیر توپی تک‌ضرب دسته فلزی ویسپار ۳/۴ اینچ (۲۵ میلی‌متر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 225,
+      "id": 135327,
+      "title": "شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱ و ۱/۲ اینچ (۵۰ میلی‌متر)",
+      "url": "https://keshavarz20.com/product/%d8%b4%db%8c%d8%b1%d8%aa%d9%88%d9%be%db%8c-%d8%aa%da%a9-%d8%b6%d8%b1%d8%a8-%d8%af%d8%b3%d8%aa%d9%87-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-1-1-2-%d8%a7%db%8c%d9%86/",
+      "original_attachment": 141088,
+      "final_attachment": 141088,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱ و ۱/۲ اینچ (۵۰ میلی‌متر)",
+        "title": "شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱ و ۱/۲ اینچ (۵۰ میلی‌متر)",
+        "caption": "تصویر محصول شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱ و ۱/۲ اینچ (۵۰ میلی‌متر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱ و ۱/۲ اینچ (۵۰ میلی‌متر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 226,
+      "id": 135325,
+      "title": "شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱ و ۱/۴ اینچ (۴۰ میلی‌متر)",
+      "url": "https://keshavarz20.com/product/%d8%b4%db%8c%d8%b1%d8%aa%d9%88%d9%be%db%8c-%d8%aa%da%a9-%d8%b6%d8%b1%d8%a8-%d8%af%d8%b3%d8%aa%d9%87-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-1-1-4-%d8%a7%db%8c%d9%86/",
+      "original_attachment": 141090,
+      "final_attachment": 141090,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱ و ۱/۴ اینچ (۴۰ میلی‌متر)",
+        "title": "شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱ و ۱/۴ اینچ (۴۰ میلی‌متر)",
+        "caption": "تصویر محصول شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱ و ۱/۴ اینچ (۴۰ میلی‌متر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱ و ۱/۴ اینچ (۴۰ میلی‌متر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 227,
+      "id": 140689,
+      "title": "شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱/۲ اینچ (۲۰ میلی‌متر)",
+      "url": "https://keshavarz20.com/product/%d8%b4%db%8c%d8%b1%d8%aa%d9%88%d9%be%db%8c-%d8%aa%da%a9-%d8%b6%d8%b1%d8%a8-%d8%af%d8%b3%d8%aa%d9%87-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-1-2-%d8%a7%db%8c%d9%86/",
+      "original_attachment": 141084,
+      "final_attachment": 141084,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱/۲ اینچ (۲۰ میلی‌متر)",
+        "title": "شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱/۲ اینچ (۲۰ میلی‌متر)",
+        "caption": "تصویر محصول شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱/۲ اینچ (۲۰ میلی‌متر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱/۲ اینچ (۲۰ میلی‌متر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 228,
+      "id": 140690,
+      "title": "شیر توپی تک‌ضرب دسته پلیمری ویسپار ۳/۴ اینچ (۲۵ میلی‌متر)",
+      "url": "https://keshavarz20.com/product/%d8%b4%db%8c%d8%b1%d8%aa%d9%88%d9%be%db%8c-%d8%aa%da%a9-%d8%b6%d8%b1%d8%a8-%d8%af%d8%b3%d8%aa%d9%87-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-3-4-%d8%a7%db%8c%d9%86/",
+      "original_attachment": 141083,
+      "final_attachment": 141083,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول شیر توپی تک‌ضرب دسته پلیمری ویسپار ۳/۴ اینچ (۲۵ میلی‌متر)",
+        "title": "شیر توپی تک‌ضرب دسته پلیمری ویسپار ۳/۴ اینچ (۲۵ میلی‌متر)",
+        "caption": "تصویر محصول شیر توپی تک‌ضرب دسته پلیمری ویسپار ۳/۴ اینچ (۲۵ میلی‌متر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول شیر توپی تک‌ضرب دسته پلیمری ویسپار ۳/۴ اینچ (۲۵ میلی‌متر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 229,
+      "id": 140660,
+      "title": "شیر توپی تک‌ضرب دسته پلیمری ویسپار ۳ اینچ (۹۰ میلی‌متر)",
+      "url": "https://keshavarz20.com/product/%d8%b4%db%8c%d8%b1%d8%aa%d9%88%d9%be%db%8c-%d8%aa%da%a9-%d8%b6%d8%b1%d8%a8-%d8%af%d8%b3%d8%aa%d9%87-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-3-%d8%a7%db%8c%d9%86-2/",
+      "original_attachment": 141085,
+      "final_attachment": 141085,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول شیر توپی تک‌ضرب دسته پلیمری ویسپار ۳ اینچ (۹۰ میلی‌متر)",
+        "title": "شیر توپی تک‌ضرب دسته پلیمری ویسپار ۳ اینچ (۹۰ میلی‌متر)",
+        "caption": "تصویر محصول شیر توپی تک‌ضرب دسته پلیمری ویسپار ۳ اینچ (۹۰ میلی‌متر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول شیر توپی تک‌ضرب دسته پلیمری ویسپار ۳ اینچ (۹۰ میلی‌متر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 230,
+      "id": 141711,
+      "title": "فلنج دنده ای آهنی 4 اینچ",
+      "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%d8%ac-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d8%a2%d9%87%d9%86%db%8c-4-%d8%a7%db%8c%d9%86%da%86/",
+      "original_attachment": 141716,
+      "final_attachment": 141716,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول فلنج دنده ای آهنی 4 اینچ",
+        "title": "فلنج دنده ای آهنی 4 اینچ",
+        "caption": "تصویر محصول فلنج دنده ای آهنی 4 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول فلنج دنده ای آهنی 4 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 231,
+      "id": 141713,
+      "title": "فلنج دنده ای آهنی 5 اینچ",
+      "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%d8%ac-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d8%a2%d9%87%d9%86%db%8c-5-%d8%a7%db%8c%d9%86%da%86/",
+      "original_attachment": 141715,
+      "final_attachment": 141715,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول فلنج دنده ای آهنی 5 اینچ",
+        "title": "فلنج دنده ای آهنی 5 اینچ",
+        "caption": "تصویر محصول فلنج دنده ای آهنی 5 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول فلنج دنده ای آهنی 5 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 232,
+      "id": 141712,
+      "title": "فلنج دنده ای آهنی 6 اینچ",
+      "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%d8%ac-%d8%af%d9%86%d8%af%d9%87-%d8%a7%db%8c-%d8%a2%d9%87%d9%86%db%8c-6-%d8%a7%db%8c%d9%86%da%86/",
+      "original_attachment": 141714,
+      "final_attachment": 141714,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول فلنج دنده ای آهنی 6 اینچ",
+        "title": "فلنج دنده ای آهنی 6 اینچ",
+        "caption": "تصویر محصول فلنج دنده ای آهنی 6 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول فلنج دنده ای آهنی 6 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 233,
+      "id": 135249,
+      "title": "شیر توپی دو سر نر آبافرین 2 اینچ (63 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d9%84%d9%88%d8%a7%d8%b2%d9%85-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-%d9%85%d8%af%d9%84-%d8%af%d8%b3%d8%aa%d9%87-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-4-2/",
+      "original_attachment": 139311,
+      "final_attachment": 139311,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول شیر توپی دو سر نر آبافرین 2 اینچ (63 میلیمتر)",
+        "title": "شیر توپی دو سر نر آبافرین 2 اینچ (63 میلیمتر)",
+        "caption": "تصویر محصول شیر توپی دو سر نر آبافرین 2 اینچ (63 میلیمتر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول شیر توپی دو سر نر آبافرین 2 اینچ (63 میلیمتر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 234,
+      "id": 141585,
+      "title": "لوله نخدار ۶.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+      "url": "https://keshavarz20.com/product/%d9%84%d9%88%d9%84%d9%87-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a2%d8%b3%d8%a7%db%8c%d8%b4-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-5-%d9%84%d8%a7%db%8c%d9%87-%d9%86%d8%ae-%d8%af-2/",
+      "original_attachment": 141598,
+      "final_attachment": 141598,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول لوله نخدار ۶.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+        "title": "لوله نخدار ۶.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+        "caption": "تصویر محصول لوله نخدار ۶.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول لوله نخدار ۶.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 235,
+      "id": 135321,
+      "title": "لوله نخدار ۶ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+      "url": "https://keshavarz20.com/product/%d9%84%d9%88%d9%84%d9%87-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a2%d8%b3%d8%a7%db%8c%d8%b4-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d9%85%d8%af%d9%84-%d9%86%d8%ae-%d8%af%d8%a7-10/",
+      "original_attachment": 140687,
+      "final_attachment": 140687,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول لوله نخدار ۶ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+        "title": "لوله نخدار ۶ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+        "caption": "تصویر محصول لوله نخدار ۶ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول لوله نخدار ۶ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 236,
+      "id": 135309,
+      "title": "لوله نخدار ۲ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+      "url": "https://keshavarz20.com/product/%d9%84%d9%88%d9%84%d9%87-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a2%d8%b3%d8%a7%db%8c%d8%b4-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d9%85%d8%af%d9%84-%d9%86%d8%ae-%d8%af%d8%a7%d8%b1-2/",
+      "original_attachment": 140679,
+      "final_attachment": 140679,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول لوله نخدار ۲ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+        "title": "لوله نخدار ۲ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+        "caption": "تصویر محصول لوله نخدار ۲ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول لوله نخدار ۲ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 237,
+      "id": 135311,
+      "title": "لوله نخدار ۲.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+      "url": "https://keshavarz20.com/product/%d9%84%d9%88%d9%84%d9%87-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a2%d8%b3%d8%a7%db%8c%d8%b4-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d9%85%d8%af%d9%84-%d9%86%d8%ae-%d8%af%d8%a7%d8%b1-3/",
+      "original_attachment": 140680,
+      "final_attachment": 140680,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول لوله نخدار ۲.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+        "title": "لوله نخدار ۲.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+        "caption": "تصویر محصول لوله نخدار ۲.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول لوله نخدار ۲.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 238,
+      "id": 135313,
+      "title": "لوله نخدار ۳.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+      "url": "https://keshavarz20.com/product/%d9%84%d9%88%d9%84%d9%87-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a2%d8%b3%d8%a7%db%8c%d8%b4-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d9%85%d8%af%d9%84-%d9%86%d8%ae-%d8%af%d8%a7%d8%b1-4/",
+      "original_attachment": 140682,
+      "final_attachment": 140682,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول لوله نخدار ۳.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+        "title": "لوله نخدار ۳.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+        "caption": "تصویر محصول لوله نخدار ۳.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول لوله نخدار ۳.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 239,
+      "id": 135485,
+      "title": "لوله نخدار ۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+      "url": "https://keshavarz20.com/product/%d9%84%d9%88%d9%84%d9%87-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a2%d8%b3%d8%a7%db%8c%d8%b4-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d9%85%d8%af%d9%84-%d9%86%d8%ae-%d8%af%d8%a7%d8%b1-5/",
+      "original_attachment": 140685,
+      "final_attachment": 140685,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول لوله نخدار ۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+        "title": "لوله نخدار ۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+        "caption": "تصویر محصول لوله نخدار ۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول لوله نخدار ۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 240,
+      "id": 135315,
+      "title": "لوله نخدار ۴ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+      "url": "https://keshavarz20.com/product/%d9%84%d9%88%d9%84%d9%87-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a2%d8%b3%d8%a7%db%8c%d8%b4-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d9%85%d8%af%d9%84-%d9%86%d8%ae-%d8%af%d8%a7%d8%b1-7/",
+      "original_attachment": 140683,
+      "final_attachment": 140683,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول لوله نخدار ۴ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+        "title": "لوله نخدار ۴ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+        "caption": "تصویر محصول لوله نخدار ۴ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول لوله نخدار ۴ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 241,
+      "id": 135319,
+      "title": "لوله نخدار ۵.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+      "url": "https://keshavarz20.com/product/%d9%84%d9%88%d9%84%d9%87-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a2%d8%b3%d8%a7%db%8c%d8%b4-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d9%85%d8%af%d9%84-%d9%86%d8%ae-%d8%af%d8%a7%d8%b1-8/",
+      "original_attachment": 140686,
+      "final_attachment": 140686,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول لوله نخدار ۵.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+        "title": "لوله نخدار ۵.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+        "caption": "تصویر محصول لوله نخدار ۵.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول لوله نخدار ۵.۵ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 242,
+      "id": 135487,
+      "title": "لوله نخدار ۳ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+      "url": "https://keshavarz20.com/product/%d9%84%d9%88%d9%84%d9%87-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d8%a2%d8%b3%d8%a7%db%8c%d8%b4-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%d9%85%d8%af%d9%84-%d9%86%d8%ae-%d8%af%d8%a7%d8%b1-9/",
+      "original_attachment": 140681,
+      "final_attachment": 140681,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول لوله نخدار ۳ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+        "title": "لوله نخدار ۳ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری",
+        "caption": "تصویر محصول لوله نخدار ۳ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول لوله نخدار ۳ اینچ آسایش آذربایجان ۵ لایه ۱۰۰ متری در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 243,
+      "id": 135213,
+      "title": "لوله پلی‌اتیلن ۱۱۰ میلی‌متر ۸ اتمسفر استاندارد ۱۰۰ متری",
+      "url": "https://keshavarz20.com/product/%d9%84%d9%88%d9%84%d9%87-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%db%b6-%d8%a7%d8%aa%d9%85%d8%b3%d9%81%d8%b1/",
+      "original_attachment": 141646,
+      "final_attachment": 141646,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول لوله پلی‌اتیلن ۱۱۰ میلی‌متر ۸ اتمسفر استاندارد ۱۰۰ متری",
+        "title": "لوله پلی‌اتیلن ۱۱۰ میلی‌متر ۸ اتمسفر استاندارد ۱۰۰ متری",
+        "caption": "تصویر محصول لوله پلی‌اتیلن ۱۱۰ میلی‌متر ۸ اتمسفر استاندارد ۱۰۰ متری در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول لوله پلی‌اتیلن ۱۱۰ میلی‌متر ۸ اتمسفر استاندارد ۱۰۰ متری در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 244,
+      "id": 135211,
+      "title": "لوله پلی‌اتیلن ۱۶ میلی‌متر استاندارد ۲۰۰ متری",
+      "url": "https://keshavarz20.com/product/%d9%84%d9%88%d9%84%d9%87-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-16-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%88%db%8c%d8%a7-%d8%b4%db%8c%d8%b1%d8%a7%d8%b2/",
+      "original_attachment": 141641,
+      "final_attachment": 141641,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول لوله پلی‌اتیلن ۱۶ میلی‌متر استاندارد ۲۰۰ متری",
+        "title": "لوله پلی‌اتیلن ۱۶ میلی‌متر استاندارد ۲۰۰ متری",
+        "caption": "تصویر محصول لوله پلی‌اتیلن ۱۶ میلی‌متر استاندارد ۲۰۰ متری در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول لوله پلی‌اتیلن ۱۶ میلی‌متر استاندارد ۲۰۰ متری در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 245,
+      "id": 141356,
+      "title": "لوله پلی‌اتیلن ۲۰ میلی‌متر ۱۲.۵ اتمسفر استاندارد ۲۰۰ متری",
+      "url": "https://keshavarz20.com/product/%d9%84%d9%88%d9%84%d9%87-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-20-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-12-5-%d8%a7%d8%aa%d9%85%d8%b3%d9%81%d8%b1-%d8%a7%d8%b3%d8%aa%d8%a7%d9%86%d8%af/",
+      "original_attachment": 141642,
+      "final_attachment": 141642,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول لوله پلی‌اتیلن ۲۰ میلی‌متر ۱۲.۵ اتمسفر استاندارد ۲۰۰ متری",
+        "title": "لوله پلی‌اتیلن ۲۰ میلی‌متر ۱۲.۵ اتمسفر استاندارد ۲۰۰ متری",
+        "caption": "تصویر محصول لوله پلی‌اتیلن ۲۰ میلی‌متر ۱۲.۵ اتمسفر استاندارد ۲۰۰ متری در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول لوله پلی‌اتیلن ۲۰ میلی‌متر ۱۲.۵ اتمسفر استاندارد ۲۰۰ متری در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 246,
+      "id": 135205,
+      "title": "لوله پلی‌اتیلن ۲۵ میلی‌متر ۱۰ اتمسفر استاندارد ۲۰۰ متری",
+      "url": "https://keshavarz20.com/product/%d9%84%d9%88%d9%84%d9%87-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-25-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-10-%d8%a7%d8%aa%d9%85%d8%b3%d9%81%d8%b1/",
+      "original_attachment": 141643,
+      "final_attachment": 141643,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول لوله پلی‌اتیلن ۲۵ میلی‌متر ۱۰ اتمسفر استاندارد ۲۰۰ متری",
+        "title": "لوله پلی‌اتیلن ۲۵ میلی‌متر ۱۰ اتمسفر استاندارد ۲۰۰ متری",
+        "caption": "تصویر محصول لوله پلی‌اتیلن ۲۵ میلی‌متر ۱۰ اتمسفر استاندارد ۲۰۰ متری در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول لوله پلی‌اتیلن ۲۵ میلی‌متر ۱۰ اتمسفر استاندارد ۲۰۰ متری در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 247,
+      "id": 135221,
+      "title": "لوله پلی اتیلن ۳۲ میلیمتر ۸ اتمسفر استاندارد ۲۰۰ متری",
+      "url": "https://keshavarz20.com/product/%d9%84%d9%88%d9%84%d9%87-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-32-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-8-%d8%a7%d8%aa%d9%85%d8%b3%d9%81%d8%b1-%d8%a7%d8%b3%d8%aa%d8%a7%d9%86%d8%af/",
+      "original_attachment": 141645,
+      "final_attachment": 141645,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول لوله پلی اتیلن ۳۲ میلیمتر ۸ اتمسفر استاندارد ۲۰۰ متری",
+        "title": "لوله پلی اتیلن ۳۲ میلیمتر ۸ اتمسفر استاندارد ۲۰۰ متری",
+        "caption": "تصویر محصول لوله پلی اتیلن ۳۲ میلیمتر ۸ اتمسفر استاندارد ۲۰۰ متری در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول لوله پلی اتیلن ۳۲ میلیمتر ۸ اتمسفر استاندارد ۲۰۰ متری در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 248,
+      "id": 135215,
+      "title": "لوله پلی‌اتیلن ۵۰ میلی‌متر ۶ اتمسفر استاندارد ۱۰۰ متری",
+      "url": "https://keshavarz20.com/product/%d9%84%d9%88%d9%84%d9%87-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-50-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%db%b6-%d8%a7%d8%aa%d9%85%d8%b3%d9%81%d8%b1/",
+      "original_attachment": 141647,
+      "final_attachment": 141647,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول لوله پلی‌اتیلن ۵۰ میلی‌متر ۶ اتمسفر استاندارد ۱۰۰ متری",
+        "title": "لوله پلی‌اتیلن ۵۰ میلی‌متر ۶ اتمسفر استاندارد ۱۰۰ متری",
+        "caption": "تصویر محصول لوله پلی‌اتیلن ۵۰ میلی‌متر ۶ اتمسفر استاندارد ۱۰۰ متری در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول لوله پلی‌اتیلن ۵۰ میلی‌متر ۶ اتمسفر استاندارد ۱۰۰ متری در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 249,
+      "id": 135217,
+      "title": "لوله پلی‌اتیلن ۶۳ میلی‌متر ۶ اتمسفر استاندارد ۱۰۰ متری",
+      "url": "https://keshavarz20.com/product/%d9%84%d9%88%d9%84%d9%87-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%db%b6-%d8%a7%d8%aa%d9%85%d8%b3%d9%81%d8%b1-%d8%a7%d8%b3%d8%aa%d8%a7%d9%86/",
+      "original_attachment": 141648,
+      "final_attachment": 141648,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول لوله پلی‌اتیلن ۶۳ میلی‌متر ۶ اتمسفر استاندارد ۱۰۰ متری",
+        "title": "لوله پلی‌اتیلن ۶۳ میلی‌متر ۶ اتمسفر استاندارد ۱۰۰ متری",
+        "caption": "تصویر محصول لوله پلی‌اتیلن ۶۳ میلی‌متر ۶ اتمسفر استاندارد ۱۰۰ متری در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول لوله پلی‌اتیلن ۶۳ میلی‌متر ۶ اتمسفر استاندارد ۱۰۰ متری در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 250,
+      "id": 135219,
+      "title": "لوله پلی‌اتیلن ۷۵ میلی‌متر ۶ اتمسفر استاندارد ۱۰۰ متری",
+      "url": "https://keshavarz20.com/product/%d9%84%d9%88%d9%84%d9%87-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%db%b6-%d8%a7%d8%aa%d9%85%d8%b3%d9%81%d8%b1-%d8%a7%d8%b3%d8%aa%d8%a7%d9%86/",
+      "original_attachment": 141649,
+      "final_attachment": 141649,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول لوله پلی‌اتیلن ۷۵ میلی‌متر ۶ اتمسفر استاندارد ۱۰۰ متری",
+        "title": "لوله پلی‌اتیلن ۷۵ میلی‌متر ۶ اتمسفر استاندارد ۱۰۰ متری",
+        "caption": "تصویر محصول لوله پلی‌اتیلن ۷۵ میلی‌متر ۶ اتمسفر استاندارد ۱۰۰ متری در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول لوله پلی‌اتیلن ۷۵ میلی‌متر ۶ اتمسفر استاندارد ۱۰۰ متری در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 251,
+      "id": 135209,
+      "title": "لوله پلی‌اتیلن ۹۰ میلی‌متر ۸ اتمسفر استاندارد ۱۰۰ متری",
+      "url": "https://keshavarz20.com/product/%d9%84%d9%88%d9%84%d9%87-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-8-%d8%a7%d8%aa%d9%85%d8%b3%d9%81%d8%b1/",
+      "original_attachment": 141644,
+      "final_attachment": 141644,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول لوله پلی‌اتیلن ۹۰ میلی‌متر ۸ اتمسفر استاندارد ۱۰۰ متری",
+        "title": "لوله پلی‌اتیلن ۹۰ میلی‌متر ۸ اتمسفر استاندارد ۱۰۰ متری",
+        "caption": "تصویر محصول لوله پلی‌اتیلن ۹۰ میلی‌متر ۸ اتمسفر استاندارد ۱۰۰ متری در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول لوله پلی‌اتیلن ۹۰ میلی‌متر ۸ اتمسفر استاندارد ۱۰۰ متری در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 252,
+      "id": 135363,
+      "title": "مته گردبر دستی سایز 16 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d9%85%d8%aa%d9%87-%d8%aa%db%8c%d9%be-%d8%af%d8%b3%d8%aa%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-16/",
+      "original_attachment": 141580,
+      "final_attachment": 141580,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول مته گردبر دستی سایز 16 میلیمتر",
+        "title": "مته گردبر دستی سایز 16 میلیمتر",
+        "caption": "تصویر محصول مته گردبر دستی سایز 16 میلیمتر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول مته گردبر دستی سایز 16 میلیمتر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 253,
+      "id": 140637,
+      "title": "مغزی u-pvc پلیمری 1.1/4 اینچ ویسپار (پایا)",
+      "url": "https://keshavarz20.com/product/%d9%85%d8%ba%d8%b2%db%8c-u-pvc-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-1-4-%d8%a7%db%8c%d9%86%da%86-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%db%8c%d8%a7/",
+      "original_attachment": 140634,
+      "final_attachment": 144131,
+      "original_global_usage_count": 5,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول مغزی u-pvc پلیمری 1.1/4 اینچ ویسپار (پایا)",
+        "title": "مغزی u-pvc پلیمری 1.1/4 اینچ ویسپار (پایا)",
+        "caption": "تصویر محصول مغزی u-pvc پلیمری 1.1/4 اینچ ویسپار (پایا) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول مغزی u-pvc پلیمری 1.1/4 اینچ ویسپار (پایا) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 254,
+      "id": 140633,
+      "title": "مغزی u-pvc پلیمری 1 اینچ ویسپار (پایا)",
+      "url": "https://keshavarz20.com/product/%d9%85%d8%ba%d8%b2%db%8c-u-pvc-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-%d8%a7%db%8c%d9%86%da%86-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%db%8c%d8%a7/",
+      "original_attachment": 140634,
+      "final_attachment": 144132,
+      "original_global_usage_count": 5,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول مغزی u-pvc پلیمری 1 اینچ ویسپار (پایا)",
+        "title": "مغزی u-pvc پلیمری 1 اینچ ویسپار (پایا)",
+        "caption": "تصویر محصول مغزی u-pvc پلیمری 1 اینچ ویسپار (پایا) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول مغزی u-pvc پلیمری 1 اینچ ویسپار (پایا) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 255,
+      "id": 140635,
+      "title": "مغزی u-pvc پلیمری 2 اینچ ویسپار (پایا)",
+      "url": "https://keshavarz20.com/product/%d9%85%d8%ba%d8%b2%db%8c-u-pvc-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-2-%d8%a7%db%8c%d9%86%da%86-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%db%8c%d8%a7/",
+      "original_attachment": 140634,
+      "final_attachment": 144133,
+      "original_global_usage_count": 5,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول مغزی u-pvc پلیمری 2 اینچ ویسپار (پایا)",
+        "title": "مغزی u-pvc پلیمری 2 اینچ ویسپار (پایا)",
+        "caption": "تصویر محصول مغزی u-pvc پلیمری 2 اینچ ویسپار (پایا) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول مغزی u-pvc پلیمری 2 اینچ ویسپار (پایا) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 256,
+      "id": 140638,
+      "title": "مغزی u-pvc پلیمری 3/4 اینچ ویسپار (پایا)",
+      "url": "https://keshavarz20.com/product/%d9%85%d8%ba%d8%b2%db%8c-u-pvc-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-3-4-%d8%a7%db%8c%d9%86%da%86-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%db%8c%d8%a7/",
+      "original_attachment": 140634,
+      "final_attachment": 144134,
+      "original_global_usage_count": 5,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول مغزی u-pvc پلیمری 3/4 اینچ ویسپار (پایا)",
+        "title": "مغزی u-pvc پلیمری 3/4 اینچ ویسپار (پایا)",
+        "caption": "تصویر محصول مغزی u-pvc پلیمری 3/4 اینچ ویسپار (پایا) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول مغزی u-pvc پلیمری 3/4 اینچ ویسپار (پایا) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 257,
+      "id": 140636,
+      "title": "مغزی u-pvc پلیمری 3 اینچ ویسپار (پایا)",
+      "url": "https://keshavarz20.com/product/%d9%85%d8%ba%d8%b2%db%8c-u-pvc-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-3-%d8%a7%db%8c%d9%86%da%86-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%db%8c%d8%a7/",
+      "original_attachment": 140634,
+      "final_attachment": 144135,
+      "original_global_usage_count": 5,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول مغزی u-pvc پلیمری 3 اینچ ویسپار (پایا)",
+        "title": "مغزی u-pvc پلیمری 3 اینچ ویسپار (پایا)",
+        "caption": "تصویر محصول مغزی u-pvc پلیمری 3 اینچ ویسپار (پایا) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول مغزی u-pvc پلیمری 3 اینچ ویسپار (پایا) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 258,
+      "id": 135233,
+      "title": "نوار تیپ آبیاری قطره‌ای ۲۰ سانتی‌متری مخصوص کشت باز",
+      "url": "https://keshavarz20.com/product/%d9%86%d9%88%d8%a7%d8%b1-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c-20-%d8%b3%d8%a7%d9%86%d8%aa%db%8c-%d9%85%d8%aa%d8%b1%db%8c/",
+      "original_attachment": 141680,
+      "final_attachment": 144137,
+      "original_global_usage_count": 3,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول نوار تیپ آبیاری قطره‌ای ۲۰ سانتی‌متری مخصوص کشت باز",
+        "title": "نوار تیپ آبیاری قطره‌ای ۲۰ سانتی‌متری مخصوص کشت باز",
+        "caption": "تصویر محصول نوار تیپ آبیاری قطره‌ای ۲۰ سانتی‌متری مخصوص کشت باز در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول نوار تیپ آبیاری قطره‌ای ۲۰ سانتی‌متری مخصوص کشت باز در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 259,
+      "id": 141677,
+      "title": "نوار تیپ آبیاری قطره‌ای ۱۰ سانتی‌متری مناسب زیر پلاستیک",
+      "url": "https://keshavarz20.com/product/%d9%86%d9%88%d8%a7%d8%b1-%d8%aa%db%8c%d9%be-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c-10-%d8%b3%d8%a7%d9%86%d8%aa%db%8c-%d9%85%d8%aa%d8%b1%db%8c-%da%a9%db%8c%d8%a7/",
+      "original_attachment": 141681,
+      "final_attachment": 141681,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول نوار تیپ آبیاری قطره‌ای ۱۰ سانتی‌متری مناسب زیر پلاستیک",
+        "title": "نوار تیپ آبیاری قطره‌ای ۱۰ سانتی‌متری مناسب زیر پلاستیک",
+        "caption": "تصویر محصول نوار تیپ آبیاری قطره‌ای ۱۰ سانتی‌متری مناسب زیر پلاستیک در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول نوار تیپ آبیاری قطره‌ای ۱۰ سانتی‌متری مناسب زیر پلاستیک در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 260,
+      "id": 141676,
+      "title": "نوار تیپ پلاک‌دار ۲۰ سانتی‌متری ۲۰۰۰ متری مناسب گلخانه",
+      "url": "https://keshavarz20.com/product/%d9%86%d9%88%d8%a7%d8%b1-%d8%aa%db%8c%d9%be-%d8%a2%d8%a8%db%8c%d8%a7%d8%b1%db%8c-%d9%82%d8%b7%d8%b1%d9%87-%d8%a7%db%8c-20-%d8%b3%d8%a7%d9%86%d8%aa%db%8c-%d9%85%d8%aa%d8%b1%db%8c-tbk/",
+      "original_attachment": 141680,
+      "final_attachment": 144138,
+      "original_global_usage_count": 3,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول نوار تیپ پلاک‌دار ۲۰ سانتی‌متری ۲۰۰۰ متری مناسب گلخانه",
+        "title": "نوار تیپ پلاک‌دار ۲۰ سانتی‌متری ۲۰۰۰ متری مناسب گلخانه",
+        "caption": "تصویر محصول نوار تیپ پلاک‌دار ۲۰ سانتی‌متری ۲۰۰۰ متری مناسب گلخانه در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول نوار تیپ پلاک‌دار ۲۰ سانتی‌متری ۲۰۰۰ متری مناسب گلخانه در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 261,
+      "id": 141687,
+      "title": "چهار راه فلنجدار مساوی آهنی 6 اینچ",
+      "url": "https://keshavarz20.com/product/%da%86%d9%87%d8%a7%d8%b1-%d8%b1%d8%a7%d9%87-%d9%81%d9%84%d9%86%d8%ac%d8%af%d8%a7%d8%b1-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d9%87%d9%86%db%8c-6-%d8%a7%db%8c%d9%86%da%86/",
+      "original_attachment": 141691,
+      "final_attachment": 141691,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول چهار راه فلنجدار مساوی آهنی 6 اینچ",
+        "title": "چهار راه فلنجدار مساوی آهنی 6 اینچ",
+        "caption": "تصویر محصول چهار راه فلنجدار مساوی آهنی 6 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول چهار راه فلنجدار مساوی آهنی 6 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 262,
+      "id": 140426,
+      "title": "چپقی رزوه ای ویسپار (پایا) 1.1/2 اینچ u-pvc",
+      "url": "https://keshavarz20.com/product/%da%86%d9%be%d9%82%db%8c-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%db%8c%d8%a7-1-1-2-%d8%a7%db%8c%d9%86%da%86-u-pvc/",
+      "original_attachment": 140428,
+      "final_attachment": 144139,
+      "original_global_usage_count": 3,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول چپقی رزوه ای ویسپار (پایا) 1.1/2 اینچ u-pvc",
+        "title": "چپقی رزوه ای ویسپار (پایا) 1.1/2 اینچ u-pvc",
+        "caption": "تصویر محصول چپقی رزوه ای ویسپار (پایا) 1.1/2 اینچ u-pvc در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول چپقی رزوه ای ویسپار (پایا) 1.1/2 اینچ u-pvc در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 263,
+      "id": 142726,
+      "title": "چپقی رزوه ای ویسپار (پایا) 1 اینچ u-pvc",
+      "url": "https://keshavarz20.com/product/%da%86%d9%be%d9%82%db%8c-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%db%8c%d8%a7-1-%d8%a7%db%8c%d9%86%da%86-u-pvc/",
+      "original_attachment": 140428,
+      "final_attachment": 144140,
+      "original_global_usage_count": 3,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول چپقی رزوه ای ویسپار (پایا) 1 اینچ u-pvc",
+        "title": "چپقی رزوه ای ویسپار (پایا) 1 اینچ u-pvc",
+        "caption": "تصویر محصول چپقی رزوه ای ویسپار (پایا) 1 اینچ u-pvc در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول چپقی رزوه ای ویسپار (پایا) 1 اینچ u-pvc در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 264,
+      "id": 140427,
+      "title": "چپقی رزوه ای ویسپار (پایا) 2 اینچ u-pvc",
+      "url": "https://keshavarz20.com/product/%da%86%d9%be%d9%82%db%8c-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1-%d9%be%d8%a7%db%8c%d8%a7-2-%d8%a7%db%8c%d9%86%da%86-u-pvc/",
+      "original_attachment": 140428,
+      "final_attachment": 144141,
+      "original_global_usage_count": 3,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول چپقی رزوه ای ویسپار (پایا) 2 اینچ u-pvc",
+        "title": "چپقی رزوه ای ویسپار (پایا) 2 اینچ u-pvc",
+        "caption": "تصویر محصول چپقی رزوه ای ویسپار (پایا) 2 اینچ u-pvc در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول چپقی رزوه ای ویسپار (پایا) 2 اینچ u-pvc در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 265,
+      "id": 140587,
+      "title": "کمربند پلی‌اتیلن ۲۵ × ۱/۲ اینچ | انشعاب لوله ۲۰ میلی‌متر",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-1-2-x-25-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87/",
+      "original_attachment": 139788,
+      "final_attachment": 139788,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کمربند پلی‌اتیلن ۲۵ × ۱/۲ اینچ | انشعاب لوله ۲۰ میلی‌متر",
+        "title": "کمربند پلی‌اتیلن ۲۵ × ۱/۲ اینچ | انشعاب لوله ۲۰ میلی‌متر",
+        "caption": "تصویر محصول کمربند پلی‌اتیلن ۲۵ × ۱/۲ اینچ | انشعاب لوله ۲۰ میلی‌متر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول کمربند پلی‌اتیلن ۲۵ × ۱/۲ اینچ | انشعاب لوله ۲۰ میلی‌متر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 266,
+      "id": 140596,
+      "title": "کمربند انشعاب پلی‌اتیلن 90 × 1/2 اینچ",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-1-2-x-90-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87/",
+      "original_attachment": 139792,
+      "final_attachment": 139792,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کمربند انشعاب پلی‌اتیلن 90 × 1/2 اینچ",
+        "title": "کمربند انشعاب پلی‌اتیلن 90 × 1/2 اینچ",
+        "caption": "تصویر محصول کمربند انشعاب پلی‌اتیلن 90 × 1/2 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول کمربند انشعاب پلی‌اتیلن 90 × 1/2 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 267,
+      "id": 135643,
+      "title": "کمربند انشعاب پلی اتیلن “1/2 × 110 آبلوله",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-16-x110-%d8%a7%d8%a8%d9%84%d9%88%d9%84%d9%87/",
+      "original_attachment": 144120,
+      "final_attachment": 144120,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کمربند انشعاب پلی اتیلن “1/2 × 110 آبلوله",
+        "title": "کمربند انشعاب پلی اتیلن “1/2 × 110 آبلوله",
+        "caption": "تصویر محصول کمربند انشعاب پلی اتیلن “1/2 × 110 آبلوله در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول کمربند انشعاب پلی اتیلن “1/2 × 110 آبلوله در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 268,
+      "id": 135195,
+      "title": "کمربند انشعاب پلی اتیلن 40 × 63 پلی رود",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-40-x-63-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af__trashed/",
+      "original_attachment": 139785,
+      "final_attachment": 139785,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کمربند انشعاب پلی اتیلن 40 × 63 پلی رود",
+        "title": "کمربند انشعاب پلی اتیلن 40 × 63 پلی رود",
+        "caption": "تصویر محصول کمربند انشعاب پلی اتیلن 40 × 63 پلی رود در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول کمربند انشعاب پلی اتیلن 40 × 63 پلی رود در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 269,
+      "id": 135201,
+      "title": "کمربند پلی‌اتیلن ۶۳ × ۶۳ میلی‌متر | انشعاب هم‌سایز لوله ۶۳",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-63-x-63/",
+      "original_attachment": 139782,
+      "final_attachment": 144142,
+      "original_global_usage_count": 2,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول کمربند پلی‌اتیلن ۶۳ × ۶۳ میلی‌متر | انشعاب هم‌سایز لوله ۶۳",
+        "title": "کمربند پلی‌اتیلن ۶۳ × ۶۳ میلی‌متر | انشعاب هم‌سایز لوله ۶۳",
+        "caption": "تصویر محصول کمربند پلی‌اتیلن ۶۳ × ۶۳ میلی‌متر | انشعاب هم‌سایز لوله ۶۳ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول کمربند پلی‌اتیلن ۶۳ × ۶۳ میلی‌متر | انشعاب هم‌سایز لوله ۶۳ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 270,
+      "id": 135203,
+      "title": "کمربند پلی‌اتیلن ۷۵ × ۲ اینچ | انشعاب لوله ۶۳ میلی‌متر",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86-63-x-75-%d8%a7%d8%a8%d9%84%d9%88%d9%84%d9%872/",
+      "original_attachment": 139781,
+      "final_attachment": 139781,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کمربند پلی‌اتیلن ۷۵ × ۲ اینچ | انشعاب لوله ۶۳ میلی‌متر",
+        "title": "کمربند پلی‌اتیلن ۷۵ × ۲ اینچ | انشعاب لوله ۶۳ میلی‌متر",
+        "caption": "تصویر محصول کمربند پلی‌اتیلن ۷۵ × ۲ اینچ | انشعاب لوله ۶۳ میلی‌متر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول کمربند پلی‌اتیلن ۷۵ × ۲ اینچ | انشعاب لوله ۶۳ میلی‌متر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 271,
+      "id": 140592,
+      "title": "کمربند پلیمری 50 × 1/2 اینچ",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-250mm/",
+      "original_attachment": 139376,
+      "final_attachment": 144143,
+      "original_global_usage_count": 2,
+      "cloned_for_conflict": true,
+      "metadata": {
+        "alt": "تصویر محصول کمربند پلیمری 50 × 1/2 اینچ",
+        "title": "کمربند پلیمری 50 × 1/2 اینچ",
+        "caption": "تصویر محصول کمربند پلیمری 50 × 1/2 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول کمربند پلیمری 50 × 1/2 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    }
+  ]
+}
