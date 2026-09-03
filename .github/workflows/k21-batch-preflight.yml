@@ -48,6 +48,7 @@ jobs:
           tools/k21_pesticide_alias_patch.py
           tools/k21_hardware_patch.py
           tools/k21_plant_material_patch.py
+          tools/k21_nursery_equipment_patch.py
           tools/priority72_121_refresh_builder.py
           tools/resolve_priority_product_catalog.py
 
