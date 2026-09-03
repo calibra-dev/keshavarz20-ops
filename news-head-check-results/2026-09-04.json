@@ -1,0 +1,28 @@
+{
+  "date": "2026-09-04",
+  "rows": [
+    {
+      "url": "https://keshavarz20.com/اخبار/",
+      "head_http": 200,
+      "head_location": "",
+      "content_type": "text/html; charset=UTF-8",
+      "server": "LiteSpeed",
+      "head_error": "",
+      "fallback_get_http": 0,
+      "fallback_get_final": "",
+      "fallback_get_error": ""
+    },
+    {
+      "url": "https://keshavarz20.com/news/",
+      "head_http": 200,
+      "head_location": "",
+      "content_type": "text/html; charset=UTF-8",
+      "server": "LiteSpeed",
+      "head_error": "",
+      "fallback_get_http": 0,
+      "fallback_get_final": "",
+      "fallback_get_error": ""
+    }
+  ],
+  "any_http_response": true
+}
