@@ -3,6 +3,7 @@ import re
 
 import k21_agri_input_patch as base_patch
 import k21_specialty_input_patch as specialty_patch
+import k21_pesticide_alias_patch as pesticide_alias_patch
 
 
 def install_patch(b):
@@ -97,8 +98,11 @@ def install_patch(b):
     b.image_copy = image_copy
     b._k21_agri_patch_v2_installed = True
 
-    # Install specialty routes last so explicit seed/pesticide title evidence wins
-    # over generic category-driven fertilizer routing. This intentionally keeps
-    # items such as irrigation bubblers on the equipment path even if a source
-    # cluster or category is mislabeled.
+    # Explicit seed/pesticide title evidence wins over generic category-driven
+    # fertilizer routing. Irrigation equipment such as bubblers therefore stays
+    # on the equipment path even when a source cluster/category is misleading.
     specialty_patch.install_patch(b)
+
+    # Recognize explicit pesticide class names that omit the literal word "سم"
+    # (for example "علف‌کش ...") without inventing any crop/dose/registration facts.
+    pesticide_alias_patch.install_patch(b)
