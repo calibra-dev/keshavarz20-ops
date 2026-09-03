@@ -1,0 +1,13 @@
+{
+  "batch_path": "priority72-121-batches/2026-09-03-p222-p271-k21.json",
+  "result_dir": "k21-fast-results/2026-09-03-p222-p271-k21",
+  "expected_start_priority": 222,
+  "expected_end_priority": 271,
+  "expected_count": 50,
+  "full_exclusion_guard": true,
+  "source": {
+    "exclude_priority72_121": "priority72-121-results/2026-09-03-p72-p121-refresh/summary.json",
+    "exclude_priority122_171": "k21-fast-results/2026-09-03-p122-p171-k21/summary.json",
+    "exclude_priority172_221": "k21-fast-results/2026-09-03-p172-p221-k21/summary.json"
+  }
+}
