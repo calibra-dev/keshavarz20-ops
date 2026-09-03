@@ -23,8 +23,7 @@ EQUIPMENT_TITLE_TERMS = (
 
 
 def norm(x):
-    return (runner.b.norm(x).lower().replace('ك', 'ک').replace('ي', 'ی').replace('ى', 'ی')
-            .replace('\u200c', ' '))
+    return (runner.b.norm(x).lower().replace('ك', 'ک').replace('ي', 'ی').replace('ى', 'ی').replace('\u200c', ' '))
 
 
 def seed_like(title):
@@ -37,6 +36,11 @@ def pesticide_like(title):
     if bool(re.search(r'(^|[\s_/])سم([\s_/]|$)', t)):
         return True
     return bool(re.search(r'(?:^|\s)(?:حشره|علف|قارچ|کنه)\s*کش(?:\s|$)', t))
+
+
+def nursery_like(categories):
+    cats = ' '.join(norm(x) for x in (categories or []))
+    return 'نشاء' in cats or 'نشا' in cats
 
 
 def main():
@@ -52,7 +56,7 @@ def main():
     errors = []
     warnings = []
     rows = []
-    counts = {'equipment': 0, 'agri_input': 0, 'seed_input': 0, 'pesticide_input': 0, 'other': 0}
+    counts = {'equipment': 0, 'agri_input': 0, 'seed_input': 0, 'pesticide_input': 0, 'plant_material': 0, 'other': 0}
 
     for item in resolved:
         title = item['title']
@@ -61,10 +65,11 @@ def main():
         categories = item.get('categories') or []
         is_seed = seed_like(title)
         is_pesticide = pesticide_like(title)
-        equipment_like = any(term in t for term in EQUIPMENT_TITLE_TERMS) and not is_seed and not is_pesticide
-        agri_like = any(term in t for term in AGRI_TITLE_TERMS) and not is_seed and not is_pesticide
+        is_nursery = nursery_like(categories)
+        equipment_like = any(term in t for term in EQUIPMENT_TITLE_TERMS) and not is_seed and not is_pesticide and not is_nursery
+        agri_like = any(term in t for term in AGRI_TITLE_TERMS) and not is_seed and not is_pesticide and not is_nursery
 
-        if family in ('agri_input', 'seed_input', 'pesticide_input'):
+        if family in ('agri_input', 'seed_input', 'pesticide_input', 'plant_material'):
             counts[family] += 1
         elif equipment_like:
             counts['equipment'] += 1
@@ -75,12 +80,14 @@ def main():
             errors.append({'priority': item['priority'], 'id': item['id'], 'type': 'seed_route_mismatch', 'title': title, 'family': family, 'categories': categories})
         if is_pesticide and family != 'pesticide_input':
             errors.append({'priority': item['priority'], 'id': item['id'], 'type': 'pesticide_route_mismatch', 'title': title, 'family': family, 'categories': categories})
-        if equipment_like and family in ('agri_input', 'seed_input', 'pesticide_input'):
+        if is_nursery and family != 'plant_material':
+            errors.append({'priority': item['priority'], 'id': item['id'], 'type': 'nursery_route_mismatch', 'title': title, 'family': family, 'categories': categories})
+        if equipment_like and family in ('agri_input', 'seed_input', 'pesticide_input', 'plant_material'):
             errors.append({'priority': item['priority'], 'id': item['id'], 'type': 'equipment_routed_as_agricultural_input', 'title': title, 'family': family, 'categories': categories})
         if agri_like and family != 'agri_input':
             errors.append({'priority': item['priority'], 'id': item['id'], 'type': 'fertilizer_route_mismatch', 'title': title, 'family': family, 'categories': categories})
 
-        recognized = is_seed or is_pesticide or equipment_like or agri_like
+        recognized = is_seed or is_pesticide or is_nursery or equipment_like or agri_like
         if not recognized:
             warnings.append({'priority': item['priority'], 'id': item['id'], 'type': 'classification_relies_on_live_category_or_generic_title', 'title': title, 'family': family, 'categories': categories})
 
@@ -88,7 +95,7 @@ def main():
             'priority': item['priority'], 'id': item['id'], 'url': item['url'], 'title': title,
             'categories': categories, 'family': family, 'profile': (item.get('profile') or {}).get('label'),
             'facts': item.get('facts') or {}, 'resolver_source': item.get('resolver_source'),
-            'evidence': {'equipment_like': equipment_like, 'agri_like': agri_like, 'seed_like': is_seed, 'pesticide_like': is_pesticide},
+            'evidence': {'equipment_like': equipment_like, 'agri_like': agri_like, 'seed_like': is_seed, 'pesticide_like': is_pesticide, 'nursery_like': is_nursery},
         })
 
     duplicate_ids = sorted({x['id'] for x in rows if sum(1 for y in rows if y['id'] == x['id']) > 1})
@@ -106,14 +113,12 @@ def main():
 
     result = {
         'ok': not errors and len(resolved) == 50,
-        'batch': os.path.basename(batch_path),
-        'requested': len(products), 'resolved': len(resolved),
+        'batch': os.path.basename(batch_path), 'requested': len(products), 'resolved': len(resolved),
         'errors': errors, 'warnings': warnings, 'resolver_diagnostics': diagnostics,
-        'route_counts': counts, 'expected_routes': expected_routes,
-        'route_counts_match': route_counts_match,
+        'route_counts': counts, 'expected_routes': expected_routes, 'route_counts_match': route_counts_match,
         'specialty_route_guard_ok': not any(e.get('type') in (
-            'seed_route_mismatch', 'pesticide_route_mismatch', 'equipment_routed_as_agricultural_input',
-            'fertilizer_route_mismatch', 'expected_route_counts_mismatch') for e in errors),
+            'seed_route_mismatch', 'pesticide_route_mismatch', 'nursery_route_mismatch',
+            'equipment_routed_as_agricultural_input', 'fertilizer_route_mismatch', 'expected_route_counts_mismatch') for e in errors),
         'duplicate_product_ids': duplicate_ids, 'products': rows,
     }
     Path(out_path).parent.mkdir(parents=True, exist_ok=True)
