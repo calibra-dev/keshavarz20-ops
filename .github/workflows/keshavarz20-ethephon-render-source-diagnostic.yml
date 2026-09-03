@@ -1,0 +1,74 @@
+name: Keshavarz20 Ethephon Render Source Diagnostic
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ethephon-render-source-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compare bridge, core REST and front-end render
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p ethephon-render-source-results
+          python3 - <<'PY'
+          import os,json,base64,urllib.request,urllib.error,re,html,hashlib
+          from pathlib import Path
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          marker='به‌روزرسانی شهریور ۱۴۰۵'; review='آخرین بازبینی محتوایی'; fresh='اتفون یک تنظیم‌کننده رشد است و پاسخ گیاه به آن'
+          def fetch(url,authn=False,method='GET',payload=None):
+              h={'User-Agent':'Mozilla/5.0 K20-Render-Source/1.0','Cache-Control':'no-cache','Pragma':'no-cache'}
+              if authn:h['Authorization']=auth
+              data=None if payload is None else json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode();
+              if data is not None:h['Content-Type']='application/json'
+              r=urllib.request.Request(url,data=data,method=method,headers=h)
+              try:
+                  with urllib.request.urlopen(r,timeout=70) as x:return x.getcode(),x.read().decode('utf-8','replace'),dict(x.headers),x.geturl()
+              except urllib.error.HTTPError as e:return e.code,e.read().decode('utf-8','replace'),dict(e.headers),url
+          bcode,bbody,_,_=fetch(base+'/wp-json/keshavarz20-ops/v2/execute',True,'POST',{'mode':'inspect','resource':'post','id':142587,'changes':{}})
+          bj=json.loads(bbody) if bbody else {}; before=bj.get('before') or {}; bridge=before.get('content') or ''; url=before.get('url') or base+'/?p=142587'
+          pcode,pbody,ph,pfinal=fetch(base+'/wp-json/wp/v2/posts/142587?_fields=id,modified,modified_gmt,link,content,excerpt')
+          try: pj=json.loads(pbody)
+          except Exception: pj={}
+          rendered=((pj.get('content') or {}).get('rendered') if isinstance(pj.get('content'),dict) else '') or ''
+          fcode,fbody,fh,ffinal=fetch(url+'?k20source=1')
+          def vis(x):
+              x=re.sub(r'<script\b[^>]*>.*?</script>',' ',x,flags=re.I|re.S); x=re.sub(r'<style\b[^>]*>.*?</style>',' ',x,flags=re.I|re.S); return re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',x))).strip()
+          fv=vis(fbody); rv=vis(rendered)
+          needle='اتفون یا Ethephon یک تنظیم‌کننده رشد گیاه است'
+          pos=fv.find('اتفون چیست')
+          excerpt=fv[max(0,pos-300):pos+2200] if pos>=0 else fv[:2500]
+          out={
+            'bridge_http':bcode,'bridge_marker':marker in bridge,'bridge_review':review in bridge,'bridge_fresh_sentence':fresh in bridge,'bridge_len':len(bridge),
+            'core_rest_http':pcode,'core_rest_modified':pj.get('modified'),'core_rest_link':pj.get('link'),'core_rest_marker':marker in rendered,'core_rest_review':review in rendered,'core_rest_fresh_sentence':fresh in rendered,'core_rest_len':len(rendered),'core_rest_headers':{k:v for k,v in ph.items() if k.lower() in ['cache-control','age','x-litespeed-cache','server']},
+            'front_http':fcode,'front_final':ffinal,'front_marker':marker in fbody,'front_review':review in fbody,'front_fresh_sentence':fresh in fbody,'front_old_intro':needle in fbody,'front_len':len(fbody),'front_headers':{k:v for k,v in fh.items() if k.lower() in ['cache-control','age','x-litespeed-cache','x-litespeed-cache-control','server','vary']},
+            'front_visible_excerpt':excerpt[:2500],
+            'rendered_visible_excerpt':rv[:2500]
+          }
+          Path('ethephon-render-source-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+      - name: Commit diagnostic
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add ethephon-render-source-results/
+          git commit -m 'diagnostic: identify ethephon front-end render source' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
