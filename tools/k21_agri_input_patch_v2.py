@@ -2,6 +2,7 @@
 import re
 
 import k21_agri_input_patch as base_patch
+import k21_specialty_input_patch as specialty_patch
 
 
 def install_patch(b):
@@ -95,3 +96,9 @@ def install_patch(b):
     b.explicit_facts = explicit_facts
     b.image_copy = image_copy
     b._k21_agri_patch_v2_installed = True
+
+    # Install specialty routes last so explicit seed/pesticide title evidence wins
+    # over generic category-driven fertilizer routing. This intentionally keeps
+    # items such as irrigation bubblers on the equipment path even if a source
+    # cluster or category is mislabeled.
+    specialty_patch.install_patch(b)
