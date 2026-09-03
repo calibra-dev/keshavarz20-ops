@@ -1,0 +1,1072 @@
+{
+  "ok": false,
+  "requested": 50,
+  "processed": 36,
+  "passed": 36,
+  "errors": [
+    {
+      "priority": 154,
+      "id": 135848,
+      "title": "مته گردبر دستی قطر 16 میلیمتر",
+      "error": "featured_media apply product 135848: HTTP 400 {'code': 'k20_forbidden_fields', 'message': 'One or more fields are not allowed.', 'data': {'status': 400, 'fields': ['featured_media']}}"
+    },
+    {
+      "priority": 155,
+      "id": 134982,
+      "title": "اتصال ماده آبلوله 75 میلیمتر",
+      "error": "featured_media apply product 134982: HTTP 400 {'code': 'k20_forbidden_fields', 'message': 'One or more fields are not allowed.', 'data': {'status': 400, 'fields': ['featured_media']}}"
+    },
+    {
+      "priority": 156,
+      "id": 140385,
+      "title": "اتصال نر 32 میلیمتر",
+      "error": "featured_media apply product 140385: HTTP 400 {'code': 'k20_forbidden_fields', 'message': 'One or more fields are not allowed.', 'data': {'status': 400, 'fields': ['featured_media']}}"
+    },
+    {
+      "priority": 157,
+      "id": 140400,
+      "title": "بوشن رزوه ای پليمري 2 اینچ ویسپار (پايا) u-pvc",
+      "error": "'ascii' codec can't encode characters in position 32-35: ordinal not in range(128)"
+    },
+    {
+      "priority": 159,
+      "id": 140589,
+      "title": "کمربند پلیمری پلی رود “1/2*40mm",
+      "error": "featured_media apply product 140589: HTTP 400 {'code': 'k20_forbidden_fields', 'message': 'One or more fields are not allowed.', 'data': {'status': 400, 'fields': ['featured_media']}}"
+    },
+    {
+      "priority": 160,
+      "id": 140005,
+      "title": "تبدیل دنده ای پلیمری 1 * 1.1/2 اینچ",
+      "error": "featured_media apply product 140005: HTTP 400 {'code': 'k20_forbidden_fields', 'message': 'One or more fields are not allowed.', 'data': {'status': 400, 'fields': ['featured_media']}}"
+    },
+    {
+      "priority": 161,
+      "id": 135138,
+      "title": "تبدیل دنده ای پلیمری 1 * 2 اینچ",
+      "error": "featured_media apply product 135138: HTTP 400 {'code': 'k20_forbidden_fields', 'message': 'One or more fields are not allowed.', 'data': {'status': 400, 'fields': ['featured_media']}}"
+    },
+    {
+      "priority": 162,
+      "id": 140418,
+      "title": "تبدیل دنده ای پلیمری 1.1/2*2 اینچ (50*63 میلیمتر)",
+      "error": "featured_media apply product 140418: HTTP 400 {'code': 'k20_forbidden_fields', 'message': 'One or more fields are not allowed.', 'data': {'status': 400, 'fields': ['featured_media']}}"
+    },
+    {
+      "priority": 163,
+      "id": 140415,
+      "title": "تبدیل دنده ای پلیمری 1/2 * 3/4 اینچ (20*25 میلیمتر)",
+      "error": "featured_media apply product 140415: HTTP 400 {'code': 'k20_forbidden_fields', 'message': 'One or more fields are not allowed.', 'data': {'status': 400, 'fields': ['featured_media']}}"
+    },
+    {
+      "priority": 164,
+      "id": 140417,
+      "title": "تبدیل دنده ای پلیمری 1/2*1 اینچ (20*32 میلیمتر)",
+      "error": "featured_media apply product 140417: HTTP 400 {'code': 'k20_forbidden_fields', 'message': 'One or more fields are not allowed.', 'data': {'status': 400, 'fields': ['featured_media']}}"
+    },
+    {
+      "priority": 165,
+      "id": 140419,
+      "title": "تبدیل دنده ای پلیمری 2 * 3 اینچ (63*90 میلیمتر)",
+      "error": "featured_media apply product 140419: HTTP 400 {'code': 'k20_forbidden_fields', 'message': 'One or more fields are not allowed.', 'data': {'status': 400, 'fields': ['featured_media']}}"
+    },
+    {
+      "priority": 166,
+      "id": 140416,
+      "title": "تبدیل دنده ای پلیمری 2.1/2 * 3 اینچ (75*90 میلیمتر)",
+      "error": "featured_media apply product 140416: HTTP 400 {'code': 'k20_forbidden_fields', 'message': 'One or more fields are not allowed.', 'data': {'status': 400, 'fields': ['featured_media']}}"
+    },
+    {
+      "priority": 167,
+      "id": 140004,
+      "title": "تبدیل دنده ای پلیمری 3/4 * 1 اینچ",
+      "error": "featured_media apply product 140004: HTTP 400 {'code': 'k20_forbidden_fields', 'message': 'One or more fields are not allowed.', 'data': {'status': 400, 'fields': ['featured_media']}}"
+    },
+    {
+      "priority": 168,
+      "id": 140420,
+      "title": "تبدیل دنده ای پلیمری 3/4 * 1.1/2 اینچ (25*50 میلیمتر)",
+      "error": "featured_media apply product 140420: HTTP 400 {'code': 'k20_forbidden_fields', 'message': 'One or more fields are not allowed.', 'data': {'status': 400, 'fields': ['featured_media']}}"
+    }
+  ],
+  "catalog_products_scanned": 677,
+  "cloned_for_shared_attachment": 0,
+  "updated_in_place_unique_attachment": 36,
+  "full_metadata_verified": 36,
+  "stable_alt_verified": 36,
+  "protected_fields_verified": 36,
+  "products": [
+    {
+      "priority": 122,
+      "id": 141590,
+      "title": "تبدیل آهنی فلنچدار سایز 3*4 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%a2%d9%87%d9%86%db%8c-%d9%81%d9%84%d9%86%da%86%d8%af%d8%a7%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-4-3-%d8%a7%db%8c%d9%86%da%86/",
+      "original_attachment": 141593,
+      "final_attachment": 141593,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول تبدیل آهنی فلنچدار سایز 3*4 اینچ",
+        "title": "تبدیل آهنی فلنچدار سایز 3*4 اینچ",
+        "caption": "تصویر محصول تبدیل آهنی فلنچدار سایز 3*4 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول تبدیل آهنی فلنچدار سایز 3*4 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 123,
+      "id": 141592,
+      "title": "تبدیل آهنی فلنچدار سایز 4*5 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%a2%d9%87%d9%86%db%8c-%d9%81%d9%84%d9%86%da%86%d8%af%d8%a7%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-5-%d8%a7%db%8c%d9%86%da%86/",
+      "original_attachment": 141594,
+      "final_attachment": 141594,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول تبدیل آهنی فلنچدار سایز 4*5 اینچ",
+        "title": "تبدیل آهنی فلنچدار سایز 4*5 اینچ",
+        "caption": "تصویر محصول تبدیل آهنی فلنچدار سایز 4*5 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول تبدیل آهنی فلنچدار سایز 4*5 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 124,
+      "id": 141591,
+      "title": "تبدیل آهنی فلنچدار سایز 5*6 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%a2%d9%87%d9%86%db%8c-%d9%81%d9%84%d9%86%da%86%d8%af%d8%a7%d8%b1-%d8%b3%d8%a7%db%8c%d8%b2-5-6-%d8%a7%db%8c%d9%86%da%86/",
+      "original_attachment": 141595,
+      "final_attachment": 141595,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول تبدیل آهنی فلنچدار سایز 5*6 اینچ",
+        "title": "تبدیل آهنی فلنچدار سایز 5*6 اینچ",
+        "caption": "تصویر محصول تبدیل آهنی فلنچدار سایز 5*6 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول تبدیل آهنی فلنچدار سایز 5*6 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 125,
+      "id": 135852,
+      "title": "پانچر لی فلت 16",
+      "url": "https://keshavarz20.com/product/%d9%be%d8%a7%d9%86%da%86%d8%b1-%d9%84%db%8c-%d9%81%d9%84%d8%aa-16-2/",
+      "original_attachment": 141449,
+      "final_attachment": 141449,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول پانچر لی فلت 16",
+        "title": "پانچر لی فلت 16",
+        "caption": "تصویر محصول پانچر لی فلت 16 در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول پانچر لی فلت 16 در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 126,
+      "id": 141504,
+      "title": "فیلتر دیسکی پایه بلند هیلیکس 2 اینچ فرات پلیمر",
+      "url": "https://keshavarz20.com/product/%d9%81%db%8c%d9%84%d8%aa%d8%b1-%d8%af%db%8c%d8%b3%da%a9%db%8c-%d9%be%d8%a7%db%8c%d9%87-%d8%a8%d9%84%d9%86%d8%af-%d9%87%db%8c%d9%84%db%8c%da%a9%d8%b3-2-%d8%a7%db%8c%d9%86%da%86-%d9%81%d8%b1%d8%a7%d8%aa/",
+      "original_attachment": 141511,
+      "final_attachment": 141511,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول فیلتر دیسکی پایه بلند هیلیکس 2 اینچ فرات پلیمر",
+        "title": "فیلتر دیسکی پایه بلند هیلیکس 2 اینچ فرات پلیمر",
+        "caption": "تصویر محصول فیلتر دیسکی پایه بلند هیلیکس 2 اینچ فرات پلیمر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول فیلتر دیسکی پایه بلند هیلیکس 2 اینچ فرات پلیمر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 127,
+      "id": 141505,
+      "title": "فیلتر دیسکی پایه بلند هیلیکس 3 اینچ فرات پلیمر",
+      "url": "https://keshavarz20.com/product/%d9%81%db%8c%d9%84%d8%aa%d8%b1-%d8%af%db%8c%d8%b3%da%a9%db%8c-%d9%be%d8%a7%db%8c%d9%87-%d8%a8%d9%84%d9%86%d8%af-%d9%87%db%8c%d9%84%db%8c%da%a9%d8%b3-3-%d8%a7%db%8c%d9%86%da%86-%d9%81%d8%b1%d8%a7%d8%aa/",
+      "original_attachment": 141512,
+      "final_attachment": 141512,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول فیلتر دیسکی پایه بلند هیلیکس 3 اینچ فرات پلیمر",
+        "title": "فیلتر دیسکی پایه بلند هیلیکس 3 اینچ فرات پلیمر",
+        "caption": "تصویر محصول فیلتر دیسکی پایه بلند هیلیکس 3 اینچ فرات پلیمر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول فیلتر دیسکی پایه بلند هیلیکس 3 اینچ فرات پلیمر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 128,
+      "id": 141502,
+      "title": "مینی فیلتر دیسکی 1 اینچ فرات پلیمر",
+      "url": "https://keshavarz20.com/product/%d9%85%db%8c%d9%86%db%8c-%d9%81%db%8c%d9%84%d8%aa%d8%b1-%d8%af%db%8c%d8%b3%da%a9%db%8c-1-%d8%a7%db%8c%d9%86%da%86-%d9%81%d8%b1%d8%a7%d8%aa-%d9%be%d9%84%db%8c%d9%85%d8%b1/",
+      "original_attachment": 141509,
+      "final_attachment": 141509,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول مینی فیلتر دیسکی 1 اینچ فرات پلیمر",
+        "title": "مینی فیلتر دیسکی 1 اینچ فرات پلیمر",
+        "caption": "تصویر محصول مینی فیلتر دیسکی 1 اینچ فرات پلیمر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول مینی فیلتر دیسکی 1 اینچ فرات پلیمر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 129,
+      "id": 141503,
+      "title": "مینی فیلتر دیسکی 2 اینچ فرات پلیمر",
+      "url": "https://keshavarz20.com/product/%d9%85%db%8c%d9%86%db%8c-%d9%81%db%8c%d9%84%d8%aa%d8%b1-%d8%af%db%8c%d8%b3%da%a9%db%8c-2-%d8%a7%db%8c%d9%86%da%86-%d9%81%d8%b1%d8%a7%d8%aa-%d9%be%d9%84%db%8c%d9%85%d8%b1/",
+      "original_attachment": 141510,
+      "final_attachment": 141510,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول مینی فیلتر دیسکی 2 اینچ فرات پلیمر",
+        "title": "مینی فیلتر دیسکی 2 اینچ فرات پلیمر",
+        "caption": "تصویر محصول مینی فیلتر دیسکی 2 اینچ فرات پلیمر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول مینی فیلتر دیسکی 2 اینچ فرات پلیمر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 130,
+      "id": 141506,
+      "title": "مینی فیلتر دیسکی 3/4 اینچ فرات پلیمر",
+      "url": "https://keshavarz20.com/product/%d9%85%db%8c%d9%86%db%8c-%d9%81%db%8c%d9%84%d8%aa%d8%b1-%d8%af%db%8c%d8%b3%da%a9%db%8c-3-4-%d8%a7%db%8c%d9%86%da%86-%d9%81%d8%b1%d8%a7%d8%aa-%d9%be%d9%84%db%8c%d9%85%d8%b1/",
+      "original_attachment": 141508,
+      "final_attachment": 141508,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول مینی فیلتر دیسکی 3/4 اینچ فرات پلیمر",
+        "title": "مینی فیلتر دیسکی 3/4 اینچ فرات پلیمر",
+        "caption": "تصویر محصول مینی فیلتر دیسکی 3/4 اینچ فرات پلیمر در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول مینی فیلتر دیسکی 3/4 اینچ فرات پلیمر در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 131,
+      "id": 135177,
+      "title": "رابط مساوی 1.1/2 اینچ (50 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-50-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 141184,
+      "final_attachment": 141184,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول رابط مساوی 1.1/2 اینچ (50 میلیمتر)",
+        "title": "رابط مساوی 1.1/2 اینچ (50 میلیمتر)",
+        "caption": "تصویر محصول رابط مساوی 1.1/2 اینچ (50 میلیمتر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول رابط مساوی 1.1/2 اینچ (50 میلیمتر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 132,
+      "id": 140465,
+      "title": "رابط مساوی 1.1/4 اینچ (40 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-40-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 141165,
+      "final_attachment": 141165,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول رابط مساوی 1.1/4 اینچ (40 میلیمتر)",
+        "title": "رابط مساوی 1.1/4 اینچ (40 میلیمتر)",
+        "caption": "تصویر محصول رابط مساوی 1.1/4 اینچ (40 میلیمتر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول رابط مساوی 1.1/4 اینچ (40 میلیمتر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 133,
+      "id": 140462,
+      "title": "رابط مساوی 1/2 اینچ (20 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-20-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 141162,
+      "final_attachment": 141162,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول رابط مساوی 1/2 اینچ (20 میلیمتر)",
+        "title": "رابط مساوی 1/2 اینچ (20 میلیمتر)",
+        "caption": "تصویر محصول رابط مساوی 1/2 اینچ (20 میلیمتر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول رابط مساوی 1/2 اینچ (20 میلیمتر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 134,
+      "id": 135179,
+      "title": "رابط مساوی 2.1/2 اینچ (75میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 141183,
+      "final_attachment": 141183,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول رابط مساوی 2.1/2 اینچ (75میلیمتر)",
+        "title": "رابط مساوی 2.1/2 اینچ (75میلیمتر)",
+        "caption": "تصویر محصول رابط مساوی 2.1/2 اینچ (75میلیمتر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول رابط مساوی 2.1/2 اینچ (75میلیمتر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 135,
+      "id": 140463,
+      "title": "رابط مساوی 3/4 اینچ (25 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-25-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 141163,
+      "final_attachment": 141163,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول رابط مساوی 3/4 اینچ (25 میلیمتر)",
+        "title": "رابط مساوی 3/4 اینچ (25 میلیمتر)",
+        "caption": "تصویر محصول رابط مساوی 3/4 اینچ (25 میلیمتر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول رابط مساوی 3/4 اینچ (25 میلیمتر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 136,
+      "id": 135175,
+      "title": "رابط مساوی 4 اینچ (110 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-2/",
+      "original_attachment": 141180,
+      "final_attachment": 141180,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول رابط مساوی 4 اینچ (110 میلیمتر)",
+        "title": "رابط مساوی 4 اینچ (110 میلیمتر)",
+        "caption": "تصویر محصول رابط مساوی 4 اینچ (110 میلیمتر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول رابط مساوی 4 اینچ (110 میلیمتر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 137,
+      "id": 135383,
+      "title": "رابط مساوی 4 اینچ (110 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 141174,
+      "final_attachment": 141174,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول رابط مساوی 4 اینچ (110 میلیمتر)",
+        "title": "رابط مساوی 4 اینچ (110 میلیمتر)",
+        "caption": "تصویر محصول رابط مساوی 4 اینچ (110 میلیمتر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول رابط مساوی 4 اینچ (110 میلیمتر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 138,
+      "id": 135173,
+      "title": "رابط مساوی 5 اینچ (125 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 141179,
+      "final_attachment": 141179,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول رابط مساوی 5 اینچ (125 میلیمتر)",
+        "title": "رابط مساوی 5 اینچ (125 میلیمتر)",
+        "caption": "تصویر محصول رابط مساوی 5 اینچ (125 میلیمتر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول رابط مساوی 5 اینچ (125 میلیمتر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 139,
+      "id": 135391,
+      "title": "رابط مساوی آبلوله 1 اینچ (32 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-32-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-2/",
+      "original_attachment": 141164,
+      "final_attachment": 141164,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول رابط مساوی آبلوله 1 اینچ (32 میلیمتر)",
+        "title": "رابط مساوی آبلوله 1 اینچ (32 میلیمتر)",
+        "caption": "تصویر محصول رابط مساوی آبلوله 1 اینچ (32 میلیمتر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول رابط مساوی آبلوله 1 اینچ (32 میلیمتر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 140,
+      "id": 135389,
+      "title": "رابط مساوی آبلوله 1.1/2 اینچ (50 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-50-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-2/",
+      "original_attachment": 141166,
+      "final_attachment": 141166,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول رابط مساوی آبلوله 1.1/2 اینچ (50 میلیمتر)",
+        "title": "رابط مساوی آبلوله 1.1/2 اینچ (50 میلیمتر)",
+        "caption": "تصویر محصول رابط مساوی آبلوله 1.1/2 اینچ (50 میلیمتر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول رابط مساوی آبلوله 1.1/2 اینچ (50 میلیمتر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 141,
+      "id": 135387,
+      "title": "رابط مساوی آبلوله 2 اینچ (63 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-2/",
+      "original_attachment": 141167,
+      "final_attachment": 141167,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول رابط مساوی آبلوله 2 اینچ (63 میلیمتر)",
+        "title": "رابط مساوی آبلوله 2 اینچ (63 میلیمتر)",
+        "caption": "تصویر محصول رابط مساوی آبلوله 2 اینچ (63 میلیمتر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول رابط مساوی آبلوله 2 اینچ (63 میلیمتر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 142,
+      "id": 135385,
+      "title": "رابط مساوی آبلوله 3 اینچ (90 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-2/",
+      "original_attachment": 141168,
+      "final_attachment": 141168,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول رابط مساوی آبلوله 3 اینچ (90 میلیمتر)",
+        "title": "رابط مساوی آبلوله 3 اینچ (90 میلیمتر)",
+        "caption": "تصویر محصول رابط مساوی آبلوله 3 اینچ (90 میلیمتر) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول رابط مساوی آبلوله 3 اینچ (90 میلیمتر) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 143,
+      "id": 135595,
+      "title": "سه راه مساوی 125 میلیمتر پلی اتیلن (5 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "original_attachment": 141336,
+      "final_attachment": 141336,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سه راه مساوی 125 میلیمتر پلی اتیلن (5 اینچ)",
+        "title": "سه راه مساوی 125 میلیمتر پلی اتیلن (5 اینچ)",
+        "caption": "تصویر محصول سه راه مساوی 125 میلیمتر پلی اتیلن (5 اینچ) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سه راه مساوی 125 میلیمتر پلی اتیلن (5 اینچ) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 144,
+      "id": 140527,
+      "title": "سه راه مساوی 20 میلیمتر پلی اتیلن",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-20-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "original_attachment": 141302,
+      "final_attachment": 141302,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سه راه مساوی 20 میلیمتر پلی اتیلن",
+        "title": "سه راه مساوی 20 میلیمتر پلی اتیلن",
+        "caption": "تصویر محصول سه راه مساوی 20 میلیمتر پلی اتیلن در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سه راه مساوی 20 میلیمتر پلی اتیلن در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 145,
+      "id": 135597,
+      "title": "سه راه مساوی 20 میلیمتر پلی اتیلن (1/2 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-20-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "original_attachment": 141332,
+      "final_attachment": 141332,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سه راه مساوی 20 میلیمتر پلی اتیلن (1/2 اینچ)",
+        "title": "سه راه مساوی 20 میلیمتر پلی اتیلن (1/2 اینچ)",
+        "caption": "تصویر محصول سه راه مساوی 20 میلیمتر پلی اتیلن (1/2 اینچ) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سه راه مساوی 20 میلیمتر پلی اتیلن (1/2 اینچ) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 146,
+      "id": 135583,
+      "title": "سه راه مساوی 32 میلیمتر پلی اتیلن (1 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-32-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "original_attachment": 141305,
+      "final_attachment": 141305,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سه راه مساوی 32 میلیمتر پلی اتیلن (1 اینچ)",
+        "title": "سه راه مساوی 32 میلیمتر پلی اتیلن (1 اینچ)",
+        "caption": "تصویر محصول سه راه مساوی 32 میلیمتر پلی اتیلن (1 اینچ) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سه راه مساوی 32 میلیمتر پلی اتیلن (1 اینچ) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 147,
+      "id": 140532,
+      "title": "سه راه مساوی 40 میلیمتر پلی اتیلن",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-40-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "original_attachment": 141301,
+      "final_attachment": 141301,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سه راه مساوی 40 میلیمتر پلی اتیلن",
+        "title": "سه راه مساوی 40 میلیمتر پلی اتیلن",
+        "caption": "تصویر محصول سه راه مساوی 40 میلیمتر پلی اتیلن در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سه راه مساوی 40 میلیمتر پلی اتیلن در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 148,
+      "id": 135593,
+      "title": "سه راه مساوی آبلوله 110 میلیمتر پلی اتیلن (4 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "original_attachment": 141338,
+      "final_attachment": 141338,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سه راه مساوی آبلوله 110 میلیمتر پلی اتیلن (4 اینچ)",
+        "title": "سه راه مساوی آبلوله 110 میلیمتر پلی اتیلن (4 اینچ)",
+        "caption": "تصویر محصول سه راه مساوی آبلوله 110 میلیمتر پلی اتیلن (4 اینچ) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سه راه مساوی آبلوله 110 میلیمتر پلی اتیلن (4 اینچ) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 149,
+      "id": 135581,
+      "title": "سه راه مساوی آبلوله 25 میلیمتر پلی اتیلن (3/4 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-25-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "original_attachment": 141303,
+      "final_attachment": 141303,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سه راه مساوی آبلوله 25 میلیمتر پلی اتیلن (3/4 اینچ)",
+        "title": "سه راه مساوی آبلوله 25 میلیمتر پلی اتیلن (3/4 اینچ)",
+        "caption": "تصویر محصول سه راه مساوی آبلوله 25 میلیمتر پلی اتیلن (3/4 اینچ) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سه راه مساوی آبلوله 25 میلیمتر پلی اتیلن (3/4 اینچ) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 150,
+      "id": 135587,
+      "title": "سه راه مساوی آبلوله 50 میلیمتر پلی اتیلن (1.1/2 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-50-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "original_attachment": 141308,
+      "final_attachment": 141308,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سه راه مساوی آبلوله 50 میلیمتر پلی اتیلن (1.1/2 اینچ)",
+        "title": "سه راه مساوی آبلوله 50 میلیمتر پلی اتیلن (1.1/2 اینچ)",
+        "caption": "تصویر محصول سه راه مساوی آبلوله 50 میلیمتر پلی اتیلن (1.1/2 اینچ) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سه راه مساوی آبلوله 50 میلیمتر پلی اتیلن (1.1/2 اینچ) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 151,
+      "id": 135585,
+      "title": "سه راه مساوی آبلوله 63 میلیمتر پلی اتیلن (2 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "original_attachment": 141306,
+      "final_attachment": 141306,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سه راه مساوی آبلوله 63 میلیمتر پلی اتیلن (2 اینچ)",
+        "title": "سه راه مساوی آبلوله 63 میلیمتر پلی اتیلن (2 اینچ)",
+        "caption": "تصویر محصول سه راه مساوی آبلوله 63 میلیمتر پلی اتیلن (2 اینچ) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سه راه مساوی آبلوله 63 میلیمتر پلی اتیلن (2 اینچ) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 152,
+      "id": 135589,
+      "title": "سه راه مساوی آبلوله 75 میلیمتر پلی اتیلن (2.1/2 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "original_attachment": 141309,
+      "final_attachment": 141309,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سه راه مساوی آبلوله 75 میلیمتر پلی اتیلن (2.1/2 اینچ)",
+        "title": "سه راه مساوی آبلوله 75 میلیمتر پلی اتیلن (2.1/2 اینچ)",
+        "caption": "تصویر محصول سه راه مساوی آبلوله 75 میلیمتر پلی اتیلن (2.1/2 اینچ) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سه راه مساوی آبلوله 75 میلیمتر پلی اتیلن (2.1/2 اینچ) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 153,
+      "id": 135591,
+      "title": "سه راه مساوی آبلوله 90 میلیمتر پلی اتیلن (3 اینچ)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "original_attachment": 141311,
+      "final_attachment": 141311,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سه راه مساوی آبلوله 90 میلیمتر پلی اتیلن (3 اینچ)",
+        "title": "سه راه مساوی آبلوله 90 میلیمتر پلی اتیلن (3 اینچ)",
+        "caption": "تصویر محصول سه راه مساوی آبلوله 90 میلیمتر پلی اتیلن (3 اینچ) در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول سه راه مساوی آبلوله 90 میلیمتر پلی اتیلن (3 اینچ) در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 158,
+      "id": 135130,
+      "title": "کمربند انشعاب نخ دار (لی فلت) سایز 2 اینچ",
+      "url": "https://keshavarz20.com/product/%d9%83%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%84%d9%8a-%d9%81%d9%84%d8%aa-2-%d8%a7%db%8c%d9%86%da%86/",
+      "original_attachment": 139942,
+      "final_attachment": 139942,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کمربند انشعاب نخ دار (لی فلت) سایز 2 اینچ",
+        "title": "کمربند انشعاب نخ دار (لی فلت) سایز 2 اینچ",
+        "caption": "تصویر محصول کمربند انشعاب نخ دار (لی فلت) سایز 2 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول کمربند انشعاب نخ دار (لی فلت) سایز 2 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 169,
+      "id": 135163,
+      "title": "درپوش انتهایی پیچی 40 میلیمتر پلی اتیلن",
+      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%a7%d9%86%d8%aa%d9%87%d8%a7%db%8c%db%8c-%d9%be%db%8c%da%86%db%8c-%d9%be%d9%84%db%8c-%d8%b1%d9%88%d8%af-40-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139846,
+      "final_attachment": 139846,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول درپوش انتهایی پیچی 40 میلیمتر پلی اتیلن",
+        "title": "درپوش انتهایی پیچی 40 میلیمتر پلی اتیلن",
+        "caption": "تصویر محصول درپوش انتهایی پیچی 40 میلیمتر پلی اتیلن در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول درپوش انتهایی پیچی 40 میلیمتر پلی اتیلن در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 170,
+      "id": 135151,
+      "title": "درپوش انتهایی پیچی 75 میلیمتر پلی اتیلن",
+      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%a7%d9%86%d8%aa%d9%87%d8%a7%db%8c%db%8c-%d9%be%db%8c%da%86%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "original_attachment": 139289,
+      "final_attachment": 139289,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول درپوش انتهایی پیچی 75 میلیمتر پلی اتیلن",
+        "title": "درپوش انتهایی پیچی 75 میلیمتر پلی اتیلن",
+        "caption": "تصویر محصول درپوش انتهایی پیچی 75 میلیمتر پلی اتیلن در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول درپوش انتهایی پیچی 75 میلیمتر پلی اتیلن در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 171,
+      "id": 135092,
+      "title": "درپوش رزوه ای پلیمری 1 اینچ",
+      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d9%be%d9%88%d8%b4-%d8%b1%d8%b2%d9%88%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-1-%d8%a7%db%8c%d9%86%da%86/",
+      "original_attachment": 139954,
+      "final_attachment": 139954,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول درپوش رزوه ای پلیمری 1 اینچ",
+        "title": "درپوش رزوه ای پلیمری 1 اینچ",
+        "caption": "تصویر محصول درپوش رزوه ای پلیمری 1 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول درپوش رزوه ای پلیمری 1 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه موردنیاز شبکه آبیاری یا انتقال آب است. برای انتخاب نهایی، نام کالا، سایز یا رزوه درج‌شده و نوع اتصال را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب سایز نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    }
+  ]
+}
