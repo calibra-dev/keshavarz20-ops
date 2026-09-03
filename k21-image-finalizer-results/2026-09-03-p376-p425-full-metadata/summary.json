@@ -1,0 +1,2715 @@
+{
+  "ok": true,
+  "requested": 100,
+  "processed": 100,
+  "passed": 100,
+  "errors": [],
+  "catalog_products_scanned": 677,
+  "cloned_for_shared_attachment": 0,
+  "updated_in_place_unique_attachment": 100,
+  "full_metadata_verified": 100,
+  "stable_alt_verified": 100,
+  "protected_fields_verified": 100,
+  "products": [
+    {
+      "priority": 326,
+      "id": 140742,
+      "title": "شالی ایکس گرین -1-لیتری",
+      "url": "https://keshavarz20.com/product/%d8%b4%d8%a7%d9%84%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "original_attachment": 140747,
+      "final_attachment": 140747,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول شالی ایکس گرین -1-لیتری",
+        "title": "شالی ایکس گرین -1-لیتری",
+        "caption": "تصویر اصلی شالی ایکس گرین -1-لیتری در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول شالی ایکس گرین -1-لیتری در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 327,
+      "id": 140934,
+      "title": "کود مایع صابون پتاسیم روم هلند 1 لیتری (SoaPhotash Room)",
+      "url": "https://keshavarz20.com/product/%d8%b5%d8%a7%d8%a8%d9%88%d9%86-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85-room-%d9%82%d9%88%d8%b7%db%8c-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "original_attachment": 140967,
+      "final_attachment": 140967,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع صابون پتاسیم روم هلند 1 لیتری (SoaPhotash Room)",
+        "title": "کود مایع صابون پتاسیم روم هلند 1 لیتری (SoaPhotash Room)",
+        "caption": "تصویر اصلی کود مایع صابون پتاسیم روم هلند 1 لیتری (SoaPhotash Room) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع صابون پتاسیم روم هلند 1 لیتری (SoaPhotash Room) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 328,
+      "id": 140789,
+      "title": "کود مایع فسفیت پتاسیم فسفی‌کا ایکس گرین ۱ لیتری با فسفیت و پتاسیم محلول (Phosphi-K XGreen)",
+      "url": "https://keshavarz20.com/product/%d9%81%d8%b3%d9%81%db%8c%da%a9%d8%a7-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "original_attachment": 140795,
+      "final_attachment": 140795,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع فسفیت پتاسیم فسفی‌کا ایکس گرین ۱ لیتری با فسفیت و پتاسیم محلول (Phosphi-K XGreen)",
+        "title": "کود مایع فسفیت پتاسیم فسفی‌کا ایکس گرین ۱ لیتری با فسفیت و پتاسیم محلول (Phosphi-K XGreen)",
+        "caption": "تصویر اصلی کود مایع فسفیت پتاسیم فسفی‌کا ایکس گرین ۱ لیتری با فسفیت و پتاسیم محلول (Phosphi-K XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع فسفیت پتاسیم فسفی‌کا ایکس گرین ۱ لیتری با فسفیت و پتاسیم محلول (Phosphi-K XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 329,
+      "id": 141693,
+      "title": "فلنچ کور آهنی 3 اینچ",
+      "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%da%a9%d9%88%d8%b1-%d8%a2%d9%87%d9%86%db%8c-3-%d8%a7%db%8c%d9%86%da%86/",
+      "original_attachment": 141697,
+      "final_attachment": 141697,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول فلنچ کور آهنی 3 اینچ",
+        "title": "فلنچ کور آهنی 3 اینچ",
+        "caption": "تصویر اصلی فلنچ کور آهنی 3 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول فلنچ کور آهنی 3 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 330,
+      "id": 141694,
+      "title": "فلنچ کور آهنی 4 اینچ",
+      "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%da%a9%d9%88%d8%b1-%d8%a2%d9%87%d9%86%db%8c-4-%d8%a7%db%8c%d9%86%da%86/",
+      "original_attachment": 141698,
+      "final_attachment": 141698,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول فلنچ کور آهنی 4 اینچ",
+        "title": "فلنچ کور آهنی 4 اینچ",
+        "caption": "تصویر اصلی فلنچ کور آهنی 4 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول فلنچ کور آهنی 4 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 331,
+      "id": 141695,
+      "title": "فلنچ کور آهنی 5 اینچ",
+      "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%da%a9%d9%88%d8%b1-%d8%a2%d9%87%d9%86%db%8c-5-%d8%a7%db%8c%d9%86%da%86/",
+      "original_attachment": 141699,
+      "final_attachment": 141699,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول فلنچ کور آهنی 5 اینچ",
+        "title": "فلنچ کور آهنی 5 اینچ",
+        "caption": "تصویر اصلی فلنچ کور آهنی 5 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول فلنچ کور آهنی 5 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 332,
+      "id": 141696,
+      "title": "فلنچ کور آهنی 6 اینچ",
+      "url": "https://keshavarz20.com/product/%d9%81%d9%84%d9%86%da%86-%da%a9%d9%88%d8%b1-%d8%a2%d9%87%d9%86%db%8c-6-%d8%a7%db%8c%d9%86%da%86/",
+      "original_attachment": 141700,
+      "final_attachment": 141700,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول فلنچ کور آهنی 6 اینچ",
+        "title": "فلنچ کور آهنی 6 اینچ",
+        "caption": "تصویر اصلی فلنچ کور آهنی 6 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول فلنچ کور آهنی 6 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 333,
+      "id": 140767,
+      "title": "فول گلد ایکس گرین",
+      "url": "https://keshavarz20.com/product/%d9%81%d9%88%d9%84-%da%af%d9%84%d8%af-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "original_attachment": 140771,
+      "final_attachment": 140771,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول فول گلد ایکس گرین",
+        "title": "فول گلد ایکس گرین",
+        "caption": "تصویر اصلی فول گلد ایکس گرین در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول فول گلد ایکس گرین در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 334,
+      "id": 140807,
+      "title": "سورفکتانت غیر یونی فیت ایکس گرین ۲۵۰ سی‌سی؛ مکمل پخش و چسبندگی کود و سم (Fit XGreen)",
+      "url": "https://keshavarz20.com/product/%d9%81%db%8c%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "original_attachment": 141936,
+      "final_attachment": 141936,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سورفکتانت غیر یونی فیت ایکس گرین ۲۵۰ سی‌سی؛ مکمل پخش و چسبندگی کود و سم (Fit XGreen)",
+        "title": "سورفکتانت غیر یونی فیت ایکس گرین ۲۵۰ سی‌سی؛ مکمل پخش و چسبندگی کود و سم (Fit XGreen)",
+        "caption": "تصویر اصلی سورفکتانت غیر یونی فیت ایکس گرین ۲۵۰ سی‌سی؛ مکمل پخش و چسبندگی کود و سم (Fit XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول سورفکتانت غیر یونی فیت ایکس گرین ۲۵۰ سی‌سی؛ مکمل پخش و چسبندگی کود و سم (Fit XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 335,
+      "id": 140792,
+      "title": "کود کامل مایع 20-20-20 فینال ایکس گرین ۱ لیتری حاوی ریزمغذی و عصاره جلبک دریایی (Final XGreen)",
+      "url": "https://keshavarz20.com/product/%d9%81%db%8c%d9%86%d8%a7%d9%84-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "original_attachment": 140798,
+      "final_attachment": 140798,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود کامل مایع 20-20-20 فینال ایکس گرین ۱ لیتری حاوی ریزمغذی و عصاره جلبک دریایی (Final XGreen)",
+        "title": "کود کامل مایع 20-20-20 فینال ایکس گرین ۱ لیتری حاوی ریزمغذی و عصاره جلبک دریایی (Final XGreen)",
+        "caption": "تصویر اصلی کود کامل مایع 20-20-20 فینال ایکس گرین ۱ لیتری حاوی ریزمغذی و عصاره جلبک دریایی (Final XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود کامل مایع 20-20-20 فینال ایکس گرین ۱ لیتری حاوی ریزمغذی و عصاره جلبک دریایی (Final XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 336,
+      "id": 140733,
+      "title": "کود کامل مایع NPK 25-25-25 فینیش ۱ لیتری (Finish XGreen)",
+      "url": "https://keshavarz20.com/product/%d9%81%db%8c%d9%86%db%8c%d8%b4-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "original_attachment": 140736,
+      "final_attachment": 140736,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود کامل مایع NPK 25-25-25 فینیش ۱ لیتری (Finish XGreen)",
+        "title": "کود کامل مایع NPK 25-25-25 فینیش ۱ لیتری (Finish XGreen)",
+        "caption": "تصویر اصلی کود کامل مایع NPK 25-25-25 فینیش ۱ لیتری (Finish XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود کامل مایع NPK 25-25-25 فینیش ۱ لیتری (Finish XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 337,
+      "id": 140820,
+      "title": "کود مایع منیزیم مگنوس ایکس گرین ۱ لیتری؛ رفع زردی و تقویت کلروفیل (Magnus XGreen)",
+      "url": "https://keshavarz20.com/product/%d9%85%d9%8e%da%af%d9%86%d9%88%d8%b3-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "original_attachment": 140829,
+      "final_attachment": 140829,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع منیزیم مگنوس ایکس گرین ۱ لیتری؛ رفع زردی و تقویت کلروفیل (Magnus XGreen)",
+        "title": "کود مایع منیزیم مگنوس ایکس گرین ۱ لیتری؛ رفع زردی و تقویت کلروفیل (Magnus XGreen)",
+        "caption": "تصویر اصلی کود مایع منیزیم مگنوس ایکس گرین ۱ لیتری؛ رفع زردی و تقویت کلروفیل (Magnus XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع منیزیم مگنوس ایکس گرین ۱ لیتری؛ رفع زردی و تقویت کلروفیل (Magnus XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 338,
+      "id": 140818,
+      "title": "کود میکرو کامل مایع میکروتاپ ایکس گرین ۱ لیتری با آهن، روی و منگنز کلاته (Micro Top XGreen)",
+      "url": "https://keshavarz20.com/product/%d9%85%db%8c%da%a9%d8%b1%d9%88%d8%aa%d8%a7%d9%be-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "original_attachment": 141881,
+      "final_attachment": 141881,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود میکرو کامل مایع میکروتاپ ایکس گرین ۱ لیتری با آهن، روی و منگنز کلاته (Micro Top XGreen)",
+        "title": "کود میکرو کامل مایع میکروتاپ ایکس گرین ۱ لیتری با آهن، روی و منگنز کلاته (Micro Top XGreen)",
+        "caption": "تصویر اصلی کود میکرو کامل مایع میکروتاپ ایکس گرین ۱ لیتری با آهن، روی و منگنز کلاته (Micro Top XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود میکرو کامل مایع میکروتاپ ایکس گرین ۱ لیتری با آهن، روی و منگنز کلاته (Micro Top XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 339,
+      "id": 140860,
+      "title": "کود مایع نیترات کلسیم مایع ایکس گرین آمریکا 5 لیتری (Calcium Nitrate XGreen)",
+      "url": "https://keshavarz20.com/product/%d9%86%db%8c%d8%aa%d8%b1%d8%a7%d8%aa-%da%a9%d9%84%d8%b3%db%8c%d9%85-%d9%85%d8%a7%db%8c%d8%b9-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "original_attachment": 140862,
+      "final_attachment": 140862,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع نیترات کلسیم مایع ایکس گرین آمریکا 5 لیتری (Calcium Nitrate XGreen)",
+        "title": "کود مایع نیترات کلسیم مایع ایکس گرین آمریکا 5 لیتری (Calcium Nitrate XGreen)",
+        "caption": "تصویر اصلی کود مایع نیترات کلسیم مایع ایکس گرین آمریکا 5 لیتری (Calcium Nitrate XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع نیترات کلسیم مایع ایکس گرین آمریکا 5 لیتری (Calcium Nitrate XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 340,
+      "id": 140816,
+      "title": "کود مایع کلسیم آمینواسید هارد کالی‌کراپ ایکس گرین ۱ لیتری با منیزیم و ریزمغذی (Hard calicrop XGreen)",
+      "url": "https://keshavarz20.com/product/%d9%87%d8%a7%d8%b1%d8%af-%da%a9%d8%a7%d9%84%db%8c-%da%a9%d8%b1%d8%a7%d9%be-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "original_attachment": 140821,
+      "final_attachment": 140821,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع کلسیم آمینواسید هارد کالی‌کراپ ایکس گرین ۱ لیتری با منیزیم و ریزمغذی (Hard calicrop XGreen)",
+        "title": "کود مایع کلسیم آمینواسید هارد کالی‌کراپ ایکس گرین ۱ لیتری با منیزیم و ریزمغذی (Hard calicrop XGreen)",
+        "caption": "تصویر اصلی کود مایع کلسیم آمینواسید هارد کالی‌کراپ ایکس گرین ۱ لیتری با منیزیم و ریزمغذی (Hard calicrop XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع کلسیم آمینواسید هارد کالی‌کراپ ایکس گرین ۱ لیتری با منیزیم و ریزمغذی (Hard calicrop XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 341,
+      "id": 140857,
+      "title": "کود مایع کلسیم و آمینواسید هارد گلد ایکس گرین ۱ لیتری (Hard Calicrop Gold XGreen)",
+      "url": "https://keshavarz20.com/product/%d9%87%d8%a7%d8%b1%d8%af-%da%af%d9%84%d8%af-%da%a9%d8%a7%d9%84%db%8c-%da%a9%d8%b1%d8%a7%d9%be-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "original_attachment": 140865,
+      "final_attachment": 140865,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع کلسیم و آمینواسید هارد گلد ایکس گرین ۱ لیتری (Hard Calicrop Gold XGreen)",
+        "title": "کود مایع کلسیم و آمینواسید هارد گلد ایکس گرین ۱ لیتری (Hard Calicrop Gold XGreen)",
+        "caption": "تصویر اصلی کود مایع کلسیم و آمینواسید هارد گلد ایکس گرین ۱ لیتری (Hard Calicrop Gold XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع کلسیم و آمینواسید هارد گلد ایکس گرین ۱ لیتری (Hard Calicrop Gold XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 342,
+      "id": 140805,
+      "title": "کود مایع هاروست ۱۰-۲۰-۴۰ ایکس گرین ۱ لیتری؛ درشتی و رنگ‌آوری میوه (Harvest XGreen)",
+      "url": "https://keshavarz20.com/product/%d9%87%d8%a7%d8%b1%d9%88%d8%b3%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "original_attachment": 141873,
+      "final_attachment": 141873,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع هاروست ۱۰-۲۰-۴۰ ایکس گرین ۱ لیتری؛ درشتی و رنگ‌آوری میوه (Harvest XGreen)",
+        "title": "کود مایع هاروست ۱۰-۲۰-۴۰ ایکس گرین ۱ لیتری؛ درشتی و رنگ‌آوری میوه (Harvest XGreen)",
+        "caption": "تصویر اصلی کود مایع هاروست ۱۰-۲۰-۴۰ ایکس گرین ۱ لیتری؛ درشتی و رنگ‌آوری میوه (Harvest XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع هاروست ۱۰-۲۰-۴۰ ایکس گرین ۱ لیتری؛ درشتی و رنگ‌آوری میوه (Harvest XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 343,
+      "id": 140774,
+      "title": "کود پودری نیترات کلسیم 24CaO+ 12-0-0 ده کیلویی (Hyper Calcium Nitrate XGreen)",
+      "url": "https://keshavarz20.com/product/%d9%87%d8%a7%db%8c%d9%be%d8%b1-%d9%86%db%8c%d8%aa%d8%b1%d8%a7%d8%aa-%da%a9%d9%84%d8%b3%db%8c%d9%85-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "original_attachment": 140778,
+      "final_attachment": 140778,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود پودری نیترات کلسیم 24CaO+ 12-0-0 ده کیلویی (Hyper Calcium Nitrate XGreen)",
+        "title": "کود پودری نیترات کلسیم 24CaO+ 12-0-0 ده کیلویی (Hyper Calcium Nitrate XGreen)",
+        "caption": "تصویر اصلی کود پودری نیترات کلسیم 24CaO+ 12-0-0 ده کیلویی (Hyper Calcium Nitrate XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود پودری نیترات کلسیم 24CaO+ 12-0-0 ده کیلویی (Hyper Calcium Nitrate XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 344,
+      "id": 140878,
+      "title": "کود پودری هایپر ۱۰-۱۰-۳۰ ایکس گرین آمریکا 10 کیلویی (Hyper 30-10-10 XGreen)",
+      "url": "https://keshavarz20.com/product/%d9%87%d8%a7%db%8c%d9%be%d8%b1-%db%b1%db%b0-%db%b1%db%b0-%db%b3%db%b0-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "original_attachment": 140880,
+      "final_attachment": 140880,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود پودری هایپر ۱۰-۱۰-۳۰ ایکس گرین آمریکا 10 کیلویی (Hyper 30-10-10 XGreen)",
+        "title": "کود پودری هایپر ۱۰-۱۰-۳۰ ایکس گرین آمریکا 10 کیلویی (Hyper 30-10-10 XGreen)",
+        "caption": "تصویر اصلی کود پودری هایپر ۱۰-۱۰-۳۰ ایکس گرین آمریکا 10 کیلویی (Hyper 30-10-10 XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود پودری هایپر ۱۰-۱۰-۳۰ ایکس گرین آمریکا 10 کیلویی (Hyper 30-10-10 XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 345,
+      "id": 140726,
+      "title": "کود کامل پودری هایپر NPK 20-20-20 + TE ده کیلویی ایکس گرین (Hyper 20-20-20 XGreen)",
+      "url": "https://keshavarz20.com/product/%d9%87%d8%a7%db%8c%d9%be%d8%b1-%db%b2%db%b0-%db%b2%db%b0-%db%b2%db%b0-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "original_attachment": 140730,
+      "final_attachment": 140730,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود کامل پودری هایپر NPK 20-20-20 + TE ده کیلویی ایکس گرین (Hyper 20-20-20 XGreen)",
+        "title": "کود کامل پودری هایپر NPK 20-20-20 + TE ده کیلویی ایکس گرین (Hyper 20-20-20 XGreen)",
+        "caption": "تصویر اصلی کود کامل پودری هایپر NPK 20-20-20 + TE ده کیلویی ایکس گرین (Hyper 20-20-20 XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود کامل پودری هایپر NPK 20-20-20 + TE ده کیلویی ایکس گرین (Hyper 20-20-20 XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 346,
+      "id": 140879,
+      "title": "کود کامل NPK پتاس بالا هایپر ۱۵-۵-۳۰ ایکس گرین ۱۰ کیلوگرمی (Hyper 15-5-30 XGreen)",
+      "url": "https://keshavarz20.com/product/%d9%87%d8%a7%db%8c%d9%be%d8%b1-%db%b3%db%b0-%db%b5-%db%b1%db%b5-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "original_attachment": 141839,
+      "final_attachment": 141839,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود کامل NPK پتاس بالا هایپر ۱۵-۵-۳۰ ایکس گرین ۱۰ کیلوگرمی (Hyper 15-5-30 XGreen)",
+        "title": "کود کامل NPK پتاس بالا هایپر ۱۵-۵-۳۰ ایکس گرین ۱۰ کیلوگرمی (Hyper 15-5-30 XGreen)",
+        "caption": "تصویر اصلی کود کامل NPK پتاس بالا هایپر ۱۵-۵-۳۰ ایکس گرین ۱۰ کیلوگرمی (Hyper 15-5-30 XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود کامل NPK پتاس بالا هایپر ۱۵-۵-۳۰ ایکس گرین ۱۰ کیلوگرمی (Hyper 15-5-30 XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 347,
+      "id": 140877,
+      "title": "کود کامل NPK پتاس بالا هایپر ۸-۸-۴۰ ایکس گرین ۱۰ کیلوگرمی (Hyper 8-8-40 XGreen)",
+      "url": "https://keshavarz20.com/product/%d9%87%d8%a7%db%8c%d9%be%d8%b1-%db%b4%db%b0-%db%b8-%db%b8-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "original_attachment": 141833,
+      "final_attachment": 141833,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود کامل NPK پتاس بالا هایپر ۸-۸-۴۰ ایکس گرین ۱۰ کیلوگرمی (Hyper 8-8-40 XGreen)",
+        "title": "کود کامل NPK پتاس بالا هایپر ۸-۸-۴۰ ایکس گرین ۱۰ کیلوگرمی (Hyper 8-8-40 XGreen)",
+        "caption": "تصویر اصلی کود کامل NPK پتاس بالا هایپر ۸-۸-۴۰ ایکس گرین ۱۰ کیلوگرمی (Hyper 8-8-40 XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود کامل NPK پتاس بالا هایپر ۸-۸-۴۰ ایکس گرین ۱۰ کیلوگرمی (Hyper 8-8-40 XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 348,
+      "id": 141220,
+      "title": "کود هایپرهیوم مایع 1 لیتری ایکس گرین آمریکا (Hyper Hum XGreen)",
+      "url": "https://keshavarz20.com/product/%d9%87%d8%a7%db%8c%d9%be%d8%b1%d9%87%db%8c%d9%88%d9%85-%d9%85%d8%a7%db%8c%d8%b9-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-hyper-hum-xgreen/",
+      "original_attachment": 141344,
+      "final_attachment": 141344,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود هایپرهیوم مایع 1 لیتری ایکس گرین آمریکا (Hyper Hum XGreen)",
+        "title": "کود هایپرهیوم مایع 1 لیتری ایکس گرین آمریکا (Hyper Hum XGreen)",
+        "caption": "تصویر اصلی کود هایپرهیوم مایع 1 لیتری ایکس گرین آمریکا (Hyper Hum XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود هایپرهیوم مایع 1 لیتری ایکس گرین آمریکا (Hyper Hum XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 349,
+      "id": 141221,
+      "title": "کود هایپرهیوم پودری ایکس گرین آمریکا 1 کیلویی (Hyper Hum XGreen)",
+      "url": "https://keshavarz20.com/product/%d9%87%d8%a7%db%8c%d9%be%d8%b1%d9%87%db%8c%d9%88%d9%85-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-hyper-hum-xgreen/",
+      "original_attachment": 141342,
+      "final_attachment": 141342,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود هایپرهیوم پودری ایکس گرین آمریکا 1 کیلویی (Hyper Hum XGreen)",
+        "title": "کود هایپرهیوم پودری ایکس گرین آمریکا 1 کیلویی (Hyper Hum XGreen)",
+        "caption": "تصویر اصلی کود هایپرهیوم پودری ایکس گرین آمریکا 1 کیلویی (Hyper Hum XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود هایپرهیوم پودری ایکس گرین آمریکا 1 کیلویی (Hyper Hum XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 350,
+      "id": 141216,
+      "title": "کود آهن کلاته EDDHA هکتور ایکس گرین ۱ کیلوگرمی (Hector XGreen)",
+      "url": "https://keshavarz20.com/product/%d9%87%da%a9%d8%aa%d9%88%d8%b1-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-hector-xgreen/",
+      "original_attachment": 141827,
+      "final_attachment": 141827,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود آهن کلاته EDDHA هکتور ایکس گرین ۱ کیلوگرمی (Hector XGreen)",
+        "title": "کود آهن کلاته EDDHA هکتور ایکس گرین ۱ کیلوگرمی (Hector XGreen)",
+        "caption": "تصویر اصلی کود آهن کلاته EDDHA هکتور ایکس گرین ۱ کیلوگرمی (Hector XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود آهن کلاته EDDHA هکتور ایکس گرین ۱ کیلوگرمی (Hector XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 351,
+      "id": 141719,
+      "title": "هیومیک اسید مجیک ایکس گرین آمریکا 5 لیتری (Magic Humic XGreen)",
+      "url": "https://keshavarz20.com/product/%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af-%d9%85%d8%ac%db%8c%da%a9-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-5-%d9%84%db%8c%d8%aa%d8%b1/",
+      "original_attachment": 141808,
+      "final_attachment": 141808,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول هیومیک اسید مجیک ایکس گرین آمریکا 5 لیتری (Magic Humic XGreen)",
+        "title": "هیومیک اسید مجیک ایکس گرین آمریکا 5 لیتری (Magic Humic XGreen)",
+        "caption": "تصویر اصلی هیومیک اسید مجیک ایکس گرین آمریکا 5 لیتری (Magic Humic XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول هیومیک اسید مجیک ایکس گرین آمریکا 5 لیتری (Magic Humic XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 352,
+      "id": 141720,
+      "title": "هیومیک اسید مجیک ایکس گرین آمریکا 5 کیلوگرم (Magic Humic XGreen)",
+      "url": "https://keshavarz20.com/product/%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af-%d9%85%d8%ac%db%8c%da%a9-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-5-%da%a9%db%8c%d9%84%d9%88/",
+      "original_attachment": 141784,
+      "final_attachment": 141784,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول هیومیک اسید مجیک ایکس گرین آمریکا 5 کیلوگرم (Magic Humic XGreen)",
+        "title": "هیومیک اسید مجیک ایکس گرین آمریکا 5 کیلوگرم (Magic Humic XGreen)",
+        "caption": "تصویر اصلی هیومیک اسید مجیک ایکس گرین آمریکا 5 کیلوگرم (Magic Humic XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول هیومیک اسید مجیک ایکس گرین آمریکا 5 کیلوگرم (Magic Humic XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 353,
+      "id": 140316,
+      "title": "هیومیک اسید مگاهومات بن پودری (هیومات پتاسیم)",
+      "url": "https://keshavarz20.com/product/%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af-%d9%85%da%af%d8%a7%d9%87%d9%88%d9%85%d8%a7%d8%aa-%d8%a8%d9%86-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%87%db%8c%d9%88%d9%85%d8%a7%d8%aa-%d9%be/",
+      "original_attachment": 140317,
+      "final_attachment": 140317,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول هیومیک اسید مگاهومات بن پودری (هیومات پتاسیم)",
+        "title": "هیومیک اسید مگاهومات بن پودری (هیومات پتاسیم)",
+        "caption": "تصویر اصلی هیومیک اسید مگاهومات بن پودری (هیومات پتاسیم) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول هیومیک اسید مگاهومات بن پودری (هیومات پتاسیم) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 354,
+      "id": 140713,
+      "title": "کود مایع ویتا ایکس گرین آمریکا 1 لیتری (Vita XGreen)",
+      "url": "https://keshavarz20.com/product/%d9%88%db%8c%d8%aa%d8%a7-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "original_attachment": 140716,
+      "final_attachment": 140716,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع ویتا ایکس گرین آمریکا 1 لیتری (Vita XGreen)",
+        "title": "کود مایع ویتا ایکس گرین آمریکا 1 لیتری (Vita XGreen)",
+        "caption": "تصویر اصلی کود مایع ویتا ایکس گرین آمریکا 1 لیتری (Vita XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع ویتا ایکس گرین آمریکا 1 لیتری (Vita XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 355,
+      "id": 140720,
+      "title": "کود مایع پرنس ایکس گرین آمریکا 1 لیتری (Prince XGreen)",
+      "url": "https://keshavarz20.com/product/%d9%be%d8%b1%d9%86%d8%b3-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "original_attachment": 140724,
+      "final_attachment": 140724,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع پرنس ایکس گرین آمریکا 1 لیتری (Prince XGreen)",
+        "title": "کود مایع پرنس ایکس گرین آمریکا 1 لیتری (Prince XGreen)",
+        "caption": "تصویر اصلی کود مایع پرنس ایکس گرین آمریکا 1 لیتری (Prince XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع پرنس ایکس گرین آمریکا 1 لیتری (Prince XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 356,
+      "id": 140804,
+      "title": "محلول پلی‌اس ایکس گرین ۱ لیتری؛ گوگرد چندظرفیتی برای باغ و فضای سبز (Polys XGreen)",
+      "url": "https://keshavarz20.com/product/%d9%be%d9%8f%d9%84%db%8c-%d8%a7%d9%90%d8%b3-%d9%be%d9%84%db%8c%d8%b3-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "original_attachment": 141871,
+      "final_attachment": 141871,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول محلول پلی‌اس ایکس گرین ۱ لیتری؛ گوگرد چندظرفیتی برای باغ و فضای سبز (Polys XGreen)",
+        "title": "محلول پلی‌اس ایکس گرین ۱ لیتری؛ گوگرد چندظرفیتی برای باغ و فضای سبز (Polys XGreen)",
+        "caption": "تصویر اصلی محلول پلی‌اس ایکس گرین ۱ لیتری؛ گوگرد چندظرفیتی برای باغ و فضای سبز (Polys XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول محلول پلی‌اس ایکس گرین ۱ لیتری؛ گوگرد چندظرفیتی برای باغ و فضای سبز (Polys XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 357,
+      "id": 141684,
+      "title": "چهار راه فلنجدار مساوی آهنی 3 اینچ",
+      "url": "https://keshavarz20.com/product/%da%86%d9%87%d8%a7%d8%b1%d8%b1%d8%a7%d9%87-%d8%a2%d9%87%d9%86%db%8c-3/",
+      "original_attachment": 141688,
+      "final_attachment": 141688,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول چهار راه فلنجدار مساوی آهنی 3 اینچ",
+        "title": "چهار راه فلنجدار مساوی آهنی 3 اینچ",
+        "caption": "تصویر اصلی چهار راه فلنجدار مساوی آهنی 3 اینچ در کشاورز بیست؛ برای شناسایی ظاهری و تطبیق نام، سایز، مدل یا نوع اتصال پیش از خرید.",
+        "description": "تصویر اصلی محصول چهار راه فلنجدار مساوی آهنی 3 اینچ در کشاورز بیست. این تصویر برای شناسایی ظاهری کالا و مقایسه با قطعه یا تجهیز موردنیاز استفاده می‌شود. برای انتخاب نهایی، نام دقیق، سایز، رزوه، مدل و نوع اتصال درج‌شده را با تجهیز واقعی پروژه تطبیق دهید؛ ظاهر تصویر به‌تنهایی معیار کافی برای انتخاب مشخصات فنی نیست."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 358,
+      "id": 140855,
+      "title": "کود مایع پتاسیم غلیظ K40 ایکس گرین ۱ لیتری (K40 XGreen)",
+      "url": "https://keshavarz20.com/product/%da%a9%d8%a7-%db%b4%db%b0-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+      "original_attachment": 141847,
+      "final_attachment": 141847,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع پتاسیم غلیظ K40 ایکس گرین ۱ لیتری (K40 XGreen)",
+        "title": "کود مایع پتاسیم غلیظ K40 ایکس گرین ۱ لیتری (K40 XGreen)",
+        "caption": "تصویر اصلی کود مایع پتاسیم غلیظ K40 ایکس گرین ۱ لیتری (K40 XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع پتاسیم غلیظ K40 ایکس گرین ۱ لیتری (K40 XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 359,
+      "id": 142781,
+      "title": "پودر کلات آهن 6% سکسترین 1 کیلو گرم (Cequesteerian Iron)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%84%d8%a7%d8%aa-%d8%a2%d9%87%d9%86-cequesteerian-%d9%be%d9%88%d8%af%d8%b1-6/",
+      "original_attachment": 142782,
+      "final_attachment": 142782,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول پودر کلات آهن 6% سکسترین 1 کیلو گرم (Cequesteerian Iron)",
+        "title": "پودر کلات آهن 6% سکسترین 1 کیلو گرم (Cequesteerian Iron)",
+        "caption": "تصویر اصلی پودر کلات آهن 6% سکسترین 1 کیلو گرم (Cequesteerian Iron) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول پودر کلات آهن 6% سکسترین 1 کیلو گرم (Cequesteerian Iron) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 360,
+      "id": 141010,
+      "title": "کود پودری کلات آهن فروفرس 1 کیلویی روم هلند (Ferroforce Room)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%84%d8%a7%d8%aa-%d8%a2%d9%87%d9%86-%d9%be%d9%88%d8%af%d8%b1%db%8c-room/",
+      "original_attachment": 141012,
+      "final_attachment": 141012,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود پودری کلات آهن فروفرس 1 کیلویی روم هلند (Ferroforce Room)",
+        "title": "کود پودری کلات آهن فروفرس 1 کیلویی روم هلند (Ferroforce Room)",
+        "caption": "تصویر اصلی کود پودری کلات آهن فروفرس 1 کیلویی روم هلند (Ferroforce Room) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود پودری کلات آهن فروفرس 1 کیلویی روم هلند (Ferroforce Room) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 361,
+      "id": 142975,
+      "title": "کود 10-50-10 شنژن مدل فسفر بالا وزن 10 کیلوگرم",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-10-50-10-%d8%b4%d9%86%da%98%d9%86-%d9%85%d8%af%d9%84-%d9%81%d8%b3%d9%81%d8%b1-%d8%a8%d8%a7%d9%84%d8%a7-%d9%88%d8%b2%d9%86-10-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85/",
+      "original_attachment": 142977,
+      "final_attachment": 142977,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود 10-50-10 شنژن مدل فسفر بالا وزن 10 کیلوگرم",
+        "title": "کود 10-50-10 شنژن مدل فسفر بالا وزن 10 کیلوگرم",
+        "caption": "تصویر اصلی کود 10-50-10 شنژن مدل فسفر بالا وزن 10 کیلوگرم در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود 10-50-10 شنژن مدل فسفر بالا وزن 10 کیلوگرم در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 362,
+      "id": 141027,
+      "title": "کود پودری ماکرو 20-20-20 روم هلند 10 کیلویی (Macro Room 20-20-20+TE)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-20-20-20-room/",
+      "original_attachment": 141035,
+      "final_attachment": 141035,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود پودری ماکرو 20-20-20 روم هلند 10 کیلویی (Macro Room 20-20-20+TE)",
+        "title": "کود پودری ماکرو 20-20-20 روم هلند 10 کیلویی (Macro Room 20-20-20+TE)",
+        "caption": "تصویر اصلی کود پودری ماکرو 20-20-20 روم هلند 10 کیلویی (Macro Room 20-20-20+TE) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود پودری ماکرو 20-20-20 روم هلند 10 کیلویی (Macro Room 20-20-20+TE) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 363,
+      "id": 142874,
+      "title": "کود کامل NPK 20-20-20 بلونا ایتالیا 2 کیلویی (Bellona)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-20-20-20-%d8%a8%d9%84%d9%88%d9%86%d8%a7-%d8%a7%db%8c%d8%aa%d8%a7%d9%84%db%8c%d8%a7%db%8c%db%8c-bellona/",
+      "original_attachment": 142930,
+      "final_attachment": 142930,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود کامل NPK 20-20-20 بلونا ایتالیا 2 کیلویی (Bellona)",
+        "title": "کود کامل NPK 20-20-20 بلونا ایتالیا 2 کیلویی (Bellona)",
+        "caption": "تصویر اصلی کود کامل NPK 20-20-20 بلونا ایتالیا 2 کیلویی (Bellona) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود کامل NPK 20-20-20 بلونا ایتالیا 2 کیلویی (Bellona) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 364,
+      "id": 141028,
+      "title": "کود پودری ماکرو 30-05-15 روم هلند 10 کیلویی (Macro Room 15-05-30+TE)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-30-05-15-room/",
+      "original_attachment": 141036,
+      "final_attachment": 141036,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود پودری ماکرو 30-05-15 روم هلند 10 کیلویی (Macro Room 15-05-30+TE)",
+        "title": "کود پودری ماکرو 30-05-15 روم هلند 10 کیلویی (Macro Room 15-05-30+TE)",
+        "caption": "تصویر اصلی کود پودری ماکرو 30-05-15 روم هلند 10 کیلویی (Macro Room 15-05-30+TE) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود پودری ماکرو 30-05-15 روم هلند 10 کیلویی (Macro Room 15-05-30+TE) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 365,
+      "id": 143169,
+      "title": "کود 34-52-0 چینی کیسه 25 کیلویی",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-34-52-0-%da%86%db%8c%d9%86%db%8c-%da%a9%db%8c%d8%b3%d9%87-25-%da%a9%db%8c%d9%84%d9%88%db%8c%db%8c/",
+      "original_attachment": 143170,
+      "final_attachment": 143170,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود 34-52-0 چینی کیسه 25 کیلویی",
+        "title": "کود 34-52-0 چینی کیسه 25 کیلویی",
+        "caption": "تصویر اصلی کود 34-52-0 چینی کیسه 25 کیلویی در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود 34-52-0 چینی کیسه 25 کیلویی در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 366,
+      "id": 141029,
+      "title": "کود پودری ماکرو 36-12-12 روم هلند 10 کیلویی (Macro Room 12-12-36+TE)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-36-12-12-room/",
+      "original_attachment": 141037,
+      "final_attachment": 141037,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود پودری ماکرو 36-12-12 روم هلند 10 کیلویی (Macro Room 12-12-36+TE)",
+        "title": "کود پودری ماکرو 36-12-12 روم هلند 10 کیلویی (Macro Room 12-12-36+TE)",
+        "caption": "تصویر اصلی کود پودری ماکرو 36-12-12 روم هلند 10 کیلویی (Macro Room 12-12-36+TE) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود پودری ماکرو 36-12-12 روم هلند 10 کیلویی (Macro Room 12-12-36+TE) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 367,
+      "id": 142978,
+      "title": "کود 36-12-12 پتاسیم بالا شنژن وزن 10 کیلوگرم",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-36-12-12-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85-%d8%a8%d8%a7%d9%84%d8%a7-%d8%b4%d9%86%da%98%d9%86-%d9%88%d8%b2%d9%86-10-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85/",
+      "original_attachment": 142979,
+      "final_attachment": 142979,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود 36-12-12 پتاسیم بالا شنژن وزن 10 کیلوگرم",
+        "title": "کود 36-12-12 پتاسیم بالا شنژن وزن 10 کیلوگرم",
+        "caption": "تصویر اصلی کود 36-12-12 پتاسیم بالا شنژن وزن 10 کیلوگرم در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود 36-12-12 پتاسیم بالا شنژن وزن 10 کیلوگرم در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 368,
+      "id": 142965,
+      "title": "کود آهن 6% بلونا (Bellona) وزن 1 کیلوگرم",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86-6-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona-%d9%88%d8%b2%d9%86-1-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85/",
+      "original_attachment": 142970,
+      "final_attachment": 142970,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود آهن 6% بلونا (Bellona) وزن 1 کیلوگرم",
+        "title": "کود آهن 6% بلونا (Bellona) وزن 1 کیلوگرم",
+        "caption": "تصویر اصلی کود آهن 6% بلونا (Bellona) وزن 1 کیلوگرم در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود آهن 6% بلونا (Bellona) وزن 1 کیلوگرم در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 369,
+      "id": 142787,
+      "title": "کود آهن 6% اورتوفر اسپانیا 1 کیلویی (Ortofer)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86-%d8%a7%d9%88%d8%b1%d8%aa%d9%88%d9%81%d8%b1-%d8%a7%d8%b3%d9%be%d8%a7%d9%86%db%8c%d8%a7/",
+      "original_attachment": 142788,
+      "final_attachment": 142788,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود آهن 6% اورتوفر اسپانیا 1 کیلویی (Ortofer)",
+        "title": "کود آهن 6% اورتوفر اسپانیا 1 کیلویی (Ortofer)",
+        "caption": "تصویر اصلی کود آهن 6% اورتوفر اسپانیا 1 کیلویی (Ortofer) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود آهن 6% اورتوفر اسپانیا 1 کیلویی (Ortofer) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 370,
+      "id": 142767,
+      "title": "کود آهن 6% گرینسیت 1 کیلو گرم (ارتو – ارتو ۴/۸) (Grincit)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86-%da%af%d8%b1%db%8c%d9%86%d8%b3%db%8c%d8%aa-%d8%a7%d8%b1%d8%aa%d9%88-%d8%a7%d8%b1%d8%aa%d9%88-%db%b4-%db%b8/",
+      "original_attachment": 142769,
+      "final_attachment": 142769,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود آهن 6% گرینسیت 1 کیلو گرم (ارتو – ارتو ۴/۸) (Grincit)",
+        "title": "کود آهن 6% گرینسیت 1 کیلو گرم (ارتو – ارتو ۴/۸) (Grincit)",
+        "caption": "تصویر اصلی کود آهن 6% گرینسیت 1 کیلو گرم (ارتو – ارتو ۴/۸) (Grincit) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود آهن 6% گرینسیت 1 کیلو گرم (ارتو – ارتو ۴/۸) (Grincit) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 371,
+      "id": 140944,
+      "title": "کود مایع اسید آمینه رومینو روم هلند 1 لیتری (Romino Room)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%a7%d8%b3%db%8c%d8%af-%d8%a2%d9%85%db%8c%d9%86%d9%87-%d8%b1%d9%88%d9%85%db%8c%d9%86%d9%88-room-%d9%82%d9%88%d8%b7%db%8c-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "original_attachment": 140971,
+      "final_attachment": 140971,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع اسید آمینه رومینو روم هلند 1 لیتری (Romino Room)",
+        "title": "کود مایع اسید آمینه رومینو روم هلند 1 لیتری (Romino Room)",
+        "caption": "تصویر اصلی کود مایع اسید آمینه رومینو روم هلند 1 لیتری (Romino Room) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع اسید آمینه رومینو روم هلند 1 لیتری (Romino Room) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 372,
+      "id": 143020,
+      "title": "کود ان پی کا 10-50-10 بیوفارم (beau farm)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%a7%d9%86-%d9%be%db%8c-%da%a9%d8%a7-10-50-10-%d8%a8%db%8c%d9%88%d9%81%d8%a7%d8%b1%d9%85-beau-farm/",
+      "original_attachment": 143026,
+      "final_attachment": 143026,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود ان پی کا 10-50-10 بیوفارم (beau farm)",
+        "title": "کود ان پی کا 10-50-10 بیوفارم (beau farm)",
+        "caption": "تصویر اصلی کود ان پی کا 10-50-10 بیوفارم (beau farm) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود ان پی کا 10-50-10 بیوفارم (beau farm) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 373,
+      "id": 143029,
+      "title": "کود ان پی کا 36-12-12 بیوفارم (beau farm)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%a7%d9%86-%d9%be%db%8c-%da%a9%d8%a7-36-12-12-%d8%a8%db%8c%d9%88%d9%81%d8%a7%d8%b1%d9%85-beau-farm/",
+      "original_attachment": 143031,
+      "final_attachment": 143031,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود ان پی کا 36-12-12 بیوفارم (beau farm)",
+        "title": "کود ان پی کا 36-12-12 بیوفارم (beau farm)",
+        "caption": "تصویر اصلی کود ان پی کا 36-12-12 بیوفارم (beau farm) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود ان پی کا 36-12-12 بیوفارم (beau farm) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 374,
+      "id": 143119,
+      "title": "کود اوره فسفات 0-44-17 بلونا (Bellona 17-44-0)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%a7%d9%88%d8%b1%d9%87-%d9%81%d8%b3%d9%81%d8%a7%d8%aa-0-44-17-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona-17-44-0/",
+      "original_attachment": 143121,
+      "final_attachment": 143121,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود اوره فسفات 0-44-17 بلونا (Bellona 17-44-0)",
+        "title": "کود اوره فسفات 0-44-17 بلونا (Bellona 17-44-0)",
+        "caption": "تصویر اصلی کود اوره فسفات 0-44-17 بلونا (Bellona 17-44-0) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود اوره فسفات 0-44-17 بلونا (Bellona 17-44-0) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 375,
+      "id": 142809,
+      "title": "کود جلبک دریایی شنژن 500 گرمی (Shenzhen Algae Plus )",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%ac%d9%84%d8%a8%da%a9-%d8%af%d8%b1%db%8c%d8%a7%db%8c%db%8c-%d8%b4%d9%86%da%98%d9%86-shenzhen-algae-plus/",
+      "original_attachment": 142812,
+      "final_attachment": 142812,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود جلبک دریایی شنژن 500 گرمی (Shenzhen Algae Plus )",
+        "title": "کود جلبک دریایی شنژن 500 گرمی (Shenzhen Algae Plus )",
+        "caption": "تصویر اصلی کود جلبک دریایی شنژن 500 گرمی (Shenzhen Algae Plus ) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود جلبک دریایی شنژن 500 گرمی (Shenzhen Algae Plus ) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 376,
+      "id": 142962,
+      "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%ac%d9%84%d8%a8%da%a9-%d8%b3%d9%88%d9%be%d8%b1-algae-super-%d8%b4%d9%86%da%98%d9%86-shenzhen/",
+      "original_attachment": 142966,
+      "final_attachment": 142966,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+        "title": "کود جلبک سوپر (Algae Super) شنژن (Shenzhen)",
+        "caption": "تصویر اصلی کود جلبک سوپر (Algae Super) شنژن (Shenzhen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود جلبک سوپر (Algae Super) شنژن (Shenzhen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 377,
+      "id": 142417,
+      "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b1%da%a9%d9%88%d8%b1%d8%af-%d9%84%d8%b1%d8%af-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%b3%d8%a8%d8%b2%da%af%d9%84-record-lord/",
+      "original_attachment": 142435,
+      "final_attachment": 142435,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+        "title": "کود رکورد 1 لیتری لرد سبزگل (Record Lord)",
+        "caption": "تصویر اصلی کود رکورد 1 لیتری لرد سبزگل (Record Lord) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود رکورد 1 لیتری لرد سبزگل (Record Lord) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 378,
+      "id": 142807,
+      "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b1%db%8c%d8%b4%d9%87-%d8%b2%d8%a7%db%8c-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona-ice-berg/",
+      "original_attachment": 142808,
+      "final_attachment": 142808,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+        "title": "کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg)",
+        "caption": "تصویر اصلی کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود ریشه زای آیس برگ بلونا 1 لیتری (Bellona Ice Berg) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 379,
+      "id": 141042,
+      "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b3%d8%a7%d9%88%d8%a7%d9%86%d8%a7-0-0-32-room/",
+      "original_attachment": 141046,
+      "final_attachment": 141046,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+        "title": "کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room)",
+        "caption": "تصویر اصلی کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود پودری ساوانا 0-0-32 روم هلند 10 کیلویی (Savana Room) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 380,
+      "id": 140978,
+      "title": "کود مایع سه گانه تریانگل 1 لیتری روم هلند (Triangle Room)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d8%b3%d9%87-%da%af%d8%a7%d9%86%d9%87-%d8%aa%d8%b1%db%8c%d8%a7%d9%86%da%af%d9%84-room/",
+      "original_attachment": 140981,
+      "final_attachment": 140981,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع سه گانه تریانگل 1 لیتری روم هلند (Triangle Room)",
+        "title": "کود مایع سه گانه تریانگل 1 لیتری روم هلند (Triangle Room)",
+        "caption": "تصویر اصلی کود مایع سه گانه تریانگل 1 لیتری روم هلند (Triangle Room) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع سه گانه تریانگل 1 لیتری روم هلند (Triangle Room) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 381,
+      "id": 140293,
+      "title": "کود فرتینوکس 40-5-5 پلاس",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%81%d8%b1%d8%aa%db%8c%d9%86%d9%88%da%a9%d8%b3-40-5-5-%d9%be%d9%84%d8%a7%d8%b3/",
+      "original_attachment": 140299,
+      "final_attachment": 140299,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود فرتینوکس 40-5-5 پلاس",
+        "title": "کود فرتینوکس 40-5-5 پلاس",
+        "caption": "تصویر اصلی کود فرتینوکس 40-5-5 پلاس در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود فرتینوکس 40-5-5 پلاس در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 382,
+      "id": 140979,
+      "title": "کود مایع فروت ست روم هلند 1 لیتری (Bloom Set Room)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%81%d8%b1%d9%88%d8%aa-%d8%b3%d8%aa-room/",
+      "original_attachment": 140980,
+      "final_attachment": 140980,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع فروت ست روم هلند 1 لیتری (Bloom Set Room)",
+        "title": "کود مایع فروت ست روم هلند 1 لیتری (Bloom Set Room)",
+        "caption": "تصویر اصلی کود مایع فروت ست روم هلند 1 لیتری (Bloom Set Room) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع فروت ست روم هلند 1 لیتری (Bloom Set Room) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 383,
+      "id": 142790,
+      "title": "کود فروت ست اسیدآمینه گرومور (GROW-MORE)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%81%d8%b1%d9%88%d8%aa-%d8%b3%d8%aa-%d8%a7%d8%b3%db%8c%d8%af%d8%a2%d9%85%db%8c%d9%86%d9%87-%da%af%d8%b1%d9%88%d9%85%d9%88%d8%b1-grow-more/",
+      "original_attachment": 142795,
+      "final_attachment": 142795,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود فروت ست اسیدآمینه گرومور (GROW-MORE)",
+        "title": "کود فروت ست اسیدآمینه گرومور (GROW-MORE)",
+        "caption": "تصویر اصلی کود فروت ست اسیدآمینه گرومور (GROW-MORE) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود فروت ست اسیدآمینه گرومور (GROW-MORE) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 384,
+      "id": 140936,
+      "title": "کود مایع فسفیت پتاسیم روم هلند 1 لیتری (Fos-K Room)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%81%d8%b3%d9%81%db%8c%d8%aa-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85-room-%d9%82%d9%88%d8%b7%db%8c-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "original_attachment": 140959,
+      "final_attachment": 140959,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع فسفیت پتاسیم روم هلند 1 لیتری (Fos-K Room)",
+        "title": "کود مایع فسفیت پتاسیم روم هلند 1 لیتری (Fos-K Room)",
+        "caption": "تصویر اصلی کود مایع فسفیت پتاسیم روم هلند 1 لیتری (Fos-K Room) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع فسفیت پتاسیم روم هلند 1 لیتری (Fos-K Room) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 385,
+      "id": 143039,
+      "title": "کود فوسکا (PHOS K) مایع بیدار رشد 1 لیتری",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%81%d9%88%d8%b3%da%a9%d8%a7-phos-k-%d9%85%d8%a7%db%8c%d8%b9-%d8%a8%db%8c%d8%af%d8%a7%d8%b1-%d8%b1%d8%b4%d8%af-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "original_attachment": 143040,
+      "final_attachment": 143040,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود فوسکا (PHOS K) مایع بیدار رشد 1 لیتری",
+        "title": "کود فوسکا (PHOS K) مایع بیدار رشد 1 لیتری",
+        "caption": "تصویر اصلی کود فوسکا (PHOS K) مایع بیدار رشد 1 لیتری در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود فوسکا (PHOS K) مایع بیدار رشد 1 لیتری در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 386,
+      "id": 142931,
+      "title": "کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%a2%d9%85%db%8c%d9%86%d9%88%d8%a7%d8%b3%db%8c%d8%af-%d8%a8%d9%84%d9%88%d9%86%d8%a7-%d9%85%d8%af%d9%84-amino-%d8%ad%d8%ac%d9%85-1-%d9%84%db%8c%d8%aa%d8%b1/",
+      "original_attachment": 142932,
+      "final_attachment": 142932,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر",
+        "title": "کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر",
+        "caption": "تصویر اصلی کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 387,
+      "id": 140227,
+      "title": "کود مایع آهن ترینوکس بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%a2%d9%87%d9%86-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%a8%d9%86%db%8c%d8%b2/",
+      "original_attachment": 140236,
+      "final_attachment": 140236,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع آهن ترینوکس بنیز",
+        "title": "کود مایع آهن ترینوکس بنیز",
+        "caption": "تصویر اصلی کود مایع آهن ترینوکس بنیز در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع آهن ترینوکس بنیز در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 388,
+      "id": 142737,
+      "title": "محلول تنظیم‌کننده pH و اصلاح‌کننده آب ارنج ایکس گرین ۱ لیتری (Arrange XGreen)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%a7%d8%b1%d9%86%d8%ac-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%8earra/",
+      "original_attachment": 140779,
+      "final_attachment": 140779,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول محلول تنظیم‌کننده pH و اصلاح‌کننده آب ارنج ایکس گرین ۱ لیتری (Arrange XGreen)",
+        "title": "محلول تنظیم‌کننده pH و اصلاح‌کننده آب ارنج ایکس گرین ۱ لیتری (Arrange XGreen)",
+        "caption": "تصویر اصلی محلول تنظیم‌کننده pH و اصلاح‌کننده آب ارنج ایکس گرین ۱ لیتری (Arrange XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول محلول تنظیم‌کننده pH و اصلاح‌کننده آب ارنج ایکس گرین ۱ لیتری (Arrange XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 389,
+      "id": 142472,
+      "title": "کود مایع بالانس 1 لیتری لرد سبزگل (Balance Lord)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%a8%d8%a7%d9%84%d8%a7%d9%86%d8%b3-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-balance-lord/",
+      "original_attachment": 142474,
+      "final_attachment": 142474,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع بالانس 1 لیتری لرد سبزگل (Balance Lord)",
+        "title": "کود مایع بالانس 1 لیتری لرد سبزگل (Balance Lord)",
+        "caption": "تصویر اصلی کود مایع بالانس 1 لیتری لرد سبزگل (Balance Lord) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع بالانس 1 لیتری لرد سبزگل (Balance Lord) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 390,
+      "id": 140229,
+      "title": "کود مایع بور ( ترینوکس بور ) بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%a8%d9%88%d8%b1-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%a8%d9%88%d8%b1-%d8%a8%d9%86%db%8c%d8%b2/",
+      "original_attachment": 140232,
+      "final_attachment": 140232,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع بور ( ترینوکس بور ) بنیز",
+        "title": "کود مایع بور ( ترینوکس بور ) بنیز",
+        "caption": "تصویر اصلی کود مایع بور ( ترینوکس بور ) بنیز در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع بور ( ترینوکس بور ) بنیز در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 391,
+      "id": 142470,
+      "title": "کود مایع بورن 1 لیتری لرد سبزگل (Boron Lord)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%a8%d9%88%d8%b1%d9%86-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-boron-lord/",
+      "original_attachment": 142471,
+      "final_attachment": 142471,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع بورن 1 لیتری لرد سبزگل (Boron Lord)",
+        "title": "کود مایع بورن 1 لیتری لرد سبزگل (Boron Lord)",
+        "caption": "تصویر اصلی کود مایع بورن 1 لیتری لرد سبزگل (Boron Lord) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع بورن 1 لیتری لرد سبزگل (Boron Lord) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 392,
+      "id": 140320,
+      "title": "کود مایع ترینوکس کلسیم و نیتروژن",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%da%a9%d9%84%d8%b3%db%8c%d9%85-%d9%88-%d9%86%db%8c%d8%aa%d8%b1%d9%88%da%98%d9%86/",
+      "original_attachment": 140323,
+      "final_attachment": 140323,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع ترینوکس کلسیم و نیتروژن",
+        "title": "کود مایع ترینوکس کلسیم و نیتروژن",
+        "caption": "تصویر اصلی کود مایع ترینوکس کلسیم و نیتروژن در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع ترینوکس کلسیم و نیتروژن در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 393,
+      "id": 141298,
+      "title": "کود مایع جت ایکس گرین آمریکا 5 لیتری (Jet XGreen)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%ac%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-5-%d9%84%db%8c%d8%aa%d8%b1%db%8c-jet-xgreen-%da%a9/",
+      "original_attachment": 141340,
+      "final_attachment": 141340,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع جت ایکس گرین آمریکا 5 لیتری (Jet XGreen)",
+        "title": "کود مایع جت ایکس گرین آمریکا 5 لیتری (Jet XGreen)",
+        "caption": "تصویر اصلی کود مایع جت ایکس گرین آمریکا 5 لیتری (Jet XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع جت ایکس گرین آمریکا 5 لیتری (Jet XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 394,
+      "id": 140218,
+      "title": "کود مایع روى و بور ( زیبونوکس ) بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%b1%d9%88%d9%89-%d9%88-%d8%a8%d9%88%d8%b1-%d8%b2%db%8c%d8%a8%d9%88%d9%86%d9%88%da%a9%d8%b3-%d8%a8%d9%86%db%8c%d8%b2/",
+      "original_attachment": 140251,
+      "final_attachment": 140251,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع روى و بور ( زیبونوکس ) بنیز",
+        "title": "کود مایع روى و بور ( زیبونوکس ) بنیز",
+        "caption": "تصویر اصلی کود مایع روى و بور ( زیبونوکس ) بنیز در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع روى و بور ( زیبونوکس ) بنیز در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 395,
+      "id": 140222,
+      "title": "کود مایع روی ( ترینوکس روی ) بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%b1%d9%88%db%8c-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%b1%d9%88%db%8c-%d8%a8%d9%86%db%8c%d8%b2/",
+      "original_attachment": 140245,
+      "final_attachment": 140245,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع روی ( ترینوکس روی ) بنیز",
+        "title": "کود مایع روی ( ترینوکس روی ) بنیز",
+        "caption": "تصویر اصلی کود مایع روی ( ترینوکس روی ) بنیز در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع روی ( ترینوکس روی ) بنیز در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 396,
+      "id": 141664,
+      "title": "کود مایع سولجر ایکس گرین آمریکا 1 لیتری (Soldier XGreen)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%b3%d9%88%d9%84%d8%ac%d8%b1-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-sold/",
+      "original_attachment": 141788,
+      "final_attachment": 141788,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع سولجر ایکس گرین آمریکا 1 لیتری (Soldier XGreen)",
+        "title": "کود مایع سولجر ایکس گرین آمریکا 1 لیتری (Soldier XGreen)",
+        "caption": "تصویر اصلی کود مایع سولجر ایکس گرین آمریکا 1 لیتری (Soldier XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع سولجر ایکس گرین آمریکا 1 لیتری (Soldier XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 397,
+      "id": 142439,
+      "title": "کود مایع سولفورد 1 لیتری لرد سبز گل (Sulford Lord)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%b3%d9%88%d9%84%d9%81%d9%88%d8%b1%d8%af-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2-%da%af%d9%84-sulford-lord/",
+      "original_attachment": 142441,
+      "final_attachment": 142441,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع سولفورد 1 لیتری لرد سبز گل (Sulford Lord)",
+        "title": "کود مایع سولفورد 1 لیتری لرد سبز گل (Sulford Lord)",
+        "caption": "تصویر اصلی کود مایع سولفورد 1 لیتری لرد سبز گل (Sulford Lord) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع سولفورد 1 لیتری لرد سبز گل (Sulford Lord) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 398,
+      "id": 140219,
+      "title": "کود مایع سیلیسیم و پتاسیم ( سیلینوکس ) بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%b3%db%8c%d9%84%db%8c%d8%b3%db%8c%d9%85-%d9%88-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85-%d8%b3%db%8c%d9%84%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%a8%d9%86/",
+      "original_attachment": 140250,
+      "final_attachment": 140250,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع سیلیسیم و پتاسیم ( سیلینوکس ) بنیز",
+        "title": "کود مایع سیلیسیم و پتاسیم ( سیلینوکس ) بنیز",
+        "caption": "تصویر اصلی کود مایع سیلیسیم و پتاسیم ( سیلینوکس ) بنیز در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع سیلیسیم و پتاسیم ( سیلینوکس ) بنیز در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 399,
+      "id": 142465,
+      "title": "کود مایع فرمولا 1 لرد سبزگل 1 لیتری (Formula 1 Lord)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%81%d8%b1%d9%85%d9%88%d9%84%d8%a7-1-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-formula-1-lord/",
+      "original_attachment": 142473,
+      "final_attachment": 142473,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع فرمولا 1 لرد سبزگل 1 لیتری (Formula 1 Lord)",
+        "title": "کود مایع فرمولا 1 لرد سبزگل 1 لیتری (Formula 1 Lord)",
+        "caption": "تصویر اصلی کود مایع فرمولا 1 لرد سبزگل 1 لیتری (Formula 1 Lord) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع فرمولا 1 لرد سبزگل 1 لیتری (Formula 1 Lord) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 400,
+      "id": 142467,
+      "title": "کود مایع فروت ست تی تی 1 لیتری لرد سبزگل (TT Fruit Set Lord)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%81%d8%b1%d9%88%d8%aa-%d8%b3%d8%aa-%d8%aa%db%8c-%d8%aa%db%8c-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-tt-fruit/",
+      "original_attachment": 142469,
+      "final_attachment": 142469,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع فروت ست تی تی 1 لیتری لرد سبزگل (TT Fruit Set Lord)",
+        "title": "کود مایع فروت ست تی تی 1 لیتری لرد سبزگل (TT Fruit Set Lord)",
+        "caption": "تصویر اصلی کود مایع فروت ست تی تی 1 لیتری لرد سبزگل (TT Fruit Set Lord) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع فروت ست تی تی 1 لیتری لرد سبزگل (TT Fruit Set Lord) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 401,
+      "id": 142817,
+      "title": "کود مایع فوگوبیس گرومور 1 لیتری (GROW-MORE)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%81%d9%88%da%af%d9%88%d8%a8%db%8c%d8%b3-%da%af%d8%b1%d9%88%d9%85%d9%88%d8%b1-grow-more/",
+      "original_attachment": 142821,
+      "final_attachment": 142821,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع فوگوبیس گرومور 1 لیتری (GROW-MORE)",
+        "title": "کود مایع فوگوبیس گرومور 1 لیتری (GROW-MORE)",
+        "caption": "تصویر اصلی کود مایع فوگوبیس گرومور 1 لیتری (GROW-MORE) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع فوگوبیس گرومور 1 لیتری (GROW-MORE) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 402,
+      "id": 141868,
+      "title": "سورفکتانت غیر یونی و خیس‌کننده فیت ایکس گرین ۲۵۰ سی‌سی (Fit XGreen)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%81%db%8c%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-250-%d8%b3%db%8c-%d8%b3%db%8c-fit-xgreen/",
+      "original_attachment": 141899,
+      "final_attachment": 141899,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول سورفکتانت غیر یونی و خیس‌کننده فیت ایکس گرین ۲۵۰ سی‌سی (Fit XGreen)",
+        "title": "سورفکتانت غیر یونی و خیس‌کننده فیت ایکس گرین ۲۵۰ سی‌سی (Fit XGreen)",
+        "caption": "تصویر اصلی سورفکتانت غیر یونی و خیس‌کننده فیت ایکس گرین ۲۵۰ سی‌سی (Fit XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول سورفکتانت غیر یونی و خیس‌کننده فیت ایکس گرین ۲۵۰ سی‌سی (Fit XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 403,
+      "id": 142415,
+      "title": "کود مایع سون 250 سی سی لرد سبز گل (Seven Lord)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%84%d8%b1%d8%af-250-%d8%b3%db%8c-%d8%b3%db%8c-%d8%b3%d8%a8%d8%b2-%da%af%d9%84-seven-lord/",
+      "original_attachment": 142434,
+      "final_attachment": 142434,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع سون 250 سی سی لرد سبز گل (Seven Lord)",
+        "title": "کود مایع سون 250 سی سی لرد سبز گل (Seven Lord)",
+        "caption": "تصویر اصلی کود مایع سون 250 سی سی لرد سبز گل (Seven Lord) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع سون 250 سی سی لرد سبز گل (Seven Lord) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 404,
+      "id": 142985,
+      "title": "کود مایع مرغی بیوفارم (beau farm) 20 لیتری",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%85%d8%b1%d8%ba%db%8c-%d8%a8%db%8c%d9%88%d9%81%d8%a7%d8%b1%d9%85-beau-farm-20-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "original_attachment": 142986,
+      "final_attachment": 142986,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع مرغی بیوفارم (beau farm) 20 لیتری",
+        "title": "کود مایع مرغی بیوفارم (beau farm) 20 لیتری",
+        "caption": "تصویر اصلی کود مایع مرغی بیوفارم (beau farm) 20 لیتری در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع مرغی بیوفارم (beau farm) 20 لیتری در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 405,
+      "id": 140224,
+      "title": "کود مایع مس ( ترینوکس مس ) بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%85%d8%b3-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d9%85%d8%b3-%d8%a8%d9%86%db%8c%d8%b2/",
+      "original_attachment": 140241,
+      "final_attachment": 140241,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع مس ( ترینوکس مس ) بنیز",
+        "title": "کود مایع مس ( ترینوکس مس ) بنیز",
+        "caption": "تصویر اصلی کود مایع مس ( ترینوکس مس ) بنیز در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع مس ( ترینوکس مس ) بنیز در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 406,
+      "id": 140225,
+      "title": "کود مایع منگنز ( ترینوکس منگنز ) بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%85%d9%86%da%af%d9%86%d8%b2-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d9%85%d9%86%da%af%d9%86%d8%b2-%d8%a8%d9%86%db%8c%d8%b2/",
+      "original_attachment": 140239,
+      "final_attachment": 140239,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع منگنز ( ترینوکس منگنز ) بنیز",
+        "title": "کود مایع منگنز ( ترینوکس منگنز ) بنیز",
+        "caption": "تصویر اصلی کود مایع منگنز ( ترینوکس منگنز ) بنیز در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع منگنز ( ترینوکس منگنز ) بنیز در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 407,
+      "id": 142844,
+      "title": "کود مایع مولتی پورپلکس گرومور آمریکا 1 لیتری (Multi Purplex)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%85%d9%88%d9%84%d8%aa%db%8c-%d9%be%d9%88%d8%b1%d9%be%d9%84%da%a9%d8%b3-%da%af%d8%b1%d9%88%d9%85%d9%88%d8%b1-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-multi-p/",
+      "original_attachment": 142847,
+      "final_attachment": 142847,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع مولتی پورپلکس گرومور آمریکا 1 لیتری (Multi Purplex)",
+        "title": "کود مایع مولتی پورپلکس گرومور آمریکا 1 لیتری (Multi Purplex)",
+        "caption": "تصویر اصلی کود مایع مولتی پورپلکس گرومور آمریکا 1 لیتری (Multi Purplex) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع مولتی پورپلکس گرومور آمریکا 1 لیتری (Multi Purplex) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 408,
+      "id": 140300,
+      "title": "کود مایع میکرونوا",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%85%db%8c%da%a9%d8%b1%d9%88%d9%86%d9%88%d8%a7/",
+      "original_attachment": 140314,
+      "final_attachment": 140314,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع میکرونوا",
+        "title": "کود مایع میکرونوا",
+        "caption": "تصویر اصلی کود مایع میکرونوا در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع میکرونوا در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 409,
+      "id": 140228,
+      "title": "کود مایع نیتروژن و گوگرد ( ترینوکس اوره سولفات ) بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%86%db%8c%d8%aa%d8%b1%d9%88%da%98%d9%86-%d9%88-%da%af%d9%88%da%af%d8%b1%d8%af-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%a7%d9%88%d8%b1%d9%87/",
+      "original_attachment": 140234,
+      "final_attachment": 140234,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع نیتروژن و گوگرد ( ترینوکس اوره سولفات ) بنیز",
+        "title": "کود مایع نیتروژن و گوگرد ( ترینوکس اوره سولفات ) بنیز",
+        "caption": "تصویر اصلی کود مایع نیتروژن و گوگرد ( ترینوکس اوره سولفات ) بنیز در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع نیتروژن و گوگرد ( ترینوکس اوره سولفات ) بنیز در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 410,
+      "id": 142466,
+      "title": "کود مایع هیومی 1 لیتری لرد سبزگل (Humi lord)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%87%db%8c%d9%88%d9%85%db%8c-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-humi-lord/",
+      "original_attachment": 142468,
+      "final_attachment": 142468,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع هیومی 1 لیتری لرد سبزگل (Humi lord)",
+        "title": "کود مایع هیومی 1 لیتری لرد سبزگل (Humi lord)",
+        "caption": "تصویر اصلی کود مایع هیومی 1 لیتری لرد سبزگل (Humi lord) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع هیومی 1 لیتری لرد سبزگل (Humi lord) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 411,
+      "id": 140230,
+      "title": "کود مایع پتاسیم پتانوا (K45) بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85-%d9%be%d8%aa%d8%a7%d9%86%d9%88%d8%a7-k45-%d8%a8%d9%86%db%8c%d8%b2/",
+      "original_attachment": 140231,
+      "final_attachment": 140231,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع پتاسیم پتانوا (K45) بنیز",
+        "title": "کود مایع پتاسیم پتانوا (K45) بنیز",
+        "caption": "تصویر اصلی کود مایع پتاسیم پتانوا (K45) بنیز در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع پتاسیم پتانوا (K45) بنیز در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 412,
+      "id": 140306,
+      "title": "کود مایع کالبونوکس (کلسیم+بور)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%da%a9%d8%a7%d9%84%d8%a8%d9%88%d9%86%d9%88%da%a9%d8%b3-%da%a9%d9%84%d8%b3%db%8c%d9%85%d8%a8%d9%88%d8%b1/",
+      "original_attachment": 140308,
+      "final_attachment": 140308,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع کالبونوکس (کلسیم+بور)",
+        "title": "کود مایع کالبونوکس (کلسیم+بور)",
+        "caption": "تصویر اصلی کود مایع کالبونوکس (کلسیم+بور) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع کالبونوکس (کلسیم+بور) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 413,
+      "id": 142452,
+      "title": "کود مایع کلسی 1 لیتری لرد سبزگل (Calsi Lord)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%da%a9%d9%84%d8%b3%db%8c-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-calsi-lord/",
+      "original_attachment": 142453,
+      "final_attachment": 142453,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع کلسی 1 لیتری لرد سبزگل (Calsi Lord)",
+        "title": "کود مایع کلسی 1 لیتری لرد سبزگل (Calsi Lord)",
+        "caption": "تصویر اصلی کود مایع کلسی 1 لیتری لرد سبزگل (Calsi Lord) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع کلسی 1 لیتری لرد سبزگل (Calsi Lord) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 414,
+      "id": 142442,
+      "title": "کود مایع کلسیم نیترات 20 لیتری ایکس گرین سبزگل (NitroCal XGreen)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%da%a9%d9%84%d8%b3%db%8c%d9%85-%d9%86%db%8c%d8%aa%d8%b1%d8%a7%d8%aa-20-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-nit/",
+      "original_attachment": 142444,
+      "final_attachment": 142444,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع کلسیم نیترات 20 لیتری ایکس گرین سبزگل (NitroCal XGreen)",
+        "title": "کود مایع کلسیم نیترات 20 لیتری ایکس گرین سبزگل (NitroCal XGreen)",
+        "caption": "تصویر اصلی کود مایع کلسیم نیترات 20 لیتری ایکس گرین سبزگل (NitroCal XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع کلسیم نیترات 20 لیتری ایکس گرین سبزگل (NitroCal XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 415,
+      "id": 142450,
+      "title": "کود مایع کیپر 1 لیتری لرد سبزگل (Keeper Lord)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%da%a9%db%8c%d9%be%d8%b1-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-keeper-lord/",
+      "original_attachment": 142451,
+      "final_attachment": 142451,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع کیپر 1 لیتری لرد سبزگل (Keeper Lord)",
+        "title": "کود مایع کیپر 1 لیتری لرد سبزگل (Keeper Lord)",
+        "caption": "تصویر اصلی کود مایع کیپر 1 لیتری لرد سبزگل (Keeper Lord) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع کیپر 1 لیتری لرد سبزگل (Keeper Lord) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 416,
+      "id": 140223,
+      "title": "کود مایع گوگرد ( ترینوکس گوگرد ) بنیز",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%da%af%d9%88%da%af%d8%b1%d8%af-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%da%af%d9%88%da%af%d8%b1%d8%af-%d8%a8%d9%86%db%8c%d8%b2/",
+      "original_attachment": 140243,
+      "final_attachment": 140243,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع گوگرد ( ترینوکس گوگرد ) بنیز",
+        "title": "کود مایع گوگرد ( ترینوکس گوگرد ) بنیز",
+        "caption": "تصویر اصلی کود مایع گوگرد ( ترینوکس گوگرد ) بنیز در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع گوگرد ( ترینوکس گوگرد ) بنیز در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 417,
+      "id": 143044,
+      "title": "کود مجیشن (MAGICIN) مایع بیدار رشد 1 لیتری",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%ac%db%8c%d8%b4%d9%86-magicin-%d9%85%d8%a7%db%8c%d8%b9-%d8%a8%db%8c%d8%af%d8%a7%d8%b1-%d8%b1%d8%b4%d8%af-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "original_attachment": 143045,
+      "final_attachment": 143045,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مجیشن (MAGICIN) مایع بیدار رشد 1 لیتری",
+        "title": "کود مجیشن (MAGICIN) مایع بیدار رشد 1 لیتری",
+        "caption": "تصویر اصلی کود مجیشن (MAGICIN) مایع بیدار رشد 1 لیتری در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مجیشن (MAGICIN) مایع بیدار رشد 1 لیتری در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 418,
+      "id": 142023,
+      "title": "کود مرغی مایع چیکو ایکس گرین ۲۰ لیتری (Chicko XGreen)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%b1%d8%ba%db%8c-%da%86%db%8c%da%a9%d9%88-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%b3%d8%a8%d8%b2-%da%af%d9%84-20-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "original_attachment": 142027,
+      "final_attachment": 142027,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مرغی مایع چیکو ایکس گرین ۲۰ لیتری (Chicko XGreen)",
+        "title": "کود مرغی مایع چیکو ایکس گرین ۲۰ لیتری (Chicko XGreen)",
+        "caption": "تصویر اصلی کود مرغی مایع چیکو ایکس گرین ۲۰ لیتری (Chicko XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مرغی مایع چیکو ایکس گرین ۲۰ لیتری (Chicko XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 419,
+      "id": 140977,
+      "title": "کود مایع میکرو کلات کامل میکرو میکس 1 لیتری روم هلند (Micromix Room)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%db%8c%da%a9%d8%b1%d9%88-%d9%85%db%8c%da%a9%d8%b3-room/",
+      "original_attachment": 140982,
+      "final_attachment": 140982,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود مایع میکرو کلات کامل میکرو میکس 1 لیتری روم هلند (Micromix Room)",
+        "title": "کود مایع میکرو کلات کامل میکرو میکس 1 لیتری روم هلند (Micromix Room)",
+        "caption": "تصویر اصلی کود مایع میکرو کلات کامل میکرو میکس 1 لیتری روم هلند (Micromix Room) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود مایع میکرو کلات کامل میکرو میکس 1 لیتری روم هلند (Micromix Room) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 420,
+      "id": 142945,
+      "title": "کود میکرو میکس پلاس شنژن (shenzhen) 1Kg",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%db%8c%da%a9%d8%b1%d9%88-%d9%85%db%8c%da%a9%d8%b3-%d9%be%d9%84%d8%a7%d8%b3-%d8%b4%d9%86%da%98%d9%86-shenzhen-1kg/",
+      "original_attachment": 142946,
+      "final_attachment": 142946,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود میکرو میکس پلاس شنژن (shenzhen) 1Kg",
+        "title": "کود میکرو میکس پلاس شنژن (shenzhen) 1Kg",
+        "caption": "تصویر اصلی کود میکرو میکس پلاس شنژن (shenzhen) 1Kg در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود میکرو میکس پلاس شنژن (shenzhen) 1Kg در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 421,
+      "id": 142934,
+      "title": "کود میکرو میکس پودری بلونا(bellona) 10کیلوگرم",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%db%8c%da%a9%d8%b1%d9%88-%d9%85%db%8c%da%a9%d8%b3-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a8%d9%84%d9%88%d9%86%d8%a7bellona-10%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85/",
+      "original_attachment": 142944,
+      "final_attachment": 142944,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود میکرو میکس پودری بلونا(bellona) 10کیلوگرم",
+        "title": "کود میکرو میکس پودری بلونا(bellona) 10کیلوگرم",
+        "caption": "تصویر اصلی کود میکرو میکس پودری بلونا(bellona) 10کیلوگرم در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود میکرو میکس پودری بلونا(bellona) 10کیلوگرم در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 422,
+      "id": 142971,
+      "title": "کود میکرومیکس بلونا (Bellona Micro Mix Plus) 1کیلوگرم",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%db%8c%da%a9%d8%b1%d9%88%d9%85%db%8c%da%a9%d8%b3-%d8%a8%d9%84%d9%88%d9%86%d8%a7-bellona-micro-mix-plus-1%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85/",
+      "original_attachment": 142972,
+      "final_attachment": 142972,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود میکرومیکس بلونا (Bellona Micro Mix Plus) 1کیلوگرم",
+        "title": "کود میکرومیکس بلونا (Bellona Micro Mix Plus) 1کیلوگرم",
+        "caption": "تصویر اصلی کود میکرومیکس بلونا (Bellona Micro Mix Plus) 1کیلوگرم در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود میکرومیکس بلونا (Bellona Micro Mix Plus) 1کیلوگرم در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 423,
+      "id": 141726,
+      "title": "کود هایپرهیوم مایع 20 لیتری ایکس گرین آمریکا (Hyper Hum XGreen)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%87%d8%a7%db%8c%d9%be%d8%b1%d9%87%db%8c%d9%88%d9%85-%d9%85%d8%a7%db%8c%d8%b9-20-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85/",
+      "original_attachment": 141748,
+      "final_attachment": 141748,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود هایپرهیوم مایع 20 لیتری ایکس گرین آمریکا (Hyper Hum XGreen)",
+        "title": "کود هایپرهیوم مایع 20 لیتری ایکس گرین آمریکا (Hyper Hum XGreen)",
+        "caption": "تصویر اصلی کود هایپرهیوم مایع 20 لیتری ایکس گرین آمریکا (Hyper Hum XGreen) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود هایپرهیوم مایع 20 لیتری ایکس گرین آمریکا (Hyper Hum XGreen) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 424,
+      "id": 142980,
+      "title": "کود هیومیک اسید پودری بیوفارم (beau farm) 3کیلوگرمی",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d8%a8%db%8c%d9%88%d9%81%d8%a7%d8%b1%d9%85-beau-farm/",
+      "original_attachment": 142981,
+      "final_attachment": 142981,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود هیومیک اسید پودری بیوفارم (beau farm) 3کیلوگرمی",
+        "title": "کود هیومیک اسید پودری بیوفارم (beau farm) 3کیلوگرمی",
+        "caption": "تصویر اصلی کود هیومیک اسید پودری بیوفارم (beau farm) 3کیلوگرمی در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود هیومیک اسید پودری بیوفارم (beau farm) 3کیلوگرمی در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    },
+    {
+      "priority": 425,
+      "id": 142928,
+      "title": "کود کامل پتاس بالا 30-05-15 بلونا حاوی آمینو اسید (30-05-15 BELLONA)",
+      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d8%aa%d8%a7%d8%b3-%d8%a8%d8%a7%d9%84%d8%a7-30-05-15-%d8%a8%d9%84%d9%88%d9%86%d8%a7-%d8%ad%d8%a7%d9%88%db%8c-%d8%a2%d9%85%db%8c%d9%86%d9%88-%d8%a7%d8%b3%db%8c%d8%af/",
+      "original_attachment": 142929,
+      "final_attachment": 142929,
+      "original_global_usage_count": 1,
+      "cloned_for_conflict": false,
+      "metadata": {
+        "alt": "تصویر محصول کود کامل پتاس بالا 30-05-15 بلونا حاوی آمینو اسید (30-05-15 BELLONA)",
+        "title": "کود کامل پتاس بالا 30-05-15 بلونا حاوی آمینو اسید (30-05-15 BELLONA)",
+        "caption": "تصویر اصلی کود کامل پتاس بالا 30-05-15 بلونا حاوی آمینو اسید (30-05-15 BELLONA) در کشاورز بیست؛ برای شناسایی بسته‌بندی و تطبیق نام و اطلاعات قابل مشاهده روی برچسب پیش از سفارش.",
+        "description": "تصویر اصلی محصول کود کامل پتاس بالا 30-05-15 بلونا حاوی آمینو اسید (30-05-15 BELLONA) در کشاورز بیست. این تصویر برای شناسایی محصول، بسته‌بندی و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده می‌شود. برای تصمیم نهایی، نام دقیق محصول، اندازه بسته، آنالیز یا مشخصات درج‌شده، دستور مصرف و هشدارهای همان بسته را کنترل کنید؛ از روی ظاهر تصویر درباره مقدار مصرف، اختلاط یا اثر قطعی نتیجه‌گیری نکنید."
+      },
+      "checks": {
+        "featured_media_correct": true,
+        "metadata_complete": true,
+        "alt_visible_store_api": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "source_image_had_content": true
+      },
+      "ok": true
+    }
+  ]
+}
