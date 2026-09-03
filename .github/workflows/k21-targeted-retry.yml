@@ -1,0 +1,71 @@
+name: K21 Targeted Product Retry
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'k21-retry-requests/p122-p171-*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: k21-targeted-product-retry
+  cancel-in-progress: false
+
+jobs:
+  retry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Resolve request
+        id: req
+        shell: bash
+        run: |
+          set -euo pipefail
+          req=$(git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'k21-retry-requests/p122-p171-*.json' | tail -n 1 || true)
+          if [[ -z "$req" ]]; then req=$(find k21-retry-requests -maxdepth 1 -type f -name 'p122-p171-*.json' | sort | tail -n 1); fi
+          test -n "$req"
+          python3 - "$req" > /tmp/retry.env <<'PY'
+          import json,sys
+          r=json.load(open(sys.argv[1],encoding='utf-8'))
+          print('BATCH='+r['batch_path'])
+          print('ORIGINAL='+r['original_result_dir'])
+          print('TARGETS='+','.join(str(x) for x in r['target_priorities']))
+          print('NAME='+r['name'])
+          PY
+          cat /tmp/retry.env >> "$GITHUB_ENV"
+      - name: Validate retry runner
+        run: python3 -m py_compile tools/k21_targeted_retry.py tools/k21_parallel_batch_refresh.py tools/priority72_121_refresh_builder.py tools/resolve_priority_product_catalog.py
+      - name: Retry only missing products and rebuild final health summary
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          K20_AUDIT: catalog-audit-results/2026-09-02-full-published-products-fast.json
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="k21-retry-results/$NAME"
+          rm -rf "$out" && mkdir -p "$out"
+          python3 tools/k21_targeted_retry.py "$BATCH" "$ORIGINAL" "$out" "$TARGETS" "$ORIGINAL/summary-final.json"
+      - name: Commit repaired evidence
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- k21-retry-results/ k21-fast-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add k21-retry-results/ k21-fast-results/
+          git commit -m 'seo: complete P122-P171 targeted retry and final QA'
+          for attempt in 1 2 3 4; do
+            git fetch origin main
+            if git rebase origin/main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort >/dev/null 2>&1 || true
+            sleep $((attempt*2))
+          done
+          exit 1
