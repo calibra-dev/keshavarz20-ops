@@ -9,7 +9,7 @@ from pathlib import Path
 # Python places `tools/` itself on sys.path. Import sibling helpers directly.
 import priority72_121_refresh_builder as b
 import resolve_priority_product_catalog as r
-import k21_agri_input_patch as agri_patch
+import k21_agri_input_patch_v2 as agri_patch
 
 # Keep the proven equipment builder unchanged while installing a dedicated
 # agronomic-input content path for fertilizer / plant-nutrition products.
