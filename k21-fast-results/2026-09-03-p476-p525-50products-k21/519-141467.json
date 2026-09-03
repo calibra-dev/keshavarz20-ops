@@ -1,0 +1,93 @@
+{
+  "priority": 519,
+  "id": 141467,
+  "title": "بست هندلی سایز 2.1/2 اینچ (75 میلیمتر)",
+  "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-2-1-2-%d8%a7%db%8c%d9%86%da%86-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+  "profile": "تجهیز آبیاری و آب",
+  "body_word_count": 1344,
+  "short_word_count": 118,
+  "seo_title": "خرید بست هندلی سایز 2.1/2 اینچ (75 میلیمتر) | کشاورز بیست",
+  "meta_description": "بست هندلی سایز 2.1/2 اینچ (75 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست برر…",
+  "focus_keyword": "بست هندلی سایز 2.1/2 اینچ (75 میلیمتر)",
+  "faq_count": 8,
+  "related": [
+    {
+      "id": 135377,
+      "title": "انشعاب دوشاخه ۱۶×۱/۲",
+      "url": "https://keshavarz20.com/product/انشعاب-دو-شاخه-161-2/"
+    },
+    {
+      "id": 135379,
+      "title": "انشعاب سه‌شاخه ۱۶×۳۲",
+      "url": "https://keshavarz20.com/product/%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-%d8%b3%d9%87-%d8%b4%d8%a7%d8%ae%d9%87-161-2/"
+    },
+    {
+      "id": 140442,
+      "title": "بابلر ۷۵ لیتری زلال رود",
+      "url": "https://keshavarz20.com/product/بابلر-75ليتری-زلال-رود/"
+    },
+    {
+      "id": 140443,
+      "title": "بابلر تنظیمی زلال رود",
+      "url": "https://keshavarz20.com/product/بابلر-تنظيمی-زلال-رود/"
+    }
+  ],
+  "media": {
+    "ok": true,
+    "extended": false,
+    "attachment_id": 141473,
+    "alt": "تصویر نشاء بست هندلی سایز 2.1/2 اینچ (75 میلیمتر)",
+    "fallback_http": 200,
+    "direct_media_http": 403
+  },
+  "public_health": {
+    "http_200": true,
+    "indexable_meta": true,
+    "product_schema": true,
+    "canonical_ok": true,
+    "title_present": true
+  },
+  "checks": {
+    "inspect_http_200": true,
+    "title_preserved": true,
+    "url_preserved": true,
+    "slug_preserved": true,
+    "price_preserved": true,
+    "stock_preserved": true,
+    "status_preserved": true,
+    "content_updated": true,
+    "short_updated": true,
+    "faq_8": true,
+    "internal_links": true,
+    "yoast_title": true,
+    "yoast_meta": true,
+    "focuskw": true,
+    "image_alt": true,
+    "public_http_200": true,
+    "public_indexable": true,
+    "public_canonical": true,
+    "public_product_schema": true,
+    "public_title_present": true
+  },
+  "validation_passed": true,
+  "warnings": [],
+  "preserved": {
+    "name": "بست هندلی سایز 2.1/2 اینچ (75 میلیمتر)",
+    "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-2-1-2-%d8%a7%db%8c%d9%86%da%86-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+    "prices": {
+      "price": "150000",
+      "regular_price": "150000",
+      "sale_price": "150000",
+      "price_range": null,
+      "currency_code": "IRT",
+      "currency_symbol": "تومان",
+      "currency_minor_unit": 0,
+      "currency_decimal_separator": ",",
+      "currency_thousand_separator": ",",
+      "currency_prefix": "",
+      "currency_suffix": " تومان"
+    },
+    "is_in_stock": true,
+    "status": "publish"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "priority": 502,
+  "id": 141659,
+  "title": "کود مایع سولفوکراپ مجیک ایکس گرین آمریکا 5 لیتری (SulfuCrop XGreen)",
+  "url": "https://keshavarz20.com/product/141659/",
+  "profile": "کود و تغذیه گیاهی",
+  "body_word_count": 1469,
+  "short_word_count": 97,
+  "seo_title": "کود مایع سولفوکراپ مجیک ایکس گرین آمریکا 5 لیتری (Sulf | کشاورز بیست",
+  "meta_description": "کود مایع سولفوکراپ مجیک ایکس گرین آمریکا 5 لیتری (SulfuCrop XGreen)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخص…",
+  "focus_keyword": "کود مایع سولفوکراپ مجیک ایکس گرین آمریکا 5 لیتری (SulfuCrop XGreen)",
+  "faq_count": 8,
+  "related": [],
+  "media": {
+    "ok": true,
+    "extended": false,
+    "attachment_id": 141790,
+    "alt": "تصویر نشاء کود مایع سولفوکراپ مجیک ایکس گرین آمریکا 5 لیتری (SulfuCrop XGreen)",
+    "fallback_http": 200,
+    "direct_media_http": 403
+  },
+  "public_health": {
+    "http_200": true,
+    "indexable_meta": true,
+    "product_schema": true,
+    "canonical_ok": true,
+    "title_present": true
+  },
+  "checks": {
+    "inspect_http_200": true,
+    "title_preserved": true,
+    "url_preserved": true,
+    "slug_preserved": true,
+    "price_preserved": true,
+    "stock_preserved": true,
+    "status_preserved": true,
+    "content_updated": true,
+    "short_updated": true,
+    "faq_8": true,
+    "internal_links": true,
+    "yoast_title": true,
+    "yoast_meta": true,
+    "focuskw": true,
+    "image_alt": true,
+    "public_http_200": true,
+    "public_indexable": true,
+    "public_canonical": true,
+    "public_product_schema": true,
+    "public_title_present": true
+  },
+  "validation_passed": true,
+  "warnings": [],
+  "preserved": {
+    "name": "کود مایع سولفوکراپ مجیک ایکس گرین آمریکا 5 لیتری (SulfuCrop XGreen)",
+    "url": "https://keshavarz20.com/product/141659/",
+    "prices": {
+      "price": "446797",
+      "regular_price": "470313",
+      "sale_price": "446797",
+      "price_range": null,
+      "currency_code": "IRT",
+      "currency_symbol": "تومان",
+      "currency_minor_unit": 0,
+      "currency_decimal_separator": ",",
+      "currency_thousand_separator": ",",
+      "currency_prefix": "",
+      "currency_suffix": " تومان"
+    },
+    "is_in_stock": false,
+    "status": "publish"
+  }
+}

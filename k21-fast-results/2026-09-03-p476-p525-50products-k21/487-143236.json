@@ -1,0 +1,88 @@
+{
+  "priority": 487,
+  "id": 143236,
+  "title": "ست ۶۰ عددی سری درایور و دریل ایمپکت میلواکی مدل SHOCKWAVE 48-32-4097",
+  "url": "https://keshavarz20.com/product/%d8%b3%d8%aa-%db%b6%db%b0-%d8%b9%d8%af%d8%af%db%8c-%d8%b3%d8%b1%db%8c-%d8%af%d8%b1%d8%a7%db%8c%d9%88%d8%b1-%d9%88-%d8%af%d8%b1%db%8c%d9%84-%d8%a7%db%8c%d9%85%d9%be%da%a9%d8%aa-%d9%85%db%8c%d9%84%d9%88/",
+  "profile": "ابزار و متعلقات کارگاهی",
+  "body_word_count": 1069,
+  "short_word_count": 110,
+  "seo_title": "ست ۶۰ عددی سری درایور و دریل ایمپکت میلواکی مدل SHOCKWAVE 48-32-4097 | کشاورز بیست",
+  "meta_description": "ست ۶۰ عددی سری درایور و دریل ایمپکت میلواکی مدل SHOCKWAVE 48-32-4097: راهنمای بررسی مدل، مشخصات قابل اثبات، سازگاری، نصب و نکات انتخاب پیش از خرید. مشخصات عملکردی را ب…",
+  "focus_keyword": "ست ۶۰ عددی سری درایور و دریل ایمپکت میلواکی مدل SHOCKWAVE 48-32-4097",
+  "faq_count": 8,
+  "related": [
+    {
+      "id": 143229,
+      "title": "ست ۱۰۰ عددی سری درایور و پیچ‌گوشتی ایمپکت میلواکی مدل SHOCKWAVE (Alloy Steel)",
+      "url": "https://keshavarz20.com/product/ست-۱۰۰-عددی-سری-درایور-و-پیچگوشتی-ایم/"
+    },
+    {
+      "id": 143223,
+      "title": "ست ۷۴ عددی سری پیچ‌گوشتی ایمپکت میلواکی مدل Milwaukee Shockwave Impact Driver Bit Set 48-32-4062",
+      "url": "https://keshavarz20.com/product/ست-۷۴-عددی-سری-پیچگوشتی-ایمپکت-میلوا/"
+    },
+    {
+      "id": 135850,
+      "title": "مته دریلی قطر 16 میلیمتر",
+      "url": "https://keshavarz20.com/product/مته-دریلی-قطر-16-میلیمتر-2/"
+    }
+  ],
+  "media": {
+    "ok": true,
+    "extended": false,
+    "attachment_id": 143237,
+    "alt": "تصویر نشاء ست ۶۰ عددی سری درایور و دریل ایمپکت میلواکی مدل SHOCKWAVE 48-32-4097",
+    "fallback_http": 200,
+    "direct_media_http": 403
+  },
+  "public_health": {
+    "http_200": true,
+    "indexable_meta": true,
+    "product_schema": true,
+    "canonical_ok": true,
+    "title_present": true
+  },
+  "checks": {
+    "inspect_http_200": true,
+    "title_preserved": true,
+    "url_preserved": true,
+    "slug_preserved": true,
+    "price_preserved": true,
+    "stock_preserved": true,
+    "status_preserved": true,
+    "content_updated": true,
+    "short_updated": true,
+    "faq_8": true,
+    "internal_links": true,
+    "yoast_title": true,
+    "yoast_meta": true,
+    "focuskw": true,
+    "image_alt": true,
+    "public_http_200": true,
+    "public_indexable": true,
+    "public_canonical": true,
+    "public_product_schema": true,
+    "public_title_present": true
+  },
+  "validation_passed": true,
+  "warnings": [],
+  "preserved": {
+    "name": "ست ۶۰ عددی سری درایور و دریل ایمپکت میلواکی مدل SHOCKWAVE 48-32-4097",
+    "url": "https://keshavarz20.com/product/%d8%b3%d8%aa-%db%b6%db%b0-%d8%b9%d8%af%d8%af%db%8c-%d8%b3%d8%b1%db%8c-%d8%af%d8%b1%d8%a7%db%8c%d9%88%d8%b1-%d9%88-%d8%af%d8%b1%db%8c%d9%84-%d8%a7%db%8c%d9%85%d9%be%da%a9%d8%aa-%d9%85%db%8c%d9%84%d9%88/",
+    "prices": {
+      "price": "10500000",
+      "regular_price": "10500000",
+      "sale_price": "10500000",
+      "price_range": null,
+      "currency_code": "IRT",
+      "currency_symbol": "تومان",
+      "currency_minor_unit": 0,
+      "currency_decimal_separator": ",",
+      "currency_thousand_separator": ",",
+      "currency_prefix": "",
+      "currency_suffix": " تومان"
+    },
+    "is_in_stock": true,
+    "status": "publish"
+  }
+}

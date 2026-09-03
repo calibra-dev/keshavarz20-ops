@@ -1,0 +1,4602 @@
+{
+  "ok": true,
+  "batch": "2026-09-03-p476-p525-50products-k21.json",
+  "requested": 50,
+  "processed": 50,
+  "passed": 50,
+  "errors": [],
+  "missing_priorities": [],
+  "unexpected_priorities": [],
+  "image_alt_ok": 50,
+  "extended_media_metadata_ok": 0,
+  "public_http_200": 50,
+  "public_indexable": 50,
+  "public_canonical_ok": 50,
+  "product_schema_detected": 45,
+  "title_preserved": 50,
+  "url_preserved": 50,
+  "price_preserved": 50,
+  "stock_preserved": 50,
+  "status_preserved": 50,
+  "faq_8": 50,
+  "internal_links_ok": 50,
+  "yoast_title_ok": 50,
+  "yoast_meta_ok": 50,
+  "focuskw_ok": 50,
+  "warnings": {
+    "483": [
+      "public_product_schema"
+    ],
+    "490": [
+      "public_product_schema"
+    ],
+    "491": [
+      "public_product_schema"
+    ],
+    "492": [
+      "public_product_schema"
+    ],
+    "507": [
+      "public_product_schema"
+    ]
+  },
+  "products": [
+    {
+      "priority": 476,
+      "id": 142076,
+      "title": "سم حشره کش کنسالت سازگان شیمی 1 لیتری",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%d8%ad%d8%b4%d8%b1%d9%87-%da%a9%d8%b4-%da%a9%d9%86%d8%b3%d8%a7%d9%84%d8%aa-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d9%86-%d8%b4%db%8c%d9%85%db%8c/",
+      "profile": "محصول حفاظت گیاه",
+      "body_word_count": 1302,
+      "short_word_count": 99,
+      "seo_title": "خرید سم حشره کش کنسالت سازگان شیمی 1 لیتری | بررسی برچسب و موارد مصرف | کشاورز بیست",
+      "meta_description": "سم حشره کش کنسالت سازگان شیمی 1 لیتری: پیش از خرید، برچسب رسمی، ماده مؤثره و فرمولاسیون، موارد مصرف مجاز و محدودیت‌های محصول را با نیاز مزرعه تطبیق دهید. کشاورز بیست.",
+      "focus_keyword": "سم حشره کش کنسالت سازگان شیمی 1 لیتری",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142030,
+          "title": "سم علفکش توفوردی + ام سی پی آ سازگان شیمی 1 لیتری",
+          "url": "https://keshavarz20.com/product/سم-علفکش-توفوردی-ام-سی-پی-آ-سازگاران-شی/"
+        },
+        {
+          "id": 142045,
+          "title": "سم علفکش پرتیلاکلر سازگان شیمی 500 سی سی",
+          "url": "https://keshavarz20.com/product/سم-علفکش-پرتیلاکلر-سازگان-شیمی-500-سی-سی/"
+        },
+        {
+          "id": 142037,
+          "title": "سم علفکش کلودینافوپ پروپارژیل (تاپیک) سازگان شیمی 1 لیتری",
+          "url": "https://keshavarz20.com/product/سم-علفکش-کلودینافوپ-پروپارژیل-تاپیک-س/"
+        },
+        {
+          "id": 142000,
+          "title": "سم قارچ کش بردوفیکس باغبان تاک 5 لیتری",
+          "url": "https://keshavarz20.com/product/سم-قارچ-کش-بردوفیکس-باغبان-تاک-5-لیتری/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142078,
+        "alt": "تصویر نشاء سم حشره کش کنسالت سازگان شیمی 1 لیتری",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سم حشره کش کنسالت سازگان شیمی 1 لیتری",
+        "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%d8%ad%d8%b4%d8%b1%d9%87-%da%a9%d8%b4-%da%a9%d9%86%d8%b3%d8%a7%d9%84%d8%aa-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d9%86-%d8%b4%db%8c%d9%85%db%8c/",
+        "prices": {
+          "price": "1200000",
+          "regular_price": "1200000",
+          "sale_price": "1200000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 477,
+      "id": 142030,
+      "title": "سم علفکش توفوردی + ام سی پی آ سازگان شیمی 1 لیتری",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%d8%b9%d9%84%d9%81%da%a9%d8%b4-%d8%aa%d9%88%d9%81%d9%88%d8%b1%d8%af%db%8c-%d8%a7%d9%85-%d8%b3%db%8c-%d9%be%db%8c-%d8%a2-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d8%b1%d8%a7%d9%86-%d8%b4%db%8c/",
+      "profile": "محصول حفاظت گیاه",
+      "body_word_count": 1308,
+      "short_word_count": 102,
+      "seo_title": "خرید سم علفکش توفوردی + ام سی پی آ سازگان شیمی 1 لیتری | بررسی برچسب و موارد مصرف | کشاورز بیست",
+      "meta_description": "سم علفکش توفوردی + ام سی پی آ سازگان شیمی 1 لیتری: پیش از خرید، برچسب رسمی، ماده مؤثره و فرمولاسیون، موارد مصرف مجاز و محدودیت‌های محصول را با نیاز مزرعه تطبیق دهید. ک…",
+      "focus_keyword": "سم علفکش توفوردی + ام سی پی آ سازگان شیمی 1 لیتری",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142076,
+          "title": "سم حشره کش کنسالت سازگان شیمی 1 لیتری",
+          "url": "https://keshavarz20.com/product/سم-حشره-کش-کنسالت-سازگان-شیمی/"
+        },
+        {
+          "id": 142045,
+          "title": "سم علفکش پرتیلاکلر سازگان شیمی 500 سی سی",
+          "url": "https://keshavarz20.com/product/سم-علفکش-پرتیلاکلر-سازگان-شیمی-500-سی-سی/"
+        },
+        {
+          "id": 142037,
+          "title": "سم علفکش کلودینافوپ پروپارژیل (تاپیک) سازگان شیمی 1 لیتری",
+          "url": "https://keshavarz20.com/product/سم-علفکش-کلودینافوپ-پروپارژیل-تاپیک-س/"
+        },
+        {
+          "id": 142000,
+          "title": "سم قارچ کش بردوفیکس باغبان تاک 5 لیتری",
+          "url": "https://keshavarz20.com/product/سم-قارچ-کش-بردوفیکس-باغبان-تاک-5-لیتری/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142033,
+        "alt": "تصویر نشاء سم علفکش توفوردی + ام سی پی آ سازگان شیمی 1 لیتری",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سم علفکش توفوردی + ام سی پی آ سازگان شیمی 1 لیتری",
+        "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%d8%b9%d9%84%d9%81%da%a9%d8%b4-%d8%aa%d9%88%d9%81%d9%88%d8%b1%d8%af%db%8c-%d8%a7%d9%85-%d8%b3%db%8c-%d9%be%db%8c-%d8%a2-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d8%b1%d8%a7%d9%86-%d8%b4%db%8c/",
+        "prices": {
+          "price": "448800",
+          "regular_price": "448800",
+          "sale_price": "448800",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 478,
+      "id": 142045,
+      "title": "سم علفکش پرتیلاکلر سازگان شیمی 500 سی سی",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%d8%b9%d9%84%d9%81%da%a9%d8%b4-%d9%be%d8%b1%d8%aa%db%8c%d9%84%d8%a7%da%a9%d9%84%d8%b1-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d9%86-%d8%b4%db%8c%d9%85%db%8c-500-%d8%b3%db%8c-%d8%b3%db%8c/",
+      "profile": "محصول حفاظت گیاه",
+      "body_word_count": 1304,
+      "short_word_count": 99,
+      "seo_title": "خرید سم علفکش پرتیلاکلر سازگان شیمی 500 سی سی | بررسی برچسب و موارد مصرف | کشاورز بیست",
+      "meta_description": "سم علفکش پرتیلاکلر سازگان شیمی 500 سی سی: پیش از خرید، برچسب رسمی، ماده مؤثره و فرمولاسیون، موارد مصرف مجاز و محدودیت‌های محصول را با نیاز مزرعه تطبیق دهید. کشاورز بیست.",
+      "focus_keyword": "سم علفکش پرتیلاکلر سازگان شیمی 500 سی سی",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142030,
+          "title": "سم علفکش توفوردی + ام سی پی آ سازگان شیمی 1 لیتری",
+          "url": "https://keshavarz20.com/product/سم-علفکش-توفوردی-ام-سی-پی-آ-سازگاران-شی/"
+        },
+        {
+          "id": 142037,
+          "title": "سم علفکش کلودینافوپ پروپارژیل (تاپیک) سازگان شیمی 1 لیتری",
+          "url": "https://keshavarz20.com/product/سم-علفکش-کلودینافوپ-پروپارژیل-تاپیک-س/"
+        },
+        {
+          "id": 142076,
+          "title": "سم حشره کش کنسالت سازگان شیمی 1 لیتری",
+          "url": "https://keshavarz20.com/product/سم-حشره-کش-کنسالت-سازگان-شیمی/"
+        },
+        {
+          "id": 142000,
+          "title": "سم قارچ کش بردوفیکس باغبان تاک 5 لیتری",
+          "url": "https://keshavarz20.com/product/سم-قارچ-کش-بردوفیکس-باغبان-تاک-5-لیتری/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142046,
+        "alt": "تصویر نشاء سم علفکش پرتیلاکلر سازگان شیمی 500 سی سی",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سم علفکش پرتیلاکلر سازگان شیمی 500 سی سی",
+        "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%d8%b9%d9%84%d9%81%da%a9%d8%b4-%d9%be%d8%b1%d8%aa%db%8c%d9%84%d8%a7%da%a9%d9%84%d8%b1-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d9%86-%d8%b4%db%8c%d9%85%db%8c-500-%d8%b3%db%8c-%d8%b3%db%8c/",
+        "prices": {
+          "price": "488400",
+          "regular_price": "488400",
+          "sale_price": "488400",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 479,
+      "id": 142037,
+      "title": "سم علفکش کلودینافوپ پروپارژیل (تاپیک) سازگان شیمی 1 لیتری",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%d8%b9%d9%84%d9%81%da%a9%d8%b4-%da%a9%d9%84%d9%88%d8%af%db%8c%d9%86%d8%a7%d9%81%d9%88%d9%be-%d9%be%d8%b1%d9%88%d9%be%d8%a7%d8%b1%da%98%db%8c%d9%84-%d8%aa%d8%a7%d9%be%db%8c%da%a9-%d8%b3/",
+      "profile": "محصول حفاظت گیاه",
+      "body_word_count": 1305,
+      "short_word_count": 100,
+      "seo_title": "خرید سم علفکش کلودینافوپ پروپارژیل (تاپیک) سازگان شیمی 1 لیتری | بررسی برچسب و موارد مصرف | کشاورز بیست",
+      "meta_description": "سم علفکش کلودینافوپ پروپارژیل (تاپیک) سازگان شیمی 1 لیتری: پیش از خرید، برچسب رسمی، ماده مؤثره و فرمولاسیون، موارد مصرف مجاز و محدودیت‌های محصول را با نیاز مزرعه تطبیق…",
+      "focus_keyword": "سم علفکش کلودینافوپ پروپارژیل (تاپیک) سازگان شیمی 1 لیتری",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142045,
+          "title": "سم علفکش پرتیلاکلر سازگان شیمی 500 سی سی",
+          "url": "https://keshavarz20.com/product/سم-علفکش-پرتیلاکلر-سازگان-شیمی-500-سی-سی/"
+        },
+        {
+          "id": 142000,
+          "title": "سم قارچ کش بردوفیکس باغبان تاک 5 لیتری",
+          "url": "https://keshavarz20.com/product/سم-قارچ-کش-بردوفیکس-باغبان-تاک-5-لیتری/"
+        },
+        {
+          "id": 142030,
+          "title": "سم علفکش توفوردی + ام سی پی آ سازگان شیمی 1 لیتری",
+          "url": "https://keshavarz20.com/product/سم-علفکش-توفوردی-ام-سی-پی-آ-سازگاران-شی/"
+        },
+        {
+          "id": 142032,
+          "title": "سم کنه کش بروموپروپیلات سازگان شیمی (نئورون) 1 لیتری",
+          "url": "https://keshavarz20.com/product/سم-کنه-کش-بروموپروپیلات-سازگان-شیمی-نئ/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142038,
+        "alt": "تصویر نشاء سم علفکش کلودینافوپ پروپارژیل (تاپیک) سازگان شیمی 1 لیتری",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سم علفکش کلودینافوپ پروپارژیل (تاپیک) سازگان شیمی 1 لیتری",
+        "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%d8%b9%d9%84%d9%81%da%a9%d8%b4-%da%a9%d9%84%d9%88%d8%af%db%8c%d9%86%d8%a7%d9%81%d9%88%d9%be-%d9%be%d8%b1%d9%88%d9%be%d8%a7%d8%b1%da%98%db%8c%d9%84-%d8%aa%d8%a7%d9%be%db%8c%da%a9-%d8%b3/",
+        "prices": {
+          "price": "580800",
+          "regular_price": "580800",
+          "sale_price": "580800",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 480,
+      "id": 142000,
+      "title": "سم قارچ کش بردوفیکس باغبان تاک 5 لیتری",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%d9%82%d8%a7%d8%b1%da%86-%da%a9%d8%b4-%d8%a8%d8%b1%d8%af%d9%88%d9%81%db%8c%da%a9%d8%b3-%d8%a8%d8%a7%d8%ba%d8%a8%d8%a7%d9%86-%d8%aa%d8%a7%da%a9-5-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+      "profile": "محصول حفاظت گیاه",
+      "body_word_count": 1304,
+      "short_word_count": 99,
+      "seo_title": "خرید سم قارچ کش بردوفیکس باغبان تاک 5 لیتری | بررسی برچسب و موارد مصرف | کشاورز بیست",
+      "meta_description": "سم قارچ کش بردوفیکس باغبان تاک 5 لیتری: پیش از خرید، برچسب رسمی، ماده مؤثره و فرمولاسیون، موارد مصرف مجاز و محدودیت‌های محصول را با نیاز مزرعه تطبیق دهید. کشاورز بیست.",
+      "focus_keyword": "سم قارچ کش بردوفیکس باغبان تاک 5 لیتری",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142037,
+          "title": "سم علفکش کلودینافوپ پروپارژیل (تاپیک) سازگان شیمی 1 لیتری",
+          "url": "https://keshavarz20.com/product/سم-علفکش-کلودینافوپ-پروپارژیل-تاپیک-س/"
+        },
+        {
+          "id": 142032,
+          "title": "سم کنه کش بروموپروپیلات سازگان شیمی (نئورون) 1 لیتری",
+          "url": "https://keshavarz20.com/product/سم-کنه-کش-بروموپروپیلات-سازگان-شیمی-نئ/"
+        },
+        {
+          "id": 142045,
+          "title": "سم علفکش پرتیلاکلر سازگان شیمی 500 سی سی",
+          "url": "https://keshavarz20.com/product/سم-علفکش-پرتیلاکلر-سازگان-شیمی-500-سی-سی/"
+        },
+        {
+          "id": 142041,
+          "title": "سم کنه کش فن پیروکسی میت (ارتوس) سازگان شیمی 500 سی سی",
+          "url": "https://keshavarz20.com/product/سم-کنه-کش-فن-پیروکسی-میت-ارتوس-سازگان-ش/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142004,
+        "alt": "تصویر نشاء سم قارچ کش بردوفیکس باغبان تاک 5 لیتری",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سم قارچ کش بردوفیکس باغبان تاک 5 لیتری",
+        "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%d9%82%d8%a7%d8%b1%da%86-%da%a9%d8%b4-%d8%a8%d8%b1%d8%af%d9%88%d9%81%db%8c%da%a9%d8%b3-%d8%a8%d8%a7%d8%ba%d8%a8%d8%a7%d9%86-%d8%aa%d8%a7%da%a9-5-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+        "prices": {
+          "price": "1400000",
+          "regular_price": "1400000",
+          "sale_price": "1400000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 481,
+      "id": 142032,
+      "title": "سم کنه کش بروموپروپیلات سازگان شیمی (نئورون) 1 لیتری",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%da%a9%d9%86%d9%87-%da%a9%d8%b4-%d8%a8%d8%b1%d9%88%d9%85%d9%88%d9%be%d8%b1%d9%88%d9%be%db%8c%d9%84%d8%a7%d8%aa-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d9%86-%d8%b4%db%8c%d9%85%db%8c-%d9%86%d8%a6/",
+      "profile": "محصول حفاظت گیاه",
+      "body_word_count": 1307,
+      "short_word_count": 100,
+      "seo_title": "خرید سم کنه کش بروموپروپیلات سازگان شیمی (نئورون) 1 لیتری | بررسی برچسب و موارد مصرف | کشاورز بیست",
+      "meta_description": "سم کنه کش بروموپروپیلات سازگان شیمی (نئورون) 1 لیتری: پیش از خرید، برچسب رسمی، ماده مؤثره و فرمولاسیون، موارد مصرف مجاز و محدودیت‌های محصول را با نیاز مزرعه تطبیق دهید…",
+      "focus_keyword": "سم کنه کش بروموپروپیلات سازگان شیمی (نئورون) 1 لیتری",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142000,
+          "title": "سم قارچ کش بردوفیکس باغبان تاک 5 لیتری",
+          "url": "https://keshavarz20.com/product/سم-قارچ-کش-بردوفیکس-باغبان-تاک-5-لیتری/"
+        },
+        {
+          "id": 142041,
+          "title": "سم کنه کش فن پیروکسی میت (ارتوس) سازگان شیمی 500 سی سی",
+          "url": "https://keshavarz20.com/product/سم-کنه-کش-فن-پیروکسی-میت-ارتوس-سازگان-ش/"
+        },
+        {
+          "id": 142037,
+          "title": "سم علفکش کلودینافوپ پروپارژیل (تاپیک) سازگان شیمی 1 لیتری",
+          "url": "https://keshavarz20.com/product/سم-علفکش-کلودینافوپ-پروپارژیل-تاپیک-س/"
+        },
+        {
+          "id": 142075,
+          "title": "علف کش تری فلوراین (ترفلان) سازگان شیمی 1 لیتری",
+          "url": "https://keshavarz20.com/product/علف-کش-تری-فلوراین-ترفلان-سازگان-شیمی-1/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142036,
+        "alt": "تصویر نشاء سم کنه کش بروموپروپیلات سازگان شیمی (نئورون) 1 لیتری",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سم کنه کش بروموپروپیلات سازگان شیمی (نئورون) 1 لیتری",
+        "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%da%a9%d9%86%d9%87-%da%a9%d8%b4-%d8%a8%d8%b1%d9%88%d9%85%d9%88%d9%be%d8%b1%d9%88%d9%be%db%8c%d9%84%d8%a7%d8%aa-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d9%86-%d8%b4%db%8c%d9%85%db%8c-%d9%86%d8%a6/",
+        "prices": {
+          "price": "1254000",
+          "regular_price": "1254000",
+          "sale_price": "1254000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 482,
+      "id": 142041,
+      "title": "سم کنه کش فن پیروکسی میت (ارتوس) سازگان شیمی 500 سی سی",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%da%a9%d9%86%d9%87-%da%a9%d8%b4-%d9%81%d9%86-%d9%be%db%8c%d8%b1%d9%88%da%a9%d8%b3%db%8c-%d9%85%db%8c%d8%aa-%d8%a7%d8%b1%d8%aa%d9%88%d8%b3-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d9%86-%d8%b4/",
+      "profile": "محصول حفاظت گیاه",
+      "body_word_count": 1315,
+      "short_word_count": 103,
+      "seo_title": "خرید سم کنه کش فن پیروکسی میت (ارتوس) سازگان شیمی 500 سی سی | بررسی برچسب و موارد مصرف | کشاورز بیست",
+      "meta_description": "سم کنه کش فن پیروکسی میت (ارتوس) سازگان شیمی 500 سی سی: پیش از خرید، برچسب رسمی، ماده مؤثره و فرمولاسیون، موارد مصرف مجاز و محدودیت‌های محصول را با نیاز مزرعه تطبیق ده…",
+      "focus_keyword": "سم کنه کش فن پیروکسی میت (ارتوس) سازگان شیمی 500 سی سی",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142032,
+          "title": "سم کنه کش بروموپروپیلات سازگان شیمی (نئورون) 1 لیتری",
+          "url": "https://keshavarz20.com/product/سم-کنه-کش-بروموپروپیلات-سازگان-شیمی-نئ/"
+        },
+        {
+          "id": 142075,
+          "title": "علف کش تری فلوراین (ترفلان) سازگان شیمی 1 لیتری",
+          "url": "https://keshavarz20.com/product/علف-کش-تری-فلوراین-ترفلان-سازگان-شیمی-1/"
+        },
+        {
+          "id": 142000,
+          "title": "سم قارچ کش بردوفیکس باغبان تاک 5 لیتری",
+          "url": "https://keshavarz20.com/product/سم-قارچ-کش-بردوفیکس-باغبان-تاک-5-لیتری/"
+        },
+        {
+          "id": 142037,
+          "title": "سم علفکش کلودینافوپ پروپارژیل (تاپیک) سازگان شیمی 1 لیتری",
+          "url": "https://keshavarz20.com/product/سم-علفکش-کلودینافوپ-پروپارژیل-تاپیک-س/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142042,
+        "alt": "تصویر نشاء سم کنه کش فن پیروکسی میت (ارتوس) سازگان شیمی 500 سی سی",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "سم کنه کش فن پیروکسی میت (ارتوس) سازگان شیمی 500 سی سی",
+        "url": "https://keshavarz20.com/product/%d8%b3%d9%85-%da%a9%d9%86%d9%87-%da%a9%d8%b4-%d9%81%d9%86-%d9%be%db%8c%d8%b1%d9%88%da%a9%d8%b3%db%8c-%d9%85%db%8c%d8%aa-%d8%a7%d8%b1%d8%aa%d9%88%d8%b3-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d9%86-%d8%b4/",
+        "prices": {
+          "price": "369600",
+          "regular_price": "369600",
+          "sale_price": "369600",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 483,
+      "id": 142075,
+      "title": "علف کش تری فلوراین (ترفلان) سازگان شیمی 1 لیتری",
+      "url": "https://keshavarz20.com/product/%d8%b9%d9%84%d9%81-%da%a9%d8%b4-%d8%aa%d8%b1%db%8c-%d9%81%d9%84%d9%88%d8%b1%d8%a7%db%8c%d9%86-%d8%aa%d8%b1%d9%81%d9%84%d8%a7%d9%86-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d9%86-%d8%b4%db%8c%d9%85%db%8c-1/",
+      "profile": "محصول حفاظت گیاه",
+      "body_word_count": 1307,
+      "short_word_count": 100,
+      "seo_title": "خرید علف کش تری فلوراین (ترفلان) سازگان شیمی 1 لیتری | بررسی برچسب و موارد مصرف | کشاورز بیست",
+      "meta_description": "علف کش تری فلوراین (ترفلان) سازگان شیمی 1 لیتری: پیش از خرید، برچسب رسمی، ماده مؤثره و فرمولاسیون، موارد مصرف مجاز و محدودیت‌های محصول را با نیاز مزرعه تطبیق دهید. کشا…",
+      "focus_keyword": "علف کش تری فلوراین (ترفلان) سازگان شیمی 1 لیتری",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142041,
+          "title": "سم کنه کش فن پیروکسی میت (ارتوس) سازگان شیمی 500 سی سی",
+          "url": "https://keshavarz20.com/product/سم-کنه-کش-فن-پیروکسی-میت-ارتوس-سازگان-ش/"
+        },
+        {
+          "id": 142032,
+          "title": "سم کنه کش بروموپروپیلات سازگان شیمی (نئورون) 1 لیتری",
+          "url": "https://keshavarz20.com/product/سم-کنه-کش-بروموپروپیلات-سازگان-شیمی-نئ/"
+        },
+        {
+          "id": 142000,
+          "title": "سم قارچ کش بردوفیکس باغبان تاک 5 لیتری",
+          "url": "https://keshavarz20.com/product/سم-قارچ-کش-بردوفیکس-باغبان-تاک-5-لیتری/"
+        },
+        {
+          "id": 142037,
+          "title": "سم علفکش کلودینافوپ پروپارژیل (تاپیک) سازگان شیمی 1 لیتری",
+          "url": "https://keshavarz20.com/product/سم-علفکش-کلودینافوپ-پروپارژیل-تاپیک-س/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142077,
+        "alt": "تصویر نشاء علف کش تری فلوراین (ترفلان) سازگان شیمی 1 لیتری",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "علف کش تری فلوراین (ترفلان) سازگان شیمی 1 لیتری",
+        "url": "https://keshavarz20.com/product/%d8%b9%d9%84%d9%81-%da%a9%d8%b4-%d8%aa%d8%b1%db%8c-%d9%81%d9%84%d9%88%d8%b1%d8%a7%db%8c%d9%86-%d8%aa%d8%b1%d9%81%d9%84%d8%a7%d9%86-%d8%b3%d8%a7%d8%b2%da%af%d8%a7%d9%86-%d8%b4%db%8c%d9%85%db%8c-1/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 484,
+      "id": 143188,
+      "title": "درایور بردی موتور DC کنترل سرعت و جهت 60 آمپر با نمایشگر دیجیتال",
+      "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d8%a7%db%8c%d9%88%d8%b1-%d8%a8%d8%b1%d8%af%db%8c-%d9%85%d9%88%d8%aa%d9%88%d8%b1-dc-%da%a9%d9%86%d8%aa%d8%b1%d9%84-%d8%b3%d8%b1%d8%b9%d8%aa-%d9%88-%d8%ac%d9%87%d8%aa-60-%d8%a2%d9%85%d9%be/",
+      "profile": "تجهیزات برق و توان کارگاهی",
+      "body_word_count": 1083,
+      "short_word_count": 111,
+      "seo_title": "درایور بردی موتور DC کنترل سرعت و جهت 60 آمپر با نمایشگر دیجیتال | کشاورز بیست",
+      "meta_description": "درایور بردی موتور DC کنترل سرعت و جهت 60 آمپر با نمایشگر دیجیتال: راهنمای بررسی مدل، مشخصات قابل اثبات، سازگاری، نصب و نکات انتخاب پیش از خرید. مشخصات عملکردی را با پل…",
+      "focus_keyword": "درایور بردی موتور DC کنترل سرعت و جهت 60 آمپر با نمایشگر دیجیتال",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142913,
+          "title": "موتور برق 3 کیلو وات اینورتری فلایژن FLYGEN (مدل FG 3000i-k )",
+          "url": "https://keshavarz20.com/product/موتور-برق-3-کیلو-وات-اینورتری-فلایژن-flygen-م/"
+        },
+        {
+          "id": 142919,
+          "title": "موتور برق 3 کیلو وات فلایژن FLYGEN مدل 3500 FG",
+          "url": "https://keshavarz20.com/product/موتور-برق-3-کیلو-وات-فلایژن-flygen-مدل-3500-fg/"
+        },
+        {
+          "id": 143032,
+          "title": "موتور جوش فلایژن (FLYGEN) مدل ‎FG 160A",
+          "url": "https://keshavarz20.com/product/موتور-جوش-فلایژن-flygen-مدل-fg-160a/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 143189,
+        "alt": "تصویر نشاء درایور بردی موتور DC کنترل سرعت و جهت 60 آمپر با نمایشگر دیجیتال",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "درایور بردی موتور DC کنترل سرعت و جهت 60 آمپر با نمایشگر دیجیتال",
+        "url": "https://keshavarz20.com/product/%d8%af%d8%b1%d8%a7%db%8c%d9%88%d8%b1-%d8%a8%d8%b1%d8%af%db%8c-%d9%85%d9%88%d8%aa%d9%88%d8%b1-dc-%da%a9%d9%86%d8%aa%d8%b1%d9%84-%d8%b3%d8%b1%d8%b9%d8%aa-%d9%88-%d8%ac%d9%87%d8%aa-60-%d8%a2%d9%85%d9%be/",
+        "prices": {
+          "price": "4500000",
+          "regular_price": "4800000",
+          "sale_price": "4500000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 485,
+      "id": 142182,
+      "title": "ست کنترل اتوماتیک پمپ آب فلایژن FLYGEN",
+      "url": "https://keshavarz20.com/product/%d8%b3%d8%aa-%da%a9%d9%86%d8%aa%d8%b1%d9%84-%d8%a7%d8%aa%d9%88%d9%85%d8%a7%d8%aa%db%8c%da%a9-%d9%be%d9%85%d9%be-%d8%a2%d8%a8-%d9%81%d9%84%d8%a7%db%8c%da%98%d9%86-flygen/",
+      "profile": "کنترل و اتوماسیون پمپ",
+      "body_word_count": 1011,
+      "short_word_count": 105,
+      "seo_title": "خرید ست کنترل اتوماتیک پمپ آب فلایژن FLYGEN | بررسی مشخصات و انتخاب مدل | کشاورز بیست",
+      "meta_description": "ست کنترل اتوماتیک پمپ آب فلایژن FLYGEN: راهنمای بررسی مدل، مشخصات قابل اثبات، سازگاری، نصب و نکات انتخاب پیش از خرید. مشخصات عملکردی را با پلاک یا دیتاشیت همان مدل تطب…",
+      "focus_keyword": "ست کنترل اتوماتیک پمپ آب فلایژن FLYGEN",
+      "faq_count": 8,
+      "related": [],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142186,
+        "alt": "تصویر نشاء ست کنترل اتوماتیک پمپ آب فلایژن FLYGEN",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "ست کنترل اتوماتیک پمپ آب فلایژن FLYGEN",
+        "url": "https://keshavarz20.com/product/%d8%b3%d8%aa-%da%a9%d9%86%d8%aa%d8%b1%d9%84-%d8%a7%d8%aa%d9%88%d9%85%d8%a7%d8%aa%db%8c%da%a9-%d9%be%d9%85%d9%be-%d8%a2%d8%a8-%d9%81%d9%84%d8%a7%db%8c%da%98%d9%86-flygen/",
+        "prices": {
+          "price": "1620000",
+          "regular_price": "1620000",
+          "sale_price": "1620000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 486,
+      "id": 143229,
+      "title": "ست ۱۰۰ عددی سری درایور و پیچ‌گوشتی ایمپکت میلواکی مدل SHOCKWAVE (Alloy Steel)",
+      "url": "https://keshavarz20.com/product/%d8%b3%d8%aa-%db%b1%db%b0%db%b0-%d8%b9%d8%af%d8%af%db%8c-%d8%b3%d8%b1%db%8c-%d8%af%d8%b1%d8%a7%db%8c%d9%88%d8%b1-%d9%88-%d9%be%db%8c%da%86%da%af%d9%88%d8%b4%d8%aa%db%8c-%d8%a7%db%8c%d9%85/",
+      "profile": "ابزار و متعلقات کارگاهی",
+      "body_word_count": 1069,
+      "short_word_count": 110,
+      "seo_title": "ست ۱۰۰ عددی سری درایور و پیچ‌گوشتی ایمپکت میلواکی مدل SHOCKWAVE (Alloy Steel) | کشاورز بیست",
+      "meta_description": "ست ۱۰۰ عددی سری درایور و پیچ‌گوشتی ایمپکت میلواکی مدل SHOCKWAVE (Alloy Steel): راهنمای بررسی مدل، مشخصات قابل اثبات، سازگاری، نصب و نکات انتخاب پیش از خرید. مشخصات عمل…",
+      "focus_keyword": "ست ۱۰۰ عددی سری درایور و پیچ‌گوشتی ایمپکت میلواکی مدل SHOCKWAVE (Alloy Steel)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 143236,
+          "title": "ست ۶۰ عددی سری درایور و دریل ایمپکت میلواکی مدل SHOCKWAVE 48-32-4097",
+          "url": "https://keshavarz20.com/product/ست-۶۰-عددی-سری-درایور-و-دریل-ایمپکت-میلو/"
+        },
+        {
+          "id": 143223,
+          "title": "ست ۷۴ عددی سری پیچ‌گوشتی ایمپکت میلواکی مدل Milwaukee Shockwave Impact Driver Bit Set 48-32-4062",
+          "url": "https://keshavarz20.com/product/ست-۷۴-عددی-سری-پیچگوشتی-ایمپکت-میلوا/"
+        },
+        {
+          "id": 135850,
+          "title": "مته دریلی قطر 16 میلیمتر",
+          "url": "https://keshavarz20.com/product/مته-دریلی-قطر-16-میلیمتر-2/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 143230,
+        "alt": "تصویر نشاء ست ۱۰۰ عددی سری درایور و پیچ‌گوشتی ایمپکت میلواکی مدل SHOCKWAVE (Alloy Steel)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "ست ۱۰۰ عددی سری درایور و پیچ‌گوشتی ایمپکت میلواکی مدل SHOCKWAVE (Alloy Steel)",
+        "url": "https://keshavarz20.com/product/%d8%b3%d8%aa-%db%b1%db%b0%db%b0-%d8%b9%d8%af%d8%af%db%8c-%d8%b3%d8%b1%db%8c-%d8%af%d8%b1%d8%a7%db%8c%d9%88%d8%b1-%d9%88-%d9%be%db%8c%da%86%da%af%d9%88%d8%b4%d8%aa%db%8c-%d8%a7%db%8c%d9%85/",
+        "prices": {
+          "price": "18742500",
+          "regular_price": "19125000",
+          "sale_price": "18742500",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 487,
+      "id": 143236,
+      "title": "ست ۶۰ عددی سری درایور و دریل ایمپکت میلواکی مدل SHOCKWAVE 48-32-4097",
+      "url": "https://keshavarz20.com/product/%d8%b3%d8%aa-%db%b6%db%b0-%d8%b9%d8%af%d8%af%db%8c-%d8%b3%d8%b1%db%8c-%d8%af%d8%b1%d8%a7%db%8c%d9%88%d8%b1-%d9%88-%d8%af%d8%b1%db%8c%d9%84-%d8%a7%db%8c%d9%85%d9%be%da%a9%d8%aa-%d9%85%db%8c%d9%84%d9%88/",
+      "profile": "ابزار و متعلقات کارگاهی",
+      "body_word_count": 1069,
+      "short_word_count": 110,
+      "seo_title": "ست ۶۰ عددی سری درایور و دریل ایمپکت میلواکی مدل SHOCKWAVE 48-32-4097 | کشاورز بیست",
+      "meta_description": "ست ۶۰ عددی سری درایور و دریل ایمپکت میلواکی مدل SHOCKWAVE 48-32-4097: راهنمای بررسی مدل، مشخصات قابل اثبات، سازگاری، نصب و نکات انتخاب پیش از خرید. مشخصات عملکردی را ب…",
+      "focus_keyword": "ست ۶۰ عددی سری درایور و دریل ایمپکت میلواکی مدل SHOCKWAVE 48-32-4097",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 143229,
+          "title": "ست ۱۰۰ عددی سری درایور و پیچ‌گوشتی ایمپکت میلواکی مدل SHOCKWAVE (Alloy Steel)",
+          "url": "https://keshavarz20.com/product/ست-۱۰۰-عددی-سری-درایور-و-پیچگوشتی-ایم/"
+        },
+        {
+          "id": 143223,
+          "title": "ست ۷۴ عددی سری پیچ‌گوشتی ایمپکت میلواکی مدل Milwaukee Shockwave Impact Driver Bit Set 48-32-4062",
+          "url": "https://keshavarz20.com/product/ست-۷۴-عددی-سری-پیچگوشتی-ایمپکت-میلوا/"
+        },
+        {
+          "id": 135850,
+          "title": "مته دریلی قطر 16 میلیمتر",
+          "url": "https://keshavarz20.com/product/مته-دریلی-قطر-16-میلیمتر-2/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 143237,
+        "alt": "تصویر نشاء ست ۶۰ عددی سری درایور و دریل ایمپکت میلواکی مدل SHOCKWAVE 48-32-4097",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "ست ۶۰ عددی سری درایور و دریل ایمپکت میلواکی مدل SHOCKWAVE 48-32-4097",
+        "url": "https://keshavarz20.com/product/%d8%b3%d8%aa-%db%b6%db%b0-%d8%b9%d8%af%d8%af%db%8c-%d8%b3%d8%b1%db%8c-%d8%af%d8%b1%d8%a7%db%8c%d9%88%d8%b1-%d9%88-%d8%af%d8%b1%db%8c%d9%84-%d8%a7%db%8c%d9%85%d9%be%da%a9%d8%aa-%d9%85%db%8c%d9%84%d9%88/",
+        "prices": {
+          "price": "10500000",
+          "regular_price": "10500000",
+          "sale_price": "10500000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 488,
+      "id": 143223,
+      "title": "ست ۷۴ عددی سری پیچ‌گوشتی ایمپکت میلواکی مدل Milwaukee Shockwave Impact Driver Bit Set 48-32-4062",
+      "url": "https://keshavarz20.com/product/%d8%b3%d8%aa-%db%b7%db%b4-%d8%b9%d8%af%d8%af%db%8c-%d8%b3%d8%b1%db%8c-%d9%be%db%8c%da%86%da%af%d9%88%d8%b4%d8%aa%db%8c-%d8%a7%db%8c%d9%85%d9%be%da%a9%d8%aa-%d9%85%db%8c%d9%84%d9%88%d8%a7/",
+      "profile": "ابزار و متعلقات کارگاهی",
+      "body_word_count": 1077,
+      "short_word_count": 114,
+      "seo_title": "ست ۷۴ عددی سری پیچ‌گوشتی ایمپکت میلواکی مدل Milwaukee Shockwave Impact Driver Bit Set 48-32-4062 | کشاورز بیست",
+      "meta_description": "ست ۷۴ عددی سری پیچ‌گوشتی ایمپکت میلواکی مدل Milwaukee Shockwave Impact Driver Bit Set 48-32-4062: راهنمای بررسی مدل، مشخصات قابل اثبات، سازگاری، نصب و نکات انتخاب پیش…",
+      "focus_keyword": "ست ۷۴ عددی سری پیچ‌گوشتی ایمپکت میلواکی مدل Milwaukee Shockwave Impact Driver Bit Set 48-32-4062",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 143236,
+          "title": "ست ۶۰ عددی سری درایور و دریل ایمپکت میلواکی مدل SHOCKWAVE 48-32-4097",
+          "url": "https://keshavarz20.com/product/ست-۶۰-عددی-سری-درایور-و-دریل-ایمپکت-میلو/"
+        },
+        {
+          "id": 135850,
+          "title": "مته دریلی قطر 16 میلیمتر",
+          "url": "https://keshavarz20.com/product/مته-دریلی-قطر-16-میلیمتر-2/"
+        },
+        {
+          "id": 143229,
+          "title": "ست ۱۰۰ عددی سری درایور و پیچ‌گوشتی ایمپکت میلواکی مدل SHOCKWAVE (Alloy Steel)",
+          "url": "https://keshavarz20.com/product/ست-۱۰۰-عددی-سری-درایور-و-پیچگوشتی-ایم/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 143224,
+        "alt": "تصویر نشاء ست ۷۴ عددی سری پیچ‌گوشتی ایمپکت میلواکی مدل Milwaukee Shockwave Impact Driver Bit Set 48-32-4062",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "ست ۷۴ عددی سری پیچ‌گوشتی ایمپکت میلواکی مدل Milwaukee Shockwave Impact Driver Bit Set 48-32-4062",
+        "url": "https://keshavarz20.com/product/%d8%b3%d8%aa-%db%b7%db%b4-%d8%b9%d8%af%d8%af%db%8c-%d8%b3%d8%b1%db%8c-%d9%be%db%8c%da%86%da%af%d9%88%d8%b4%d8%aa%db%8c-%d8%a7%db%8c%d9%85%d9%be%da%a9%d8%aa-%d9%85%db%8c%d9%84%d9%88%d8%a7/",
+        "prices": {
+          "price": "14700000",
+          "regular_price": "15000000",
+          "sale_price": "14700000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 489,
+      "id": 135850,
+      "title": "مته دریلی قطر 16 میلیمتر",
+      "url": "https://keshavarz20.com/product/%d9%85%d8%aa%d9%87-%d8%af%d8%b1%db%8c%d9%84%db%8c-%d9%82%d8%b7%d8%b1-16-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-2/",
+      "profile": "ابزار و متعلقات کارگاهی",
+      "body_word_count": 1062,
+      "short_word_count": 101,
+      "seo_title": "خرید مته دریلی قطر 16 میلیمتر | بررسی مشخصات و انتخاب مدل | کشاورز بیست",
+      "meta_description": "مته دریلی قطر 16 میلیمتر: راهنمای بررسی مدل، مشخصات قابل اثبات، سازگاری، نصب و نکات انتخاب پیش از خرید. مشخصات عملکردی را با پلاک یا دیتاشیت همان مدل تطبیق دهید.",
+      "focus_keyword": "مته دریلی قطر 16 میلیمتر",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 143223,
+          "title": "ست ۷۴ عددی سری پیچ‌گوشتی ایمپکت میلواکی مدل Milwaukee Shockwave Impact Driver Bit Set 48-32-4062",
+          "url": "https://keshavarz20.com/product/ست-۷۴-عددی-سری-پیچگوشتی-ایمپکت-میلوا/"
+        },
+        {
+          "id": 143236,
+          "title": "ست ۶۰ عددی سری درایور و دریل ایمپکت میلواکی مدل SHOCKWAVE 48-32-4097",
+          "url": "https://keshavarz20.com/product/ست-۶۰-عددی-سری-درایور-و-دریل-ایمپکت-میلو/"
+        },
+        {
+          "id": 143229,
+          "title": "ست ۱۰۰ عددی سری درایور و پیچ‌گوشتی ایمپکت میلواکی مدل SHOCKWAVE (Alloy Steel)",
+          "url": "https://keshavarz20.com/product/ست-۱۰۰-عددی-سری-درایور-و-پیچگوشتی-ایم/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139936,
+        "alt": "تصویر نشاء مته دریلی قطر 16 میلیمتر",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "مته دریلی قطر 16 میلیمتر",
+        "url": "https://keshavarz20.com/product/%d9%85%d8%aa%d9%87-%d8%af%d8%b1%db%8c%d9%84%db%8c-%d9%82%d8%b7%d8%b1-16-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-2/",
+        "prices": {
+          "price": "250000",
+          "regular_price": "250000",
+          "sale_price": "250000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 490,
+      "id": 142913,
+      "title": "موتور برق 3 کیلو وات اینورتری فلایژن FLYGEN (مدل FG 3000i-k )",
+      "url": "https://keshavarz20.com/product/%d9%85%d9%88%d8%aa%d9%88%d8%b1-%d8%a8%d8%b1%d9%82-3-%da%a9%db%8c%d9%84%d9%88-%d9%88%d8%a7%d8%aa-%d8%a7%db%8c%d9%86%d9%88%d8%b1%d8%aa%d8%b1%db%8c-%d9%81%d9%84%d8%a7%db%8c%da%98%d9%86-flygen-%d9%85/",
+      "profile": "تجهیزات برق و توان کارگاهی",
+      "body_word_count": 1083,
+      "short_word_count": 110,
+      "seo_title": "موتور برق 3 کیلو وات اینورتری فلایژن FLYGEN (مدل FG 3000i-k ) | کشاورز بیست",
+      "meta_description": "موتور برق 3 کیلو وات اینورتری فلایژن FLYGEN (مدل FG 3000i-k ): راهنمای بررسی مدل، مشخصات قابل اثبات، سازگاری، نصب و نکات انتخاب پیش از خرید. مشخصات عملکردی را با پلاک…",
+      "focus_keyword": "موتور برق 3 کیلو وات اینورتری فلایژن FLYGEN (مدل FG 3000i-k )",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142919,
+          "title": "موتور برق 3 کیلو وات فلایژن FLYGEN مدل 3500 FG",
+          "url": "https://keshavarz20.com/product/موتور-برق-3-کیلو-وات-فلایژن-flygen-مدل-3500-fg/"
+        },
+        {
+          "id": 143032,
+          "title": "موتور جوش فلایژن (FLYGEN) مدل ‎FG 160A",
+          "url": "https://keshavarz20.com/product/موتور-جوش-فلایژن-flygen-مدل-fg-160a/"
+        },
+        {
+          "id": 143188,
+          "title": "درایور بردی موتور DC کنترل سرعت و جهت 60 آمپر با نمایشگر دیجیتال",
+          "url": "https://keshavarz20.com/product/درایور-بردی-موتور-dc-کنترل-سرعت-و-جهت-60-آمپ/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142914,
+        "alt": "تصویر نشاء موتور برق 3 کیلو وات اینورتری فلایژن FLYGEN (مدل FG 3000i-k )",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "موتور برق 3 کیلو وات اینورتری فلایژن FLYGEN (مدل  FG 3000i-k )",
+        "url": "https://keshavarz20.com/product/%d9%85%d9%88%d8%aa%d9%88%d8%b1-%d8%a8%d8%b1%d9%82-3-%da%a9%db%8c%d9%84%d9%88-%d9%88%d8%a7%d8%aa-%d8%a7%db%8c%d9%86%d9%88%d8%b1%d8%aa%d8%b1%db%8c-%d9%81%d9%84%d8%a7%db%8c%da%98%d9%86-flygen-%d9%85/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 491,
+      "id": 142919,
+      "title": "موتور برق 3 کیلو وات فلایژن FLYGEN مدل 3500 FG",
+      "url": "https://keshavarz20.com/product/%d9%85%d9%88%d8%aa%d9%88%d8%b1-%d8%a8%d8%b1%d9%82-3-%da%a9%db%8c%d9%84%d9%88-%d9%88%d8%a7%d8%aa-%d9%81%d9%84%d8%a7%db%8c%da%98%d9%86-flygen-%d9%85%d8%af%d9%84-3500-fg/",
+      "profile": "تجهیزات برق و توان کارگاهی",
+      "body_word_count": 1075,
+      "short_word_count": 108,
+      "seo_title": "خرید موتور برق 3 کیلو وات فلایژن FLYGEN مدل 3500 FG | بررسی مشخصات و انتخاب مدل | کشاورز بیست",
+      "meta_description": "موتور برق 3 کیلو وات فلایژن FLYGEN مدل 3500 FG: راهنمای بررسی مدل، مشخصات قابل اثبات، سازگاری، نصب و نکات انتخاب پیش از خرید. مشخصات عملکردی را با پلاک یا دیتاشیت همان…",
+      "focus_keyword": "موتور برق 3 کیلو وات فلایژن FLYGEN مدل 3500 FG",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142913,
+          "title": "موتور برق 3 کیلو وات اینورتری فلایژن FLYGEN (مدل FG 3000i-k )",
+          "url": "https://keshavarz20.com/product/موتور-برق-3-کیلو-وات-اینورتری-فلایژن-flygen-م/"
+        },
+        {
+          "id": 143032,
+          "title": "موتور جوش فلایژن (FLYGEN) مدل ‎FG 160A",
+          "url": "https://keshavarz20.com/product/موتور-جوش-فلایژن-flygen-مدل-fg-160a/"
+        },
+        {
+          "id": 143188,
+          "title": "درایور بردی موتور DC کنترل سرعت و جهت 60 آمپر با نمایشگر دیجیتال",
+          "url": "https://keshavarz20.com/product/درایور-بردی-موتور-dc-کنترل-سرعت-و-جهت-60-آمپ/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142920,
+        "alt": "تصویر نشاء موتور برق 3 کیلو وات فلایژن FLYGEN مدل 3500 FG",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "موتور برق 3 کیلو وات فلایژن FLYGEN مدل  3500 FG",
+        "url": "https://keshavarz20.com/product/%d9%85%d9%88%d8%aa%d9%88%d8%b1-%d8%a8%d8%b1%d9%82-3-%da%a9%db%8c%d9%84%d9%88-%d9%88%d8%a7%d8%aa-%d9%81%d9%84%d8%a7%db%8c%da%98%d9%86-flygen-%d9%85%d8%af%d9%84-3500-fg/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 492,
+      "id": 143032,
+      "title": "موتور جوش فلایژن (FLYGEN) مدل ‎FG 160A",
+      "url": "https://keshavarz20.com/product/%d9%85%d9%88%d8%aa%d9%88%d8%b1-%d8%ac%d9%88%d8%b4-%d9%81%d9%84%d8%a7%db%8c%da%98%d9%86-flygen-%d9%85%d8%af%d9%84-fg-160a/",
+      "profile": "تجهیزات برق و توان کارگاهی",
+      "body_word_count": 1061,
+      "short_word_count": 105,
+      "seo_title": "خرید موتور جوش فلایژن (FLYGEN) مدل ‎FG 160A | بررسی مشخصات و انتخاب مدل | کشاورز بیست",
+      "meta_description": "موتور جوش فلایژن (FLYGEN) مدل ‎FG 160A: راهنمای بررسی مدل، مشخصات قابل اثبات، سازگاری، نصب و نکات انتخاب پیش از خرید. مشخصات عملکردی را با پلاک یا دیتاشیت همان مدل تطب…",
+      "focus_keyword": "موتور جوش فلایژن (FLYGEN) مدل ‎FG 160A",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142919,
+          "title": "موتور برق 3 کیلو وات فلایژن FLYGEN مدل 3500 FG",
+          "url": "https://keshavarz20.com/product/موتور-برق-3-کیلو-وات-فلایژن-flygen-مدل-3500-fg/"
+        },
+        {
+          "id": 142913,
+          "title": "موتور برق 3 کیلو وات اینورتری فلایژن FLYGEN (مدل FG 3000i-k )",
+          "url": "https://keshavarz20.com/product/موتور-برق-3-کیلو-وات-اینورتری-فلایژن-flygen-م/"
+        },
+        {
+          "id": 143188,
+          "title": "درایور بردی موتور DC کنترل سرعت و جهت 60 آمپر با نمایشگر دیجیتال",
+          "url": "https://keshavarz20.com/product/درایور-بردی-موتور-dc-کنترل-سرعت-و-جهت-60-آمپ/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 143033,
+        "alt": "تصویر نشاء موتور جوش فلایژن (FLYGEN) مدل ‎FG 160A",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "موتور جوش فلایژن (FLYGEN) مدل ‎FG 160A",
+        "url": "https://keshavarz20.com/product/%d9%85%d9%88%d8%aa%d9%88%d8%b1-%d8%ac%d9%88%d8%b4-%d9%81%d9%84%d8%a7%db%8c%da%98%d9%86-flygen-%d9%85%d8%af%d9%84-fg-160a/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 493,
+      "id": 142203,
+      "title": "پمپ آب 1 اسب بشقابی فلای ژن (FLYGEN CM100)2",
+      "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%d8%a2%d8%a8-1-%d8%a7%d8%b3%d8%a8-%d8%a8%d8%b4%d9%82%d8%a7%d8%a8%db%8c-%d9%81%d9%84%d8%a7%db%8c-%da%98%d9%86-flygen-cm100/",
+      "profile": "پمپ و انتقال آب",
+      "body_word_count": 1125,
+      "short_word_count": 109,
+      "seo_title": "خرید پمپ آب 1 اسب بشقابی فلای ژن (FLYGEN CM100)2 | بررسی مشخصات و انتخاب مدل | کشاورز بیست",
+      "meta_description": "پمپ آب 1 اسب بشقابی فلای ژن (FLYGEN CM100)2: راهنمای بررسی مدل، مشخصات قابل اثبات، سازگاری، نصب و نکات انتخاب پیش از خرید. مشخصات عملکردی را با پلاک یا دیتاشیت همان مد…",
+      "focus_keyword": "پمپ آب 1 اسب بشقابی فلای ژن (FLYGEN CM100)2",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142204,
+          "title": "پمپ آب 1 اسب بشقابی فلای ژن (FLYGEN CPM158)",
+          "url": "https://keshavarz20.com/product/پمپ-آب-1-اسب-بشقابی-فلای-ژن-flygen-cpm158/"
+        },
+        {
+          "id": 142183,
+          "title": "پمپ کف کش 12 متری 1 اینچ فلوتردار کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-12-متری-1-اینچ-فلوتردار-کمل-camel/"
+        },
+        {
+          "id": 142199,
+          "title": "پمپ کف کش 16 متری 2 اینچ فلوتردار کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-16-متری-2-اینچ-فلوتردار-کمل-camel/"
+        },
+        {
+          "id": 142195,
+          "title": "پمپ کف کش 16 متری ساده 2 اینچ کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-16-متری-ساده-2-اینچ-کمل-camel/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142205,
+        "alt": "تصویر نشاء پمپ آب 1 اسب بشقابی فلای ژن (FLYGEN CM100)2",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "پمپ آب 1 اسب بشقابی فلای ژن (FLYGEN CM100)2",
+        "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%d8%a2%d8%a8-1-%d8%a7%d8%b3%d8%a8-%d8%a8%d8%b4%d9%82%d8%a7%d8%a8%db%8c-%d9%81%d9%84%d8%a7%db%8c-%da%98%d9%86-flygen-cm100/",
+        "prices": {
+          "price": "7800000",
+          "regular_price": "7800000",
+          "sale_price": "7800000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 494,
+      "id": 142204,
+      "title": "پمپ آب 1 اسب بشقابی فلای ژن (FLYGEN CPM158)",
+      "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%d8%a2%d8%a8-1-%d8%a7%d8%b3%d8%a8-%d8%a8%d8%b4%d9%82%d8%a7%d8%a8%db%8c-%d9%81%d9%84%d8%a7%db%8c-%da%98%d9%86-flygen-cpm158/",
+      "profile": "پمپ و انتقال آب",
+      "body_word_count": 1123,
+      "short_word_count": 108,
+      "seo_title": "خرید پمپ آب 1 اسب بشقابی فلای ژن (FLYGEN CPM158) | بررسی مشخصات و انتخاب مدل | کشاورز بیست",
+      "meta_description": "پمپ آب 1 اسب بشقابی فلای ژن (FLYGEN CPM158): راهنمای بررسی مدل، مشخصات قابل اثبات، سازگاری، نصب و نکات انتخاب پیش از خرید. مشخصات عملکردی را با پلاک یا دیتاشیت همان مد…",
+      "focus_keyword": "پمپ آب 1 اسب بشقابی فلای ژن (FLYGEN CPM158)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142203,
+          "title": "پمپ آب 1 اسب بشقابی فلای ژن (FLYGEN CM100)2",
+          "url": "https://keshavarz20.com/product/پمپ-آب-1-اسب-بشقابی-فلای-ژن-flygen-cm100/"
+        },
+        {
+          "id": 142183,
+          "title": "پمپ کف کش 12 متری 1 اینچ فلوتردار کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-12-متری-1-اینچ-فلوتردار-کمل-camel/"
+        },
+        {
+          "id": 142199,
+          "title": "پمپ کف کش 16 متری 2 اینچ فلوتردار کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-16-متری-2-اینچ-فلوتردار-کمل-camel/"
+        },
+        {
+          "id": 142195,
+          "title": "پمپ کف کش 16 متری ساده 2 اینچ کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-16-متری-ساده-2-اینچ-کمل-camel/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142207,
+        "alt": "تصویر نشاء پمپ آب 1 اسب بشقابی فلای ژن (FLYGEN CPM158)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "پمپ آب 1 اسب بشقابی فلای ژن (FLYGEN CPM158)",
+        "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%d8%a2%d8%a8-1-%d8%a7%d8%b3%d8%a8-%d8%a8%d8%b4%d9%82%d8%a7%d8%a8%db%8c-%d9%81%d9%84%d8%a7%db%8c-%da%98%d9%86-flygen-cpm158/",
+        "prices": {
+          "price": "7000000",
+          "regular_price": "7000000",
+          "sale_price": "7000000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 495,
+      "id": 142183,
+      "title": "پمپ کف کش 12 متری 1 اینچ فلوتردار کمل Camel",
+      "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%da%a9%d9%81-%da%a9%d8%b4-12-%d9%85%d8%aa%d8%b1%db%8c-1-%d8%a7%db%8c%d9%86%da%86-%d9%81%d9%84%d9%88%d8%aa%d8%b1%d8%af%d8%a7%d8%b1-%da%a9%d9%85%d9%84-camel/",
+      "profile": "پمپ و انتقال آب",
+      "body_word_count": 1136,
+      "short_word_count": 109,
+      "seo_title": "خرید پمپ کف کش 12 متری 1 اینچ فلوتردار کمل Camel | بررسی مشخصات و انتخاب مدل | کشاورز بیست",
+      "meta_description": "پمپ کف کش 12 متری 1 اینچ فلوتردار کمل Camel: راهنمای بررسی مدل، مشخصات قابل اثبات، سازگاری، نصب و نکات انتخاب پیش از خرید. مشخصات عملکردی را با پلاک یا دیتاشیت همان مد…",
+      "focus_keyword": "پمپ کف کش 12 متری 1 اینچ فلوتردار کمل Camel",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142204,
+          "title": "پمپ آب 1 اسب بشقابی فلای ژن (FLYGEN CPM158)",
+          "url": "https://keshavarz20.com/product/پمپ-آب-1-اسب-بشقابی-فلای-ژن-flygen-cpm158/"
+        },
+        {
+          "id": 142199,
+          "title": "پمپ کف کش 16 متری 2 اینچ فلوتردار کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-16-متری-2-اینچ-فلوتردار-کمل-camel/"
+        },
+        {
+          "id": 142203,
+          "title": "پمپ آب 1 اسب بشقابی فلای ژن (FLYGEN CM100)2",
+          "url": "https://keshavarz20.com/product/پمپ-آب-1-اسب-بشقابی-فلای-ژن-flygen-cm100/"
+        },
+        {
+          "id": 142195,
+          "title": "پمپ کف کش 16 متری ساده 2 اینچ کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-16-متری-ساده-2-اینچ-کمل-camel/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142189,
+        "alt": "تصویر نشاء پمپ کف کش 12 متری 1 اینچ فلوتردار کمل Camel",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "پمپ کف کش 12 متری 1 اینچ فلوتردار کمل Camel",
+        "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%da%a9%d9%81-%da%a9%d8%b4-12-%d9%85%d8%aa%d8%b1%db%8c-1-%d8%a7%db%8c%d9%86%da%86-%d9%81%d9%84%d9%88%d8%aa%d8%b1%d8%af%d8%a7%d8%b1-%da%a9%d9%85%d9%84-camel/",
+        "prices": {
+          "price": "4045470",
+          "regular_price": "4045470",
+          "sale_price": "4045470",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 496,
+      "id": 142199,
+      "title": "پمپ کف کش 16 متری 2 اینچ فلوتردار کمل Camel",
+      "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%da%a9%d9%81-%da%a9%d8%b4-16-%d9%85%d8%aa%d8%b1%db%8c-2-%d8%a7%db%8c%d9%86%da%86-%d9%81%d9%84%d9%88%d8%aa%d8%b1%d8%af%d8%a7%d8%b1-%da%a9%d9%85%d9%84-camel/",
+      "profile": "پمپ و انتقال آب",
+      "body_word_count": 1136,
+      "short_word_count": 109,
+      "seo_title": "خرید پمپ کف کش 16 متری 2 اینچ فلوتردار کمل Camel | بررسی مشخصات و انتخاب مدل | کشاورز بیست",
+      "meta_description": "پمپ کف کش 16 متری 2 اینچ فلوتردار کمل Camel: راهنمای بررسی مدل، مشخصات قابل اثبات، سازگاری، نصب و نکات انتخاب پیش از خرید. مشخصات عملکردی را با پلاک یا دیتاشیت همان مد…",
+      "focus_keyword": "پمپ کف کش 16 متری 2 اینچ فلوتردار کمل Camel",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142183,
+          "title": "پمپ کف کش 12 متری 1 اینچ فلوتردار کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-12-متری-1-اینچ-فلوتردار-کمل-camel/"
+        },
+        {
+          "id": 142195,
+          "title": "پمپ کف کش 16 متری ساده 2 اینچ کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-16-متری-ساده-2-اینچ-کمل-camel/"
+        },
+        {
+          "id": 142204,
+          "title": "پمپ آب 1 اسب بشقابی فلای ژن (FLYGEN CPM158)",
+          "url": "https://keshavarz20.com/product/پمپ-آب-1-اسب-بشقابی-فلای-ژن-flygen-cpm158/"
+        },
+        {
+          "id": 142192,
+          "title": "پمپ کف کش 17 متری 1 اینچ فلوتردار کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-17-متری-1-اینچ-فلوتردار-کمل-camel/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142201,
+        "alt": "تصویر نشاء پمپ کف کش 16 متری 2 اینچ فلوتردار کمل Camel",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "پمپ کف کش 16 متری 2 اینچ فلوتردار کمل Camel",
+        "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%da%a9%d9%81-%da%a9%d8%b4-16-%d9%85%d8%aa%d8%b1%db%8c-2-%d8%a7%db%8c%d9%86%da%86-%d9%81%d9%84%d9%88%d8%aa%d8%b1%d8%af%d8%a7%d8%b1-%da%a9%d9%85%d9%84-camel/",
+        "prices": {
+          "price": "7301580",
+          "regular_price": "7301580",
+          "sale_price": "7301580",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 497,
+      "id": 142195,
+      "title": "پمپ کف کش 16 متری ساده 2 اینچ کمل Camel",
+      "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%da%a9%d9%81-%da%a9%d8%b4-16-%d9%85%d8%aa%d8%b1%db%8c-%d8%b3%d8%a7%d8%af%d9%87-2-%d8%a7%db%8c%d9%86%da%86-%da%a9%d9%85%d9%84-camel/",
+      "profile": "پمپ و انتقال آب",
+      "body_word_count": 1133,
+      "short_word_count": 109,
+      "seo_title": "خرید پمپ کف کش 16 متری ساده 2 اینچ کمل Camel | بررسی مشخصات و انتخاب مدل | کشاورز بیست",
+      "meta_description": "پمپ کف کش 16 متری ساده 2 اینچ کمل Camel: راهنمای بررسی مدل، مشخصات قابل اثبات، سازگاری، نصب و نکات انتخاب پیش از خرید. مشخصات عملکردی را با پلاک یا دیتاشیت همان مدل تط…",
+      "focus_keyword": "پمپ کف کش 16 متری ساده 2 اینچ کمل Camel",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142199,
+          "title": "پمپ کف کش 16 متری 2 اینچ فلوتردار کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-16-متری-2-اینچ-فلوتردار-کمل-camel/"
+        },
+        {
+          "id": 142192,
+          "title": "پمپ کف کش 17 متری 1 اینچ فلوتردار کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-17-متری-1-اینچ-فلوتردار-کمل-camel/"
+        },
+        {
+          "id": 142183,
+          "title": "پمپ کف کش 12 متری 1 اینچ فلوتردار کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-12-متری-1-اینچ-فلوتردار-کمل-camel/"
+        },
+        {
+          "id": 142194,
+          "title": "پمپ کف کش 17 متری ساده 1 اینچ کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-17-متری-1-اینچ-کمل-camel/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142198,
+        "alt": "تصویر نشاء پمپ کف کش 16 متری ساده 2 اینچ کمل Camel",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "پمپ کف کش 16 متری ساده 2 اینچ کمل Camel",
+        "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%da%a9%d9%81-%da%a9%d8%b4-16-%d9%85%d8%aa%d8%b1%db%8c-%d8%b3%d8%a7%d8%af%d9%87-2-%d8%a7%db%8c%d9%86%da%86-%da%a9%d9%85%d9%84-camel/",
+        "prices": {
+          "price": "7301580",
+          "regular_price": "7301580",
+          "sale_price": "7301580",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 498,
+      "id": 142192,
+      "title": "پمپ کف کش 17 متری 1 اینچ فلوتردار کمل Camel",
+      "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%da%a9%d9%81-%da%a9%d8%b4-17-%d9%85%d8%aa%d8%b1%db%8c-1-%d8%a7%db%8c%d9%86%da%86-%d9%81%d9%84%d9%88%d8%aa%d8%b1%d8%af%d8%a7%d8%b1-%da%a9%d9%85%d9%84-camel/",
+      "profile": "پمپ و انتقال آب",
+      "body_word_count": 1137,
+      "short_word_count": 109,
+      "seo_title": "خرید پمپ کف کش 17 متری 1 اینچ فلوتردار کمل Camel | بررسی مشخصات و انتخاب مدل | کشاورز بیست",
+      "meta_description": "پمپ کف کش 17 متری 1 اینچ فلوتردار کمل Camel: راهنمای بررسی مدل، مشخصات قابل اثبات، سازگاری، نصب و نکات انتخاب پیش از خرید. مشخصات عملکردی را با پلاک یا دیتاشیت همان مد…",
+      "focus_keyword": "پمپ کف کش 17 متری 1 اینچ فلوتردار کمل Camel",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142195,
+          "title": "پمپ کف کش 16 متری ساده 2 اینچ کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-16-متری-ساده-2-اینچ-کمل-camel/"
+        },
+        {
+          "id": 142194,
+          "title": "پمپ کف کش 17 متری ساده 1 اینچ کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-17-متری-1-اینچ-کمل-camel/"
+        },
+        {
+          "id": 142199,
+          "title": "پمپ کف کش 16 متری 2 اینچ فلوتردار کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-16-متری-2-اینچ-فلوتردار-کمل-camel/"
+        },
+        {
+          "id": 142184,
+          "title": "پمپ کف کش 25 متری 1 اینچ فلوتردار کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-25-متری-1-اینچ-فلوتردار-کمل-camel/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142193,
+        "alt": "تصویر نشاء پمپ کف کش 17 متری 1 اینچ فلوتردار کمل Camel",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "پمپ کف کش 17 متری 1 اینچ فلوتردار کمل Camel",
+        "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%da%a9%d9%81-%da%a9%d8%b4-17-%d9%85%d8%aa%d8%b1%db%8c-1-%d8%a7%db%8c%d9%86%da%86-%d9%81%d9%84%d9%88%d8%aa%d8%b1%d8%af%d8%a7%d8%b1-%da%a9%d9%85%d9%84-camel/",
+        "prices": {
+          "price": "4538820",
+          "regular_price": "4538820",
+          "sale_price": "4538820",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 499,
+      "id": 142194,
+      "title": "پمپ کف کش 17 متری ساده 1 اینچ کمل Camel",
+      "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%da%a9%d9%81-%da%a9%d8%b4-17-%d9%85%d8%aa%d8%b1%db%8c-1-%d8%a7%db%8c%d9%86%da%86-%da%a9%d9%85%d9%84-camel/",
+      "profile": "پمپ و انتقال آب",
+      "body_word_count": 1133,
+      "short_word_count": 109,
+      "seo_title": "خرید پمپ کف کش 17 متری ساده 1 اینچ کمل Camel | بررسی مشخصات و انتخاب مدل | کشاورز بیست",
+      "meta_description": "پمپ کف کش 17 متری ساده 1 اینچ کمل Camel: راهنمای بررسی مدل، مشخصات قابل اثبات، سازگاری، نصب و نکات انتخاب پیش از خرید. مشخصات عملکردی را با پلاک یا دیتاشیت همان مدل تط…",
+      "focus_keyword": "پمپ کف کش 17 متری ساده 1 اینچ کمل Camel",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142192,
+          "title": "پمپ کف کش 17 متری 1 اینچ فلوتردار کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-17-متری-1-اینچ-فلوتردار-کمل-camel/"
+        },
+        {
+          "id": 142184,
+          "title": "پمپ کف کش 25 متری 1 اینچ فلوتردار کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-25-متری-1-اینچ-فلوتردار-کمل-camel/"
+        },
+        {
+          "id": 142195,
+          "title": "پمپ کف کش 16 متری ساده 2 اینچ کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-16-متری-ساده-2-اینچ-کمل-camel/"
+        },
+        {
+          "id": 142185,
+          "title": "پمپ کف کش 32 متری 1 اینچ فلوتردار کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-32-متری-1-اینچ-فلوتردار-کمل-camel/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142196,
+        "alt": "تصویر نشاء پمپ کف کش 17 متری ساده 1 اینچ کمل Camel",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "پمپ کف کش 17 متری ساده 1 اینچ کمل Camel",
+        "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%da%a9%d9%81-%da%a9%d8%b4-17-%d9%85%d8%aa%d8%b1%db%8c-1-%d8%a7%db%8c%d9%86%da%86-%da%a9%d9%85%d9%84-camel/",
+        "prices": {
+          "price": "4440150",
+          "regular_price": "4440150",
+          "sale_price": "4440150",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 500,
+      "id": 142184,
+      "title": "پمپ کف کش 25 متری 1 اینچ فلوتردار کمل Camel",
+      "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%da%a9%d9%81-%da%a9%d8%b4-25-%d9%85%d8%aa%d8%b1%db%8c-1-%d8%a7%db%8c%d9%86%da%86-%d9%81%d9%84%d9%88%d8%aa%d8%b1%d8%af%d8%a7%d8%b1-%da%a9%d9%85%d9%84-camel/",
+      "profile": "پمپ و انتقال آب",
+      "body_word_count": 1137,
+      "short_word_count": 109,
+      "seo_title": "خرید پمپ کف کش 25 متری 1 اینچ فلوتردار کمل Camel | بررسی مشخصات و انتخاب مدل | کشاورز بیست",
+      "meta_description": "پمپ کف کش 25 متری 1 اینچ فلوتردار کمل Camel: راهنمای بررسی مدل، مشخصات قابل اثبات، سازگاری، نصب و نکات انتخاب پیش از خرید. مشخصات عملکردی را با پلاک یا دیتاشیت همان مد…",
+      "focus_keyword": "پمپ کف کش 25 متری 1 اینچ فلوتردار کمل Camel",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142194,
+          "title": "پمپ کف کش 17 متری ساده 1 اینچ کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-17-متری-1-اینچ-کمل-camel/"
+        },
+        {
+          "id": 142185,
+          "title": "پمپ کف کش 32 متری 1 اینچ فلوتردار کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-32-متری-1-اینچ-فلوتردار-کمل-camel/"
+        },
+        {
+          "id": 142192,
+          "title": "پمپ کف کش 17 متری 1 اینچ فلوتردار کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-17-متری-1-اینچ-فلوتردار-کمل-camel/"
+        },
+        {
+          "id": 142195,
+          "title": "پمپ کف کش 16 متری ساده 2 اینچ کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-16-متری-ساده-2-اینچ-کمل-camel/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142191,
+        "alt": "تصویر نشاء پمپ کف کش 25 متری 1 اینچ فلوتردار کمل Camel",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "پمپ کف کش 25 متری 1 اینچ فلوتردار کمل Camel",
+        "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%da%a9%d9%81-%da%a9%d8%b4-25-%d9%85%d8%aa%d8%b1%db%8c-1-%d8%a7%db%8c%d9%86%da%86-%d9%81%d9%84%d9%88%d8%aa%d8%b1%d8%af%d8%a7%d8%b1-%da%a9%d9%85%d9%84-camel/",
+        "prices": {
+          "price": "6709560",
+          "regular_price": "6709560",
+          "sale_price": "6709560",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 501,
+      "id": 142185,
+      "title": "پمپ کف کش 32 متری 1 اینچ فلوتردار کمل Camel",
+      "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%da%a9%d9%81-%da%a9%d8%b4-32-%d9%85%d8%aa%d8%b1%db%8c-1-%d8%a7%db%8c%d9%86%da%86-%d9%81%d9%84%d9%88%d8%aa%d8%b1%d8%af%d8%a7%d8%b1-%da%a9%d9%85%d9%84-camel/",
+      "profile": "پمپ و انتقال آب",
+      "body_word_count": 1137,
+      "short_word_count": 109,
+      "seo_title": "خرید پمپ کف کش 32 متری 1 اینچ فلوتردار کمل Camel | بررسی مشخصات و انتخاب مدل | کشاورز بیست",
+      "meta_description": "پمپ کف کش 32 متری 1 اینچ فلوتردار کمل Camel: راهنمای بررسی مدل، مشخصات قابل اثبات، سازگاری، نصب و نکات انتخاب پیش از خرید. مشخصات عملکردی را با پلاک یا دیتاشیت همان مد…",
+      "focus_keyword": "پمپ کف کش 32 متری 1 اینچ فلوتردار کمل Camel",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 142184,
+          "title": "پمپ کف کش 25 متری 1 اینچ فلوتردار کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-25-متری-1-اینچ-فلوتردار-کمل-camel/"
+        },
+        {
+          "id": 142194,
+          "title": "پمپ کف کش 17 متری ساده 1 اینچ کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-17-متری-1-اینچ-کمل-camel/"
+        },
+        {
+          "id": 142192,
+          "title": "پمپ کف کش 17 متری 1 اینچ فلوتردار کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-17-متری-1-اینچ-فلوتردار-کمل-camel/"
+        },
+        {
+          "id": 142195,
+          "title": "پمپ کف کش 16 متری ساده 2 اینچ کمل Camel",
+          "url": "https://keshavarz20.com/product/پمپ-کف-کش-16-متری-ساده-2-اینچ-کمل-camel/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142190,
+        "alt": "تصویر نشاء پمپ کف کش 32 متری 1 اینچ فلوتردار کمل Camel",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "پمپ کف کش 32 متری 1 اینچ فلوتردار کمل Camel",
+        "url": "https://keshavarz20.com/product/%d9%be%d9%85%d9%be-%da%a9%d9%81-%da%a9%d8%b4-32-%d9%85%d8%aa%d8%b1%db%8c-1-%d8%a7%db%8c%d9%86%da%86-%d9%81%d9%84%d9%88%d8%aa%d8%b1%d8%af%d8%a7%d8%b1-%da%a9%d9%85%d9%84-camel/",
+        "prices": {
+          "price": "7301580",
+          "regular_price": "7301580",
+          "sale_price": "7301580",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 502,
+      "id": 141659,
+      "title": "کود مایع سولفوکراپ مجیک ایکس گرین آمریکا 5 لیتری (SulfuCrop XGreen)",
+      "url": "https://keshavarz20.com/product/141659/",
+      "profile": "کود و تغذیه گیاهی",
+      "body_word_count": 1469,
+      "short_word_count": 97,
+      "seo_title": "کود مایع سولفوکراپ مجیک ایکس گرین آمریکا 5 لیتری (Sulf | کشاورز بیست",
+      "meta_description": "کود مایع سولفوکراپ مجیک ایکس گرین آمریکا 5 لیتری (SulfuCrop XGreen)؛ راهنمای بررسی برچسب، کاربرد در برنامه تغذیه، انتخاب آگاهانه، سازگاری و نکات مصرف. مشخص…",
+      "focus_keyword": "کود مایع سولفوکراپ مجیک ایکس گرین آمریکا 5 لیتری (SulfuCrop XGreen)",
+      "faq_count": 8,
+      "related": [],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141790,
+        "alt": "تصویر نشاء کود مایع سولفوکراپ مجیک ایکس گرین آمریکا 5 لیتری (SulfuCrop XGreen)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "کود مایع سولفوکراپ مجیک ایکس گرین آمریکا 5 لیتری (SulfuCrop XGreen)",
+        "url": "https://keshavarz20.com/product/141659/",
+        "prices": {
+          "price": "446797",
+          "regular_price": "470313",
+          "sale_price": "446797",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 503,
+      "id": 135377,
+      "title": "انشعاب دوشاخه ۱۶×۱/۲",
+      "url": "https://keshavarz20.com/product/%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-%d8%af%d9%88-%d8%b4%d8%a7%d8%ae%d9%87-161-2/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1340,
+      "short_word_count": 114,
+      "seo_title": "خرید انشعاب دوشاخه ۱۶×۱/۲ | کشاورز بیست",
+      "meta_description": "انشعاب دوشاخه ۱۶×۱/۲؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "انشعاب دوشاخه ۱۶×۱/۲",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 135379,
+          "title": "انشعاب سه‌شاخه ۱۶×۳۲",
+          "url": "https://keshavarz20.com/product/انشعاب-سه-شاخه-161-2/"
+        },
+        {
+          "id": 140442,
+          "title": "بابلر ۷۵ لیتری زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-75ليتری-زلال-رود/"
+        },
+        {
+          "id": 140443,
+          "title": "بابلر تنظیمی زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-تنظيمی-زلال-رود/"
+        },
+        {
+          "id": 141455,
+          "title": "بست تک کپه سایز 2.1/2 اینچ (75 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-تک-کپه-سایز-2-1-2-اینچ-75-میلیمتر/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139969,
+        "alt": "تصویر نشاء انشعاب دوشاخه ۱۶×۱/۲",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "انشعاب دوشاخه ۱۶×۱/۲",
+        "url": "https://keshavarz20.com/product/%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-%d8%af%d9%88-%d8%b4%d8%a7%d8%ae%d9%87-161-2/",
+        "prices": {
+          "price": "13500",
+          "regular_price": "13500",
+          "sale_price": "13500",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 504,
+      "id": 135379,
+      "title": "انشعاب سه‌شاخه ۱۶×۳۲",
+      "url": "https://keshavarz20.com/product/%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-%d8%b3%d9%87-%d8%b4%d8%a7%d8%ae%d9%87-161-2/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1339,
+      "short_word_count": 114,
+      "seo_title": "خرید انشعاب سه‌شاخه ۱۶×۳۲ | کشاورز بیست",
+      "meta_description": "انشعاب سه‌شاخه ۱۶×۳۲؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "انشعاب سه‌شاخه ۱۶×۳۲",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 135377,
+          "title": "انشعاب دوشاخه ۱۶×۱/۲",
+          "url": "https://keshavarz20.com/product/انشعاب-دو-شاخه-161-2/"
+        },
+        {
+          "id": 140442,
+          "title": "بابلر ۷۵ لیتری زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-75ليتری-زلال-رود/"
+        },
+        {
+          "id": 140443,
+          "title": "بابلر تنظیمی زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-تنظيمی-زلال-رود/"
+        },
+        {
+          "id": 141455,
+          "title": "بست تک کپه سایز 2.1/2 اینچ (75 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-تک-کپه-سایز-2-1-2-اینچ-75-میلیمتر/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139968,
+        "alt": "تصویر نشاء انشعاب سه‌شاخه ۱۶×۳۲",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "انشعاب سه‌شاخه ۱۶×۳۲",
+        "url": "https://keshavarz20.com/product/%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-%d8%b3%d9%87-%d8%b4%d8%a7%d8%ae%d9%87-161-2/",
+        "prices": {
+          "price": "14500",
+          "regular_price": "14500",
+          "sale_price": "14500",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 505,
+      "id": 140442,
+      "title": "بابلر ۷۵ لیتری زلال رود",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%a7%d8%a8%d9%84%d8%b1-75%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1332,
+      "short_word_count": 114,
+      "seo_title": "خرید بابلر ۷۵ لیتری زلال رود | کشاورز بیست",
+      "meta_description": "بابلر ۷۵ لیتری زلال رود؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "بابلر ۷۵ لیتری زلال رود",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 135377,
+          "title": "انشعاب دوشاخه ۱۶×۱/۲",
+          "url": "https://keshavarz20.com/product/انشعاب-دو-شاخه-161-2/"
+        },
+        {
+          "id": 135379,
+          "title": "انشعاب سه‌شاخه ۱۶×۳۲",
+          "url": "https://keshavarz20.com/product/انشعاب-سه-شاخه-161-2/"
+        },
+        {
+          "id": 140443,
+          "title": "بابلر تنظیمی زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-تنظيمی-زلال-رود/"
+        },
+        {
+          "id": 141455,
+          "title": "بست تک کپه سایز 2.1/2 اینچ (75 میلیمتر)",
+          "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%aa%da%a9-%da%a9%d9%be%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-2-1-2-%d8%a7%db%8c%d9%86%da%86-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140444,
+        "alt": "تصویر نشاء بابلر ۷۵ لیتری زلال رود",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "بابلر ۷۵ لیتری زلال رود",
+        "url": "https://keshavarz20.com/product/%d8%a8%d8%a7%d8%a8%d9%84%d8%b1-75%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
+        "prices": {
+          "price": "35000",
+          "regular_price": "35000",
+          "sale_price": "35000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 506,
+      "id": 140443,
+      "title": "بابلر تنظیمی زلال رود",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%a7%d8%a8%d9%84%d8%b1-%d8%aa%d9%86%d8%b8%d9%8a%d9%85%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1322,
+      "short_word_count": 113,
+      "seo_title": "خرید بابلر تنظیمی زلال رود | کشاورز بیست",
+      "meta_description": "بابلر تنظیمی زلال رود؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "بابلر تنظیمی زلال رود",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 135377,
+          "title": "انشعاب دوشاخه ۱۶×۱/۲",
+          "url": "https://keshavarz20.com/product/انشعاب-دو-شاخه-161-2/"
+        },
+        {
+          "id": 135379,
+          "title": "انشعاب سه‌شاخه ۱۶×۳۲",
+          "url": "https://keshavarz20.com/product/انشعاب-سه-شاخه-161-2/"
+        },
+        {
+          "id": 140442,
+          "title": "بابلر ۷۵ لیتری زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-75ليتری-زلال-رود/"
+        },
+        {
+          "id": 141455,
+          "title": "بست تک کپه سایز 2.1/2 اینچ (75 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-تک-کپه-سایز-2-1-2-اینچ-75-میلیمتر/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140446,
+        "alt": "تصویر نشاء بابلر تنظیمی زلال رود",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "بابلر تنظیمی زلال رود",
+        "url": "https://keshavarz20.com/product/%d8%a8%d8%a7%d8%a8%d9%84%d8%b1-%d8%aa%d9%86%d8%b8%d9%8a%d9%85%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
+        "prices": {
+          "price": "35000",
+          "regular_price": "35000",
+          "sale_price": "35000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 507,
+      "id": 136084,
+      "title": "بابونه",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%a7%d8%a8%d9%88%d9%86%d9%87/",
+      "profile": "نشاء و مواد کاشت",
+      "body_word_count": 934,
+      "short_word_count": 75,
+      "seo_title": "خرید بابونه | راهنمای انتخاب و انتقال نشاء | کشاورز بیست",
+      "meta_description": "بابونه: راهنمای بررسی هویت گیاه، سلامت نشاء، شرایط حمل و نکات انتقال. رقم و برنامه کاشت را فقط از اطلاعات معتبر همان محصول تطبیق دهید.",
+      "focus_keyword": "بابونه",
+      "faq_count": 8,
+      "related": [],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 139980,
+        "alt": "تصویر نشاء بابونه",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": false,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": false,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [
+        "public_product_schema"
+      ],
+      "preserved": {
+        "name": "بابونه",
+        "url": "https://keshavarz20.com/product/%d8%a8%d8%a7%d8%a8%d9%88%d9%86%d9%87/",
+        "prices": {
+          "price": "0",
+          "regular_price": "0",
+          "sale_price": "0",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 508,
+      "id": 140395,
+      "title": "بست ابتدایی ۱۶×۱۶",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%a7%d8%a8%d8%aa%d8%af%d8%a7%d9%8a%d9%8a-1616-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
+      "profile": "اتصال ابتدای خط",
+      "body_word_count": 1302,
+      "short_word_count": 106,
+      "seo_title": "خرید بست ابتدایی ۱۶×۱۶ | کشاورز بیست",
+      "meta_description": "بست ابتدایی ۱۶×۱۶؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "بست ابتدایی ۱۶×۱۶",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140394,
+          "title": "بست ابتدایی ۱۸×۱۶",
+          "url": "https://keshavarz20.com/product/بست-ابتدايي-1816-زلال-رود/"
+        },
+        {
+          "id": 136084,
+          "title": "بابونه",
+          "url": "https://keshavarz20.com/product/بابونه/"
+        },
+        {
+          "id": 140443,
+          "title": "بابلر تنظیمی زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-تنظيمی-زلال-رود/"
+        },
+        {
+          "id": 141455,
+          "title": "بست تک کپه سایز 2.1/2 اینچ (75 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-تک-کپه-سایز-2-1-2-اینچ-75-میلیمتر/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140397,
+        "alt": "تصویر نشاء بست ابتدایی ۱۶×۱۶",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "بست ابتدایی ۱۶×۱۶",
+        "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%a7%d8%a8%d8%aa%d8%af%d8%a7%d9%8a%d9%8a-1616-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
+        "prices": {
+          "price": "3000",
+          "regular_price": "3000",
+          "sale_price": "3000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 509,
+      "id": 140394,
+      "title": "بست ابتدایی ۱۸×۱۶",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%a7%d8%a8%d8%aa%d8%af%d8%a7%d9%8a%d9%8a-1816-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
+      "profile": "اتصال ابتدای خط",
+      "body_word_count": 1307,
+      "short_word_count": 106,
+      "seo_title": "خرید بست ابتدایی ۱۸×۱۶ | کشاورز بیست",
+      "meta_description": "بست ابتدایی ۱۸×۱۶؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "بست ابتدایی ۱۸×۱۶",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 140395,
+          "title": "بست ابتدایی ۱۶×۱۶",
+          "url": "https://keshavarz20.com/product/بست-ابتدايي-1616-زلال-رود/"
+        },
+        {
+          "id": 141455,
+          "title": "بست تک کپه سایز 2.1/2 اینچ (75 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-تک-کپه-سایز-2-1-2-اینچ-75-میلیمتر/"
+        },
+        {
+          "id": 136084,
+          "title": "بابونه",
+          "url": "https://keshavarz20.com/product/بابونه/"
+        },
+        {
+          "id": 141454,
+          "title": "بست تک کپه سایز 2 اینچ (63 میلیمتر)",
+          "url": "https://keshavarz20.com/product/بست-تک-کپه-سایز-2-اینچ-63-میلیمتر/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 140396,
+        "alt": "تصویر نشاء بست ابتدایی ۱۸×۱۶",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "بست ابتدایی ۱۸×۱۶",
+        "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%a7%d8%a8%d8%aa%d8%af%d8%a7%d9%8a%d9%8a-1816-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/",
+        "prices": {
+          "price": "3000",
+          "regular_price": "3000",
+          "sale_price": "3000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 510,
+      "id": 141455,
+      "title": "بست تک کپه سایز 2.1/2 اینچ (75 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%aa%da%a9-%da%a9%d9%be%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-2-1-2-%d8%a7%db%8c%d9%86%da%86-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1349,
+      "short_word_count": 119,
+      "seo_title": "خرید بست تک کپه سایز 2.1/2 اینچ (75 میلیمتر) | کشاورز بیست",
+      "meta_description": "بست تک کپه سایز 2.1/2 اینچ (75 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بر…",
+      "focus_keyword": "بست تک کپه سایز 2.1/2 اینچ (75 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 135377,
+          "title": "انشعاب دوشاخه ۱۶×۱/۲",
+          "url": "https://keshavarz20.com/product/انشعاب-دو-شاخه-161-2/"
+        },
+        {
+          "id": 135379,
+          "title": "انشعاب سه‌شاخه ۱۶×۳۲",
+          "url": "https://keshavarz20.com/product/انشعاب-سه-شاخه-161-2/"
+        },
+        {
+          "id": 140442,
+          "title": "بابلر ۷۵ لیتری زلال رود",
+          "url": "https://keshavarz20.com/product/%d8%a8%d8%a7%d8%a8%d9%84%d8%b1-75%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/"
+        },
+        {
+          "id": 140443,
+          "title": "بابلر تنظیمی زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-تنظيمی-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141457,
+        "alt": "تصویر نشاء بست تک کپه سایز 2.1/2 اینچ (75 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "بست تک کپه سایز 2.1/2 اینچ (75 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%aa%da%a9-%da%a9%d9%be%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-2-1-2-%d8%a7%db%8c%d9%86%da%86-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "165000",
+          "regular_price": "165000",
+          "sale_price": "165000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 511,
+      "id": 141454,
+      "title": "بست تک کپه سایز 2 اینچ (63 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%aa%da%a9-%da%a9%d9%be%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-2-%d8%a7%db%8c%d9%86%da%86-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1337,
+      "short_word_count": 117,
+      "seo_title": "خرید بست تک کپه سایز 2 اینچ (63 میلیمتر) | کشاورز بیست",
+      "meta_description": "بست تک کپه سایز 2 اینچ (63 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی…",
+      "focus_keyword": "بست تک کپه سایز 2 اینچ (63 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 135377,
+          "title": "انشعاب دوشاخه ۱۶×۱/۲",
+          "url": "https://keshavarz20.com/product/انشعاب-دو-شاخه-161-2/"
+        },
+        {
+          "id": 135379,
+          "title": "انشعاب سه‌شاخه ۱۶×۳۲",
+          "url": "https://keshavarz20.com/product/انشعاب-سه-شاخه-161-2/"
+        },
+        {
+          "id": 140442,
+          "title": "بابلر ۷۵ لیتری زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-75ليتری-زلال-رود/"
+        },
+        {
+          "id": 140443,
+          "title": "بابلر تنظیمی زلال رود",
+          "url": "https://keshavarz20.com/product/%d8%a8%d8%a7%d8%a8%d9%84%d8%b1-%d8%aa%d9%86%d8%b8%d9%8a%d9%85%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141456,
+        "alt": "تصویر نشاء بست تک کپه سایز 2 اینچ (63 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "بست تک کپه سایز 2 اینچ (63 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%aa%da%a9-%da%a9%d9%be%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-2-%d8%a7%db%8c%d9%86%da%86-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "150000",
+          "regular_price": "150000",
+          "sale_price": "150000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 512,
+      "id": 141451,
+      "title": "بست تک کپه سایز 3 اینچ (90 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%aa%da%a9-%da%a9%d9%be%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-3-%d8%a7%db%8c%d9%86%da%86-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1337,
+      "short_word_count": 117,
+      "seo_title": "خرید بست تک کپه سایز 3 اینچ (90 میلیمتر) | کشاورز بیست",
+      "meta_description": "بست تک کپه سایز 3 اینچ (90 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی…",
+      "focus_keyword": "بست تک کپه سایز 3 اینچ (90 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 135377,
+          "title": "انشعاب دوشاخه ۱۶×۱/۲",
+          "url": "https://keshavarz20.com/product/انشعاب-دو-شاخه-161-2/"
+        },
+        {
+          "id": 135379,
+          "title": "انشعاب سه‌شاخه ۱۶×۳۲",
+          "url": "https://keshavarz20.com/product/انشعاب-سه-شاخه-161-2/"
+        },
+        {
+          "id": 140442,
+          "title": "بابلر ۷۵ لیتری زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-75ليتری-زلال-رود/"
+        },
+        {
+          "id": 140443,
+          "title": "بابلر تنظیمی زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-تنظيمی-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141458,
+        "alt": "تصویر نشاء بست تک کپه سایز 3 اینچ (90 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "بست تک کپه سایز 3 اینچ (90 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%aa%da%a9-%da%a9%d9%be%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-3-%d8%a7%db%8c%d9%86%da%86-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "180000",
+          "regular_price": "180000",
+          "sale_price": "180000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 513,
+      "id": 141452,
+      "title": "بست تک کپه سایز 4 اینچ (110 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%aa%da%a9-%da%a9%d9%be%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-4-%d8%a7%db%8c%d9%86%da%86-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1337,
+      "short_word_count": 117,
+      "seo_title": "خرید بست تک کپه سایز 4 اینچ (110 میلیمتر) | کشاورز بیست",
+      "meta_description": "بست تک کپه سایز 4 اینچ (110 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی…",
+      "focus_keyword": "بست تک کپه سایز 4 اینچ (110 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 135377,
+          "title": "انشعاب دوشاخه ۱۶×۱/۲",
+          "url": "https://keshavarz20.com/product/%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-%d8%af%d9%88-%d8%b4%d8%a7%d8%ae%d9%87-161-2/"
+        },
+        {
+          "id": 135379,
+          "title": "انشعاب سه‌شاخه ۱۶×۳۲",
+          "url": "https://keshavarz20.com/product/انشعاب-سه-شاخه-161-2/"
+        },
+        {
+          "id": 140442,
+          "title": "بابلر ۷۵ لیتری زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-75ليتری-زلال-رود/"
+        },
+        {
+          "id": 140443,
+          "title": "بابلر تنظیمی زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-تنظيمی-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141459,
+        "alt": "تصویر نشاء بست تک کپه سایز 4 اینچ (110 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "بست تک کپه سایز 4 اینچ (110 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%aa%da%a9-%da%a9%d9%be%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-4-%d8%a7%db%8c%d9%86%da%86-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "210000",
+          "regular_price": "210000",
+          "sale_price": "210000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 514,
+      "id": 141453,
+      "title": "بست تک کپه سایز 5 اینچ (125 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%aa%da%a9-%da%a9%d9%be%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-5-%d8%a7%db%8c%d9%86%da%86-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1337,
+      "short_word_count": 117,
+      "seo_title": "خرید بست تک کپه سایز 5 اینچ (125 میلیمتر) | کشاورز بیست",
+      "meta_description": "بست تک کپه سایز 5 اینچ (125 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی…",
+      "focus_keyword": "بست تک کپه سایز 5 اینچ (125 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 135377,
+          "title": "انشعاب دوشاخه ۱۶×۱/۲",
+          "url": "https://keshavarz20.com/product/انشعاب-دو-شاخه-161-2/"
+        },
+        {
+          "id": 135379,
+          "title": "انشعاب سه‌شاخه ۱۶×۳۲",
+          "url": "https://keshavarz20.com/product/%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-%d8%b3%d9%87-%d8%b4%d8%a7%d8%ae%d9%87-161-2/"
+        },
+        {
+          "id": 140442,
+          "title": "بابلر ۷۵ لیتری زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-75ليتری-زلال-رود/"
+        },
+        {
+          "id": 140443,
+          "title": "بابلر تنظیمی زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-تنظيمی-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141460,
+        "alt": "تصویر نشاء بست تک کپه سایز 5 اینچ (125 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "بست تک کپه سایز 5 اینچ (125 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%aa%da%a9-%da%a9%d9%be%d9%87-%d8%b3%d8%a7%db%8c%d8%b2-5-%d8%a7%db%8c%d9%86%da%86-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "250000",
+          "regular_price": "250000",
+          "sale_price": "250000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 515,
+      "id": 141479,
+      "title": "بست دو کپه 2 اینچ (63 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%af%d9%88-%da%a9%d9%be%d9%87-2-%d8%a7%db%8c%d9%86%da%86-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1332,
+      "short_word_count": 116,
+      "seo_title": "خرید بست دو کپه 2 اینچ (63 میلیمتر) | کشاورز بیست",
+      "meta_description": "بست دو کپه 2 اینچ (63 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "بست دو کپه 2 اینچ (63 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 135377,
+          "title": "انشعاب دوشاخه ۱۶×۱/۲",
+          "url": "https://keshavarz20.com/product/انشعاب-دو-شاخه-161-2/"
+        },
+        {
+          "id": 135379,
+          "title": "انشعاب سه‌شاخه ۱۶×۳۲",
+          "url": "https://keshavarz20.com/product/انشعاب-سه-شاخه-161-2/"
+        },
+        {
+          "id": 140442,
+          "title": "بابلر ۷۵ لیتری زلال رود",
+          "url": "https://keshavarz20.com/product/%d8%a8%d8%a7%d8%a8%d9%84%d8%b1-75%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/"
+        },
+        {
+          "id": 140443,
+          "title": "بابلر تنظیمی زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-تنظيمی-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141489,
+        "alt": "تصویر نشاء بست دو کپه 2 اینچ (63 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "بست دو کپه 2 اینچ (63 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%af%d9%88-%da%a9%d9%be%d9%87-2-%d8%a7%db%8c%d9%86%da%86-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "330646",
+          "regular_price": "348048",
+          "sale_price": "330646",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 516,
+      "id": 141480,
+      "title": "بست دو کپه 3 اینچ (90 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%af%d9%88-%da%a9%d9%be%d9%87-3-%d8%a7%db%8c%d9%86%da%86-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1332,
+      "short_word_count": 116,
+      "seo_title": "خرید بست دو کپه 3 اینچ (90 میلیمتر) | کشاورز بیست",
+      "meta_description": "بست دو کپه 3 اینچ (90 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "بست دو کپه 3 اینچ (90 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 135377,
+          "title": "انشعاب دوشاخه ۱۶×۱/۲",
+          "url": "https://keshavarz20.com/product/انشعاب-دو-شاخه-161-2/"
+        },
+        {
+          "id": 135379,
+          "title": "انشعاب سه‌شاخه ۱۶×۳۲",
+          "url": "https://keshavarz20.com/product/انشعاب-سه-شاخه-161-2/"
+        },
+        {
+          "id": 140442,
+          "title": "بابلر ۷۵ لیتری زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-75ليتری-زلال-رود/"
+        },
+        {
+          "id": 140443,
+          "title": "بابلر تنظیمی زلال رود",
+          "url": "https://keshavarz20.com/product/%d8%a8%d8%a7%d8%a8%d9%84%d8%b1-%d8%aa%d9%86%d8%b8%d9%8a%d9%85%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141487,
+        "alt": "تصویر نشاء بست دو کپه 3 اینچ (90 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "بست دو کپه 3 اینچ (90 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%af%d9%88-%da%a9%d9%be%d9%87-3-%d8%a7%db%8c%d9%86%da%86-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "510998",
+          "regular_price": "537893",
+          "sale_price": "510998",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 517,
+      "id": 141481,
+      "title": "بست دو کپه 4 اینچ (110 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%af%d9%88-%da%a9%d9%be%d9%87-4-%d8%a7%db%8c%d9%86%da%86-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1332,
+      "short_word_count": 116,
+      "seo_title": "خرید بست دو کپه 4 اینچ (110 میلیمتر) | کشاورز بیست",
+      "meta_description": "بست دو کپه 4 اینچ (110 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "بست دو کپه 4 اینچ (110 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 135377,
+          "title": "انشعاب دوشاخه ۱۶×۱/۲",
+          "url": "https://keshavarz20.com/product/انشعاب-دو-شاخه-161-2/"
+        },
+        {
+          "id": 135379,
+          "title": "انشعاب سه‌شاخه ۱۶×۳۲",
+          "url": "https://keshavarz20.com/product/انشعاب-سه-شاخه-161-2/"
+        },
+        {
+          "id": 140442,
+          "title": "بابلر ۷۵ لیتری زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-75ليتری-زلال-رود/"
+        },
+        {
+          "id": 140443,
+          "title": "بابلر تنظیمی زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-تنظيمی-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141486,
+        "alt": "تصویر نشاء بست دو کپه 4 اینچ (110 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "بست دو کپه 4 اینچ (110 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%af%d9%88-%da%a9%d9%be%d9%87-4-%d8%a7%db%8c%d9%86%da%86-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "571114",
+          "regular_price": "601173",
+          "sale_price": "571114",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 518,
+      "id": 141483,
+      "title": "بست دو کپه 6 اینچ (160 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%af%d9%88-%da%a9%d9%be%d9%87-6-%d8%a7%db%8c%d9%86%da%86-160-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1332,
+      "short_word_count": 116,
+      "seo_title": "خرید بست دو کپه 6 اینچ (160 میلیمتر) | کشاورز بیست",
+      "meta_description": "بست دو کپه 6 اینچ (160 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی کنید.",
+      "focus_keyword": "بست دو کپه 6 اینچ (160 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 135377,
+          "title": "انشعاب دوشاخه ۱۶×۱/۲",
+          "url": "https://keshavarz20.com/product/%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-%d8%af%d9%88-%d8%b4%d8%a7%d8%ae%d9%87-161-2/"
+        },
+        {
+          "id": 135379,
+          "title": "انشعاب سه‌شاخه ۱۶×۳۲",
+          "url": "https://keshavarz20.com/product/انشعاب-سه-شاخه-161-2/"
+        },
+        {
+          "id": 140442,
+          "title": "بابلر ۷۵ لیتری زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-75ليتری-زلال-رود/"
+        },
+        {
+          "id": 140443,
+          "title": "بابلر تنظیمی زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-تنظيمی-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141484,
+        "alt": "تصویر نشاء بست دو کپه 6 اینچ (160 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "بست دو کپه 6 اینچ (160 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%af%d9%88-%da%a9%d9%be%d9%87-6-%d8%a7%db%8c%d9%86%da%86-160-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "571114",
+          "regular_price": "601173",
+          "sale_price": "571114",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 519,
+      "id": 141467,
+      "title": "بست هندلی سایز 2.1/2 اینچ (75 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-2-1-2-%d8%a7%db%8c%d9%86%da%86-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1344,
+      "short_word_count": 118,
+      "seo_title": "خرید بست هندلی سایز 2.1/2 اینچ (75 میلیمتر) | کشاورز بیست",
+      "meta_description": "بست هندلی سایز 2.1/2 اینچ (75 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست برر…",
+      "focus_keyword": "بست هندلی سایز 2.1/2 اینچ (75 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 135377,
+          "title": "انشعاب دوشاخه ۱۶×۱/۲",
+          "url": "https://keshavarz20.com/product/انشعاب-دو-شاخه-161-2/"
+        },
+        {
+          "id": 135379,
+          "title": "انشعاب سه‌شاخه ۱۶×۳۲",
+          "url": "https://keshavarz20.com/product/%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-%d8%b3%d9%87-%d8%b4%d8%a7%d8%ae%d9%87-161-2/"
+        },
+        {
+          "id": 140442,
+          "title": "بابلر ۷۵ لیتری زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-75ليتری-زلال-رود/"
+        },
+        {
+          "id": 140443,
+          "title": "بابلر تنظیمی زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-تنظيمی-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141473,
+        "alt": "تصویر نشاء بست هندلی سایز 2.1/2 اینچ (75 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "بست هندلی سایز 2.1/2 اینچ (75 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-2-1-2-%d8%a7%db%8c%d9%86%da%86-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "150000",
+          "regular_price": "150000",
+          "sale_price": "150000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 520,
+      "id": 141466,
+      "title": "بست هندلی سایز 2 اینچ (63 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-2-%d8%a7%db%8c%d9%86%da%86-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1332,
+      "short_word_count": 116,
+      "seo_title": "خرید بست هندلی سایز 2 اینچ (63 میلیمتر) | کشاورز بیست",
+      "meta_description": "بست هندلی سایز 2 اینچ (63 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی ک…",
+      "focus_keyword": "بست هندلی سایز 2 اینچ (63 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 135377,
+          "title": "انشعاب دوشاخه ۱۶×۱/۲",
+          "url": "https://keshavarz20.com/product/انشعاب-دو-شاخه-161-2/"
+        },
+        {
+          "id": 135379,
+          "title": "انشعاب سه‌شاخه ۱۶×۳۲",
+          "url": "https://keshavarz20.com/product/انشعاب-سه-شاخه-161-2/"
+        },
+        {
+          "id": 140442,
+          "title": "بابلر ۷۵ لیتری زلال رود",
+          "url": "https://keshavarz20.com/product/%d8%a8%d8%a7%d8%a8%d9%84%d8%b1-75%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/"
+        },
+        {
+          "id": 140443,
+          "title": "بابلر تنظیمی زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-تنظيمی-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141472,
+        "alt": "تصویر نشاء بست هندلی سایز 2 اینچ (63 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "بست هندلی سایز 2 اینچ (63 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-2-%d8%a7%db%8c%d9%86%da%86-63-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "135000",
+          "regular_price": "135000",
+          "sale_price": "135000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 521,
+      "id": 141468,
+      "title": "بست هندلی سایز 3 اینچ (90 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-3-%d8%a7%db%8c%d9%86%da%86-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1332,
+      "short_word_count": 116,
+      "seo_title": "خرید بست هندلی سایز 3 اینچ (90 میلیمتر) | کشاورز بیست",
+      "meta_description": "بست هندلی سایز 3 اینچ (90 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی ک…",
+      "focus_keyword": "بست هندلی سایز 3 اینچ (90 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 135377,
+          "title": "انشعاب دوشاخه ۱۶×۱/۲",
+          "url": "https://keshavarz20.com/product/انشعاب-دو-شاخه-161-2/"
+        },
+        {
+          "id": 135379,
+          "title": "انشعاب سه‌شاخه ۱۶×۳۲",
+          "url": "https://keshavarz20.com/product/انشعاب-سه-شاخه-161-2/"
+        },
+        {
+          "id": 140442,
+          "title": "بابلر ۷۵ لیتری زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-75ليتری-زلال-رود/"
+        },
+        {
+          "id": 140443,
+          "title": "بابلر تنظیمی زلال رود",
+          "url": "https://keshavarz20.com/product/%d8%a8%d8%a7%d8%a8%d9%84%d8%b1-%d8%aa%d9%86%d8%b8%d9%8a%d9%85%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141475,
+        "alt": "تصویر نشاء بست هندلی سایز 3 اینچ (90 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "بست هندلی سایز 3 اینچ (90 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-3-%d8%a7%db%8c%d9%86%da%86-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "165000",
+          "regular_price": "165000",
+          "sale_price": "165000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 522,
+      "id": 141469,
+      "title": "بست هندلی سایز 4 اینچ (110 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-4-%d8%a7%db%8c%d9%86%da%86-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1332,
+      "short_word_count": 116,
+      "seo_title": "خرید بست هندلی سایز 4 اینچ (110 میلیمتر) | کشاورز بیست",
+      "meta_description": "بست هندلی سایز 4 اینچ (110 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی…",
+      "focus_keyword": "بست هندلی سایز 4 اینچ (110 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 135377,
+          "title": "انشعاب دوشاخه ۱۶×۱/۲",
+          "url": "https://keshavarz20.com/product/انشعاب-دو-شاخه-161-2/"
+        },
+        {
+          "id": 135379,
+          "title": "انشعاب سه‌شاخه ۱۶×۳۲",
+          "url": "https://keshavarz20.com/product/انشعاب-سه-شاخه-161-2/"
+        },
+        {
+          "id": 140442,
+          "title": "بابلر ۷۵ لیتری زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-75ليتری-زلال-رود/"
+        },
+        {
+          "id": 140443,
+          "title": "بابلر تنظیمی زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-تنظيمی-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141476,
+        "alt": "تصویر نشاء بست هندلی سایز 4 اینچ (110 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "بست هندلی سایز 4 اینچ (110 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-4-%d8%a7%db%8c%d9%86%da%86-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "190000",
+          "regular_price": "190000",
+          "sale_price": "190000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 523,
+      "id": 141470,
+      "title": "بست هندلی سایز 5 اینچ (125 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-5-%d8%a7%db%8c%d9%86%da%86-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1332,
+      "short_word_count": 116,
+      "seo_title": "خرید بست هندلی سایز 5 اینچ (125 میلیمتر) | کشاورز بیست",
+      "meta_description": "بست هندلی سایز 5 اینچ (125 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررسی…",
+      "focus_keyword": "بست هندلی سایز 5 اینچ (125 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 135377,
+          "title": "انشعاب دوشاخه ۱۶×۱/۲",
+          "url": "https://keshavarz20.com/product/%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-%d8%af%d9%88-%d8%b4%d8%a7%d8%ae%d9%87-161-2/"
+        },
+        {
+          "id": 135379,
+          "title": "انشعاب سه‌شاخه ۱۶×۳۲",
+          "url": "https://keshavarz20.com/product/انشعاب-سه-شاخه-161-2/"
+        },
+        {
+          "id": 140442,
+          "title": "بابلر ۷۵ لیتری زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-75ليتری-زلال-رود/"
+        },
+        {
+          "id": 140443,
+          "title": "بابلر تنظیمی زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-تنظيمی-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141477,
+        "alt": "تصویر نشاء بست هندلی سایز 5 اینچ (125 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "بست هندلی سایز 5 اینچ (125 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-5-%d8%a7%db%8c%d9%86%da%86-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "220000",
+          "regular_price": "220000",
+          "sale_price": "220000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": true,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 524,
+      "id": 141471,
+      "title": "بست هندلی سایز 5.5 اینچ (150 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-6-%d8%a7%db%8c%d9%86%da%86-160-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1338,
+      "short_word_count": 117,
+      "seo_title": "خرید بست هندلی سایز 5.5 اینچ (150 میلیمتر) | کشاورز بیست",
+      "meta_description": "بست هندلی سایز 5.5 اینچ (150 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش در کشاورز بیست بررس…",
+      "focus_keyword": "بست هندلی سایز 5.5 اینچ (150 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 135377,
+          "title": "انشعاب دوشاخه ۱۶×۱/۲",
+          "url": "https://keshavarz20.com/product/انشعاب-دو-شاخه-161-2/"
+        },
+        {
+          "id": 135379,
+          "title": "انشعاب سه‌شاخه ۱۶×۳۲",
+          "url": "https://keshavarz20.com/product/%d8%a7%d9%86%d8%b4%d8%b9%d8%a7%d8%a8-%d8%b3%d9%87-%d8%b4%d8%a7%d8%ae%d9%87-161-2/"
+        },
+        {
+          "id": 140442,
+          "title": "بابلر ۷۵ لیتری زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-75ليتری-زلال-رود/"
+        },
+        {
+          "id": 140443,
+          "title": "بابلر تنظیمی زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-تنظيمی-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 141478,
+        "alt": "تصویر نشاء بست هندلی سایز 5.5 اینچ (150 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "بست هندلی سایز 5.5 اینچ (150 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-6-%d8%a7%db%8c%d9%86%da%86-160-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+        "prices": {
+          "price": "619208",
+          "regular_price": "651798",
+          "sale_price": "619208",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    },
+    {
+      "priority": 525,
+      "id": 142055,
+      "title": "بست و قلاب اهرمی آلمینیومی سایز 1.1/2 اینچ (50 میلیمتر)",
+      "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%88-%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d9%87%d8%b1%d9%85%db%8c-%d8%a2%d9%84%d9%85%db%8c%d9%86%db%8c%d9%88%d9%85%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-1-1-2-%d8%a7%db%8c%d9%86%da%86-50/",
+      "profile": "تجهیز آبیاری و آب",
+      "body_word_count": 1347,
+      "short_word_count": 121,
+      "seo_title": "بست و قلاب اهرمی آلمینیومی سایز 1.1/2 اینچ (50 میلیمتر | کشاورز بیست",
+      "meta_description": "بست و قلاب اهرمی آلمینیومی سایز 1.1/2 اینچ (50 میلیمتر)؛ راهنمای کاربرد، انتخاب سایز، سازگاری، نصب و پاسخ پرسش‌های خرید. برای انتخاب مطمئن‌تر و ثبت سفارش د…",
+      "focus_keyword": "بست و قلاب اهرمی آلمینیومی سایز 1.1/2 اینچ (50 میلیمتر)",
+      "faq_count": 8,
+      "related": [
+        {
+          "id": 135377,
+          "title": "انشعاب دوشاخه ۱۶×۱/۲",
+          "url": "https://keshavarz20.com/product/انشعاب-دو-شاخه-161-2/"
+        },
+        {
+          "id": 135379,
+          "title": "انشعاب سه‌شاخه ۱۶×۳۲",
+          "url": "https://keshavarz20.com/product/انشعاب-سه-شاخه-161-2/"
+        },
+        {
+          "id": 140442,
+          "title": "بابلر ۷۵ لیتری زلال رود",
+          "url": "https://keshavarz20.com/product/%d8%a8%d8%a7%d8%a8%d9%84%d8%b1-75%d9%84%d9%8a%d8%aa%d8%b1%db%8c-%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/"
+        },
+        {
+          "id": 140443,
+          "title": "بابلر تنظیمی زلال رود",
+          "url": "https://keshavarz20.com/product/بابلر-تنظيمی-زلال-رود/"
+        }
+      ],
+      "media": {
+        "ok": true,
+        "extended": false,
+        "attachment_id": 142050,
+        "alt": "تصویر نشاء بست و قلاب اهرمی آلمینیومی سایز 1.1/2 اینچ (50 میلیمتر)",
+        "fallback_http": 200,
+        "direct_media_http": 403
+      },
+      "public_health": {
+        "http_200": true,
+        "indexable_meta": true,
+        "product_schema": true,
+        "canonical_ok": true,
+        "title_present": true
+      },
+      "checks": {
+        "inspect_http_200": true,
+        "title_preserved": true,
+        "url_preserved": true,
+        "slug_preserved": true,
+        "price_preserved": true,
+        "stock_preserved": true,
+        "status_preserved": true,
+        "content_updated": true,
+        "short_updated": true,
+        "faq_8": true,
+        "internal_links": true,
+        "yoast_title": true,
+        "yoast_meta": true,
+        "focuskw": true,
+        "image_alt": true,
+        "public_http_200": true,
+        "public_indexable": true,
+        "public_canonical": true,
+        "public_product_schema": true,
+        "public_title_present": true
+      },
+      "validation_passed": true,
+      "warnings": [],
+      "preserved": {
+        "name": "بست و قلاب اهرمی آلمینیومی سایز 1.1/2 اینچ (50 میلیمتر)",
+        "url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%88-%d9%82%d9%84%d8%a7%d8%a8-%d8%a7%d9%87%d8%b1%d9%85%db%8c-%d8%a2%d9%84%d9%85%db%8c%d9%86%db%8c%d9%88%d9%85%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-1-1-2-%d8%a7%db%8c%d9%86%da%86-50/",
+        "prices": {
+          "price": "750000",
+          "regular_price": "750000",
+          "sale_price": "750000",
+          "price_range": null,
+          "currency_code": "IRT",
+          "currency_symbol": "تومان",
+          "currency_minor_unit": 0,
+          "currency_decimal_separator": ",",
+          "currency_thousand_separator": ",",
+          "currency_prefix": "",
+          "currency_suffix": " تومان"
+        },
+        "is_in_stock": false,
+        "status": "publish"
+      }
+    }
+  ]
+}
