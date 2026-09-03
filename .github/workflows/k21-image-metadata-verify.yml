@@ -19,13 +19,19 @@ jobs:
         chunk: [0,1,2,3,4]
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Resolve request
         shell: bash
         run: |
           set -euo pipefail
           req=$(git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'k21-image-verify-requests/*.json' | tail -n 1 || true)
+          if [[ -z "$req" ]]; then
+            req=$(find k21-image-verify-requests -maxdepth 1 -type f -name '*.json' | sort | tail -n 1)
+          fi
           test -n "$req"
           summary=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1],encoding="utf-8"))["summary_path"])' "$req")
+          test -f "$summary"
           name=$(basename "$req" .json)
           echo "SUMMARY=$summary" >> "$GITHUB_ENV"
           echo "NAME=$name" >> "$GITHUB_ENV"
@@ -35,6 +41,7 @@ jobs:
           WP_USERNAME: ${{ secrets.WP_USERNAME }}
           WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
         run: |
+          set -euo pipefail
           mkdir -p "image-verify/${NAME}/chunk-${{ matrix.chunk }}"
           python3 tools/k21_image_metadata_verify.py "$SUMMARY" "image-verify/${NAME}/chunk-${{ matrix.chunk }}" '${{ matrix.chunk }}' 5
       - name: Upload verification evidence
