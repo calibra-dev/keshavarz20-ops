@@ -5,15 +5,7 @@
   "indexable": 37,
   "canonical": 37,
   "stored_refresh": 37,
-  "public_refresh": 36,
-  "issue_count": 1,
-  "issues": [
-    {
-      "id": 142587,
-      "title": "اتفون چیست؟ کاربرد، زمان مصرف، عوارض و مصرف در گوجه‌فرنگی",
-      "issues": [
-        "public_refresh"
-      ]
-    }
-  ]
+  "public_refresh": 37,
+  "issue_count": 0,
+  "issues": []
 }
