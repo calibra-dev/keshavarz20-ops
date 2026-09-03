@@ -1,0 +1,93 @@
+name: Keshavarz20 Category Image Source Finder
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'category-image-source-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  find:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Find authentic product media for missing child categories
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p category-image-source-results
+          python3 - <<'PY'
+          import os,json,base64,urllib.request,urllib.error,urllib.parse
+          from pathlib import Path
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          def get(url,authn=True,timeout=60):
+              h={'User-Agent':'K20-Category-Image-Source/1.0','Accept':'application/json','Cache-Control':'no-cache'}
+              if authn: h['Authorization']=auth
+              r=urllib.request.Request(url,headers=h)
+              try:
+                  with urllib.request.urlopen(r,timeout=timeout) as x: return x.getcode(),x.read().decode('utf-8','replace')
+              except urllib.error.HTTPError as e: return e.code,e.read().decode('utf-8','replace')
+          targets=[(974,'بلونا (BELLONA)'),(1045,'بیدار رشد'),(874,'متفرقه')]
+          rest_base='product'
+          tc,tb=get(base+'/wp-json/wp/v2/types/product')
+          if tc==200:
+              try: rest_base=(json.loads(tb).get('rest_base') or 'product')
+              except Exception: pass
+          out=[]
+          for cid,name in targets:
+              candidates=[]; probes=[]
+              # Core REST product CPT, if exposed.
+              q=urllib.parse.urlencode({'product_cat':cid,'status':'publish','per_page':20,'context':'edit','_fields':'id,title,featured_media'})
+              c,b=get(base+'/wp-json/wp/v2/'+rest_base+'?'+q)
+              probes.append({'kind':'wpv2','http':c})
+              if c==200:
+                  try:
+                      arr=json.loads(b)
+                      if isinstance(arr,list):
+                          for p in arr:
+                              fm=int(p.get('featured_media') or 0)
+                              if fm:
+                                  title=p.get('title',{}).get('rendered','') if isinstance(p.get('title'),dict) else str(p.get('title') or '')
+                                  candidates.append({'source':'wpv2','product_id':p.get('id'),'title':title,'media_id':fm})
+                  except Exception: pass
+              # Store API fallback.
+              for param in [('category',str(cid)),('category',json.dumps([cid]))]:
+                  if candidates: break
+                  q=urllib.parse.urlencode({'category':param[1],'per_page':20})
+                  sc,sb=get(base+'/wp-json/wc/store/v1/products?'+q,authn=False)
+                  probes.append({'kind':'store','query':q,'http':sc})
+                  if sc==200:
+                      try:
+                          arr=json.loads(sb)
+                          if isinstance(arr,list):
+                              for p in arr:
+                                  imgs=p.get('images') or []
+                                  if imgs and isinstance(imgs[0],dict) and imgs[0].get('id'):
+                                      candidates.append({'source':'store','product_id':p.get('id'),'title':p.get('name'),'media_id':int(imgs[0]['id']),'src':imgs[0].get('src')})
+                      except Exception: pass
+              out.append({'category_id':cid,'category_name':name,'rest_base':rest_base,'probes':probes,'candidates':candidates[:10]})
+          Path('category-image-source-results/2026-09-03.json').write_text(json.dumps({'targets':out},ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+      - name: Commit result
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add category-image-source-results/
+          git commit -m 'audit: record authentic media candidates for category images'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
