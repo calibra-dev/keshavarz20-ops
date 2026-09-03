@@ -91,6 +91,14 @@ def install_patch(b):
         return seo_title, meta, title
 
     def image_copy(title):
+        # This helper is called without categories/profile by the base runner.
+        # Never stamp every later product as a seedling just because this patch is installed.
+        # Apply seedling wording only when the title itself explicitly says نشاء/نشا;
+        # category-only live plant products receive the safer inherited generic image copy
+        # and are specialized later by the category-aware image finalizer.
+        t = canon(title)
+        if 'نشاء' not in t and 'نشا' not in t:
+            return original_image(title)
         alt = f'تصویر نشاء {title}'
         if len(alt) > 125: alt = alt[:122].rstrip(' -،') + '…'
         caption = f'تصویر {title}؛ هویت گیاه و وضعیت واقعی نشاء را پیش از سفارش بررسی کنید.'
