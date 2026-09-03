@@ -11,28 +11,8 @@
   "category_sitemap_urls": 61,
   "desired_index_count": 61,
   "desired_noindex_count": 1,
-  "critical_issue_count": 1,
-  "critical_rows": [
-    {
-      "id": 824,
-      "name": "دسته بندی",
-      "parent": 0,
-      "count": 0,
-      "child_ids": [],
-      "url": "https://keshavarz20.com/product-category/%d8%af%d8%b3%d8%aa%d9%87-%d8%a8%d9%86%d8%af%db%8c/",
-      "desired_index": false,
-      "http": 200,
-      "noindex": false,
-      "canonical": "https://keshavarz20.com/product-category/دسته-بندی/",
-      "self_canonical": true,
-      "in_sitemap": false,
-      "h1_count": 1,
-      "breadcrumb_schema": true,
-      "issues": [
-        "needs_noindex"
-      ]
-    }
-  ],
+  "critical_issue_count": 0,
+  "critical_rows": [],
   "structural_issue_count": 0,
   "structural_rows": [],
   "pagination_samples": [
@@ -61,18 +41,10 @@
       "kind": "pagination"
     },
     {
-      "url": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/irrigation-equipment/page/2/",
+      "url": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/polyethylene-saddle-clamp/page/2/",
       "http": 200,
       "noindex": false,
-      "canonical": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/irrigation-equipment/page/2/",
-      "canonical_self": true,
-      "kind": "pagination"
-    },
-    {
-      "url": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/%d9%84%d9%88%d8%a7%d8%b2%d9%85-%d8%ac%d8%a7%d9%86%d8%a8%db%8c/page/2/",
-      "http": 200,
-      "noindex": false,
-      "canonical": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/لوازم-جانبی/page/2/",
+      "canonical": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/polyethylene-saddle-clamp/page/2/",
       "canonical_self": true,
       "kind": "pagination"
     },
@@ -85,10 +57,18 @@
       "kind": "pagination"
     },
     {
-      "url": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/polyethylene-saddle-clamp/page/2/",
+      "url": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/irrigation-equipment/page/2/",
       "http": 200,
       "noindex": false,
-      "canonical": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/polyethylene-saddle-clamp/page/2/",
+      "canonical": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/irrigation-equipment/page/2/",
+      "canonical_self": true,
+      "kind": "pagination"
+    },
+    {
+      "url": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/%d9%84%d9%88%d8%a7%d8%b2%d9%85-%d8%ac%d8%a7%d9%86%d8%a8%db%8c/page/2/",
+      "http": 200,
+      "noindex": false,
+      "canonical": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/لوازم-جانبی/page/2/",
       "canonical_self": true,
       "kind": "pagination"
     },
@@ -108,15 +88,6 @@
   },
   "facet_samples": [
     {
-      "url": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/irrigation-pipes/?orderby=popularity",
-      "http": 200,
-      "noindex": false,
-      "canonical": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/irrigation-pipes/",
-      "canonical_self": true,
-      "kind": "facet",
-      "canonical_to_clean_base": true
-    },
-    {
       "url": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/irrigation-pipes/?orderby=date",
       "http": 200,
       "noindex": false,
@@ -126,34 +97,7 @@
       "canonical_to_clean_base": true
     },
     {
-      "url": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/?orderby=popularity",
-      "http": 200,
-      "noindex": false,
-      "canonical": "https://keshavarz20.com/product-category/محصولات-کشاورزی/",
-      "canonical_self": true,
-      "kind": "facet",
-      "canonical_to_clean_base": true
-    },
-    {
-      "url": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/?orderby=date",
-      "http": 200,
-      "noindex": false,
-      "canonical": "https://keshavarz20.com/product-category/محصولات-کشاورزی/",
-      "canonical_self": true,
-      "kind": "facet",
-      "canonical_to_clean_base": true
-    },
-    {
-      "url": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/?orderby=rating",
-      "http": 200,
-      "noindex": false,
-      "canonical": "https://keshavarz20.com/product-category/محصولات-کشاورزی/",
-      "canonical_self": true,
-      "kind": "facet",
-      "canonical_to_clean_base": true
-    },
-    {
-      "url": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/irrigation-pipes/?orderby=price-desc",
+      "url": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/irrigation-pipes/?orderby=popularity",
       "http": 200,
       "noindex": false,
       "canonical": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/irrigation-pipes/",
@@ -180,7 +124,52 @@
       "canonical_to_clean_base": true
     },
     {
+      "url": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/?orderby=popularity",
+      "http": 200,
+      "noindex": false,
+      "canonical": "https://keshavarz20.com/product-category/محصولات-کشاورزی/",
+      "canonical_self": true,
+      "kind": "facet",
+      "canonical_to_clean_base": true
+    },
+    {
+      "url": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/irrigation-pipes/?orderby=price-desc",
+      "http": 200,
+      "noindex": false,
+      "canonical": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/irrigation-pipes/",
+      "canonical_self": true,
+      "kind": "facet",
+      "canonical_to_clean_base": true
+    },
+    {
+      "url": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/?orderby=rating",
+      "http": 200,
+      "noindex": false,
+      "canonical": "https://keshavarz20.com/product-category/محصولات-کشاورزی/",
+      "canonical_self": true,
+      "kind": "facet",
+      "canonical_to_clean_base": true
+    },
+    {
+      "url": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/?orderby=date",
+      "http": 200,
+      "noindex": false,
+      "canonical": "https://keshavarz20.com/product-category/محصولات-کشاورزی/",
+      "canonical_self": true,
+      "kind": "facet",
+      "canonical_to_clean_base": true
+    },
+    {
       "url": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/?orderby=price-desc",
+      "http": 200,
+      "noindex": false,
+      "canonical": "https://keshavarz20.com/product-category/محصولات-کشاورزی/",
+      "canonical_self": true,
+      "kind": "facet",
+      "canonical_to_clean_base": true
+    },
+    {
+      "url": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/?orderby=price",
       "http": 200,
       "noindex": false,
       "canonical": "https://keshavarz20.com/product-category/محصولات-کشاورزی/",
@@ -193,15 +182,6 @@
       "http": 200,
       "noindex": false,
       "canonical": "https://keshavarz20.com/product-category/agricultural-equipment-supplies/لوازم-جانبی/",
-      "canonical_self": true,
-      "kind": "facet",
-      "canonical_to_clean_base": true
-    },
-    {
-      "url": "https://keshavarz20.com/product-category/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c/?orderby=price",
-      "http": 200,
-      "noindex": false,
-      "canonical": "https://keshavarz20.com/product-category/محصولات-کشاورزی/",
       "canonical_self": true,
       "kind": "facet",
       "canonical_to_clean_base": true
@@ -1049,15 +1029,13 @@
       "url": "https://keshavarz20.com/product-category/%d8%af%d8%b3%d8%aa%d9%87-%d8%a8%d9%86%d8%af%db%8c/",
       "desired_index": false,
       "http": 200,
-      "noindex": false,
-      "canonical": "https://keshavarz20.com/product-category/دسته-بندی/",
-      "self_canonical": true,
+      "noindex": true,
+      "canonical": "",
+      "self_canonical": false,
       "in_sitemap": false,
       "h1_count": 1,
       "breadcrumb_schema": true,
-      "issues": [
-        "needs_noindex"
-      ]
+      "issues": []
     },
     {
       "id": 825,
@@ -1354,5 +1332,5 @@
       "issues": []
     }
   ],
-  "pass_indexability_baseline": false
+  "pass_indexability_baseline": true
 }
