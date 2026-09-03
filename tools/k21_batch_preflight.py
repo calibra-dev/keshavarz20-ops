@@ -90,13 +90,24 @@ def main():
     if duplicate_ids:
         errors.append({'type': 'duplicate_product_ids', 'ids': duplicate_ids})
 
+    expected_routes = batch.get('expected_routes') or {}
+    route_counts_match = True
+    if expected_routes:
+        normalized_expected = {str(k): int(v) for k, v in expected_routes.items()}
+        actual = {k: int(counts.get(k, 0)) for k in normalized_expected}
+        if actual != normalized_expected:
+            route_counts_match = False
+            errors.append({'type': 'expected_route_counts_mismatch', 'expected': normalized_expected, 'actual': actual})
+
     result = {
         'ok': not errors and len(resolved) == 50,
         'batch': os.path.basename(batch_path),
         'requested': len(products), 'resolved': len(resolved),
         'errors': errors, 'warnings': warnings, 'resolver_diagnostics': diagnostics,
         'route_counts': counts,
-        'specialty_route_guard_ok': not any(e.get('type') in ('seed_route_mismatch', 'pesticide_route_mismatch', 'equipment_routed_as_agricultural_input', 'fertilizer_route_mismatch') for e in errors),
+        'expected_routes': expected_routes,
+        'route_counts_match': route_counts_match,
+        'specialty_route_guard_ok': not any(e.get('type') in ('seed_route_mismatch', 'pesticide_route_mismatch', 'equipment_routed_as_agricultural_input', 'fertilizer_route_mismatch', 'expected_route_counts_mismatch') for e in errors),
         'duplicate_product_ids': duplicate_ids,
         'products': rows,
     }
