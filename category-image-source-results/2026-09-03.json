@@ -1,0 +1,226 @@
+{
+  "targets": [
+    {
+      "category_id": 974,
+      "category_name": "بلونا (BELLONA)",
+      "rest_base": "product",
+      "probes": [
+        {
+          "kind": "wpv2",
+          "http": 403
+        },
+        {
+          "kind": "store",
+          "query": "category=974&per_page=20",
+          "http": 200
+        }
+      ],
+      "candidates": [
+        {
+          "source": "store",
+          "product_id": 143119,
+          "title": "کود اوره فسفات 0-44-17 بلونا (Bellona 17-44-0)",
+          "media_id": 143121,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/05/17.۴۴.0-bellona.webp"
+        },
+        {
+          "source": "store",
+          "product_id": 142971,
+          "title": "کود میکرومیکس بلونا (Bellona Micro Mix Plus) 1کیلوگرم",
+          "media_id": 142972,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA-Micro-Mix-Plus.KESHAVARZ20.jpg"
+        },
+        {
+          "source": "store",
+          "product_id": 142965,
+          "title": "کود آهن 6% بلونا (Bellona)  وزن 1 کیلوگرم",
+          "media_id": 142970,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA-FE-.KESHAVARZ20.jpg"
+        },
+        {
+          "source": "store",
+          "product_id": 142940,
+          "title": "کود پودری هیومیک اسید بلونا | BELLONA",
+          "media_id": 142941,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA-humic-acid.KESHAVARZ20.jpg"
+        },
+        {
+          "source": "store",
+          "product_id": 142934,
+          "title": "کود میکرو میکس پودری بلونا(bellona) 10کیلوگرم",
+          "media_id": 142944,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA-MICRO-MIX0.KESHAVARZ20.jpg"
+        },
+        {
+          "source": "store",
+          "product_id": 142931,
+          "title": "کود مایع آمینواسید بلونا مدل AMINO حجم 1 لیتر",
+          "media_id": 142932,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA-AMINO.KESHAVARZ20.jpg"
+        },
+        {
+          "source": "store",
+          "product_id": 142928,
+          "title": "کود کامل پتاس بالا 30-05-15 بلونا حاوی آمینو اسید (30-05-15 BELLONA)",
+          "media_id": 142929,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA15-05-30.KESHAVARZ20.jpg"
+        },
+        {
+          "source": "store",
+          "product_id": 142927,
+          "title": "کود کامل پتاس بالا 36- 12- 12 بلونا 10 کیلویی  (36-12-12 BELLONA)",
+          "media_id": 142926,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA12-12-36.KESHAVARZ20.jpg"
+        },
+        {
+          "source": "store",
+          "product_id": 142923,
+          "title": "کود کامل NPK 20-20-20 بلونا 10 کیلویی (20-20-20 BELLONA)",
+          "media_id": 142924,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/05/BELLONA20-20-20.KESHAVARZ20.jpg"
+        },
+        {
+          "source": "store",
+          "product_id": 142874,
+          "title": "کود کامل NPK 20-20-20 بلونا ایتالیا 2 کیلویی (Bellona)",
+          "media_id": 142930,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/04/BELLONA20-20-20-2K.KESHAVARZ20.jpg"
+        }
+      ]
+    },
+    {
+      "category_id": 1045,
+      "category_name": "بیدار رشد",
+      "rest_base": "product",
+      "probes": [
+        {
+          "kind": "wpv2",
+          "http": 403
+        },
+        {
+          "kind": "store",
+          "query": "category=1045&per_page=20",
+          "http": 200
+        }
+      ],
+      "candidates": [
+        {
+          "source": "store",
+          "product_id": 143169,
+          "title": "کود 34-52-0 چینی کیسه 25 کیلویی",
+          "media_id": 143170,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/08/WhatsApp-Image-2025-08-03-at-13.27.53.jpeg"
+        },
+        {
+          "source": "store",
+          "product_id": 143044,
+          "title": "کود مجیشن (MAGICIN) مایع بیدار رشد 1 لیتری",
+          "media_id": 143045,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/05/bidar-roshd-MAGICIN.keshavarz20.jpg"
+        },
+        {
+          "source": "store",
+          "product_id": 143041,
+          "title": "کود کا ۵۰ (K50) مایع بیدار رشد 1 لیتری",
+          "media_id": 143043,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/05/bidar-roshd-K50.keshavarz20.jpg"
+        },
+        {
+          "source": "store",
+          "product_id": 143039,
+          "title": "کود فوسکا (PHOS K) مایع بیدار رشد 1 لیتری",
+          "media_id": 143040,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/05/bidar-roshd-PHOS-K.keshavarz20.jpg"
+        },
+        {
+          "source": "store",
+          "product_id": 143037,
+          "title": "کود کلات روی (ZINC) مایع 7% بیدار رشد 1 لیتری",
+          "media_id": 143038,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/05/bidar-roshd-zinc.keshavarz20.jpg"
+        }
+      ]
+    },
+    {
+      "category_id": 874,
+      "category_name": "متفرقه",
+      "rest_base": "product",
+      "probes": [
+        {
+          "kind": "wpv2",
+          "http": 403
+        },
+        {
+          "kind": "store",
+          "query": "category=874&per_page=20",
+          "http": 200
+        }
+      ],
+      "candidates": [
+        {
+          "source": "store",
+          "product_id": 142851,
+          "title": "کود سولوپتاس یونی چم 25 کیلو ای امارات 50-0-0 (Uni Chem)",
+          "media_id": 142852,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/04/UniChem.keshavarz20.jpg"
+        },
+        {
+          "source": "store",
+          "product_id": 142844,
+          "title": "کود مایع مولتی پورپلکس گرومور آمریکا 1 لیتری (Multi Purplex)",
+          "media_id": 142847,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/04/Multi-Purplex.keshavarz20.jpg"
+        },
+        {
+          "source": "store",
+          "product_id": 142817,
+          "title": "کود مایع فوگوبیس گرومور 1 لیتری (GROW-MORE)",
+          "media_id": 142821,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/03/growmore-fuego-base.KESHAVARZ20.jpg"
+        },
+        {
+          "source": "store",
+          "product_id": 142801,
+          "title": "مانکوزب 80% هندی  (Mancozeb)",
+          "media_id": 142802,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/03/Mancozeb.KESHAVARZ20.jpg"
+        },
+        {
+          "source": "store",
+          "product_id": 142797,
+          "title": "کود پتاسیم ولگرو رد (WELGRO-RED)",
+          "media_id": 142799,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/03/WELGRO-RED.jpg"
+        },
+        {
+          "source": "store",
+          "product_id": 142790,
+          "title": "کود فروت ست اسیدآمینه گرومور (GROW-MORE)",
+          "media_id": 142795,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/03/grow-more.keshavarz20-1.jpg"
+        },
+        {
+          "source": "store",
+          "product_id": 142787,
+          "title": "کود آهن 6% اورتوفر اسپانیا 1 کیلویی (Ortofer)",
+          "media_id": 142788,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/03/ortofer.keshavarz20.jpg"
+        },
+        {
+          "source": "store",
+          "product_id": 142781,
+          "title": "پودر کلات آهن 6% سکسترین 1 کیلو گرم (Cequesteerian Iron)",
+          "media_id": 142782,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/03/Cequesteerian.keshavarz20.jpg"
+        },
+        {
+          "source": "store",
+          "product_id": 142767,
+          "title": "کود آهن 6% گرینسیت  1 کیلو گرم (ارتو – ارتو ۴/۸) (Grincit)",
+          "media_id": 142769,
+          "src": "https://keshavarz20.com/wp-content/uploads/2025/03/کودتکی-گرین-سیت.jpg"
+        }
+      ]
+    }
+  ]
+}
