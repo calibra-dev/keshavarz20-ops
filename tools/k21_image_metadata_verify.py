@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-import html, json, os, sys
+import html, json, os, re, sys
 from pathlib import Path
 import k21_image_metadata_finalizer as f
+
+ENTITY_RE=re.compile(r'&(?:#\d+|#x[0-9A-Fa-f]+|[A-Za-z][A-Za-z0-9]+);')
 
 
 def human(value):
@@ -28,8 +30,10 @@ def main():
             alt,mt,cap,desc=f.image_copy(title)
             desired={'alt':alt,'title':mt,'caption':cap,'description':desc}
             preserved=p.get('preserved') or {}
+            raw_meta={k:str(meta.get(k) or '') for k in ('alt','title','caption','description')}
             checks={
               'metadata_complete':all(human(meta.get(k))==human(desired.get(k)) for k in ('alt','title','caption','description')),
+              'metadata_no_raw_html_entities':not any(ENTITY_RE.search(v) for v in raw_meta.values()),
               'alt_visible_store_api':human(live.get('image_alt'))==human(alt),
               'title_preserved':human(live.get('name'))==human(p.get('title')),
               'url_preserved':f.canonical(live.get('url'))==f.canonical(p.get('url')) if hasattr(f,'canonical') else str(live.get('url','')).rstrip('/')==str(p.get('url','')).rstrip('/'),
@@ -39,7 +43,7 @@ def main():
             ok=all(checks.values())
             r={'priority':pr,'id':pid,'attachment_id':aid,'checks':checks,'ok':ok}
             results.append(r)
-            if not ok: errors.append({'priority':pr,'id':pid,'checks':checks})
+            if not ok: errors.append({'priority':pr,'id':pid,'checks':checks,'raw_entity_fields':[k for k,v in raw_meta.items() if ENTITY_RE.search(v)]})
         except Exception as e:
             errors.append({'priority':pr,'id':pid,'error':str(e)})
     out={'ok':not errors and len(results)==len(selected) and all(x['ok'] for x in results),'chunk':chunk_index,'requested':len(selected),'processed':len(results),'passed':sum(1 for x in results if x['ok']),'errors':errors,'products':results}
