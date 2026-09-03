@@ -3,10 +3,10 @@ name: Priority 72-121 Product SEO Refresh
 on:
   push:
     paths:
-      - 'priority72-121-batches/*.json'
+      - 'priority72-121-batches/2026-09-03-p72-p121-refresh.json'
+      - 'priority72-121-batches/2026-09-03-p72-p121-refresh-v2.json'
       - 'tools/resolve_priority_product_catalog.py'
       - 'tools/priority72_121_refresh_builder.py'
-      - '.github/workflows/priority72-121-refresh.yml'
   workflow_dispatch:
 
 permissions:
@@ -37,12 +37,26 @@ jobs:
           set -euo pipefail
           : > /tmp/batches.txt
           if [[ '${{ github.event_name }}' == 'push' ]]; then
-            git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'priority72-121-batches/*.json' > /tmp/batches.txt || true
+            git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- \
+              'priority72-121-batches/2026-09-03-p72-p121-refresh.json' \
+              'priority72-121-batches/2026-09-03-p72-p121-refresh-v2.json' > /tmp/batches.txt || true
           fi
           if [[ ! -s /tmp/batches.txt ]]; then
-            find priority72-121-batches -maxdepth 1 -type f -name '*.json' | sort | tail -n 1 > /tmp/batches.txt
+            if [[ -f priority72-121-batches/2026-09-03-p72-p121-refresh-v2.json ]]; then
+              echo 'priority72-121-batches/2026-09-03-p72-p121-refresh-v2.json' > /tmp/batches.txt
+            else
+              echo 'priority72-121-batches/2026-09-03-p72-p121-refresh.json' > /tmp/batches.txt
+            fi
           fi
           test -s /tmp/batches.txt
+          python3 - /tmp/batches.txt <<'PY'
+          import json,sys
+          for path in [x.strip() for x in open(sys.argv[1],encoding='utf-8') if x.strip()]:
+              d=json.load(open(path,encoding='utf-8'))
+              ps=[int(x['priority']) for x in d.get('products',[])]
+              if len(ps)!=50 or min(ps)!=72 or max(ps)!=121 or set(ps)!=set(range(72,122)):
+                  raise SystemExit(f'legacy workflow rejected non-P72-P121 batch: {path}')
+          PY
           cat /tmp/batches.txt
 
       - name: Refresh products and validate live site
