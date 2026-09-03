@@ -1,0 +1,105 @@
+name: Keshavarz20 Category Final QA V3
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'category-final-qa-v3-trigger/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-category-final-qa-v3
+  cancel-in-progress: false
+
+jobs:
+  qa:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Verify final live state
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p category-final-qa-v3-results
+          python3 - <<'PY'
+          import os,json,base64,urllib.request,urllib.error,re,html,time
+          from pathlib import Path
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          def req(url,method='GET',payload=None,authn=True,timeout=90):
+              headers={'User-Agent':'K20-Category-Final-QA/3.0','Cache-Control':'no-cache','Pragma':'no-cache'}
+              if authn: headers['Authorization']=auth
+              data=None
+              if payload is not None:
+                  data=json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode('utf-8')
+                  headers['Content-Type']='application/json'; headers['Accept']='application/json'
+              r=urllib.request.Request(url,data=data,method=method,headers=headers)
+              try:
+                  with urllib.request.urlopen(r,timeout=timeout) as x: return x.getcode(),x.read().decode('utf-8','replace'),dict(x.headers),x.geturl()
+              except urllib.error.HTTPError as e: return e.code,e.read().decode('utf-8','replace'),dict(e.headers),url
+          hcode,hbody,_,_=req(base+'/wp-json/keshavarz20-ops/v2/health')
+          if hcode!=200: raise SystemExit('health failed')
+          payload={'mode':'list','resource':'product_category','changes':{'per_page':100,'page':1}}
+          code,body,_,_=req(base+'/wp-json/keshavarz20-ops/v2/execute','POST',payload)
+          if code!=200: raise SystemExit('list failed')
+          obj=json.loads(body); items=obj.get('items') or obj.get('response',{}).get('items') or []
+          def plain(s):
+              s=re.sub(r'<[^>]+>',' ',s or ''); s=html.unescape(s); return re.sub(r'\s+',' ',s).strip()
+          rows=[]
+          for x in items:
+              desc=x.get('description') or ''; text=plain(desc)
+              title=(x.get('yoast_title') or '').strip(); meta=(x.get('yoast_metadesc') or '').strip(); focus=(x.get('yoast_focuskw') or '').strip()
+              links=len(re.findall(r'<a\b',desc,re.I)); h2=len(re.findall(r'<h2\b',desc,re.I)); br=len(re.findall(r'<br\b',desc,re.I)); blanklines=len(re.findall(r'\n\s*\n',desc))
+              issues=[]
+              if len(text)<300: issues.append('thin_description')
+              if not title: issues.append('missing_yoast_title')
+              if not meta: issues.append('missing_yoast_meta')
+              if not focus: issues.append('missing_yoast_focus')
+              if int(x.get('count') or 0)>0 and len(text)>=300 and links==0: issues.append('no_internal_links')
+              if len(text)>=650 and h2==0 and br<2 and blanklines<2: issues.append('weak_readability_structure')
+              rows.append({'id':x.get('id'),'name':x.get('name'),'parent':x.get('parent'),'count':x.get('count'),'url':x.get('url'),'description_chars':len(text),'h2':h2,'br':br,'blanklines':blanklines,'links':links,'yoast_title':title,'yoast_metadesc':meta,'yoast_focuskw':focus,'issues':issues,'pass':not issues})
+          byid={int(r['id']):r for r in rows if r.get('id') is not None}
+          targets={848:'ابزارآلات و تجهیزات صنعتی کشاورزی زمانی درست انتخاب می‌شوند',764:'سرشلنگی و رابط‌ها برای ساخت اتصال مطمئن',824:'این صفحه یک مسیر کمکی برای دسترسی به دسته‌بندی‌های محصولات کشاورز بیست است'}
+          public=[]
+          for cid,marker in targets.items():
+              r=byid.get(cid) or {}; url=r.get('url') or ''
+              if not url: public.append({'id':cid,'pass':False,'reason':'missing_url'}); continue
+              pcode,pbody,headers,pfinal=req(url+'?k20catqa=20260903v3',authn=False,timeout=90)
+              decoded=html.unescape(pbody); marker_ok=marker in decoded
+              robots=' '.join(re.findall(r'<meta[^>]+name=["\']robots["\'][^>]*>',pbody,re.I))+' '+str(headers.get('X-Robots-Tag',''))
+              noindex='noindex' in robots.lower()
+              canonical=bool(re.search(r'<link[^>]+rel=["\']canonical["\'][^>]+href=["\'][^"\']+',pbody,re.I) or re.search(r'<link[^>]+href=["\'][^"\']+["\'][^>]+rel=["\']canonical["\']',pbody,re.I))
+              pos=decoded.find(marker); region=decoded[max(0,pos-500):pos+5000] if pos>=0 else ''
+              rendered_structure=bool(re.search(r'<(p|br|strong)\b',region,re.I))
+              expected_indexable=cid!=824
+              ppass=pcode==200 and canonical and marker_ok and rendered_structure and (not expected_indexable or not noindex)
+              public.append({'id':cid,'http':pcode,'marker':marker_ok,'rendered_structure':rendered_structure,'canonical':canonical,'noindex':noindex,'expected_indexable':expected_indexable,'pass':ppass})
+              time.sleep(1)
+          failures=[r for r in rows if not r['pass']]
+          report={'health_http':hcode,'list_http':code,'total':len(rows),'category_fail_count':len(failures),'category_failures':failures,'public_checks':public,'all_public_pass':all(x.get('pass') for x in public),'pass':len(rows)==62 and not failures and all(x.get('pass') for x in public)}
+          Path('category-final-qa-v3-results/2026-09-03-final.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+          if not report['pass']: raise SystemExit('final QA failed; see report')
+          PY
+      - name: Commit report
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- category-final-qa-v3-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add category-final-qa-v3-results/
+          git commit -m 'qa: record final passing 62-category verification' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
