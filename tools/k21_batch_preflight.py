@@ -16,12 +16,15 @@ AGRI_TITLE_TERMS = (
 EQUIPMENT_TITLE_TERMS = (
     'فلنج', 'فلنچ', 'لوله', 'شیر', 'کمربند', 'سوپاپ', 'سر شلنگی', 'سرشلنگی',
     'چهارراه آهنی', 'چهار راه آهنی', 'تبدیل آهنی', 'مغزی', 'چپقی', 'کورکن', 'کپ رزوه',
-    'بابلر', 'قطره چکان', 'قطره‌چکان', 'آبپاش', 'فیلتر', 'اتصال'
+    'بابلر', 'قطره چکان', 'قطره‌چکان', 'آبپاش', 'فیلتر', 'اتصال', 'انشعاب', 'بست',
+    'پمپ', 'موتور برق', 'موتور جوش', 'ست کنترل', 'درایور', 'پیچگوشتی', 'پیچ گوشتی',
+    'دریل', 'مته', 'ابزار'
 )
 
 
 def norm(x):
-    return runner.b.norm(x).lower().replace('ك', 'ک').replace('ي', 'ی').replace('ى', 'ی')
+    return (runner.b.norm(x).lower().replace('ك', 'ک').replace('ي', 'ی').replace('ى', 'ی')
+            .replace('\u200c', ' '))
 
 
 def seed_like(title):
@@ -30,8 +33,10 @@ def seed_like(title):
 
 
 def pesticide_like(title):
-    t = norm(title)
-    return bool(re.search(r'(^|[\s\-_/])سم([\s\-_/]|$)', t))
+    t = norm(title).replace('-', ' ')
+    if bool(re.search(r'(^|[\s_/])سم([\s_/]|$)', t)):
+        return True
+    return bool(re.search(r'(?:^|\s)(?:حشره|علف|قارچ|کنه)\s*کش(?:\s|$)', t))
 
 
 def main():
@@ -104,12 +109,12 @@ def main():
         'batch': os.path.basename(batch_path),
         'requested': len(products), 'resolved': len(resolved),
         'errors': errors, 'warnings': warnings, 'resolver_diagnostics': diagnostics,
-        'route_counts': counts,
-        'expected_routes': expected_routes,
+        'route_counts': counts, 'expected_routes': expected_routes,
         'route_counts_match': route_counts_match,
-        'specialty_route_guard_ok': not any(e.get('type') in ('seed_route_mismatch', 'pesticide_route_mismatch', 'equipment_routed_as_agricultural_input', 'fertilizer_route_mismatch', 'expected_route_counts_mismatch') for e in errors),
-        'duplicate_product_ids': duplicate_ids,
-        'products': rows,
+        'specialty_route_guard_ok': not any(e.get('type') in (
+            'seed_route_mismatch', 'pesticide_route_mismatch', 'equipment_routed_as_agricultural_input',
+            'fertilizer_route_mismatch', 'expected_route_counts_mismatch') for e in errors),
+        'duplicate_product_ids': duplicate_ids, 'products': rows,
     }
     Path(out_path).parent.mkdir(parents=True, exist_ok=True)
     json.dump(result, open(out_path, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
