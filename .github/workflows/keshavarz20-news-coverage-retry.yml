@@ -1,0 +1,81 @@
+name: Keshavarz20 News Coverage Retry
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'news-coverage-retry-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Retry live news page audit
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+        run: |
+          set -euo pipefail
+          mkdir -p news-coverage-retry-results
+          python3 - <<'PY'
+          import os,json,re,html,urllib.request,urllib.error,time
+          from pathlib import Path
+          from urllib.parse import quote,urlparse,unquote
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          url=base+'/اخبار/'
+          def safe(u): return quote(u,safe=':/?=&%#[]@!$&\'()*+,;~-._')
+          def req(u,attempt):
+              request=urllib.request.Request(safe(u),headers={'User-Agent':'Keshavarz20-News-Retry/1.0','Cache-Control':'no-cache, no-store','Pragma':'no-cache','Accept':'text/html,application/xhtml+xml'})
+              try:
+                  with urllib.request.urlopen(request,timeout=80) as x:return x.getcode(),x.read().decode('utf-8','replace'),dict(x.headers),x.geturl(),''
+              except urllib.error.HTTPError as e:return e.code,e.read().decode('utf-8','replace'),dict(e.headers),safe(u),str(e)
+              except Exception as e:return 0,'',{},safe(u),str(e)
+          attempts=[]; best=None
+          for i in range(1,4):
+              c,b,h,f,e=req(url+'?newscoverage='+str(int(time.time()))+'-'+str(i),i)
+              row={'attempt':i,'http':c,'final_url':f,'error':e}
+              attempts.append(row)
+              if c:
+                  best=(c,b,h,f);break
+              time.sleep(i*2)
+          result={'url':url,'attempts':attempts}
+          if best:
+              c,b,h,f=best
+              robots=' '.join(re.findall(r'<meta[^>]+name=["\']robots["\'][^>]*>',b,re.I))+' '+str(h.get('X-Robots-Tag',''))
+              noindex='noindex' in robots.lower()
+              m=(re.search(r'<link[^>]+rel=["\']canonical["\'][^>]+href=["\']([^"\']+)',b,re.I) or re.search(r'<link[^>]+href=["\']([^"\']+)["\'][^>]+rel=["\']canonical["\']',b,re.I))
+              canonical=html.unescape(m.group(1)).strip() if m else ''
+              h1=[' '.join(html.unescape(re.sub('<[^>]+>',' ',x)).split()) for x in re.findall(r'<h1\b[^>]*>(.*?)</h1>',b,re.I|re.S)]
+              sic,sib,_,_,se=req(base+'/sitemap_index.xml?newscoverage='+str(time.time()),1)
+              sitemap_urls=re.findall(r'<loc>(.*?)</loc>',sib,re.I|re.S) if sic==200 else []
+              bodies=[]
+              for su in sitemap_urls:
+                  sc,sb,sh,sf,serr=req(su+'?newscoverage='+str(time.time()),1)
+                  if sc==200:bodies.append(unquote(html.unescape(sb)).lower())
+              in_sitemap=unquote(url).lower().rstrip('/') in '\n'.join(bodies)
+              result.update({'http':c,'final_url':f,'robots':robots,'noindex':noindex,'canonical':canonical,'h1':[x for x in h1 if x],'sitemap_index_http':sic,'in_any_sitemap':in_sitemap})
+              result['healthy_indexable']=c==200 and not noindex and bool(canonical) and in_sitemap
+          else:
+              result.update({'http':0,'healthy_indexable':False})
+          Path('news-coverage-retry-results/2026-09-04.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
+          print(json.dumps(result,ensure_ascii=False))
+          # Retry audit records reality; only workflow precondition is that one request eventually receives HTTP.
+          if result.get('http',0)==0:raise SystemExit('news page could not be fetched after 3 attempts')
+          PY
+      - name: Commit report
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- news-coverage-retry-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'; git config user.email 'actions@users.noreply.github.com'
+          git add news-coverage-retry-results/; git commit -m 'seo: record targeted news Coverage retry' || exit 0
+          for attempt in 1 2 3; do git fetch origin main; if git rebase origin/main && git push origin HEAD:main; then exit 0; fi; git rebase --abort || true; sleep $((attempt*2)); done
+          exit 1
