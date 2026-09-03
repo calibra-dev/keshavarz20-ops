@@ -1,0 +1,149 @@
+name: Keshavarz20 Priority Product Contextual Links
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'priority-product-contextual-links-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add contextual links with per-post backup and rollback
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p priority-product-contextual-links-results priority-product-contextual-links-backups
+          python3 - <<'PY'
+          import os,json,re,html,time,base64,urllib.request,urllib.error
+          from pathlib import Path
+          from html.parser import HTMLParser
+          from urllib.parse import urlsplit,urlunsplit,quote,unquote
+
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          ep=base+'/wp-json/keshavarz20-ops/v2/execute'
+          refresh='به‌روزرسانی شهریور ۱۴۰۵';review='آخرین بازبینی محتوایی'
+
+          def bridge(payload):
+              req=urllib.request.Request(ep,data=json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode('utf-8'),headers={'Authorization':auth,'Content-Type':'application/json','User-Agent':'Keshavarz20-Priority-Contextual-Links/1.0'})
+              with urllib.request.urlopen(req,timeout=120) as r:return json.loads(r.read().decode('utf-8','replace'))
+
+          def safe(u):
+              p=urlsplit(u);return urlunsplit((p.scheme or 'https',p.netloc,quote(unquote(p.path),safe="/%:@!$&'()*+,;=-._~"),quote(unquote(p.query),safe="=&%:@!$'()*+,;/?-._~"),''))
+
+          def public(url):
+              req=urllib.request.Request(safe(url)+('&' if '?' in url else '?')+'prioritylinks=20260903',headers={'User-Agent':'Mozilla/5.0 Keshavarz20-Priority-Links-QA/1.0','Cache-Control':'no-cache','Pragma':'no-cache'})
+              try:
+                  with urllib.request.urlopen(req,timeout=60) as r:return r.getcode(),r.read().decode('utf-8','replace'),dict(r.headers),r.geturl()
+              except urllib.error.HTTPError as e:return e.code,e.read().decode('utf-8','replace'),dict(e.headers),safe(url)
+
+          class PageSignals(HTMLParser):
+              def __init__(self):super().__init__(convert_charrefs=True);self.noindex=False;self.canonical=False
+              def handle_starttag(self,tag,attrs):
+                  d=dict(attrs);t=tag.lower()
+                  if t=='meta' and str(d.get('name','')).lower()=='robots' and 'noindex' in str(d.get('content','')).lower():self.noindex=True
+                  if t=='link' and 'canonical' in str(d.get('rel','')).lower() and d.get('href'):self.canonical=True
+
+          paya='https://keshavarz20.com/product/آبپاش-آلومینیوم-تمام-دور-پایا/'
+          group_a=[
+            ('آچار اتصالات پلی‌اتیلن ۵۰ تا ۱۲۵','https://keshavarz20.com/product/آچار-اتصالات-125-50-2/'),
+            ('آچار اتصالات پلی‌اتیلن ۲۰ تا ۵۰','https://keshavarz20.com/product/آچار-اتصالات-50-20-2/'),
+            ('زانو مساوی پلی‌اتیلن آبلوله ۲۰ میلی‌متر','https://keshavarz20.com/product/اتصال-زانو-مساوی-90-آبلوله-20/'),
+            ('زانو مساوی پلی‌اتیلن آبلوله ۳۲ میلی‌متر','https://keshavarz20.com/product/اتصال-زانو-مساوی-90-آبلوله-32/'),
+            ('زانو مساوی پلی‌اتیلن آبلوله ۶۳ میلی‌متر','https://keshavarz20.com/product/اتصال-زانو-مساوی-90-آبلوله-63/'),
+            ('اتصال فلنج‌دار پلی‌اتیلن آبلوله ۶۳ میلی‌متر','https://keshavarz20.com/product/اتصال-فلنچدار-پلی-اتیلن-آبلوله-2-x-63-میلی/'),
+            ('اتصال ماده آبلوله ۱۱۰ میلی‌متر','https://keshavarz20.com/product/اتصال-ماده-آبلوله-110-میلیمتر/'),
+            ('اتصال ماده آبلوله ۲۵ میلی‌متر','https://keshavarz20.com/product/اتصال-ماده-آبلوله-25-میلیمتر-2/')
+          ]
+          group_b=[
+            ('زانو مساوی پلی‌اتیلن آبلوله ۲۵ میلی‌متر','https://keshavarz20.com/product/اتصال-زانو-مساوی-90-آبلوله-25/'),
+            ('زانو مساوی پلی‌اتیلن آبلوله ۵۰ میلی‌متر','https://keshavarz20.com/product/اتصال-زانو-مساوی-90-آبلوله-50/'),
+            ('زانو مساوی پلی‌اتیلن آبلوله ۹۰ میلی‌متر','https://keshavarz20.com/product/اتصال-زانو-مساوی-90-آبلوله-90/'),
+            ('اتصال فلنج‌دار پلی‌اتیلن آبلوله ۹۰ میلی‌متر','https://keshavarz20.com/product/اتصال-فلنچدار-پلی-اتیلن-آبلوله-3-x-90-میلی/'),
+            ('اتصال ماده آبلوله ۷۵ میلی‌متر','https://keshavarz20.com/product/اتصال-ماده-آبلوله-2-75/'),
+            ('اتصال ماده آبلوله ۹۰ میلی‌متر','https://keshavarz20.com/product/اتصال-ماده-آبلوله-3-x-90/'),
+            ('اتصال ماده آبلوله ۳۲ میلی‌متر','https://keshavarz20.com/product/اتصال-ماده-آبلوله-32-میلیمتر/')
+          ]
+
+          def list_html(items):
+              return ''.join(f'<li><a href="{html.escape(u,quote=True)}">{html.escape(label)}</a></li>' for label,u in items)
+
+          insertions={
+            143782:{
+              'needle':'<h2 style="font-size:25px;line-height:1.7;color:#145a36;margin:38px 0 14px">قیمت لوله بارانی کشاورزی به چه عواملی بستگی دارد؟</h2>',
+              'html':f'<aside data-seo-link-batch="priority-products-2026-09" style="direction:rtl;text-align:right;margin:22px 0;padding:17px 19px;border:1px solid #d8e7de;border-right:4px solid #1a6b42;border-radius:13px;background:#f6fbf8"><strong>اگر روش پخش آب شما آبپاشی است</strong><p style="margin:7px 0 0">لوله بارانی سوراخ‌دار با آبپاش مجزا یک روش یکسان نیست. اگر طرح شما به آبپاش مستقل نیاز دارد، می‌توانید برای مقایسه مشخصات همان کالا صفحه <a href="{paya}">آبپاش آلومینیوم تمام دور پایا</a> را بررسی کنید و انتخاب نهایی را با فشار، دبی و آرایش واقعی شبکه تطبیق دهید.</p></aside>',
+              'targets':[paya],
+              'probes':['قیمت لوله بارانی کشاورزی به چه عواملی بستگی دارد؟','خلاصه مدیریتی']
+            },
+            132441:{
+              'needle':'<section id="comparison">',
+              'html':'<section data-seo-link-batch="priority-products-2026-09" style="direction:rtl;text-align:right;margin:24px 0;padding:19px;border:1px solid #d8e7de;border-radius:14px;background:#f6fbf8"><h3 style="margin:0 0 8px;color:#17633e;font-size:20px">نمونه صفحات محصول برای تطبیق سایز و نوع اتصال</h3><p>برای تطبیق عملیِ توضیحات این راهنما با مدل‌های فروشگاه، نمونه‌های زیر را می‌توانید باز کنید. وجود نام یک محصول در این فهرست به معنی مناسب‌بودن آن برای هر پروژه نیست؛ قطر لوله، رزوه، فشار و قطعه مقابل باید جداگانه کنترل شوند.</p><ul>'+list_html(group_a)+'</ul></section>',
+              'targets':[u for _,u in group_a],
+              'probes':['رابط، زانو، سه‌راهی، تبدیل و کمربند چه کاربردی دارند؟','چگونه اتصال مناسب سیستم آبیاری را انتخاب کنیم؟']
+            },
+            143699:{
+              'needle':'<section id="ds-project-data">',
+              'html':'<section data-seo-link-batch="priority-products-2026-09" style="direction:rtl;text-align:right;margin:24px 0;padding:19px;border:1px solid #d8e7de;border-radius:14px;background:#f6fbf8"><h3 style="margin:0 0 8px;color:#17633e;font-size:20px">چند نمونه اتصال برای تکمیل سبد اجرا</h3><p>در زمان بستن سبد، فقط نام «زانو»، «فلنج» یا «اتصال ماده» کافی نیست. نمونه صفحات زیر برای کنترل مدل و سایز قابل مشاهده‌اند؛ انتخاب نهایی باید با قطر خط، رزوه، فشار و اتصال قطعه مقابل هماهنگ شود.</p><ul>'+list_html(group_b)+'</ul></section>',
+              'targets':[u for _,u in group_b],
+              'probes':['یک سیستم کامل آبیاری قطره‌ای شامل چه اجزایی است؟','قبل از طراحی یا خرید چه اطلاعاتی از زمین لازم است؟']
+            }
+          }
+
+          results=[]
+          for pid,cfg in insertions.items():
+              ins=bridge({'mode':'inspect','resource':'post','id':pid,'changes':{}})
+              before=ins.get('before') or {};content=before.get('content') or '';url=before.get('url') or ''
+              Path(f'priority-product-contextual-links-backups/{pid}-before.html').write_text(content,encoding='utf-8')
+              existing=sum(1 for u in cfg['targets'] if unquote(urlsplit(u).path).lower() in unquote(content).lower())
+              if existing==len(cfg['targets']):
+                  code,pbody,headers,final=public(url);s=PageSignals();s.feed(pbody)
+                  results.append({'id':pid,'url':url,'changed':False,'reason':'all-target-links-already-present','targets':len(cfg['targets']),'public_http':code,'indexable':code==200 and not s.noindex,'canonical':s.canonical,'pass':code==200 and not s.noindex and s.canonical})
+                  continue
+              if 'data-seo-link-batch="priority-products-2026-09"' in content:
+                  raise SystemExit(f'Partial prior batch marker on {pid}; refusing duplicate/partial insertion')
+              if cfg['needle'] not in content:
+                  raise SystemExit(f'Insertion boundary missing on {pid}')
+              new=content.replace(cfg['needle'],cfg['html']+'\n'+cfg['needle'],1)
+              if len(new)<=len(content):raise SystemExit(f'No content growth on {pid}')
+              apply=bridge({'mode':'apply','resource':'post','id':pid,'changes':{'content':new}})
+              time.sleep(4)
+              code,pbody,headers,final=public(url);s=PageSignals();s.feed(pbody)
+              normalized=unquote(pbody).lower()
+              target_hits=sum(1 for u in cfg['targets'] if unquote(urlsplit(u).path).lower() in normalized)
+              probe_hits=sum(1 for p in cfg['probes'] if p in pbody)
+              noindex=s.noindex or 'noindex' in str(headers.get('X-Robots-Tag','')).lower()
+              ok=all([code==200,not noindex,s.canonical,refresh in pbody,review in pbody,target_hits==len(cfg['targets']),probe_hits==len(cfg['probes'])])
+              rolled=False
+              if not ok:
+                  bridge({'mode':'apply','resource':'post','id':pid,'changes':{'content':content}});rolled=True
+              results.append({'id':pid,'url':url,'changed':True,'targets':len(cfg['targets']),'target_hits':target_hits,'probe_hits':probe_hits,'public_http':code,'indexable':code==200 and not noindex,'canonical':s.canonical,'refresh':refresh in pbody and review in pbody,'rolled_back':rolled,'pass':ok})
+              if not ok:raise SystemExit(f'QA failed on {pid}; rolled back')
+          Path('priority-product-contextual-links-results/2026-09-03.json').write_text(json.dumps({'posts':results,'pass':all(x.get('pass') for x in results)},ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+      - name: Commit backups and report
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add priority-product-contextual-links-backups/ priority-product-contextual-links-results/ || true
+          git commit -m 'seo: add contextual links to priority products with backups' || exit 0
+          for attempt in 1 2 3 4; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((attempt * 2))
+          done
+          exit 1
