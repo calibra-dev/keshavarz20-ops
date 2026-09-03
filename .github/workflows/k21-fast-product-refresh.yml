@@ -191,9 +191,13 @@ jobs:
           git config user.email 'actions@users.noreply.github.com'
           git add k21-fast-results/
           git commit -m 'seo: record K21 parallel product refresh health evidence'
-          git fetch origin main
-          git rebase origin/main
-          git push origin HEAD:main
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            if git rebase origin/main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort >/dev/null 2>&1 || true
+            sleep $((attempt*2))
+          done
+          exit 1
 
       - name: Enforce 50 of 50 pass
         shell: bash
