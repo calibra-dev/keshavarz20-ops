@@ -1,0 +1,180 @@
+name: Keshavarz20 Final Content QA V3
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'final-content-qa-v3-trigger/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-final-content-qa-v3
+  cancel-in-progress: false
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify all refreshed articles, links and public search signals
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p final-content-qa-v3-results
+          python3 - <<'PY'
+          import os,json,re,html,base64,urllib.request,urllib.error,time
+          from pathlib import Path
+          from urllib.parse import urljoin,urlsplit,urlunsplit,quote,unquote
+          from concurrent.futures import ThreadPoolExecutor,as_completed
+
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          ep=base+'/wp-json/keshavarz20-ops/v2/execute'
+          auth=base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+
+          def call(payload,retries=3):
+              body=json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode()
+              for a in range(retries):
+                  req=urllib.request.Request(ep,data=body,headers={'Content-Type':'application/json','Authorization':'Basic '+auth,'User-Agent':'keshavarz20-final-qa-v3/1.0'})
+                  try:
+                      with urllib.request.urlopen(req,timeout=180) as r:return json.loads(r.read().decode())
+                  except Exception:
+                      if a==retries-1:raise
+                      time.sleep(3+a*2)
+
+          def visible_text(c):
+              x=re.sub(r'<style\b[^>]*>.*?</style>',' ',c,flags=re.I|re.S)
+              x=re.sub(r'<script\b[^>]*>.*?</script>',' ',x,flags=re.I|re.S)
+              x=re.sub(r'<noscript\b[^>]*>.*?</noscript>',' ',x,flags=re.I|re.S)
+              x=html.unescape(re.sub(r'<[^>]+>',' ',x))
+              return re.sub(r'\s+',' ',x).strip()
+
+          def safe_url(u):
+              x=urlsplit(html.unescape(u)); path=quote(unquote(x.path),safe='/%:@'); query=quote(unquote(x.query),safe='=&?%:+,'); return urlunsplit((x.scheme,x.netloc,path,query,x.fragment))
+
+          def get_url(u,timeout=40):
+              su=safe_url(u); last=''
+              for a in range(2):
+                  try:
+                      req=urllib.request.Request(su,headers={'User-Agent':'Mozilla/5.0 Keshavarz20-Final-QA-V3/1.0'})
+                      with urllib.request.urlopen(req,timeout=timeout) as r:return {'url':u,'safe_url':su,'status':r.getcode(),'final':r.geturl(),'body':r.read().decode('utf-8','replace'),'kind':'ok'}
+                  except urllib.error.HTTPError as e:
+                      if e.code in (404,410):return {'url':u,'safe_url':su,'status':e.code,'final':su,'body':'','kind':'broken'}
+                      last=f'HTTP {e.code}'
+                  except Exception as e:last=repr(e)
+                  time.sleep(1+a)
+              return {'url':u,'safe_url':su,'status':0,'final':last,'body':'','kind':'transient'}
+
+          listing=call({'mode':'list','resource':'post','changes':{}})
+          ids=[int(x['id']) for x in listing.get('items',[]) if x.get('status')=='publish']
+          rows=[]; internal=set(); public_urls=[]
+          css_pat=re.compile(r'\.(?:k20|keshavarz20)[A-Za-z0-9_-]*(?:\s*,|\s*\{)[^<]{20,}',re.I)
+          for pid in ids:
+              p=(call({'mode':'inspect','resource':'post','id':pid,'changes':{}}).get('before') or {})
+              c=p.get('content') or ''; plain=visible_text(c)
+              links=[html.unescape(u) for u in re.findall(r'href=["\']([^"\']+)',c,re.I)]
+              int_links=[urljoin(base+'/',u) for u in links if 'keshavarz20.com' in u or u.startswith('/')]
+              internal.update(int_links)
+              row={
+                'id':pid,'title':p.get('title'),'url':p.get('url'),'words':len(plain.split()),
+                'h2':len(re.findall(r'<h2\b',c,re.I)),'internal_links':len(int_links),
+                'product_links':sum(1 for u in links if '/product/' in u),
+                'category_links':sum(1 for u in links if '/product-category/' in u),
+                'excerpt_len':len((p.get('excerpt') or '').strip()),
+                'yoast_title':p.get('yoast_title') or '',
+                'yoast_metadesc':p.get('yoast_metadesc') or '',
+                'focuskw':p.get('yoast_focuskw') or '',
+                'featured_media':p.get('featured_media') or 0,
+                'refresh_marker':('data-k20-refresh="2026-09"' in c),
+                'visible_css_garbage':bool(css_pat.search(plain)),
+                'modified_gmt':p.get('modified_gmt') or p.get('modified') or ''
+              }
+              issues=[]
+              if not row['refresh_marker']:issues.append('missing_refresh_marker')
+              if row['excerpt_len']<80:issues.append('weak_excerpt')
+              if not row['yoast_title']:issues.append('missing_yoast_title')
+              if not row['yoast_metadesc']:issues.append('missing_yoast_metadesc')
+              if int(row['featured_media'])<=0:issues.append('missing_featured_media')
+              if row['visible_css_garbage']:issues.append('visible_css_garbage')
+              if row['internal_links']<2:issues.append('few_internal_links')
+              row['issues']=issues; rows.append(row)
+              if row['url']:public_urls.append(row['url'])
+
+          link_checks=[]
+          with ThreadPoolExecutor(max_workers=10) as ex:
+              futs=[ex.submit(get_url,u,35) for u in sorted(internal)]
+              for f in as_completed(futs):
+                  r=f.result(); r.pop('body',None); link_checks.append(r)
+          broken=[x for x in link_checks if x['kind']=='broken']
+          transient=[x for x in link_checks if x['kind']=='transient']
+
+          public_checks=[]
+          with ThreadPoolExecutor(max_workers=6) as ex:
+              futs={ex.submit(get_url,u,45):u for u in public_urls}
+              for f in as_completed(futs):
+                  r=f.result(); body=r.pop('body',''); low=body.lower()
+                  canonical=bool(re.search(r'<link[^>]+rel=["\']canonical["\']',body,re.I) or re.search(r'<link[^>]+href=["\'][^"\']+["\'][^>]+rel=["\']canonical["\']',body,re.I))
+                  r.update({
+                    'noindex':bool(re.search(r'<meta[^>]+name=["\']robots["\'][^>]+content=["\'][^"\']*noindex',body,re.I)),
+                    'canonical':canonical,
+                    'refresh_public':('data-k20-refresh="2026-09"' in body),
+                    'article_schema':bool(re.search(r'["\']@type["\']\s*:\s*["\'](?:article|blogposting|newsarticle)["\']',body,re.I)),
+                    'date_modified':('datemodified' in low),
+                    'author_schema':bool(re.search(r'["\']author["\']\s*:',body,re.I)),
+                    'og_image':bool(re.search(r'<meta[^>]+property=["\']og:image["\']',body,re.I))
+                  })
+                  public_checks.append(r)
+
+          critical=[{'id':r['id'],'title':r['title'],'issues':r['issues']} for r in rows if r['issues']]
+          for r in public_checks:
+              if r['status']!=200 or r['noindex'] or not r['canonical'] or not r['refresh_public']:
+                  critical.append({'url':r['url'],'issues':['public_page_signal_failure']})
+          schema_warnings=[]
+          for r in public_checks:
+              miss=[]
+              if not r['article_schema']:miss.append('article_schema')
+              if not r['date_modified']:miss.append('date_modified')
+              if not r['author_schema']:miss.append('author_schema')
+              if not r['og_image']:miss.append('og_image')
+              if miss:schema_warnings.append({'url':r['url'],'warnings':miss})
+
+          out={
+            'post_count':len(rows),
+            'refresh_marker_count':sum(1 for r in rows if r['refresh_marker']),
+            'featured_media_count':sum(1 for r in rows if int(r['featured_media'])>0),
+            'internal_links_checked':len(link_checks),
+            'broken_404_count':len(broken),
+            'broken_internal_links':broken,
+            'transient_link_warnings':transient,
+            'public_page_count':len(public_checks),
+            'public_http_200_count':sum(1 for r in public_checks if r['status']==200),
+            'public_canonical_count':sum(1 for r in public_checks if r['canonical']),
+            'public_indexable_count':sum(1 for r in public_checks if r['status']==200 and not r['noindex']),
+            'critical_issue_count':len(critical),
+            'critical_issues':critical,
+            'schema_warnings':schema_warnings,
+            'posts':rows,
+            'public_checks':public_checks
+          }
+          Path('final-content-qa-v3-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          if len(rows)!=37 or len(public_checks)!=37 or critical or broken:
+              raise SystemExit('Final QA V3 blockers found')
+          PY
+      - name: Commit QA V3 report
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add final-content-qa-v3-results/ || true
+          git commit -m 'qa: record final article freshness and crawlability V3' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
