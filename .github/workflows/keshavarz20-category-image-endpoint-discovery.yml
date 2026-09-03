@@ -1,0 +1,92 @@
+name: Keshavarz20 Category Image Endpoint Discovery
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'category-image-endpoint-discovery-trigger/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-category-image-endpoint-discovery
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Discover authenticated REST routes relevant to safe category image assignment
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p category-image-endpoint-discovery-results
+          python3 - <<'PY'
+          import os,json,base64,urllib.request,urllib.error,re
+          from pathlib import Path
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          def req(url):
+              r=urllib.request.Request(url,headers={'Authorization':auth,'Accept':'application/json','User-Agent':'Keshavarz20-Category-Endpoint-Discovery/1.0','Cache-Control':'no-cache'})
+              try:
+                  with urllib.request.urlopen(r,timeout=90) as x:
+                      return x.getcode(),x.read().decode('utf-8','replace')
+              except urllib.error.HTTPError as e:
+                  return e.code,e.read().decode('utf-8','replace')
+          code,body=req(base+'/wp-json/')
+          out={'root_http':code,'matches':[],'namespaces':[]}
+          if code==200:
+              try:
+                  obj=json.loads(body)
+                  out['namespaces']=obj.get('namespaces') or []
+                  routes=obj.get('routes') or {}
+                  pats=('snippet','code','product_cat','products/categories','term','media','woocommerce','wc/v','keshavarz20')
+                  for route,meta in routes.items():
+                      low=route.lower()
+                      if any(p in low for p in pats):
+                          endpoints=[]
+                          for ep in (meta.get('endpoints') or []):
+                              endpoints.append({'methods':ep.get('methods'),'args':sorted((ep.get('args') or {}).keys())[:80]})
+                          out['matches'].append({'route':route,'endpoints':endpoints})
+              except Exception as e:
+                  out['parse_error']=str(e); out['preview']=body[:2000]
+          # Safe GET probes only. No writes.
+          probes=[
+            '/wp-json/wc/v3/products/categories/974',
+            '/wp-json/wc/v2/products/categories/974',
+            '/wp-json/wp/v2/product_cat/974',
+            '/wp-json/wp/v2/product-category/974',
+            '/wp-json/code-snippets/v1/snippets',
+            '/wp-json/code-snippets/v1/snippets?per_page=1',
+            '/wp-json/snippets/v1/snippets',
+          ]
+          out['probes']=[]
+          for p in probes:
+              c,b=req(base+p)
+              out['probes'].append({'path':p,'http':c,'preview':b[:700]})
+          Path('category-image-endpoint-discovery-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+      - name: Commit discovery result with conflict-safe retry
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- category-image-endpoint-discovery-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add category-image-endpoint-discovery-results/
+          git commit -m 'audit: record safe category image endpoint discovery' || exit 0
+          for i in 1 2 3 4 5; do
+            git fetch origin main
+            git rebase origin/main || { git rebase --abort || true; sleep $((i*2)); continue; }
+            if git push origin HEAD:main; then exit 0; fi
+            sleep $((i*2))
+          done
+          exit 1
