@@ -1,0 +1,6 @@
+{
+  "batch_path": "k21-batches/2026-09-03-p526-p575-50products-k21.json",
+  "mode": "fresh-live-read-only",
+  "require_zero_write": true,
+  "scope": "First live discovery for authoritative P526-P575 only. Validate 50 unique live products, current titles/categories and routing, especially P550 live plant material, P563 nursery equipment, P565-P568 agricultural inputs and the remaining irrigation equipment. No product writes."
+}
