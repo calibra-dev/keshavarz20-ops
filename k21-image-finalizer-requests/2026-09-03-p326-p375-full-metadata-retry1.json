@@ -1,0 +1,6 @@
+{
+  "summary_paths": [
+    "k21-fast-results/2026-09-03-p326-p375-50products-k21/summary.json"
+  ],
+  "scope": "Retry the previously concurrency-cancelled stable featured-image metadata finalization for P326-P375. Finalize ALT, title, caption and description; clone shared attachments before product-specific edits; preserve product title, URL, price, stock and publish status; verify final state."
+}
