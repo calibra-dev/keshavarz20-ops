@@ -1,0 +1,7 @@
+{
+  "batch_path": "k21-batches/2026-09-03-p476-p525-50products-k21.json",
+  "mode": "read-only",
+  "routing_version": "pesticide-alias-hardware-v2",
+  "expected_count": 50,
+  "scope": "Read-only discovery after installing dedicated pump/power/tool routes. Confirm P476-P483 pesticide routing including P483 without literal 'سم'; confirm P484-P501 hardware routing; resolve P502 numeric slug and P507 'بابونه' from live title/categories. No site writes and no strict expected route counts until the two ambiguous identities are reviewed."
+}
