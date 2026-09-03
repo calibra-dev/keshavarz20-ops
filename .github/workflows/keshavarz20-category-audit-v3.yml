@@ -1,0 +1,149 @@
+name: Keshavarz20 Category Audit V3
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'category-audit-trigger/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-category-audit-v3
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Audit live WooCommerce product categories
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p category-audit-results
+          python3 - <<'PY'
+          import os, json, base64, urllib.request, urllib.error, re, html
+          from pathlib import Path
+
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          token=base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          auth='Basic '+token
+
+          def req(url, method='GET', payload=None, use_auth=True, timeout=120):
+              headers={'User-Agent':'Keshavarz20-Category-Audit/3.0','Accept':'application/json','Cache-Control':'no-cache'}
+              if use_auth: headers['Authorization']=auth
+              data=None
+              if payload is not None:
+                  data=json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode('utf-8')
+                  headers['Content-Type']='application/json'
+              r=urllib.request.Request(url,data=data,method=method,headers=headers)
+              try:
+                  with urllib.request.urlopen(r,timeout=timeout) as x:
+                      return x.getcode(),x.read().decode('utf-8','replace')
+              except urllib.error.HTTPError as e:
+                  return e.code,e.read().decode('utf-8','replace')
+
+          hcode,hbody=req(base+'/wp-json/keshavarz20-ops/v2/health')
+          if hcode!=200:
+              raise SystemExit('bridge health failed '+str(hcode)+' '+hbody[:500])
+
+          payload={'mode':'list','resource':'product_category','changes':{'per_page':100,'page':1}}
+          code,body=req(base+'/wp-json/keshavarz20-ops/v2/execute','POST',payload)
+          if code!=200:
+              raise SystemExit('category list failed '+str(code)+' '+body[:1000])
+          obj=json.loads(body)
+          items=obj.get('items') or obj.get('response',{}).get('items') or []
+
+          # Best-effort category image discovery from WooCommerce Store API.
+          store_by_id={}
+          for route in ['/wp-json/wc/store/v1/products/categories?per_page=100','/wp-json/wc/store/v1/product-collection-data?calculate_attribute_counts=0']:
+              try:
+                  sc,sb=req(base+route,use_auth=False,timeout=60)
+                  if sc==200:
+                      sj=json.loads(sb)
+                      if isinstance(sj,list):
+                          for row in sj:
+                              if isinstance(row,dict) and isinstance(row.get('id'),int): store_by_id[row['id']]=row
+                      if store_by_id: break
+              except Exception:
+                  pass
+
+          def plain(s):
+              s=s or ''
+              s=re.sub(r'<script\b[^>]*>.*?</script>',' ',s,flags=re.I|re.S)
+              s=re.sub(r'<style\b[^>]*>.*?</style>',' ',s,flags=re.I|re.S)
+              s=re.sub(r'<[^>]+>',' ',s)
+              s=html.unescape(s)
+              s=re.sub(r'\s+',' ',s).strip()
+              return s
+
+          rows=[]
+          for it in items:
+              desc=it.get('description') or ''
+              p=plain(desc)
+              title=(it.get('yoast_title') or '').strip()
+              meta=(it.get('yoast_metadesc') or '').strip()
+              focus=(it.get('yoast_focuskw') or '').strip()
+              links=len(re.findall(r'<a\b',desc,re.I))
+              h2=len(re.findall(r'<h2\b',desc,re.I))
+              h3=len(re.findall(r'<h3\b',desc,re.I))
+              store=store_by_id.get(it.get('id')) or {}
+              image=store.get('image') if isinstance(store,dict) else None
+              if isinstance(image,dict): image_src=image.get('src') or ''
+              elif isinstance(image,str): image_src=image
+              else: image_src=''
+              missing=[]
+              if len(p)<300: missing.append('description_missing_or_very_thin')
+              elif len(p)<650: missing.append('description_thin')
+              if len(p)>=300 and h2==0: missing.append('no_h2_structure')
+              if not title: missing.append('yoast_title_missing')
+              if not meta: missing.append('yoast_meta_missing')
+              if not focus: missing.append('yoast_focus_missing')
+              if int(it.get('count') or 0)>0 and len(p)>=300 and links==0: missing.append('no_internal_links')
+              # Do not require images on parent categories; this is informational only.
+              rows.append({
+                  'id':it.get('id'),'name':it.get('name'),'slug':it.get('slug'),'parent':it.get('parent'),'count':it.get('count'),
+                  'url':it.get('url'),'description_chars':len(p),'h2':h2,'h3':h3,'links':links,
+                  'yoast_title':title,'yoast_title_chars':len(title),'yoast_metadesc':meta,'yoast_meta_chars':len(meta),'yoast_focuskw':focus,
+                  'store_image':image_src,'issues':missing,'needs_major_fix':bool(missing)
+              })
+
+          major=[r for r in rows if r['needs_major_fix']]
+          report={
+              'bridge_http':hcode,'list_http':code,'total':len(rows),'major_fix_count':len(major),
+              'major_fix_ids':[r['id'] for r in major],
+              'major_fix_names':[r['name'] for r in major],
+              'rows':rows
+          }
+          Path('category-audit-results/2026-09-03-live-category-audit-v3.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+          compact={'total':len(rows),'major_fix_count':len(major),'major':[{
+              'id':r['id'],'name':r['name'],'parent':r['parent'],'count':r['count'],'description_chars':r['description_chars'],
+              'h2':r['h2'],'links':r['links'],'yoast_title':r['yoast_title'],'yoast_metadesc':r['yoast_metadesc'],'yoast_focuskw':r['yoast_focuskw'],
+              'has_store_image':bool(r['store_image']),'issues':r['issues'],'url':r['url']
+          } for r in major]}
+          Path('category-audit-results/2026-09-03-live-category-audit-v3-compact.json').write_text(json.dumps(compact,ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+
+      - name: Commit audit results
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- category-audit-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add category-audit-results/
+          git commit -m 'audit: record live category content and SEO gaps'
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
