@@ -1,0 +1,21 @@
+{
+  "http_code": 200,
+  "request_file": "full-ops/20260903-category-851-image-upload-v1.json",
+  "response": {
+    "ok": true,
+    "mode": "create",
+    "resource": "attachment",
+    "after": {
+      "id": 144130,
+      "url": "https://keshavarz20.com/wp-content/uploads/2026/09/kafkesh-lajankesh-category.webp",
+      "mime_type": "image/webp",
+      "title": "تصویر دسته کف‌کش و لجن‌کش",
+      "caption": "مقایسه ظاهری کف‌کش و لجن‌کش برای انتخاب پمپ متناسب با نوع آب",
+      "description": "تصویر دسته‌بندی کف‌کش و لجن‌کش کشاورز بیست؛ نمایش یک پمپ مستغرق استیل و یک پمپ چدنی صنعتی برای کمک به تشخیص گروه محصول.",
+      "alt": "کف‌کش استیل و لجن‌کش چدنی برای انتقال آب",
+      "parent": 0,
+      "width": 1200,
+      "height": 1200
+    }
+  }
+}
