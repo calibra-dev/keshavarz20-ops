@@ -1,0 +1,53 @@
+name: Keshavarz20 Ethephon CSS Source Diagnostic
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ethephon-css-source-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inspect CSS location in stored refreshed article
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p ethephon-css-source-results
+          python3 - <<'PY'
+          import os,json,base64,urllib.request,re
+          from pathlib import Path
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          auth='Basic '+base64.b64encode((os.environ['WP_USERNAME']+':'+os.environ['WP_APP_PASSWORD']).encode()).decode()
+          body=json.dumps({'mode':'inspect','resource':'post','id':142587,'changes':{}},ensure_ascii=False,separators=(',',':')).encode()
+          req=urllib.request.Request(base+'/wp-json/keshavarz20-ops/v2/execute',data=body,method='POST',headers={'Content-Type':'application/json','Authorization':auth,'User-Agent':'K20-CSS-Source/1.0'})
+          with urllib.request.urlopen(req,timeout=90) as r:j=json.loads(r.read().decode())
+          c=(j.get('before') or {}).get('content') or ''
+          needles=['.k20-ethephon{','.k20-ethephon {','<style','&lt;style','data-k20-refresh']
+          positions={n:c.find(n) for n in needles}
+          pos=min([p for p in positions.values() if p>=0],default=0)
+          excerpt=c[max(0,pos-600):pos+5000]
+          out={'content_len':len(c),'positions':positions,'excerpt':excerpt}
+          Path('ethephon-css-source-results/2026-09-03.json').write_text(json.dumps(out,ensure_ascii=False,indent=2),encoding='utf-8')
+          PY
+      - name: Commit diagnostic
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add ethephon-css-source-results/
+          git commit -m 'diagnostic: record ethephon CSS source location' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
