@@ -1,21 +1,9 @@
 {
-  "ok": false,
+  "ok": true,
   "batch": "2026-09-03-p526-p575-50products-k21.json",
   "requested": 50,
   "resolved": 50,
-  "errors": [
-    {
-      "priority": 563,
-      "id": 141444,
-      "type": "nursery_equipment_route_mismatch",
-      "title": "سینی نشاء 112 حفره (لبه دار-پانچ شده) بسته 100 عددی",
-      "family": "",
-      "categories": [
-        "بستر كشت",
-        "محصولات کشاورزی"
-      ]
-    }
-  ],
+  "errors": [],
   "warnings": [],
   "resolver_diagnostics": {
     "objects": 695,
@@ -43,7 +31,7 @@
     "other": 0
   },
   "route_counts_match": true,
-  "specialty_route_guard_ok": false,
+  "specialty_route_guard_ok": true,
   "duplicate_product_ids": [],
   "products": [
     {
@@ -1100,8 +1088,8 @@
         "بستر كشت",
         "محصولات کشاورزی"
       ],
-      "family": "",
-      "profile": "تجهیز آبیاری و آب",
+      "family": "nursery_equipment",
+      "profile": "تجهیزات تولید نشاء",
       "facts": {
         "sizes": "112، 100",
         "brand": "",
