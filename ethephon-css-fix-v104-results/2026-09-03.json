@@ -1,0 +1,101 @@
+{
+  "health_http": 200,
+  "helper_version": "1.0.4",
+  "fix_http": 200,
+  "fix": {
+    "ok": true,
+    "direct_meta_fallback": true,
+    "direct_meta_rows": 1,
+    "operation": "ethephon_visible_css_to_style",
+    "id": 142587,
+    "url": "https://keshavarz20.com/%d8%a8%d8%b1%d8%b1%d8%b3%db%8c-%d9%88-%d8%aa%d8%ad%d9%84%db%8c%d9%84-%d9%87%d9%88%d8%b1%d9%85%d9%88%d9%86-%d8%a7%d8%aa%d9%81%d9%88%d9%86-%d8%af%d8%b1-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2/",
+    "backup_exists": true,
+    "before_len": 123774,
+    "after_len": 58749,
+    "stats": {
+      "matched_widgets": 1,
+      "fixed_widgets": 1,
+      "css_bytes_moved": 3679,
+      "article_preserved": true
+    },
+    "verify": {
+      "style_widget_count": 1,
+      "raw_css_widget_count": 0,
+      "article_widget_count": 1,
+      "refresh_element_count": 1
+    }
+  },
+  "post_health_http": 200,
+  "post_health": {
+    "ok": true,
+    "plugin": "Keshavarz20 Legacy Indexability Repair",
+    "version": "1.0.4",
+    "user_id": 195,
+    "targets": [
+      {
+        "id": 128681,
+        "exists": true,
+        "status": "publish",
+        "author": 6,
+        "noindex_meta": "2",
+        "url": "https://keshavarz20.com/%d8%a2%d8%a8-%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%b3%d9%be%d8%a7%d8%b1/"
+      },
+      {
+        "id": 128684,
+        "exists": true,
+        "status": "publish",
+        "author": 6,
+        "noindex_meta": "2",
+        "url": "https://keshavarz20.com/%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-%d8%b3%db%8c%d8%b3%d8%aa%d9%85/"
+      },
+      {
+        "id": 128687,
+        "exists": true,
+        "status": "publish",
+        "author": 6,
+        "noindex_meta": "2",
+        "url": "https://keshavarz20.com/%d8%b2%d9%84%d8%a7%d9%84-%d8%b1%d9%88%d8%af/"
+      },
+      {
+        "id": 128690,
+        "exists": true,
+        "status": "publish",
+        "author": 6,
+        "noindex_meta": "2",
+        "url": "https://keshavarz20.com/%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1/"
+      }
+    ],
+    "ethephon": {
+      "id": 142587,
+      "exists": true,
+      "post_content_len": 51947,
+      "post_content_has_refresh": true,
+      "elementor_edit_mode": "builder",
+      "elementor_data_len": 58749,
+      "elementor_data_has_refresh": true,
+      "original_backup_exists": true,
+      "original_backup_len": 122206,
+      "failed_sync_backup_exists": true,
+      "css_fix_backup_exists": true
+    }
+  },
+  "public_http": 200,
+  "public_final_url": "https://keshavarz20.com/%d8%a8%d8%b1%d8%b1%d8%b3%db%8c-%d9%88-%d8%aa%d8%ad%d9%84%db%8c%d9%84-%d9%87%d9%88%d8%b1%d9%85%d9%88%d9%86-%d8%a7%d8%aa%d9%81%d9%88%d9%86-%d8%af%d8%b1-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2/?k20cssfixed=20260903v104",
+  "style_present": true,
+  "css_visible": false,
+  "refresh_public": true,
+  "public_noindex": false,
+  "public_canonical": true,
+  "elementor_wrapper": true,
+  "original_probes": {
+    "اتفون چیست؟": true,
+    "اتفون چگونه در گیاه عمل می‌کند؟": true,
+    "مهم‌ترین کاربردهای اتفون در کشاورزی": true,
+    "مصرف اتفون در گوجه‌فرنگی": true
+  },
+  "original_probe_count": 4,
+  "sitemap_http": 200,
+  "in_sitemap": true,
+  "visible_len": 27032,
+  "pass": true
+}
