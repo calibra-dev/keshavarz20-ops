@@ -1,0 +1,74 @@
+name: K21 Targeted Image Metadata Repair
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'k21-image-repair-requests/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: k21-targeted-image-repair
+  cancel-in-progress: false
+
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Resolve failed targets
+        id: req
+        shell: bash
+        run: |
+          set -euo pipefail
+          req=$(git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'k21-image-repair-requests/*.json' | tail -n 1 || true)
+          test -n "$req"
+          name=$(basename "$req" .json)
+          python3 - "$req" <<'PY'
+          import json,sys
+          r=json.load(open(sys.argv[1],encoding='utf-8'))
+          core=json.load(open(r['core_summary'],encoding='utf-8'))
+          failed=json.load(open(r['failed_summary'],encoding='utf-8'))
+          priorities={int(x['priority']) for x in failed.get('errors') or []}
+          products=[p for p in core.get('products') or [] if int(p['priority']) in priorities]
+          got={int(p['priority']) for p in products}
+          if got!=priorities: raise SystemExit(f'failed target mismatch wanted={sorted(priorities)} got={sorted(got)}')
+          json.dump({'products':products},open('/tmp/image-repair-targets.json','w',encoding='utf-8'),ensure_ascii=False,indent=2)
+          print(f'targeted image repair count={len(products)} priorities={sorted(priorities)}')
+          PY
+          echo "NAME=$name" >> "$GITHUB_ENV"
+      - name: Validate fixed finalizer
+        run: python3 -m py_compile tools/k21_image_metadata_finalizer.py
+      - name: Repair only failed image metadata
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="k21-image-repair-results/$NAME/summary.json"
+          mkdir -p "$(dirname "$out")"
+          python3 tools/k21_image_metadata_finalizer.py "$out" /tmp/image-repair-targets.json
+      - name: Commit repair evidence
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- k21-image-repair-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add k21-image-repair-results/
+          git commit -m 'seo: record targeted image metadata repair QA'
+          for attempt in 1 2 3 4; do
+            git fetch origin main
+            if git rebase origin/main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort >/dev/null 2>&1 || true
+            sleep $((attempt*2))
+          done
+          exit 1
