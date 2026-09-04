@@ -1,0 +1,28 @@
+{
+  "policy": "2026-09-04-p632-p681-shared-media-policy",
+  "scope": "Protect shared WordPress media attachments from variant-specific metadata overwrite during P632-P681 finalization.",
+  "rules": [
+    {
+      "attachment_id": 140499,
+      "priorities": [650, 656, 657],
+      "mode": "shared_generic_metadata_only_unless_safely_cloned",
+      "generic_subject": "زانو پلی اتیلن یکسر ماده",
+      "forbidden": "Do not write a size-specific ALT/title/caption/description from one priority onto the shared attachment used by the other priorities."
+    },
+    {
+      "attachment_id": 140408,
+      "priorities": [678, 679],
+      "mode": "shared_generic_metadata_only_unless_safely_cloned",
+      "generic_subject": "مخزن تزریق کود یا تانک کود",
+      "forbidden": "Do not write 100-liter or 200-liter-specific metadata onto the shared attachment unless separate media is first cloned and assigned safely."
+    }
+  ],
+  "global_rule": "A shared attachment must receive only metadata true for every product using that attachment. Variant-specific metadata is allowed only after a distinct cloned attachment is created, assigned, and verified without changing the original products' commerce fields.",
+  "verification": [
+    "Read current featured media ID before write.",
+    "Detect duplicate attachment IDs inside the active batch.",
+    "Use generic metadata for duplicates or skip metadata write when generic truth cannot be established.",
+    "Verify featured media assignment is unchanged after metadata update.",
+    "Verify no product-specific size or variant leaked to another product through shared media."
+  ]
+}
