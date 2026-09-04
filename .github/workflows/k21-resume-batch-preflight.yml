@@ -1,0 +1,90 @@
+name: K21 Resume Product Batch Preflight
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'k21-resume-preflight-requests/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-product-resume-preflight
+  cancel-in-progress: false
+
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Resolve resume request
+        id: req
+        shell: bash
+        run: |
+          set -euo pipefail
+          req=$(git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'k21-resume-preflight-requests/*.json' | tail -n 1 || true)
+          if [[ -z "$req" ]]; then
+            req=$(find k21-resume-preflight-requests -maxdepth 1 -type f -name '*.json' | sort | tail -n 1)
+          fi
+          test -n "$req"
+          batch=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1],encoding="utf-8"))["batch_path"])' "$req")
+          test -f "$batch"
+          name=$(basename "$batch" .json)
+          echo "request=$req" >> "$GITHUB_OUTPUT"
+          echo "batch=$batch" >> "$GITHUB_OUTPUT"
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+
+      - name: Validate resume preflight tools
+        run: >-
+          python3 -m py_compile
+          tools/k21_batch_preflight.py
+          tools/k21_batch_preflight_resume.py
+          tools/k21_parallel_batch_refresh.py
+          tools/k21_agri_input_patch.py
+          tools/k21_agri_input_patch_v2.py
+          tools/k21_specialty_input_patch.py
+          tools/k21_pesticide_alias_patch.py
+          tools/k21_hardware_patch.py
+          tools/k21_plant_material_patch.py
+          tools/k21_nursery_equipment_patch.py
+          tools/k21_growing_media_patch.py
+          tools/k21_misc_equipment_patch.py
+          tools/k21_spray_adjuvant_patch.py
+          tools/priority72_121_refresh_builder.py
+          tools/resolve_priority_product_catalog.py
+
+      - name: Resolve live products and validate routes without writes
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          K20_AUDIT: catalog-audit-results/2026-09-02-full-published-products-fast.json
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="k21-preflight-results/${{ steps.req.outputs.name }}/summary.json"
+          mkdir -p "$(dirname "$out")"
+          python3 tools/k21_batch_preflight_resume.py '${{ steps.req.outputs.batch }}' "$out"
+
+      - name: Commit resume preflight evidence
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- k21-preflight-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add k21-preflight-results/
+          git commit -m 'seo: record K21 resume batch preflight evidence'
+          for attempt in 1 2 3 4; do
+            git fetch origin main
+            if git rebase origin/main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort >/dev/null 2>&1 || true
+            sleep $((attempt*2))
+          done
+          exit 1
