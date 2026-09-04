@@ -1,0 +1,6 @@
+{
+  "batch_path": "k21-batches/2026-09-04-p576-p624-plus-toplinked-50products-k21.json",
+  "mode": "fresh-live-read-only",
+  "require_zero_writes": true,
+  "scope": "Second discovery preflight after explicit Mancozeb, growing-media, and misc-equipment routing repairs. Resolve all 50 live, require route guards to pass, record final route counts, and perform no product writes."
+}
