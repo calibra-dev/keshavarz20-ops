@@ -3,6 +3,7 @@
   "scope": "Resume only the 41 products not already written directly from supplemental P632-P681. Preserve the nine successful direct-write products P632-P639 and P655. Fresh live preflight and exact route counts required before writes.",
   "scheduled_on": "2026-09-04",
   "source": "k21-batches/2026-09-04-p632-p681-toplinked-50products-k21.json minus completed P632-P639 and P655",
+  "seo_override_path": "k21-search-console-evidence/2026-09-04-p640-p681-tier-a-yoast-overrides.json",
   "expected_routes": {
     "equipment": 24,
     "agri_input": 16,
