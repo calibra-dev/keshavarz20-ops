@@ -1,0 +1,60 @@
+{
+  "state": "ready-not-triggered",
+  "purpose": "All non-WordPress-execution preparation for completing supplemental P632-P681 without reprocessing successful direct writes.",
+  "completed_direct": [632,633,634,635,636,637,638,639,655],
+  "remaining_core": [640,641,642,643,644,645,646,647,648,649,650,651,652,653,654,656,657,658,659,660,661,662,663,664,665,666,667,668,669,670,671,672,673,674,675,676,677,678,679,680,681],
+  "remaining_batch_path": "k21-batches/2026-09-04-p640-p654-p656-p681-41products-k21.json",
+  "route_contract": {
+    "equipment": [640,641,643,644,645,646,647,648,649,650,651,652,653,654,656,657,661,662,664,671,672,676,678,679],
+    "agri_input": [642,658,659,660,663,665,666,667,668,669,670,674,675,677,680,681],
+    "pesticide_input": [673],
+    "other": []
+  },
+  "preflight_request_template": {
+    "batch_path": "k21-batches/2026-09-04-p640-p654-p656-p681-41products-k21.json",
+    "mode": "fresh-live-read-only",
+    "require_exact_route_counts": true,
+    "require_zero_errors": true,
+    "require_zero_other": true,
+    "scope": "Resume only P640-P654 and P656-P681. Do not process P632-P639 or P655. Preserve live title, slug/url, SKU, price, stock, publish status and featured image. Live title wins over legacy slug mismatch."
+  },
+  "write_request_template": {
+    "batch_path": "k21-batches/2026-09-04-p640-p654-p656-p681-41products-k21.json",
+    "preflight_summary": "k21-preflight-results/2026-09-04-p640-p654-p656-p681-41products-k21/summary.json",
+    "require_preflight_ok": true,
+    "require_exact_route_counts": true,
+    "scope": "Write exactly the 41 unresolved products only; family-specific content; no guessed technical claims; no protected-field changes."
+  },
+  "image_finalizer_request_template": {
+    "summary_paths": [
+      "k21-direct-results/2026-09-04-p632-p639-p655-direct-image-targets.json",
+      "k21-fast-results/2026-09-04-p640-p654-p656-p681-41products-k21/summary.json"
+    ],
+    "priorities": [632,633,634,635,636,637,638,639,640,641,642,643,644,645,646,647,648,649,650,651,652,653,654,655,656,657,658,659,660,661,662,663,664,665,666,667,668,669,670,671,672,673,674,675,676,677,678,679,680,681]
+  },
+  "content_gates": {
+    "minimum_body_words": 791,
+    "minimum_short_words": 72,
+    "faq_details_exactly": 8,
+    "rtl": true,
+    "single_page_h1_from_product_title": true,
+    "no_internal_h1": true,
+    "human_persian": true
+  },
+  "protected_fields": ["title","slug/url","sku","regular_price","sale_price","stock_status","stock_quantity","publish_status","featured_media"],
+  "image_safety": {
+    "shared_attachment_140499": "Used by P650/P656/P657. Finalizer must clone before product-specific metadata; base finalizer already clones when global usage > 1.",
+    "shared_attachment_140408": "Used by P678/P679. Finalizer must clone before capacity-specific metadata; base finalizer already clones when global usage > 1.",
+    "alt_rule": "Describe only visible product/packaging. Never infer pressure, composition, dose, country, material or compatibility from the image."
+  },
+  "final_acceptance": {
+    "core_processed": 41,
+    "core_passed": 41,
+    "whole_batch_total": 50,
+    "image_finalized": 50,
+    "full_metadata_verified": 50,
+    "stable_alt_verified": 50,
+    "protected_fields_verified": 50,
+    "errors": []
+  }
+}
