@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   finalize:
-    runs-on: ubuntu-22.04
+    runs-on: macos-14
     timeout-minutes: 35
     strategy:
       fail-fast: false
@@ -41,7 +41,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          python3 -m py_compile tools/k21_image_metadata_finalizer.py tools/k21_image_metadata_finalizer_chunk.py
+          python3 -m py_compile tools/k21_image_metadata_finalizer.py tools/k21_image_metadata_finalizer_human.py tools/k21_image_metadata_finalizer_chunk.py
 
       - name: Validate exact 50 targets
         shell: bash
