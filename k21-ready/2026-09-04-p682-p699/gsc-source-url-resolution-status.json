@@ -1,0 +1,14 @@
+{
+  "source":"Google Search Console via Windsor.ai, sc-domain:keshavarz20.com",
+  "window":"last_90d including fresh data, checked 2026-09-04",
+  "query":"Exact page match for the 18 source-export URLs P682-P699",
+  "result_rows":0,
+  "interpretation":"Do NOT interpret zero exact rows as zero organic visibility. These URLs come from an older export and may redirect, have changed slugs, or consolidate into different canonicals. Search Console page dimensions must be joined only after live URL/canonical resolution.",
+  "required_before_future_write":[
+    "Resolve each source URL against live WordPress product/canonical",
+    "Confirm it is a published product and not a redirect to a different product",
+    "Use live title over legacy slug wording",
+    "Then query Search Console using the resolved canonical URL for the true baseline"
+  ],
+  "guard":"No GSC metric may be assigned to P682-P699 solely from a similar product name or guessed canonical URL."
+}
