@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 import sys
 
+# Importing the human layer patches the base finalizer with Persian-normalized
+# titles, optional priority filtering, and specialized neutral metadata for
+# hardware/spray products. The chunk wrapper then only splits the target list.
+import k21_image_metadata_finalizer_human  # noqa: F401
 import k21_image_metadata_finalizer as finalizer
 
 
