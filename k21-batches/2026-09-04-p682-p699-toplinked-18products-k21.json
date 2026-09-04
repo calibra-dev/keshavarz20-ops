@@ -1,0 +1,37 @@
+{
+  "items": [
+    {"priority":682,"url":"https://keshavarz20.com/product/ویتامین-لرد-1-لیتری/","source_issue":"supplemental_top_linked_product_extension","internal_links":4},
+    {"priority":683,"url":"https://keshavarz20.com/product/کود-ماهی-مایع-فیشر-ایکس-گرین-5-لیتری-fisher-xgreen/","source_issue":"supplemental_top_linked_product_extension","internal_links":4},
+    {"priority":684,"url":"https://keshavarz20.com/product/کود-آهن-ایکس-گرین-10-کیلویی/","source_issue":"supplemental_top_linked_product_extension","internal_links":4},
+    {"priority":685,"url":"https://keshavarz20.com/product/کود-سنتز-و-محرک-قندی-شوگر-پاور-ایکس-گرین-5-لیتری-sugar-power-xgreen/","source_issue":"supplemental_top_linked_product_extension","internal_links":4},
+    {"priority":686,"url":"https://keshavarz20.com/product/کود-مایع-اسیدآمینه-اکو-گرین-5-لیتری-ecogreen-lord/","source_issue":"supplemental_top_linked_product_extension","internal_links":4},
+    {"priority":687,"url":"https://keshavarz20.com/product/زائیدن-خربزه-در-پاییز-لرد-سبزگل-5-لیتری-wake-up-lord/","source_issue":"supplemental_top_linked_product_extension","internal_links":4},
+    {"priority":688,"url":"https://keshavarz20.com/product/کود-پودری-دو-منظوره-ان-پی-کی-و-کلات-بروی-ایکس-گرین-10-کیلویی/","source_issue":"supplemental_top_linked_product_extension","internal_links":4},
+    {"priority":689,"url":"https://keshavarz20.com/product/کود-مایع-پتاسیم-56-40-1-لیتری/","source_issue":"supplemental_top_linked_product_extension","internal_links":4},
+    {"priority":690,"url":"https://keshavarz20.com/product/کود-آلی-سینرژی-ایکس-گرین-20-لیتری/","source_issue":"supplemental_top_linked_product_extension","internal_links":4},
+    {"priority":691,"url":"https://keshavarz20.com/product/کود-پودری-هایپر-کلسیم-یزد-روی-ایکس-گرین-1-کیلویی/","source_issue":"supplemental_top_linked_product_extension","internal_links":4},
+    {"priority":692,"url":"https://keshavarz20.com/product/کود-ازته-لرد-آیرون-مکس-5-لیتری-iron-max-lord/","source_issue":"supplemental_top_linked_product_extension","internal_links":4},
+    {"priority":693,"url":"https://keshavarz20.com/product/کود-گرین-فول-ایکس-گرین-10-کیلویی/","source_issue":"supplemental_top_linked_product_extension","internal_links":4},
+    {"priority":694,"url":"https://keshavarz20.com/product/کود-پودری-ریشه-افزا-توسعه-دهنده-ریشه-ایکس-گرین-1-کیلویی-root-xgreen/","source_issue":"supplemental_top_linked_product_extension","internal_links":4},
+    {"priority":695,"url":"https://keshavarz20.com/product/کود-نیترات-پتاسیم-کود-مایع-پتاسیم-k55-1-لیتری/","source_issue":"supplemental_top_linked_product_extension","internal_links":4},
+    {"priority":696,"url":"https://keshavarz20.com/product/کود-سوپر-ارگانیک-ایکس-گرین-25-کیلویی/","source_issue":"supplemental_top_linked_product_extension","internal_links":3},
+    {"priority":697,"url":"https://keshavarz20.com/product/کود-محرک-رشد-کرمیز-ایکس-گرین-5-لیتری-karmix-xgreen/","source_issue":"supplemental_top_linked_product_extension","internal_links":3},
+    {"priority":698,"url":"https://keshavarz20.com/product/انرژی-بوستر-5-لیتری-ایکس-گرین/","source_issue":"supplemental_top_linked_product_extension","internal_links":3},
+    {"priority":699,"url":"https://keshavarz20.com/product/کود-پودری-کلسیم-پلاس-هیدروپونیک-10-کیلویی-calcium-plus-hydrophonic-x-gree/","source_issue":"supplemental_top_linked_product_extension","internal_links":3}
+  ],
+  "expected_routes": {
+    "count": 18,
+    "equipment": 0,
+    "agri_input": 18,
+    "pesticide_input": 0,
+    "plant_material": 0,
+    "spray_adjuvant": 0,
+    "nursery_equipment": 0,
+    "growing_media": 0,
+    "misc_equipment": 0,
+    "seed_input": 0,
+    "other": 0
+  },
+  "source": "keshavarz20.com-Top target pages-2026-09-02.xlsx; authoritative supplemental product rows outside Priority 1-630, continuing after P681",
+  "scope": "Final 18 authoritative supplemental product URLs after P681. No guessed URLs. Live WordPress product title and exact current product facts must outrank legacy slug wording. Preserve title, slug/url, SKU, price, stock, publish status and featured image. Route counts are source-level expectations and must be validated by fresh live preflight before any future write."
+}
