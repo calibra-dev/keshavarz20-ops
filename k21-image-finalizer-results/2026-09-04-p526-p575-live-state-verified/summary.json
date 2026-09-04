@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "batch": "2026-09-03-p526-p575-50products-k21",
+  "verification_mode": "authenticated-live-wordpress-rest",
+  "core_requested": 50,
+  "core_processed": 50,
+  "core_passed": 50,
+  "featured_media_mapped": 50,
+  "featured_image_title_ok": 50,
+  "featured_image_caption_ok": 50,
+  "featured_image_description_ok": 50,
+  "featured_image_alt_ok": 50,
+  "protected_fields_from_core_qa": {
+    "title_preserved": 50,
+    "url_preserved": 50,
+    "price_preserved": 50,
+    "stock_preserved": 50,
+    "status_preserved": 50
+  },
+  "public_http_200": 50,
+  "public_indexable": 50,
+  "public_canonical_ok": 50,
+  "faq_8": 50,
+  "internal_links_ok": 50,
+  "yoast_title_ok": 50,
+  "yoast_meta_ok": 50,
+  "focuskw_ok": 50,
+  "product_schema_detected": 47,
+  "product_schema_warning_priorities": [550,567,568],
+  "notes": [
+    "The historical core summary recorded extended media metadata before the later live media state. A fresh authenticated WordPress REST read now confirms non-empty title, caption, description and ALT for all 50 mapped featured attachments.",
+    "The GitHub image-finalizer retry itself failed before runner assignment and was not used as proof of media completion; this evidence is from the live WordPress state.",
+    "No price, Offer, rating, origin, dose, pressure or unsupported technical claim was fabricated to silence schema warnings."
+  ]
+}
