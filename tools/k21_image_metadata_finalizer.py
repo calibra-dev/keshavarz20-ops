@@ -25,7 +25,7 @@ def auth_header():
     return 'Basic '+base64.b64encode((USER+':'+PASS).encode()).decode()
 
 def req_json(url, method='GET', payload=None, auth=False, timeout=180):
-    data=None; headers={'User-Agent':'K20-K21-Image-Finalizer/1.3'}
+    data=None; headers={'User-Agent':'K20-K21-Image-Finalizer/1.4'}
     if payload is not None:
         data=json.dumps(payload,ensure_ascii=False).encode('utf-8')
         headers['Content-Type']='application/json; charset=utf-8'
@@ -50,7 +50,7 @@ def iri_to_uri(url):
 
 def download(url, timeout=180):
     safe_url=iri_to_uri(url)
-    r=urllib.request.Request(safe_url,headers={'User-Agent':'K20-K21-Image-Finalizer/1.3'})
+    r=urllib.request.Request(safe_url,headers={'User-Agent':'K20-K21-Image-Finalizer/1.4'})
     with urllib.request.urlopen(r,timeout=timeout) as h:
         data=h.read(12582913)
         if len(data)>12582912: raise RuntimeError('image exceeds 12 MiB')
@@ -102,14 +102,24 @@ def _image_context(title,categories=None):
         return 'nursery_equipment'
     if 'بذر' in t or 'بذر' in cats or bool(re.search(r'(^|[\s\-_/])seed([\s\-_/]|$)',t)):
         return 'seed'
-    pesticide_title=bool(re.search(r'(^|[\s_/])سم([\s_/]|$)',t.replace('-',' '))) or bool(re.search(r'(?:^|\s)(?:حشره|علف|قارچ|کنه)\s*کش(?:\s|$)',t.replace('-',' ')))
+    pesticide_title=(
+        'مانکوزب' in t or 'mancozeb' in t
+        or bool(re.search(r'(^|[\s_/])سم([\s_/]|$)',t.replace('-',' ')))
+        or bool(re.search(r'(?:^|\s)(?:حشره|علف|قارچ|کنه)\s*کش(?:\s|$)',t.replace('-',' ')))
+    )
     if pesticide_title or 'سم های کشاورزی' in cats or 'سموم' in cats:
         return 'pesticide'
+    growing_media=(
+        any(x in t for x in ('پرلیت','کوکوپیت','کوکو پیت','cocopeat','coco peat'))
+        or 'بستر کشت' in cats
+    )
+    if growing_media:
+        return 'growing_media'
     if 'نشاء' in cats or 'نشا' in cats:
         return 'plant_material'
     agri_tokens=(
       'کود','نهاده','ایکس گرین','xgreen','بلونا','bellona','شنژن','shenzhen','room','روم',
-      'هیومیک','آمینو','کلات','نیترات','فسفیت','پتاسیم','جلبک','ریز مغذی','ریزمغذی',
+      'هیومیک','آمینو','کلات','نیترات','فسفیت','فسفات','پتاسیم','جلبک','ریز مغذی','ریزمغذی',
       'میکرو','منیزیم','فروت ست','فروت‌ست','مگاهومات','بیوفارم','beau farm','گرومور','grow more',
       'فرتینوکس','صابون محلول پاشی'
     )
@@ -134,6 +144,12 @@ def image_copy(title,categories=None):
         description=(
           f'تصویر اصلی محصول {title} در کشاورز بیست. از تصویر برای شناسایی محصول و تطبیق اطلاعات قابل مشاهده روی برچسب استفاده کنید. '
           'ماده مؤثره، غلظت، فرمولاسیون، موارد مصرف مجاز، مقدار و زمان مصرف، محدودیت‌ها و وضعیت ثبت فقط وقتی قابل اتکا هستند که روی برچسب رسمی همان محصول یا منبع معتبر جاری تأیید شده باشند؛ از روی ظاهر تصویر نسخه مصرف ساخته نمی‌شود.'
+        )
+    elif context=='growing_media':
+        caption=f'تصویر اصلی {title} در کشاورز بیست؛ برای شناسایی نوع بستر، دانه‌بندی یا کیفیت درج‌شده و بسته‌بندی پیش از سفارش.'
+        description=(
+          f'تصویر اصلی محصول {title} در کشاورز بیست برای شناسایی بستر کشت و شکل عرضه. '
+          'نوع ماده، دانه‌بندی یا کیفیت و وزن یا تعداد بسته را با سفارش تطبیق دهید؛ pH، شوری، حجم نهایی، وضعیت شست‌وشو یا آماده‌سازی و سایر ویژگی‌های فنی فقط با داده معتبر همان محصول قطعی هستند.'
         )
     elif context=='plant_material':
         caption=f'تصویر اصلی {title} در کشاورز بیست؛ برای شناسایی گیاه، شکل عرضه و تطبیق وضعیت ظاهری پیش از سفارش.'
