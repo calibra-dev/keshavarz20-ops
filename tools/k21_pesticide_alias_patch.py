@@ -3,10 +3,11 @@ import re
 
 
 def install_patch(b):
-    """Route explicit pesticide-class titles lacking the word 'سم' to pesticide_input.
+    """Route explicit pesticide-class titles and known Mancozeb titles to pesticide_input.
 
     This runs after k21_specialty_input_patch. It does not infer crop, pest, dose,
-    registration or safety claims; it only recognizes explicit product-class words.
+    registration or safety claims. Mancozeb is recognized only as a pesticide/fungicide
+    identity; page copy still requires the actual product label for use directions.
     """
     original_infer = b.infer_profile
     original_facts = b.explicit_facts
@@ -18,6 +19,8 @@ def install_patch(b):
 
     def looks_pesticide_class(title):
         t = canon(title)
+        if 'مانکوزب' in t or 'mancozeb' in t:
+            return True
         return bool(re.search(r'(?:^|\s)(?:حشره|علف|قارچ|کنه)\s*کش(?:\s|$)', t))
 
     def infer_profile(title, categories=None):
