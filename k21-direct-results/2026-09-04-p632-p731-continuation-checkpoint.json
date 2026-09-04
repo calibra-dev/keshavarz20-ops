@@ -1,0 +1,73 @@
+{
+  "checkpoint": "2026-09-04-p632-p731-continuation-checkpoint",
+  "saved_at_local": "2026-09-04T23:25:00+03:30",
+  "site": "https://keshavarz20.com",
+  "brand": "کشاورز بیست",
+  "master_prompt": "prompts/keshavarz20-product-refresh-master-2026-09-04.md",
+  "current_batch_p632_p681": {
+    "authoritative_batch": "k21-batches/2026-09-04-p632-p681-toplinked-50products-k21.json",
+    "requested": 50,
+    "core_live_written_count": 9,
+    "core_live_written_priorities": [632, 633, 634, 635, 636, 637, 638, 639, 655],
+    "yoast_live_confirmed_count": 1,
+    "yoast_live_confirmed_priorities": [655],
+    "media_finalized_count": 0,
+    "remaining_core_count": 41,
+    "remaining_core_priorities": [640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652, 653, 654, 656, 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673, 674, 675, 676, 677, 678, 679, 680, 681],
+    "resume_batch": "k21-batches/2026-09-04-p640-p654-p656-p681-41products-k21.json",
+    "resume_preflight_request": "k21-resume-preflight-requests/2026-09-04-p640-p681-41products-master-prompt-preflight.json",
+    "resume_preflight_workflow": ".github/workflows/k21-resume-batch-preflight.yml",
+    "resume_write_workflow": ".github/workflows/k21-resume-product-refresh.yml",
+    "no_rerun_rule": "Never rerun core body for P632-P639 or P655. Repair or write only failed/unwritten priorities. Yoast and media may be finalized separately only after checking current live state.",
+    "shared_media_policy": "k21-media-guards/2026-09-04-p632-p681-shared-media-policy.json",
+    "shared_media": [
+      {"attachment_id": 140499, "priorities": [650, 656, 657]},
+      {"attachment_id": 140408, "priorities": [678, 679]}
+    ]
+  },
+  "next_batch_p682_p731": {
+    "status": "selected_saved_and_preflight_ready_not_live_written",
+    "batch": "k21-batches/2026-09-04-p682-p731-50products-k21.json",
+    "count": 50,
+    "priorities": "P682-P731",
+    "batch_commit": "1a3046ce8e945c2fbdb6168e2ac6137efcc28a5f",
+    "authoritative_p682_p699_source": "k21-batches/2026-09-04-p682-p699-toplinked-18products-k21.json",
+    "authoritative_correction": "The current GitHub P682-P699 batch is authoritative and overrides any stale P682-P699 list in older handoff summaries.",
+    "p700_p731_selection": {
+      "source": "Live Search Console product-page data, last 90 days including current day",
+      "dedupe_universe": "569 unique product URLs from Priority 1-630 workbook plus 69 unique product URLs from Top target pages = 638 used URLs through P699",
+      "normalization": "Percent-decode URL, normalize host, remove query/fragment, normalize trailing slash",
+      "selected_new_count": 32,
+      "tier_5_19_clicks": 2,
+      "tier_1_4_clicks": 21,
+      "tier_zero_click_top_impressions": 9,
+      "duplicate_with_used_universe": 0,
+      "route_policy": "Do not guess route counts. Resolve current WordPress title/categories in fresh live preflight and derive the route there."
+    },
+    "live_write_count": 0,
+    "yoast_live_confirmed_count": 0,
+    "media_finalized_count": 0
+  },
+  "execution_blockers_at_save": {
+    "wpvibe": "Rolling 24-hour fair-use cap is active; previously reported reset approximately 2026-09-05 04:46 UTC unless upgraded. Do not waste connector calls before reset unless the plan changes.",
+    "github_actions": "Recent resume preflight attempts failed before step 1 with no runner assigned (runner_id=0 / steps empty). New batch may be queued, but do not claim execution unless a run actually receives a runner and writes verified evidence.",
+    "local_wordpress_credentials": "Not present in the handoff or local environment; do not attempt to extract or fabricate credentials."
+  },
+  "completion_definition": {
+    "core": "Every requested product resolves uniquely and receives the intended human-written body/short description without changing protected commerce fields.",
+    "seo": "Yoast SEO title, meta description and focus keyphrase are written and verified when supported.",
+    "content_contract": "Exactly 8 FAQ/details, useful buyer-oriented content, conservative claims, relevant internal links, no invented facts.",
+    "media": "ALT/title/caption/description are truthful and shared attachments follow the shared-media policy.",
+    "technical": "Public HTTP, canonical/indexability and truthful Product/Offer schema are checked. Never invent reviews, aggregateRating, price or availability.",
+    "protected_fields": "Title, slug/URL, regular price, sale price, SKU, stock/status, publish status and featured media assignment remain unchanged unless explicit verified repair is required.",
+    "reporting": "Never report 50/50 complete until live write and final QA evidence actually prove it."
+  },
+  "resume_order": [
+    "1. Finish P640-P654 and P656-P681 only; preserve already completed P632-P639 and P655 core.",
+    "2. Finalize missing Yoast for P632-P681 after reading current live values.",
+    "3. Run final live QA and shared-media-safe finalizer for P632-P681.",
+    "4. Run fresh live preflight for P682-P731 using the saved master prompt and live WordPress titles/categories.",
+    "5. Write P682-P731, then Yoast/media/schema/HTTP/canonical QA, repairing only failures.",
+    "6. Only after verified completion, select the following batch."
+  ]
+}
