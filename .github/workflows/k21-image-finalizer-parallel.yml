@@ -1,0 +1,91 @@
+name: K21 Parallel Image Metadata Finalizer
+
+on:
+  push:
+    paths:
+      - 'k21-image-finalizer-parallel-requests/*.json'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  finalize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Resolve request
+        id: request
+        shell: bash
+        run: |
+          set -euo pipefail
+          req=''
+          if [[ '${{ github.event_name }}' == 'push' ]]; then
+            req=$(git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'k21-image-finalizer-parallel-requests/*.json' | tail -n 1 || true)
+          fi
+          if [[ -z "$req" ]]; then
+            req=$(find k21-image-finalizer-parallel-requests -maxdepth 1 -type f -name '*.json' | sort | tail -n 1)
+          fi
+          test -n "$req"
+          echo "request=$req" >> "$GITHUB_OUTPUT"
+
+      - name: Validate image finalizer
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m py_compile tools/k21_image_metadata_finalizer.py tools/k21_image_metadata_finalizer_chunk.py
+
+      - name: Validate exact 50 targets
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - '${{ steps.request.outputs.request }}' <<'PY'
+          import json,sys
+          req=json.load(open(sys.argv[1],encoding='utf-8'))
+          paths=req.get('summary_paths') or []
+          wanted={int(x) for x in (req.get('priorities') or [])}
+          rows=[]
+          for path in paths:
+              s=json.load(open(path,encoding='utf-8'))
+              rows.extend(s.get('products') or [])
+          by_priority={int(x['priority']):x for x in rows if isinstance(x,dict) and x.get('priority') is not None}
+          if len(wanted)!=50 or len(by_priority)!=50 or set(by_priority)!=wanted:
+              raise SystemExit(f'target mismatch wanted={len(wanted)} available={len(by_priority)}')
+          print('validated 50 image-finalizer targets')
+          PY
+
+      - name: Finalize image metadata chunk
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          out="k21-image-finalizer-parallel-results/${{ github.run_id }}/chunk-${{ matrix.chunk }}.json"
+          mkdir -p "$(dirname "$out")"
+          python3 - '${{ steps.request.outputs.request }}' '${{ matrix.chunk }}' "$out" <<'PY'
+          import json,subprocess,sys
+          req_path,chunk,out=sys.argv[1:4]
+          req=json.load(open(req_path,encoding='utf-8'))
+          paths=req.get('summary_paths') or []
+          cmd=[sys.executable,'tools/k21_image_metadata_finalizer_chunk.py',chunk,'5',out,*paths]
+          subprocess.check_call(cmd)
+          PY
+
+      - name: Upload finalizer chunk evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: k21-image-finalizer-chunk-${{ matrix.chunk }}-${{ github.run_id }}
+          path: k21-image-finalizer-parallel-results/${{ github.run_id }}/chunk-${{ matrix.chunk }}.json
+          if-no-files-found: warn
+          retention-days: 7
