@@ -7,6 +7,8 @@ import k21_pesticide_alias_patch as pesticide_alias_patch
 import k21_hardware_patch as hardware_patch
 import k21_plant_material_patch as plant_material_patch
 import k21_nursery_equipment_patch as nursery_equipment_patch
+import k21_growing_media_patch as growing_media_patch
+import k21_misc_equipment_patch as misc_equipment_patch
 import k21_spray_adjuvant_patch as spray_adjuvant_patch
 
 
@@ -99,6 +101,10 @@ def install_patch(b):
     hardware_patch.install_patch(b)
     plant_material_patch.install_patch(b)
     nursery_equipment_patch.install_patch(b)
+    # Growing-media must run after the broad nursery category route so titles
+    # such as cocopeat are not mistaken for live plant material.
+    growing_media_patch.install_patch(b)
+    misc_equipment_patch.install_patch(b)
 
     # Explicit "صابون محلول‌پاشی" evidence overrides legacy fertilizer/pesticide
     # category placement and gets a neutral adjuvant decision path.
