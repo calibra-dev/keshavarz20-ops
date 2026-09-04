@@ -1,0 +1,20 @@
+name: Actions Runner Diagnostic
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'actions-runner-diagnostic-trigger/*.json'
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Runner allocation probe
+        run: |
+          echo "runner-ok"
+          uname -a
