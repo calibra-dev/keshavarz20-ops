@@ -1,0 +1,33 @@
+{
+  "source": "Google Search Console via Windsor.ai, sc-domain:keshavarz20.com",
+  "window": "last_90d including fresh data, captured 2026-09-04",
+  "scope": "Baseline for the 9 direct-live products only. This is measurement evidence, not a claim that changes have already affected rankings.",
+  "products": [
+    {"priority":632,"clicks":20,"impressions":880,"ctr":0.0227,"position":6.3432},
+    {"priority":633,"clicks":7,"impressions":173,"ctr":0.0405,"position":12.1272},
+    {"priority":634,"clicks":1,"impressions":59,"ctr":0.0169,"position":6.7966},
+    {"priority":635,"clicks":10,"impressions":232,"ctr":0.0431,"position":4.5129},
+    {"priority":636,"clicks":12,"impressions":796,"ctr":0.0151,"position":3.9724},
+    {"priority":637,"clicks":28,"impressions":464,"ctr":0.0603,"position":4.7823},
+    {"priority":638,"clicks":3,"impressions":87,"ctr":0.0345,"position":4.8046},
+    {"priority":639,"clicks":11,"impressions":220,"ctr":0.05,"position":8.7409},
+    {"priority":655,"clicks":1,"impressions":24,"ctr":0.0417,"position":5.9167}
+  ],
+  "aggregate": {
+    "clicks":93,
+    "impressions":2935,
+    "weighted_ctr":0.0317,
+    "illustrative_clicks_at_4pct_ctr":117.4,
+    "illustrative_incremental_clicks_at_4pct_ctr":24.4,
+    "illustrative_clicks_at_5pct_ctr":146.8,
+    "illustrative_incremental_clicks_at_5pct_ctr":53.8,
+    "note":"CTR targets are scenario math only, not forecasts or guarantees."
+  },
+  "highest_ctr_opportunity_watchlist": [
+    {"priority":632,"reason":"880 impressions, avg position 6.34, CTR 2.27%"},
+    {"priority":636,"reason":"796 impressions, avg position 3.97, CTR 1.51%"},
+    {"priority":634,"reason":"59 impressions, avg position 6.80, CTR 1.69%"},
+    {"priority":638,"reason":"87 impressions, avg position 4.80, CTR 3.45%"}
+  ],
+  "measurement_rule": "Do not attribute ranking/CTR movement to this refresh until a post-change observation window is available. Compare page-level clicks, impressions, CTR and position against this baseline; inspect query mix before drawing causal conclusions."
+}
