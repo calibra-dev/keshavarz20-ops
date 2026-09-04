@@ -31,10 +31,22 @@ def _preflight_snapshot(batch):
         return None, None
     expected = batch.get('products') or []
     rows = data.get('products') or []
-    if not data.get('ok') or data.get('errors') or len(expected) != 50 or len(rows) != 50:
+    expected_count = len(expected)
+    if (
+        expected_count < 1
+        or not data.get('ok')
+        or data.get('errors')
+        or len(rows) != expected_count
+        or int(data.get('requested') or expected_count) != expected_count
+        or int(data.get('resolved') or len(rows)) != expected_count
+    ):
         return None, None
-    by_priority = {int(x['priority']): x for x in rows if isinstance(x, dict) and x.get('priority') is not None}
-    if len(by_priority) != 50:
+    by_priority = {
+        int(x['priority']): x
+        for x in rows
+        if isinstance(x, dict) and x.get('priority') is not None
+    }
+    if len(by_priority) != expected_count:
         return None, None
     resolved = []
     seen = set()
@@ -72,6 +84,7 @@ def _preflight_snapshot(batch):
         'snapshot_path': path,
         'snapshot_ok': True,
         'snapshot_rows': len(resolved),
+        'expected_rows': expected_count,
     }
 
 
@@ -130,9 +143,9 @@ def resolve_all(batch):
 def hydrate_selected_live(selected, resolved):
     """Re-check only this chunk's products live before any write.
 
-    The preflight snapshot supplies the 50-product relationship graph. Each of
-    the ten selected products is still fetched from the Store API immediately
-    before processing so URL/title/category/image state is fresh and protected
+    The preflight snapshot supplies the current batch relationship graph. Each
+    selected product is still fetched from the Store API immediately before
+    processing so URL/title/category/image state is fresh and protected
     commerce fields are later snapshotted again inside b.process().
     """
     by_id = {int(x['id']): x for x in resolved}
@@ -196,8 +209,9 @@ def main():
         time.sleep(0.15)
 
     summary = {
-        'ok': len(errors) == 0 and all(x.get('validation_passed') for x in results),
+        'ok': len(errors) == 0 and len(results) == len(selected) and all(x.get('validation_passed') for x in results),
         'batch': os.path.basename(batch_path),
+        'batch_requested': len(products),
         'chunk_index': chunk_index,
         'chunk_count': chunk_count,
         'requested_in_chunk': len(selected),
