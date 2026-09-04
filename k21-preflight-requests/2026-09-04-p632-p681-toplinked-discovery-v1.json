@@ -1,0 +1,6 @@
+{
+  "batch_path": "k21-batches/2026-09-04-p632-p681-toplinked-50products-k21.json",
+  "mode": "fresh-live-read-only",
+  "require_zero_errors": true,
+  "scope": "Resolve exactly 50 unique live products, discover route counts, validate specialty routing and dry-render contracts before any write."
+}
