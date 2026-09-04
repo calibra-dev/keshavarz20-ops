@@ -18,7 +18,7 @@ def install_patch(b):
 
     def kind(title):
         t = canon(title)
-        if 'واشر سوراخدار' in t or re.search(r'(?:^|\s)واشر\s*[0-9۰-۹]', t):
+        if 'واشر' in t:
             return 'washer'
         if 'پیچ و مهره' in t:
             return 'fastener'
