@@ -1,33 +1,9 @@
 {
-  "ok": false,
+  "ok": true,
   "batch": "2026-09-04-p576-p624-plus-toplinked-50products-k21.json",
   "requested": 50,
   "resolved": 50,
-  "errors": [
-    {
-      "priority": 606,
-      "id": 140155,
-      "type": "misc_equipment_route_mismatch",
-      "title": "واشر فلنج سوراخدار 8″ اینچ",
-      "family": "",
-      "categories": [
-        "انواع واشر",
-        "تجهیزات و لوازم کشاورزی",
-        "لوازم جانبی"
-      ]
-    },
-    {
-      "priority": 607,
-      "id": 142485,
-      "type": "misc_equipment_route_mismatch",
-      "title": "واشر بست ابتدایی ۱۶ میلی‌متر آبیاری قطره‌ای",
-      "family": "",
-      "categories": [
-        "آبیاری قطره‌ای",
-        "لوازم آبیاری"
-      ]
-    }
-  ],
+  "errors": [],
   "warnings": [
     {
       "priority": 597,
@@ -59,9 +35,20 @@
     "growing_media": 2,
     "other": 0
   },
-  "expected_routes": {},
+  "expected_routes": {
+    "equipment": 35,
+    "agri_input": 2,
+    "seed_input": 0,
+    "pesticide_input": 1,
+    "plant_material": 10,
+    "spray_adjuvant": 0,
+    "growing_media": 2,
+    "other": 0
+  },
   "route_counts_match": true,
-  "specialty_route_guard_ok": false,
+  "dry_render_ok": true,
+  "dry_render_checked": 50,
+  "specialty_route_guard_ok": true,
   "duplicate_product_ids": [],
   "products": [
     {
@@ -82,6 +69,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1374,
+        "short_word_count": 119,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 67,
+        "meta_len": 156,
+        "focus_len": 48
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -112,6 +109,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1373,
+        "short_word_count": 119,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 67,
+        "meta_len": 156,
+        "focus_len": 48
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -142,6 +149,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1373,
+        "short_word_count": 119,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 68,
+        "meta_len": 156,
+        "focus_len": 49
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -172,6 +189,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1374,
+        "short_word_count": 119,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 68,
+        "meta_len": 156,
+        "focus_len": 49
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -202,6 +229,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1373,
+        "short_word_count": 119,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 68,
+        "meta_len": 156,
+        "focus_len": 49
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -231,6 +268,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 940,
+        "short_word_count": 75,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 57,
+        "meta_len": 135,
+        "focus_len": 7
+      },
       "evidence": {
         "equipment_like": false,
         "agri_like": false,
@@ -261,6 +308,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1316,
+        "short_word_count": 106,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 65,
+        "meta_len": 155,
+        "focus_len": 46
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -291,6 +348,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1316,
+        "short_word_count": 106,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 65,
+        "meta_len": 155,
+        "focus_len": 46
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -322,6 +389,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1326,
+        "short_word_count": 104,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 60,
+        "meta_len": 155,
+        "focus_len": 41
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -351,6 +428,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 940,
+        "short_word_count": 75,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 53,
+        "meta_len": 131,
+        "focus_len": 3
+      },
       "evidence": {
         "equipment_like": false,
         "agri_like": false,
@@ -380,6 +467,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 940,
+        "short_word_count": 75,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 55,
+        "meta_len": 133,
+        "focus_len": 5
+      },
       "evidence": {
         "equipment_like": false,
         "agri_like": false,
@@ -414,6 +511,16 @@
         "percent": "80 درصد"
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1257,
+        "short_word_count": 95,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 0,
+        "seo_title_len": 73,
+        "meta_len": 156,
+        "focus_len": 27
+      },
       "evidence": {
         "equipment_like": false,
         "agri_like": false,
@@ -450,6 +557,16 @@
         "features": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1044,
+        "short_word_count": 102,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 2,
+        "seo_title_len": 76,
+        "meta_len": 166,
+        "focus_len": 29
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -486,6 +603,16 @@
         "features": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1039,
+        "short_word_count": 101,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 2,
+        "seo_title_len": 70,
+        "meta_len": 160,
+        "focus_len": 23
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -521,6 +648,16 @@
         "features": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1057,
+        "short_word_count": 116,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 2,
+        "seo_title_len": 112,
+        "meta_len": 168,
+        "focus_len": 98
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -552,6 +689,16 @@
         "material": "پلیمری"
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1348,
+        "short_word_count": 113,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 37,
+        "meta_len": 143,
+        "focus_len": 18
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -582,6 +729,16 @@
         "material": "پلیمری"
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1361,
+        "short_word_count": 116,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 49,
+        "meta_len": 155,
+        "focus_len": 30
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -613,6 +770,16 @@
         "material": "پلیمری"
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1348,
+        "short_word_count": 113,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 37,
+        "meta_len": 143,
+        "focus_len": 18
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -643,6 +810,16 @@
         "material": "پلیمری"
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1349,
+        "short_word_count": 114,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 45,
+        "meta_len": 151,
+        "focus_len": 26
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -673,6 +850,16 @@
         "material": "پلیمری"
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1349,
+        "short_word_count": 114,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 45,
+        "meta_len": 151,
+        "focus_len": 26
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -704,6 +891,16 @@
         "material": "پلیمری"
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1349,
+        "short_word_count": 113,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 37,
+        "meta_len": 143,
+        "focus_len": 18
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -734,6 +931,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1454,
+        "short_word_count": 92,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 1,
+        "seo_title_len": 49,
+        "meta_len": 156,
+        "focus_len": 30
+      },
       "evidence": {
         "equipment_like": false,
         "agri_like": false,
@@ -764,6 +971,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1308,
+        "short_word_count": 104,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 53,
+        "meta_len": 156,
+        "focus_len": 34
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -794,6 +1011,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1308,
+        "short_word_count": 104,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 53,
+        "meta_len": 156,
+        "focus_len": 34
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -824,6 +1051,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1313,
+        "short_word_count": 105,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 55,
+        "meta_len": 156,
+        "focus_len": 36
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -856,6 +1093,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1511,
+        "short_word_count": 102,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 1,
+        "seo_title_len": 68,
+        "meta_len": 156,
+        "focus_len": 75
+      },
       "evidence": {
         "equipment_like": false,
         "agri_like": true,
@@ -886,6 +1133,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1239,
+        "short_word_count": 82,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 63,
+        "meta_len": 112,
+        "focus_len": 21
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -916,6 +1173,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1234,
+        "short_word_count": 81,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 58,
+        "meta_len": 107,
+        "focus_len": 16
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -946,6 +1213,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1234,
+        "short_word_count": 81,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 58,
+        "meta_len": 107,
+        "focus_len": 16
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -976,6 +1253,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1234,
+        "short_word_count": 81,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 58,
+        "meta_len": 107,
+        "focus_len": 16
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -998,14 +1285,24 @@
         "تجهیزات و لوازم کشاورزی",
         "لوازم جانبی"
       ],
-      "family": "",
-      "profile": "تجهیز آبیاری و آب",
+      "family": "misc_equipment",
+      "profile": "واشر و قطعه آب‌بندی",
       "facts": {
         "sizes": "8",
         "brand": "ورا",
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1239,
+        "short_word_count": 83,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 68,
+        "meta_len": 117,
+        "focus_len": 26
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -1027,14 +1324,24 @@
         "آبیاری قطره‌ای",
         "لوازم آبیاری"
       ],
-      "family": "",
-      "profile": "اتصال ابتدای خط",
+      "family": "misc_equipment",
+      "profile": "واشر و قطعه آب‌بندی",
       "facts": {
         "sizes": "۱۶ میلی‌متر",
         "brand": "",
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1243,
+        "short_word_count": 87,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 62,
+        "meta_len": 134,
+        "focus_len": 43
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -1065,6 +1372,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1259,
+        "short_word_count": 84,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 57,
+        "meta_len": 106,
+        "focus_len": 15
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -1096,6 +1413,16 @@
         "material": "پرلیت"
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1431,
+        "short_word_count": 96,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 57,
+        "meta_len": 147,
+        "focus_len": 38
+      },
       "evidence": {
         "equipment_like": false,
         "agri_like": false,
@@ -1125,6 +1452,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1254,
+        "short_word_count": 84,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 59,
+        "meta_len": 108,
+        "focus_len": 17
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -1154,6 +1491,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1252,
+        "short_word_count": 84,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 58,
+        "meta_len": 107,
+        "focus_len": 16
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -1183,6 +1530,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1250,
+        "short_word_count": 84,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 58,
+        "meta_len": 107,
+        "focus_len": 16
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -1212,6 +1569,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 943,
+        "short_word_count": 76,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 57,
+        "meta_len": 135,
+        "focus_len": 7
+      },
       "evidence": {
         "equipment_like": false,
         "agri_like": false,
@@ -1243,6 +1610,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1361,
+        "short_word_count": 116,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 45,
+        "meta_len": 151,
+        "focus_len": 26
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -1272,6 +1649,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1347,
+        "short_word_count": 116,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 53,
+        "meta_len": 156,
+        "focus_len": 34
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -1301,6 +1688,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 943,
+        "short_word_count": 76,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 62,
+        "meta_len": 140,
+        "focus_len": 12
+      },
       "evidence": {
         "equipment_like": false,
         "agri_like": false,
@@ -1330,6 +1727,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 942,
+        "short_word_count": 75,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 53,
+        "meta_len": 131,
+        "focus_len": 3
+      },
       "evidence": {
         "equipment_like": false,
         "agri_like": false,
@@ -1359,6 +1766,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 943,
+        "short_word_count": 76,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 60,
+        "meta_len": 138,
+        "focus_len": 10
+      },
       "evidence": {
         "equipment_like": false,
         "agri_like": false,
@@ -1388,6 +1805,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 943,
+        "short_word_count": 76,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 60,
+        "meta_len": 138,
+        "focus_len": 10
+      },
       "evidence": {
         "equipment_like": false,
         "agri_like": false,
@@ -1417,6 +1844,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 943,
+        "short_word_count": 76,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 56,
+        "meta_len": 134,
+        "focus_len": 6
+      },
       "evidence": {
         "equipment_like": false,
         "agri_like": false,
@@ -1446,6 +1883,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 943,
+        "short_word_count": 76,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 56,
+        "meta_len": 134,
+        "focus_len": 6
+      },
       "evidence": {
         "equipment_like": false,
         "agri_like": false,
@@ -1478,6 +1925,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1310,
+        "short_word_count": 101,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 47,
+        "meta_len": 153,
+        "focus_len": 28
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -1510,6 +1967,16 @@
         "material": "کوکوپیت"
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1434,
+        "short_word_count": 99,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 90,
+        "meta_len": 162,
+        "focus_len": 71
+      },
       "evidence": {
         "equipment_like": false,
         "agri_like": false,
@@ -1541,6 +2008,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1244,
+        "short_word_count": 79,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 62,
+        "meta_len": 111,
+        "focus_len": 20
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
@@ -1571,6 +2048,16 @@
         "material": ""
       },
       "resolver_source": "audit",
+      "dry_render": {
+        "body_word_count": 1312,
+        "short_word_count": 105,
+        "faq_count": 8,
+        "details_count": 8,
+        "related_count": 4,
+        "seo_title_len": 59,
+        "meta_len": 156,
+        "focus_len": 40
+      },
       "evidence": {
         "equipment_like": true,
         "agri_like": false,
