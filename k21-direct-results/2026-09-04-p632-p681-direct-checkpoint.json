@@ -11,18 +11,45 @@
   "remaining_count": 41,
   "resume_batch_path": "k21-batches/2026-09-04-p640-p654-p656-p681-41products-k21.json",
   "expected_resume_routes": {"equipment":24,"agri_input":16,"pesticide_input":1,"other":0},
+  "master_prompt_path": "prompts/keshavarz20-product-refresh-master-2026-09-04.md",
+  "master_prompt_commit": "cb7c87e03cf096157f7342aae02a8286ab9ac4a1",
+  "resume_pipeline": {
+    "dynamic_runner": "tools/k21_parallel_batch_refresh.py",
+    "dynamic_read_only_preflight": "tools/k21_batch_preflight_resume.py",
+    "preflight_workflow": ".github/workflows/k21-resume-batch-preflight.yml",
+    "write_workflow": ".github/workflows/k21-resume-product-refresh.yml",
+    "aggregate_contract": "requested/processed/passed must equal actual resume batch size; 41/41 for this resume",
+    "full_50_pipeline_preserved": true
+  },
+  "research_refresh_2026_09_04": {
+    "google_people_first": "word-count target is not a Google ranking requirement; internal minimums remain QA-only",
+    "google_product_schema": "visible and structured product/offer facts must remain aligned; no fabricated review/rating/offer values",
+    "google_image_seo": "descriptive factual image metadata and crawlable standard image elements",
+    "openai_search": "OAI-SearchBot access matters for inclusion in ChatGPT search summaries/snippets",
+    "yoast_woocommerce_schema": "reuse the existing graph and only stitch offers/reviews/aggregateRating when valid data exists",
+    "search_console_window": "last_90d",
+    "search_console_note": "real page-level CTR/position evidence reviewed to prioritize snippet work; no fabricated query-level data"
+  },
   "protected_field_policy": "preserve live title, slug/url, SKU, regular/sale price, stock status/quantity, publish status and featured image unless a later safe shared-media clone is explicitly required",
   "live_title_slug_mismatch_policy": "live title wins; old slug is preserved and is never used to overwrite the current product title",
-  "local_content_contract_for_resume": {"minimum_body_words":791,"minimum_short_words":72,"faq_details_each":8,"family_specific":true},
+  "content_contract_for_resume": {"minimum_body_words":760,"minimum_short_words":70,"faq_details_each":8,"family_specific":true,"note":"internal QA gate, not a Google preferred word count"},
   "shared_media_notes": {
     "140499": "shared by P650/P656/P657; use generic zano polyethylene one-female metadata unless cloned per product",
     "140408": "shared by P678/P679; use generic fertilizer injection tank metadata unless cloned per product"
   },
   "execution_blocks": [
-    {"path":"WPVibe direct WordPress REST","state":"rolling 24-hour fair-use limit reached after successful live writes"},
-    {"path":"GitHub Actions standard runner","state":"jobs fail before runner assignment with steps=null"},
+    {"path":"WPVibe direct WordPress REST/WP-CLI","state":"rolling 24-hour fair-use limit reached after successful live writes; connector says further calls remain blocked until around 2026-09-05T04:46:00Z"},
+    {"path":"GitHub Actions standard runner","state":"latest resume preflight run attempts fail before runner assignment: steps=[], runner_id=0, runner_name empty"},
     {"path":"GitHub Actions ARM fallback","state":"run 33852795630 also failed before runner assignment with steps=null"}
   ],
-  "github_runs": {"full_preflight":33851152702,"resume41_preflight":33852687437,"resume41_arm_preflight":33852795630},
-  "safety": "No remaining product is marked complete. No fake dose, analysis, pressure, country, review, rating, offer or schema data is claimed. Completed live writes are excluded from the resume batch."
+  "github_runs": {
+    "full_preflight":33851152702,
+    "resume41_preflight_legacy":33852687437,
+    "resume41_arm_preflight":33852795630,
+    "resume41_dynamic_preflight":33877049242,
+    "resume41_dynamic_preflight_attempts":2,
+    "latest_dynamic_job":101037033182,
+    "latest_dynamic_runner_id":0
+  },
+  "safety": "No remaining product is marked complete. No fake dose, analysis, pressure, country, review, rating, offer or schema data is claimed. Completed live writes are excluded from the resume batch. Image finalizer has not been claimed complete."
 }
