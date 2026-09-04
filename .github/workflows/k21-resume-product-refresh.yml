@@ -1,0 +1,231 @@
+name: K21 Resume Parallel Product Refresh
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'k21-resume-fast-requests/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-product-resume
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0, 1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Resolve resume request
+        id: request
+        shell: bash
+        run: |
+          set -euo pipefail
+          req=$(git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'k21-resume-fast-requests/*.json' | tail -n 1 || true)
+          if [[ -z "$req" ]]; then
+            req=$(find k21-resume-fast-requests -maxdepth 1 -type f -name '*.json' | sort | tail -n 1)
+          fi
+          test -n "$req"
+          batch=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1],encoding="utf-8"))["batch_path"])' "$req")
+          test -f "$batch"
+          name=$(basename "$batch" .json)
+          echo "request=$req" >> "$GITHUB_OUTPUT"
+          echo "batch=$batch" >> "$GITHUB_OUTPUT"
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+
+      - name: Validate resume runner
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m py_compile \
+            tools/k21_parallel_batch_refresh.py \
+            tools/k21_agri_input_patch.py \
+            tools/k21_agri_input_patch_v2.py \
+            tools/k21_specialty_input_patch.py \
+            tools/k21_pesticide_alias_patch.py \
+            tools/k21_hardware_patch.py \
+            tools/k21_plant_material_patch.py \
+            tools/k21_nursery_equipment_patch.py \
+            tools/k21_growing_media_patch.py \
+            tools/k21_misc_equipment_patch.py \
+            tools/k21_spray_adjuvant_patch.py \
+            tools/priority72_121_refresh_builder.py \
+            tools/resolve_priority_product_catalog.py
+
+      - name: Enforce successful matching preflight
+        shell: bash
+        run: |
+          set -euo pipefail
+          summary="k21-preflight-results/${{ steps.request.outputs.name }}/summary.json"
+          test -f "$summary"
+          python3 - '${{ steps.request.outputs.batch }}' "$summary" <<'PY'
+          import json,sys
+          batch=json.load(open(sys.argv[1],encoding='utf-8'))
+          s=json.load(open(sys.argv[2],encoding='utf-8'))
+          expected=batch.get('products') or []
+          n=len(expected)
+          assert n>0, 'empty batch'
+          assert s.get('ok') is True, 'preflight not ok'
+          assert not (s.get('errors') or []), 'preflight has errors'
+          assert int(s.get('requested') or -1)==n, 'preflight requested mismatch'
+          assert int(s.get('resolved') or -1)==n, 'preflight resolved mismatch'
+          assert len(s.get('products') or [])==n, 'preflight product snapshot mismatch'
+          assert s.get('route_counts_match') is True, 'route counts mismatch'
+          assert s.get('dry_render_ok') is True, 'dry render failed'
+          assert s.get('specialty_route_guard_ok') is True, 'specialty route guard failed'
+          print(json.dumps({'ok':True,'requested':n,'route_counts':s.get('route_counts')},ensure_ascii=False))
+          PY
+
+      - name: Refresh resume chunk and run live QA
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          K20_AUDIT: catalog-audit-results/2026-09-02-full-published-products-fast.json
+        run: |
+          set -euo pipefail
+          out="k21-fast-results/${{ steps.request.outputs.name }}/chunk-${{ matrix.chunk }}"
+          rm -rf "$out" && mkdir -p "$out"
+          python3 tools/k21_parallel_batch_refresh.py '${{ steps.request.outputs.batch }}' "$out" '${{ matrix.chunk }}' 5
+
+      - name: Upload resume chunk evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: k21-resume-chunk-${{ matrix.chunk }}-${{ github.run_id }}
+          path: k21-fast-results/${{ steps.request.outputs.name }}/chunk-${{ matrix.chunk }}/
+          if-no-files-found: warn
+          retention-days: 7
+
+  aggregate:
+    if: always()
+    needs: refresh
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Resolve resume request
+        id: request
+        shell: bash
+        run: |
+          set -euo pipefail
+          req=$(git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'k21-resume-fast-requests/*.json' | tail -n 1 || true)
+          if [[ -z "$req" ]]; then
+            req=$(find k21-resume-fast-requests -maxdepth 1 -type f -name '*.json' | sort | tail -n 1)
+          fi
+          batch=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1],encoding="utf-8"))["batch_path"])' "$req")
+          name=$(basename "$batch" .json)
+          echo "batch=$batch" >> "$GITHUB_OUTPUT"
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+
+      - name: Download resume chunk evidence
+        uses: actions/download-artifact@v4
+        with:
+          pattern: k21-resume-chunk-*-${{ github.run_id }}
+          path: /tmp/k21-resume-chunks
+
+      - name: Build requested-product health summary
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="k21-fast-results/${{ steps.request.outputs.name }}"
+          rm -rf "$out" && mkdir -p "$out"
+          python3 - '${{ steps.request.outputs.batch }}' /tmp/k21-resume-chunks "$out" <<'PY'
+          import glob,json,os,re,shutil,sys
+          batch_path,root,out=sys.argv[1:4]
+          expected=json.load(open(batch_path,encoding='utf-8')).get('products',[])
+          expected_count=len(expected)
+          expected_priorities={int(x['priority']) for x in expected}
+          product_files=[]; chunk_summaries=[]
+          for path in glob.glob(root+'/**/*.json',recursive=True):
+              base=os.path.basename(path)
+              if base=='chunk-summary.json':
+                  try: chunk_summaries.append(json.load(open(path,encoding='utf-8')))
+                  except Exception: pass
+              elif re.fullmatch(r'\d+-\d+\.json',base):
+                  product_files.append(path)
+          products=[]; seen=set()
+          for path in product_files:
+              d=json.load(open(path,encoding='utf-8'))
+              p=int(d['priority'])
+              if p in seen: continue
+              seen.add(p); products.append(d)
+              shutil.copy2(path,os.path.join(out,os.path.basename(path)))
+          products.sort(key=lambda x:int(x['priority']))
+          errors=[]
+          for s in chunk_summaries:
+              errors.extend(s.get('errors') or [])
+          missing=sorted(expected_priorities-seen)
+          unexpected=sorted(seen-expected_priorities)
+          passed=sum(1 for x in products if x.get('validation_passed'))
+          summary={
+            'ok': expected_count>0 and len(products)==expected_count and passed==expected_count and not errors and not missing and not unexpected,
+            'batch':os.path.basename(batch_path),
+            'requested':expected_count,'processed':len(products),'passed':passed,
+            'errors':errors,'missing_priorities':missing,'unexpected_priorities':unexpected,
+            'image_alt_ok':sum(1 for x in products if x.get('media',{}).get('ok')),
+            'extended_media_metadata_ok':sum(1 for x in products if x.get('media',{}).get('extended') and x.get('media',{}).get('ok')),
+            'public_http_200':sum(1 for x in products if x.get('public_health',{}).get('http_200')),
+            'public_indexable':sum(1 for x in products if x.get('public_health',{}).get('indexable_meta')),
+            'public_canonical_ok':sum(1 for x in products if x.get('public_health',{}).get('canonical_ok')),
+            'product_schema_detected':sum(1 for x in products if x.get('public_health',{}).get('product_schema')),
+            'title_preserved':sum(1 for x in products if x.get('checks',{}).get('title_preserved')),
+            'url_preserved':sum(1 for x in products if x.get('checks',{}).get('url_preserved')),
+            'price_preserved':sum(1 for x in products if x.get('checks',{}).get('price_preserved')),
+            'stock_preserved':sum(1 for x in products if x.get('checks',{}).get('stock_preserved')),
+            'status_preserved':sum(1 for x in products if x.get('checks',{}).get('status_preserved')),
+            'faq_8':sum(1 for x in products if x.get('checks',{}).get('faq_8')),
+            'internal_links_ok':sum(1 for x in products if x.get('checks',{}).get('internal_links')),
+            'yoast_title_ok':sum(1 for x in products if x.get('checks',{}).get('yoast_title')),
+            'yoast_meta_ok':sum(1 for x in products if x.get('checks',{}).get('yoast_meta')),
+            'focuskw_ok':sum(1 for x in products if x.get('checks',{}).get('focuskw')),
+            'warnings':{str(x['priority']):x.get('warnings',[]) for x in products if x.get('warnings')},
+            'products':products,
+          }
+          json.dump(summary,open(os.path.join(out,'summary.json'),'w',encoding='utf-8'),ensure_ascii=False,indent=2)
+          print(json.dumps({k:v for k,v in summary.items() if k not in ('products','warnings')},ensure_ascii=False,indent=2))
+          PY
+
+      - name: Commit resume health evidence
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$(git status --porcelain -- k21-fast-results/)" ]]; then exit 0; fi
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add k21-fast-results/
+          git commit -m 'seo: record K21 resume product refresh health evidence'
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            if git rebase origin/main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort >/dev/null 2>&1 || true
+            sleep $((attempt*2))
+          done
+          exit 1
+
+      - name: Enforce all requested products pass
+        shell: bash
+        run: |
+          set -euo pipefail
+          summary="k21-fast-results/${{ steps.request.outputs.name }}/summary.json"
+          python3 - "$summary" <<'PY'
+          import json,sys
+          s=json.load(open(sys.argv[1],encoding='utf-8'))
+          print(json.dumps({k:v for k,v in s.items() if k not in ('products','warnings')},ensure_ascii=False,indent=2))
+          if not s.get('ok'): raise SystemExit(3)
+          PY
