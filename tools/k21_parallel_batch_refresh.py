@@ -10,12 +10,18 @@ from pathlib import Path
 import priority72_121_refresh_builder as b
 import resolve_priority_product_catalog as r
 import k21_agri_input_patch_v2 as agri_patch
+import k21_search_console_seo_patch as seo_patch
 
 # Keep the proven equipment builder unchanged while installing a dedicated
 # agronomic-input content path for fertilizer / plant-nutrition products.
 agri_patch.install_patch(b)
 
 AUDIT = os.environ.get('K20_AUDIT', 'catalog-audit-results/2026-09-02-full-published-products-fast.json')
+
+
+def _configure_seo(batch):
+    """Load optional batch-scoped Search Console SEO overrides safely."""
+    return seo_patch.install_for_batch(b, batch)
 
 
 def _preflight_snapshot(batch):
@@ -79,12 +85,14 @@ def _preflight_snapshot(batch):
             'facts': b.explicit_facts(title),
             'resolver_source': 'preflight-snapshot',
         })
+    seo_diag = _configure_seo(batch)
     return resolved, {
         'resolver_mode': 'preflight-snapshot',
         'snapshot_path': path,
         'snapshot_ok': True,
         'snapshot_rows': len(resolved),
         'expected_rows': expected_count,
+        'seo_overrides': seo_diag,
     }
 
 
@@ -130,6 +138,7 @@ def _audit_live_resolve(batch):
     if len({x['id'] for x in resolved}) != len(resolved):
         raise RuntimeError('resolved IDs are not unique')
     diag['resolver_mode'] = 'audit-live'
+    diag['seo_overrides'] = _configure_seo(batch)
     return resolved, diag
 
 
@@ -221,6 +230,9 @@ def main():
         'image_alt_ok': sum(1 for x in results if x.get('media', {}).get('ok')),
         'extended_media_metadata_ok': sum(1 for x in results if x.get('media', {}).get('extended') and x.get('media', {}).get('ok')),
         'product_schema_detected': sum(1 for x in results if x.get('public_health', {}).get('product_schema')),
+        'seo_overrides_applied': sorted(
+            int(item['priority']) for item in selected if item.get('_seo_override_applied')
+        ),
         'resolver_diagnostics': diag,
         'priorities': [x['priority'] for x in selected],
     }
