@@ -68,6 +68,44 @@ def nursery_like(categories):
     return 'نشاء' in cats or 'نشا' in cats
 
 
+def dry_render_contract(item, resolved):
+    """Render content and SEO in memory only; never call apply/write endpoints."""
+    problems = []
+    metrics = {}
+    try:
+        rendered = runner.b.render_product(item, resolved)
+        if not isinstance(rendered, tuple) or len(rendered) != 4:
+            return [{'type': 'render_contract_invalid', 'detail': f'expected 4-tuple, got {type(rendered).__name__}/{len(rendered) if isinstance(rendered, tuple) else "n/a"}'}], metrics
+        body, short, related, faqs = rendered
+        body_words = runner.b.word_count(body)
+        short_words = runner.b.word_count(short)
+        metrics.update({
+            'body_word_count': body_words,
+            'short_word_count': short_words,
+            'faq_count': len(faqs) if isinstance(faqs, list) else -1,
+            'details_count': str(body).count('<details'),
+            'related_count': len(related) if isinstance(related, list) else -1,
+        })
+        if body_words < 760 or short_words < 70:
+            problems.append({'type': 'render_content_too_short', 'body_words': body_words, 'short_words': short_words})
+        if not isinstance(faqs, list) or len(faqs) != 8 or str(body).count('<details') != 8:
+            problems.append({'type': 'render_faq_contract_invalid', 'faq_count': metrics['faq_count'], 'details_count': metrics['details_count']})
+        visible = runner.b.strip_tags(str(body) + ' ' + str(short))
+        hits = [token for token in runner.b.FORBIDDEN if token and token in visible]
+        if hits:
+            problems.append({'type': 'render_forbidden_phrase', 'hits': hits})
+        seo = runner.b.seo_fields(item)
+        if not isinstance(seo, tuple) or len(seo) != 3 or not all(runner.b.norm(x) for x in seo):
+            problems.append({'type': 'seo_contract_invalid'})
+        else:
+            metrics['seo_title_len'] = len(str(seo[0]))
+            metrics['meta_len'] = len(str(seo[1]))
+            metrics['focus_len'] = len(str(seo[2]))
+    except Exception as exc:
+        problems.append({'type': 'render_exception', 'detail': str(exc)})
+    return problems, metrics
+
+
 def main():
     if len(sys.argv) != 3:
         raise SystemExit('usage: k21_batch_preflight.py batch.json out.json')
@@ -142,10 +180,18 @@ def main():
         if not recognized:
             warnings.append({'priority': item['priority'], 'id': item['id'], 'type': 'classification_relies_on_live_category_or_generic_title', 'title': title, 'family': family, 'categories': categories})
 
+        render_problems, render_metrics = dry_render_contract(item, resolved)
+        for problem in render_problems:
+            errors.append({
+                'priority': item['priority'], 'id': item['id'], 'title': title,
+                'family': family, 'categories': categories, **problem
+            })
+
         rows.append({
             'priority': item['priority'], 'id': item['id'], 'url': item['url'], 'title': title,
             'categories': categories, 'family': family, 'profile': (item.get('profile') or {}).get('label'),
             'facts': item.get('facts') or {}, 'resolver_source': item.get('resolver_source'),
+            'dry_render': render_metrics,
             'evidence': {
                 'equipment_like': equipment_like, 'agri_like': agri_like, 'seed_like': is_seed,
                 'pesticide_like': is_pesticide, 'spray_adjuvant_like': is_spray_adjuvant,
@@ -167,11 +213,14 @@ def main():
             route_counts_match = False
             errors.append({'type': 'expected_route_counts_mismatch', 'expected': normalized_expected, 'actual': actual})
 
+    render_error_types = {'render_contract_invalid', 'render_content_too_short', 'render_faq_contract_invalid', 'render_forbidden_phrase', 'seo_contract_invalid', 'render_exception'}
     result = {
         'ok': not errors and len(resolved) == 50,
         'batch': os.path.basename(batch_path), 'requested': len(products), 'resolved': len(resolved),
         'errors': errors, 'warnings': warnings, 'resolver_diagnostics': diagnostics,
         'route_counts': counts, 'expected_routes': expected_routes, 'route_counts_match': route_counts_match,
+        'dry_render_ok': not any(e.get('type') in render_error_types for e in errors),
+        'dry_render_checked': len(rows),
         'specialty_route_guard_ok': not any(e.get('type') in (
             'seed_route_mismatch', 'pesticide_route_mismatch', 'spray_adjuvant_route_mismatch',
             'growing_media_route_mismatch', 'nursery_route_mismatch', 'nursery_equipment_route_mismatch',
