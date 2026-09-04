@@ -1,0 +1,59 @@
+{
+  "date": "2026-09-04",
+  "project": "keshavarz20.com",
+  "phase": "2026 SEO-AEO-GEO Growth Engineering",
+  "principles": [
+    "Evidence before edits",
+    "Do not rewrite healthy categories without Search Console evidence",
+    "AI visibility builds on normal Google Search fundamentals",
+    "Structured data must match visible policy/content",
+    "Prefer reversible site-wide architecture fixes over repetitive page edits"
+  ],
+  "current_evidence": {
+    "product_snippets_3m": {
+      "clicks": 246,
+      "impressions": 3026,
+      "ctr": 0.0813,
+      "position": 6.5747
+    },
+    "category_live_total": {
+      "clicks": 68,
+      "impressions": 1874,
+      "ctr": 0.0363
+    },
+    "sitemap": {
+      "url": "https://keshavarz20.com/sitemap_index.xml",
+      "errors": 0,
+      "warnings": 0,
+      "submitted_urls": 1761
+    }
+  },
+  "completed_this_phase": [
+    "Reviewed current Google Search Central AI/Search/ecommerce guidance",
+    "Confirmed product snippets are already a strong organic surface",
+    "Audited public refund/mismatch policy page",
+    "Audited existing Code Snippets MerchantReturnPolicy implementation",
+    "Corrected semantic mismatch: removed merchantReturnDays=1 because public policy is a 24-hour mismatch-reporting requirement, not a universal one-day return right",
+    "Removed universal ExchangeRefund implication",
+    "Upgraded snippet 13 to v4 evidence-aligned global Organization MerchantReturnPolicy using merchantReturnLink",
+    "Product Offer integrations now reference the global policy by @id",
+    "Live REST QA confirmed Organization graph includes hasMerchantReturnPolicy with the real refund policy URL"
+  ],
+  "next_gates": [
+    "Audit Product/Merchant schema completeness at scale: price, availability, identifiers, brand, shipping, return-policy consistency",
+    "Build query-to-page opportunity scoring from GSC for category/product/guide clusters",
+    "Audit internal-link graph for redirect hops, orphan/weak commercial categories, and parent-child relevance",
+    "Audit crawl waste from orderby/filter/query parameter URLs and pagination before changing robots/canonicals",
+    "Audit image discovery and product-image metadata for high-impression commercial pages",
+    "Measure Core Web Vitals/INP with field evidence before performance changes",
+    "Track Generative AI Search Console reporting when connector exposes the report dimensions"
+  ],
+  "do_not_do": [
+    "Do not create fake ratings or reviews",
+    "Do not fabricate return windows, free returns, prices, stock, technical specs, or manufacturer claims",
+    "Do not change category names/slugs",
+    "Do not overwrite existing parent category images",
+    "Do not remove evidence-backed redirects",
+    "Do not disable category noindex helper v1.2.2"
+  ]
+}
