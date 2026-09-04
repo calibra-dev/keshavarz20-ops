@@ -1,0 +1,52 @@
+{
+  "checked_at": "2026-09-04T08:14:00+03:30",
+  "scope": "product category SEO / GSC query-page mismatch / redirect consolidation / noindex guard QA",
+  "changes": [
+    {
+      "type": "category_membership_fix",
+      "product_id": 141367,
+      "product": "کوکوپیت آتلانتیس کیفیت فاین بسته 3 عددی 15 کیلوگرم (CoCoPeat Atlantis)0",
+      "removed_from_category_id": 793,
+      "removed_from_category": "نشاء",
+      "kept_categories": [800, 724],
+      "kept_category_names": ["بستر كشت", "محصولات کشاورزی"],
+      "reason": "GSC showed query 'کوکوپیت آتلانتیس' landing on the unrelated نشاء category. Product membership audit confirmed the product was incorrectly assigned to category 793.",
+      "post_fix_qa": {
+        "nesha_count_before": 14,
+        "nesha_count_after": 13,
+        "growing_media_count_after": 3
+      }
+    }
+  ],
+  "gsc_findings": {
+    "query_mismatch_fixed": {
+      "query": "کوکوپیت آتلانتیس",
+      "three_month_baseline": {"clicks": 1, "impressions": 41, "ctr": 0.0244, "position": 3.6585},
+      "last_14_days_before_recrawl": {"clicks": 0, "impressions": 1, "ctr": 0, "position": 12},
+      "old_landing_page": "/product-category/محصولات-کشاورزی/نشاء/"
+    },
+    "redirect_consolidation_last_14_days": {
+      "legacy_layflat_source": "no row",
+      "current_layflat_destination": {"clicks": 1, "impressions": 61, "ctr": 0.0164, "position": 37.2459},
+      "legacy_ball_valve_source": "no row",
+      "current_ball_valve_destination": {"clicks": 0, "impressions": 3, "ctr": 0, "position": 2}
+    },
+    "click_query_audit": "All category queries with >=1 click were relevant except the fixed Atlantis->Nesha mismatch. XGreen and layflat queries were relevant."
+  },
+  "noindex_guard": {
+    "plugin_version": "1.2.2",
+    "mode": "guarded-noindex-plus-evidence-based-taxonomy-consolidation",
+    "active_guard": true,
+    "term_824": {"exists": true, "count": 0, "children": []},
+    "yoast_robots_filter_registered": true,
+    "yoast_sitemap_filter_registered": true,
+    "taxonomy_redirect_action_registered": true,
+    "note": "Raw wp/v2 term Yoast JSON shows index/follow before the helper filter. Plugin health confirms the guard/filter layer is active; do not disable based on raw REST output."
+  },
+  "no_edit_holds": [
+    "XGreen category: title/meta changed recently; wait for post-change GSC recrawl data.",
+    "Shenzhen and Rome: strong recent CTR/position; no edit.",
+    "Sprinkler irrigation, tape irrigation and compression PE fittings: content/SEO structure already strong; current weakness is ranking/authority rather than missing on-page copy.",
+    "Welded polyethylene fittings: query 'لوله پلی اتیلن جوشی' is semantic overlap; membership audit found only fittings, so no category correction was justified."
+  ]
+}
