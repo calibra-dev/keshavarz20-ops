@@ -1,8 +1,18 @@
 {
   "batch": "2026-09-04-p576-p624-plus-toplinked-50products-k21",
-  "scope": "Continue with the final 49 Product rows after P575 from the 2026-09-02 Priority 1-630 workbook, then add one authoritative supplemental product from the same workbook's Top target pages export because P625-P630 are not products. P631 is an internal supplemental sequence id, not a workbook priority. Fresh read-only live preflight is mandatory before any writes; exact route counts will be frozen after discovery preflight.",
+  "scope": "Continue with the final 49 Product rows after P575 from the 2026-09-02 Priority 1-630 workbook, then add one authoritative supplemental product from the same workbook's Top target pages export because P625-P630 are not products. P631 is an internal supplemental sequence id, not a workbook priority. Fresh read-only live preflight is mandatory before any writes; exact route counts are frozen from live discovery after semantic routing repairs.",
   "scheduled_on": "2026-09-04",
   "source": "keshavarz20-indexing-priority-2026-09-02.xlsx / Priority 1-630 P576-P624 + Top target pages highest-ranked product outside the 630 issue set",
+  "expected_routes": {
+    "equipment": 35,
+    "agri_input": 2,
+    "seed_input": 0,
+    "pesticide_input": 1,
+    "plant_material": 10,
+    "spray_adjuvant": 0,
+    "growing_media": 2,
+    "other": 0
+  },
   "products": [
     {"priority":576,"url":"https://keshavarz20.com/product/فلنچ-پلی-اتیلن-جوشی-گلو-بلند-3-اینچ-90-میلی-2/"},
     {"priority":577,"url":"https://keshavarz20.com/product/فلنچ-پلی-اتیلن-جوشی-گلو-بلند-3-اینچ-90-میلی/"},
