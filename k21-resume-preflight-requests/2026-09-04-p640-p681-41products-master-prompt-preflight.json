@@ -1,0 +1,10 @@
+{
+  "batch_path": "k21-batches/2026-09-04-p640-p654-p656-p681-41products-k21.json",
+  "prompt_path": "prompts/keshavarz20-product-refresh-master-2026-09-04.md",
+  "mode": "fresh-live-read-only",
+  "require_exact_route_counts": true,
+  "require_zero_errors": true,
+  "require_zero_other": true,
+  "require_dry_render": true,
+  "scope": "Strict resume preflight only for P640-P654 and P656-P681. Preserve completed P632-P639 and P655. No writes. Search Console evidence reviewed on 2026-09-04."
+}
