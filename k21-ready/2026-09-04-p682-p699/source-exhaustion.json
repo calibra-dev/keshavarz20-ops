@@ -1,0 +1,21 @@
+{
+  "status": "authoritative-source-exhausted-after-p699",
+  "source_files": [
+    "keshavarz20-indexing-priority-2026-09-02.xlsx",
+    "keshavarz20.com-Top target pages-2026-09-02.xlsx"
+  ],
+  "evidence": {
+    "base_priority_rows": 630,
+    "top_target_product_urls_outside_base": 69,
+    "supplemental_priority_mapping": {
+      "P631": "supplemental product #1",
+      "P632-P681": "supplemental products #2-#51",
+      "P682-P699": "supplemental products #52-#69"
+    },
+    "remaining_authoritative_rows_after_P681": 18,
+    "last_authoritative_priority_from_this_source": 699
+  },
+  "guard": "Do not invent P700 or later priorities from the Top target pages export. A new source may extend the product stream only if it provides a deterministic, documented order and previously processed/non-product/duplicate URLs are excluded.",
+  "next_source_candidate": "catalog-audit-results/2026-09-02-full-published-products-fast.json",
+  "next_source_acceptance_rule": "Use only if its ordering is demonstrably deterministic and meaningful for prioritization. If it is merely an unordered/full-catalog enumeration, record that no authoritative P700 ordering exists instead of manufacturing one."
+}
