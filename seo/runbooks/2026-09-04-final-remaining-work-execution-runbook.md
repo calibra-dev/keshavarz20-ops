@@ -1,7 +1,32 @@
 # Keshavarz20 Final Remaining-Work Execution Runbook
 
 Date: 2026-09-04
+Updated: 2026-09-05 10:30 Asia/Tehran
 Scope: finish all currently evidenced remaining SEO/AEO/GEO/product work without repeating completed work.
+
+## Current execution status — 2026-09-05
+- User-side WordPress WPVibe plugin is active and the site UI reports: Site Connected / connected and ready.
+- ChatGPT Plugin UI also reports WPVibe connected and exposes read/write actions including REST API and Run WP CLI.
+- In the current chat tool session, however, the WPVibe execution channel became disabled after a connection-state error; therefore no new live WordPress writes can be truthfully claimed from this session after that disable event.
+- The scheduled `Finish Keshavarz20 SEO` automation did run at 2026-09-05 08:20 Asia/Tehran, but it did not produce evidence of successful WordPress writes. Do not mark remaining products complete based on that run alone.
+- The `SEO Post-Change Gate` condition-watch remains enabled and last ran on 2026-09-05.
+- GitHub remains authoritative for durable checkpoints and Search Console evidence.
+- Latest durable GitHub state before this update includes commit `cd186c6cc9bfe4776cc21bec8f31a2be66497829` (final live execution gate + refreshed GSC baseline).
+
+### Exact remaining product queues at this checkpoint
+1. Phase 1 resume queue: 41 products — P640-P654 and P656-P681. Preserve already completed P632-P639 and P655.
+2. Phase 2 authoritative queue: P682-P699 = 18 products.
+3. P700 remains HOLD unless a meaningful authoritative source exists.
+4. Later P700-P731 GSC selection/evidence exists in GitHub, but execution must be deduplicated against the final authoritative queue and live state before any write.
+
+### P0 pages embedded in the remaining work
+- P642 K60 XGreen.
+- P648 Abafarin 4-inch wafer/butterfly valve.
+- P658 Miracle Grower XGreen.
+- 2-inch rain/mist pipe product remains a separate P0 closeout if not already satisfied by a completed refresh.
+
+### Execution rule after WPVibe tool availability returns
+Resume from live preflight; do not replay the entire queue blindly. For each target, resolve exact live product ID/URL and verify whether it was already completed by a direct write/retry after this checkpoint. Only incomplete items may be written. After each write: re-read live state, verify protected fields, 200/indexability/canonical/schema/internal links/media metadata, and persist result to GitHub.
 
 ## Master execution prompt
 Act as Senior Ecommerce SEO Engineer + WooCommerce Taxonomy Engineer + Search Console Analyst + AEO/GEO Strategist for keshavarz20.com. Use live WordPress state, current Search Console evidence, existing keshavarz20-ops runbooks/results, and authoritative product sources. Do not infer or fabricate technical specifications, dose, composition, efficacy, price, stock, GTIN, brand, return rights, or agronomic claims. Preserve live product title/slug/URL/SKU/price/stock/publish status unless a specific evidence-backed fix is required. Every write must be minimal, reversible, and followed by a live re-read and regression QA. Do not re-edit healthy categories, redirects, canonical rules, or completed batches without new evidence. Deduplicate by live product ID and URL before any write.
