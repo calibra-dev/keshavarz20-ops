@@ -1,0 +1,45 @@
+{
+  "site": "https://keshavarz20.com",
+  "saved_at_local": "2026-09-05T10:31:00+03:30",
+  "purpose": "Durable reconnect checkpoint after live WordPress access returned and before completing P640-P681.",
+  "identity_preflight": {
+    "ok": true,
+    "requested": 41,
+    "resolved_unique_published": 41,
+    "range": "P640-P654 + P656-P681",
+    "method": "live WordPress read-only SQL by exact published product slug"
+  },
+  "live_mapping": {
+    "640":140656,"641":135339,"642":140856,"643":135349,"644":143204,"645":135323,"646":135331,"647":135329,"648":140338,"649":135383,"650":140502,"651":135255,"652":135595,"653":135341,"654":141710,"656":140501,"657":140503,"658":140854,"659":140891,"660":142445,"661":135511,"662":135385,"663":140719,"664":140567,"665":142447,"666":141803,"667":140813,"668":142029,"669":142438,"670":140768,"671":140490,"672":139231,"673":142001,"674":140741,"675":140853,"676":141196,"677":140758,"678":140406,"679":140407,"680":140760,"681":140759
+  },
+  "protected_snapshot_completed": true,
+  "protected_fields": ["title","slug/url","sku","regular_price","sale_price","stock_quantity","stock_status","publish_status","featured_media"],
+  "shared_media_guard": {
+    "140499":[650,656,657],
+    "140408":[678,679]
+  },
+  "special_guards": {
+    "P656": "Live title is 3/4 inch / 25 mm; stale slug says 1 inch / 32 mm. Live title wins. Never rewrite product title or slug from stale URL wording.",
+    "strong_existing_content": [642,649,652,659,661,662,667,668,671,672,674,675,680,681],
+    "policy": "Preserve strong buyer-useful content; apply only missing/unsafe SEO cleanup or proven regression fixes instead of blind generic rewrites."
+  },
+  "confirmed_cleanup_targets": {
+    "legacy_spam_or_brand_text": [650,656,657,664,676,678,679],
+    "old_or_keyword_stuffed_yoast": [650,656,657,654,663,664,670,673,676,677,678,679],
+    "very_short_content": [640,643,645,646,647,676,678,679],
+    "escaped_or_malformed_visible_markup_risk": [648],
+    "raw_style_markup_risk_requires_render_check": [653]
+  },
+  "tier_a_gsc_overrides": [641,642,643,645,649,656,658,672,676],
+  "p640_write": {
+    "status": "UNKNOWN_MUST_VERIFY_BEFORE_RETRY",
+    "reason": "The first live apply request was submitted through WPVibe, but the tool channel was disabled before a response was returned. Do not assume success or repeat blindly.",
+    "product_id": 140656
+  },
+  "execution_channel_state": {
+    "wpvibe": "Tool channel disabled immediately after the first P640 apply request; no further WPVibe calls allowed in this turn.",
+    "github_actions_windows_preflight_run_33886206437": "attempt 4 completed failure before steps; runner path remains unavailable",
+    "production_claim": "No additional product is marked complete by this checkpoint."
+  },
+  "next_safe_action": "First re-read P640 live when a WordPress read path is available. If the intended content/Yoast values are present, mark it done; otherwise reapply once. Then continue minimal-change targeted writes for confirmed weak/legacy pages, preserve strong pages, run protected-field and public canonical/indexability/schema/internal-link QA, and only then proceed to P682-P731."
+}
