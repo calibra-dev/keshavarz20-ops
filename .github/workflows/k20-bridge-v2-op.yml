@@ -43,7 +43,7 @@ jobs:
             $event.commits | ForEach-Object {
               @($_.added) + @($_.modified)
             } | Where-Object {
-              $_ -and $_ -match '^bridge-v2-ops/.*\.json$'
+              $_ -and $_.StartsWith('bridge-v2-ops/') -and $_.EndsWith('.json')
             } | Sort-Object -Unique
           )
 
