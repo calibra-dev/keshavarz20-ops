@@ -10,7 +10,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: keshavarz20-bridge-v2-ops
+  group: keshavarz20-bridge-v2-ops-native-v1
   cancel-in-progress: false
 
 jobs:
@@ -18,32 +18,52 @@ jobs:
     runs-on: [self-hosted, Windows, X64]
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 2
-
-      - name: Execute changed Bridge v2 operations
+      - name: Execute Bridge v2 without external actions
         shell: powershell
         env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          COMMIT_SHA: ${{ github.sha }}
           WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
           WP_USERNAME: ${{ secrets.WP_USERNAME }}
           WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
         run: |
           $ErrorActionPreference = 'Stop'
-          New-Item -ItemType Directory -Path 'bridge-v2-results' -Force | Out-Null
+          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
-          $changed = @(git diff-tree --no-commit-id --name-only -r "${{ github.sha }}")
-          $requests = @($changed | Where-Object { $_ -match '^bridge-v2-ops/.*\.json$' })
+          $ghHeaders = @{
+            Authorization = "Bearer $env:GH_TOKEN"
+            Accept = 'application/vnd.github+json'
+            'X-GitHub-Api-Version' = '2022-11-28'
+            'User-Agent' = 'keshavarz20-ops-runner'
+          }
+
+          $event = Get-Content -Raw -LiteralPath $env:GITHUB_EVENT_PATH | ConvertFrom-Json
+          $requests = @(
+            $event.commits | ForEach-Object {
+              @($_.added) + @($_.modified)
+            } | Where-Object {
+              $_ -and $_ -match '^bridge-v2-ops/.*\.json$'
+            } | Sort-Object -Unique
+          )
+
+          if ($requests.Count -eq 0) {
+            Write-Host 'No Bridge v2 operation files found in this push.'
+            exit 0
+          }
 
           foreach ($req in $requests) {
-            if ([string]::IsNullOrWhiteSpace($req)) { continue }
-
             $name = [System.IO.Path]::GetFileNameWithoutExtension($req)
-            $endpoint = "$($env:WP_BASE_URL.TrimEnd('/'))/wp-json/keshavarz20-ops/v2/execute"
-            $body = Get-Content -Raw -LiteralPath $req
+            $encodedPath = (($req -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+            $requestApi = "https://api.github.com/repos/$env:REPO/contents/$encodedPath?ref=$env:COMMIT_SHA"
 
+            Write-Host "Loading request file: $req"
+            $requestFile = Invoke-RestMethod -Method Get -Uri $requestApi -Headers $ghHeaders -TimeoutSec 60
+            $requestJson = [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String(($requestFile.content -replace '\s','')))
+
+            $endpoint = "$($env:WP_BASE_URL.TrimEnd('/'))/wp-json/keshavarz20-ops/v2/execute"
             $authText = "$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"
-            $authBytes = [System.Text.Encoding]::ASCII.GetBytes($authText)
+            $authBytes = [Text.Encoding]::UTF8.GetBytes($authText)
             $authValue = [Convert]::ToBase64String($authBytes)
 
             $httpCode = 0
@@ -55,7 +75,7 @@ jobs:
                 -Method Post `
                 -Headers @{ Authorization = "Basic $authValue" } `
                 -ContentType 'application/json; charset=utf-8' `
-                -Body ([System.Text.Encoding]::UTF8.GetBytes($body)) `
+                -Body ([Text.Encoding]::UTF8.GetBytes($requestJson)) `
                 -UseBasicParsing `
                 -TimeoutSec 180
 
@@ -69,7 +89,7 @@ jobs:
                 try { $httpCode = [int]$_.Exception.Response.StatusCode } catch { $httpCode = 0 }
                 try {
                   $stream = $_.Exception.Response.GetResponseStream()
-                  $reader = New-Object System.IO.StreamReader($stream)
+                  $reader = New-Object IO.StreamReader($stream)
                   $responseBody = $reader.ReadToEnd()
                   $reader.Dispose()
                   $stream.Dispose()
@@ -83,39 +103,47 @@ jobs:
               }
             }
 
+            try { $parsedResponse = $responseBody | ConvertFrom-Json }
+            catch { $parsedResponse = @{ raw = $responseBody } }
+
+            $resultObject = [ordered]@{
+              http_code = $httpCode
+              request_file = $req
+              response = $parsedResponse
+            }
+            $resultJson = $resultObject | ConvertTo-Json -Depth 100
+            $resultPath = "bridge-v2-results/$name.json"
+            $resultEncodedPath = (($resultPath -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+            $resultApi = "https://api.github.com/repos/$env:REPO/contents/$resultEncodedPath"
+
+            $existingSha = $null
             try {
-              $parsedResponse = $responseBody | ConvertFrom-Json
+              $existing = Invoke-RestMethod -Method Get -Uri "$resultApi?ref=main" -Headers $ghHeaders -TimeoutSec 60
+              $existingSha = $existing.sha
             }
             catch {
-              $parsedResponse = @{ raw = $responseBody }
+              if (-not ($_.Exception.Response -and [int]$_.Exception.Response.StatusCode -eq 404)) { throw }
             }
 
-            $result = [ordered]@{
-              http_code   = $httpCode
-              request_file = $req
-              response    = $parsedResponse
+            $payload = [ordered]@{
+              message = "ops: record Bridge v2 result for $name"
+              content = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($resultJson))
+              branch = 'main'
             }
+            if ($existingSha) { $payload.sha = $existingSha }
 
-            $result | ConvertTo-Json -Depth 100 | Set-Content -Encoding UTF8 -LiteralPath "bridge-v2-results/$name.json"
+            Invoke-RestMethod `
+              -Method Put `
+              -Uri $resultApi `
+              -Headers $ghHeaders `
+              -ContentType 'application/json' `
+              -Body ($payload | ConvertTo-Json -Depth 10) `
+              -TimeoutSec 60 | Out-Null
+
+            Write-Host "Bridge result recorded: $resultPath (HTTP $httpCode)"
 
             if ($httpCode -lt 200 -or $httpCode -ge 300) {
               Write-Error "Bridge request failed for $req with HTTP $httpCode"
               exit 4
             }
           }
-
-      - name: Commit audit results
-        if: always()
-        shell: powershell
-        run: |
-          $ErrorActionPreference = 'Stop'
-          $status = @(git status --porcelain -- bridge-v2-results/)
-          if ($status.Count -eq 0) { exit 0 }
-
-          git config user.name 'keshavarz20-ops-bot'
-          git config user.email 'actions@users.noreply.github.com'
-          git add bridge-v2-results/
-          git commit -m "ops: record Bridge v2 results for ${{ github.sha }}"
-          git fetch origin main
-          git rebase origin/main
-          git push origin HEAD:main
