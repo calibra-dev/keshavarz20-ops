@@ -19,7 +19,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Execute Bridge v2 without external actions
-        shell: powershell
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -File {0}
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
