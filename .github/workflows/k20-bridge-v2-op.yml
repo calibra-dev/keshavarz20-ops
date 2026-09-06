@@ -47,9 +47,10 @@ jobs:
             } | Sort-Object -Unique
           )
 
+          Write-Host "Detected Bridge request files: $($requests.Count)"
           if ($requests.Count -eq 0) {
-            Write-Host 'No Bridge v2 operation files found in this push.'
-            exit 0
+            Write-Error 'No Bridge v2 operation files found in this push.'
+            exit 5
           }
 
           foreach ($req in $requests) {
