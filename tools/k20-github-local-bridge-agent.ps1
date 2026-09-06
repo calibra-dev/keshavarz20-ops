@@ -5,7 +5,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
-$AgentVersion = '3.0.1'
+$AgentVersion = '3.0.2'
 
 function ConvertFrom-ProtectedString {
     param([Parameter(Mandatory=$true)][string]$Protected)
@@ -181,6 +181,10 @@ if (-not (Test-Path -LiteralPath $ConfigPath)) {
 
 $config = Get-Content -Raw -LiteralPath $ConfigPath | ConvertFrom-Json
 $ghToken = ConvertFrom-ProtectedString -Protected $config.github_token_protected
+$ghToken = [regex]::Replace($ghToken, '[\x00-\x20\x7F]', '')
+if ([string]::IsNullOrWhiteSpace($ghToken) -or -not $ghToken.StartsWith('github_pat_')) {
+    throw 'Stored GitHub fine-grained token is invalid after sanitization. Re-run the installer with a valid token.'
+}
 $wpPassword = ConvertFrom-ProtectedString -Protected $config.wp_app_password_protected
 $ghHeaders = @{
     Authorization = "Bearer $ghToken"
