@@ -15,43 +15,103 @@ concurrency:
 
 jobs:
   execute:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Windows, X64]
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 2
+
       - name: Execute changed Bridge v2 operations
-        shell: bash
+        shell: powershell
         env:
           WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
           WP_USERNAME: ${{ secrets.WP_USERNAME }}
           WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
         run: |
-          set -euo pipefail
-          mkdir -p bridge-v2-results
-          git diff-tree --no-commit-id --name-only -r "${{ github.sha }}" | grep '^bridge-v2-ops/.*\.json$' > /tmp/bridge-v2-ops.txt || true
-          while IFS= read -r req; do
-            [ -z "$req" ] && continue
-            name="$(basename "$req" .json)"
-            code=$(curl -sS --connect-timeout 20 --max-time 180 -o "/tmp/${name}.response.json" -w '%{http_code}' \
-              --user "${WP_USERNAME}:${WP_APP_PASSWORD}" \
-              -H 'Content-Type: application/json' \
-              --data-binary "@$req" \
-              "${WP_BASE_URL%/}/wp-json/keshavarz20-ops/v2/execute" || true)
-            if [[ ! -s "/tmp/${name}.response.json" ]]; then echo '{}' > "/tmp/${name}.response.json"; fi
-            jq --arg http_code "${code:-0}" --arg request "$req" '{http_code:($http_code|tonumber),request_file:$request,response:.}' "/tmp/${name}.response.json" > "bridge-v2-results/${name}.json"
-            if [[ "${code:-0}" -lt 200 || "${code:-0}" -ge 300 ]]; then
-              cat "/tmp/${name}.response.json" >&2
+          $ErrorActionPreference = 'Stop'
+          New-Item -ItemType Directory -Path 'bridge-v2-results' -Force | Out-Null
+
+          $changed = @(git diff-tree --no-commit-id --name-only -r "${{ github.sha }}")
+          $requests = @($changed | Where-Object { $_ -match '^bridge-v2-ops/.*\.json$' })
+
+          foreach ($req in $requests) {
+            if ([string]::IsNullOrWhiteSpace($req)) { continue }
+
+            $name = [System.IO.Path]::GetFileNameWithoutExtension($req)
+            $endpoint = "$($env:WP_BASE_URL.TrimEnd('/'))/wp-json/keshavarz20-ops/v2/execute"
+            $body = Get-Content -Raw -LiteralPath $req
+
+            $authText = "$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"
+            $authBytes = [System.Text.Encoding]::ASCII.GetBytes($authText)
+            $authValue = [Convert]::ToBase64String($authBytes)
+
+            $httpCode = 0
+            $responseBody = '{}'
+
+            try {
+              $response = Invoke-WebRequest `
+                -Uri $endpoint `
+                -Method Post `
+                -Headers @{ Authorization = "Basic $authValue" } `
+                -ContentType 'application/json; charset=utf-8' `
+                -Body ([System.Text.Encoding]::UTF8.GetBytes($body)) `
+                -UseBasicParsing `
+                -TimeoutSec 180
+
+              $httpCode = [int]$response.StatusCode
+              if (-not [string]::IsNullOrWhiteSpace($response.Content)) {
+                $responseBody = $response.Content
+              }
+            }
+            catch {
+              if ($_.Exception.Response) {
+                try { $httpCode = [int]$_.Exception.Response.StatusCode } catch { $httpCode = 0 }
+                try {
+                  $stream = $_.Exception.Response.GetResponseStream()
+                  $reader = New-Object System.IO.StreamReader($stream)
+                  $responseBody = $reader.ReadToEnd()
+                  $reader.Dispose()
+                  $stream.Dispose()
+                }
+                catch {
+                  $responseBody = (@{ error = $_.Exception.Message } | ConvertTo-Json -Compress)
+                }
+              }
+              else {
+                $responseBody = (@{ error = $_.Exception.Message } | ConvertTo-Json -Compress)
+              }
+            }
+
+            try {
+              $parsedResponse = $responseBody | ConvertFrom-Json
+            }
+            catch {
+              $parsedResponse = @{ raw = $responseBody }
+            }
+
+            $result = [ordered]@{
+              http_code   = $httpCode
+              request_file = $req
+              response    = $parsedResponse
+            }
+
+            $result | ConvertTo-Json -Depth 100 | Set-Content -Encoding UTF8 -LiteralPath "bridge-v2-results/$name.json"
+
+            if ($httpCode -lt 200 -or $httpCode -ge 300) {
+              Write-Error "Bridge request failed for $req with HTTP $httpCode"
               exit 4
-            fi
-          done < /tmp/bridge-v2-ops.txt
+            }
+          }
+
       - name: Commit audit results
         if: always()
-        shell: bash
+        shell: powershell
         run: |
-          set -euo pipefail
-          if [[ -z "$(git status --porcelain -- bridge-v2-results/)" ]]; then exit 0; fi
+          $ErrorActionPreference = 'Stop'
+          $status = @(git status --porcelain -- bridge-v2-results/)
+          if ($status.Count -eq 0) { exit 0 }
+
           git config user.name 'keshavarz20-ops-bot'
           git config user.email 'actions@users.noreply.github.com'
           git add bridge-v2-results/
