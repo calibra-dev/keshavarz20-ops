@@ -5,7 +5,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
-$AgentVersion = '3.0.0'
+$AgentVersion = '3.0.1'
 
 function ConvertFrom-ProtectedString {
     param([Parameter(Mandatory=$true)][string]$Protected)
@@ -149,7 +149,7 @@ function Invoke-BridgeRequest {
     Write-AgentLog "Result recorded: $resultPath (HTTP $httpCode)"
 
     if ($httpCode -lt 200 -or $httpCode -ge 300) {
-        Write-AgentLog "Bridge request returned HTTP $httpCode: $RequestPath" 'ERROR'
+        Write-AgentLog "Bridge request returned HTTP ${httpCode}: $RequestPath" 'ERROR'
     }
 }
 
