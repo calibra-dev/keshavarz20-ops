@@ -1,0 +1,11 @@
+{
+    "agent_version":  "3.0.5",
+    "processed_at_utc":  "2026-09-07T08:07:29.3632592Z",
+    "http_code":  0,
+    "curl_exit_code":  -1,
+    "request_file":  "bridge-v3-queue/read-only-product-140008-v305-canary-20260907-1134.json",
+    "response":  {
+                     "error":  "curl: Failed to open ",
+                     "curl_exit_code":  -1
+                 }
+}
