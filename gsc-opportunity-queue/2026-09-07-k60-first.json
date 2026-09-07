@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-09-07",
+  "property": "sc-domain:keshavarz20.com",
+  "window": {"from": "2026-08-10", "to": "2026-09-06"},
+  "selection_rule": "impressions>=50, position 3-10; prioritize commercial relevance and low CTR; query evidence is not product-spec evidence",
+  "priority": "P1",
+  "target": {
+    "page": "https://keshavarz20.com/product/%DA%A9%D8%A7-%DB%B6%DB%B0-%D8%A7%DB%8C%DA%A9%D8%B3-%DA%AF%D8%B1%DB%8C%D9%86/",
+    "reason": "Multiple K60 query families rank on page one with low/zero CTR, creating a high-confidence CTR/content-alignment opportunity without needing fabricated agronomic claims.",
+    "observations": [
+      {"query": "زمان مصرف کود k60", "clicks": 2, "impressions": 154, "ctr": 0.013, "position": 6.9091},
+      {"query": "قیمت کود k60", "clicks": 1, "impressions": 87, "ctr": 0.0115, "position": 3.069},
+      {"query": "خواص کود k60", "clicks": 0, "impressions": 92, "ctr": 0.0, "position": 6.6522},
+      {"query": "کود k60", "clicks": 0, "impressions": 106, "ctr": 0.0, "position": 6.9057},
+      {"query": "کود k60 پودری", "clicks": 0, "impressions": 62, "ctr": 0.0, "position": 5.0645}
+    ]
+  },
+  "guardrails": [
+    "Do not infer dose, timing, composition, crop suitability, PHI or safety claims from search queries.",
+    "Verify label or same-identity primary evidence before adding technical/agronomic claims.",
+    "Do not change product identity, SKU, price, stock, brand or canonical without live evidence.",
+    "Prefer title/meta alignment and internal linking only after Bridge inspection confirms current page state."
+  ],
+  "next_action": "Resolve the live K60 product ID via Bridge V3, inspect the product, then choose NO-OP or a minimal evidence-backed CTR/internal-link change with read-back QA."
+}
