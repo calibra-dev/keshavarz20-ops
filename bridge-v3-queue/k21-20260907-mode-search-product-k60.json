@@ -1,0 +1,8 @@
+{
+  "mode": "search",
+  "resource": "product",
+  "changes": {
+    "search": "K60"
+  },
+  "confirm": false
+}
