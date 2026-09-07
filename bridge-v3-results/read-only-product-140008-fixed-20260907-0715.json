@@ -1,0 +1,9 @@
+{
+    "agent_version":  "3.0.4",
+    "processed_at_utc":  "2026-09-07T07:41:10.0846659Z",
+    "http_code":  0,
+    "request_file":  "bridge-v3-queue/read-only-product-140008-fixed-20260907-0715.json",
+    "response":  {
+                     "error":  "The operation has timed out."
+                 }
+}
