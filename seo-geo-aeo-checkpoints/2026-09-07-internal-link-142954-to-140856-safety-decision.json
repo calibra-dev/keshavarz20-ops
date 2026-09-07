@@ -1,0 +1,19 @@
+{
+  "date":"2026-09-07",
+  "task":"internal link article 142954 to product 140856",
+  "decision":"NO_WRITE_SAFETY_HOLD",
+  "context_relevance":"valid but conditional: article discusses potassium fertilizers; K60 may be linked only as a related high-potassium product without claiming iron-mixing compatibility",
+  "verified_constraints":[
+    "Bridge v3 rejects content_append as forbidden field",
+    "WPVibe search-replace has no row-level WHERE filter",
+    "target phrase exists in current post plus historical revisions",
+    "global search-replace would mutate revision history",
+    "full-content rewrite is unnecessary risk for one internal link"
+  ],
+  "safe_anchor_copy":"محصول مرتبط: برای مشاهده مشخصات یک کود پتاس بالا، صفحه کود K60 ایکس گرین را ببینید. درباره اختلاط با کود آهن، برچسب هر دو محصول و تست جار ملاک تصمیم باشد.",
+  "product_id":140856,
+  "article_id":142954,
+  "product_facts_changed":false,
+  "article_changed":false,
+  "next_action":"prioritize next GSC opportunity; revisit when a row-scoped post-content edit capability is available"
+}
