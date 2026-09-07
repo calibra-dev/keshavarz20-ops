@@ -1,0 +1,9 @@
+{
+  "mode": "apply",
+  "resource": "post",
+  "id": 142954,
+  "changes": {
+    "content_append": ""
+  },
+  "confirm": true
+}
