@@ -1,0 +1,154 @@
+name: K21 K60 Contextual Internal Link
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'k21-k60-link-trigger/*.json'
+
+permissions:
+  contents: write
+
+jobs:
+  reinforce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add one evidence-safe contextual link from iron-mixing guide to K60
+        shell: bash
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          set -euo pipefail
+          mkdir -p k21-k60-link-results k21-k60-link-backups
+          python3 - <<'PY'
+          import os,json,subprocess,re,html,time,urllib.request,urllib.error
+          from pathlib import Path
+          from urllib.parse import quote,unquote,urlsplit,urlunsplit
+
+          base=os.environ['WP_BASE_URL'].rstrip('/')
+          user=os.environ['WP_USERNAME']
+          pw=os.environ['WP_APP_PASSWORD']
+          post_id=142954
+          target='https://keshavarz20.com/product/%DA%A9%D8%A7-%DB%B6%DB%B0-%D8%A7%DB%8C%DA%A9%D8%B3-%DA%AF%D8%B1%DB%8C%D9%86/'
+          marker='k21-k60-contextual-link-20260907'
+          anchor='کود پودری پتاسیم محلول K60 ایکس گرین'
+
+          def safe(u):
+              p=urlsplit(u)
+              return urlunsplit((p.scheme,p.netloc,quote(unquote(p.path),safe="/%:@!$&'()*+,;=-._~"),quote(unquote(p.query),safe="=&%:@!$'()*+,;/?-._~"),''))
+
+          def get(u):
+              req=urllib.request.Request(safe(u),headers={'User-Agent':'Mozilla/5.0 Keshavarz20-K21/1.0','Cache-Control':'no-cache','Pragma':'no-cache'})
+              try:
+                  with urllib.request.urlopen(req,timeout=45) as r:
+                      return r.getcode(),r.geturl(),r.read().decode('utf-8','replace')
+              except urllib.error.HTTPError as e:
+                  return e.code,safe(u),e.read().decode('utf-8','replace')
+              except Exception as e:
+                  return 0,safe(u),repr(e)
+
+          def bridge(payload):
+              Path('/tmp/payload.json').write_text(json.dumps(payload,ensure_ascii=False),encoding='utf-8')
+              out=subprocess.check_output([
+                  'curl','-fsS','--user',f'{user}:{pw}','-H','Content-Type: application/json',
+                  '--data-binary','@/tmp/payload.json',base+'/wp-json/keshavarz20-ops/v2/execute'
+              ],text=True)
+              return json.loads(out)
+
+          target_code,target_final,_=get(target)
+          target_ok=(target_code==200 and safe(target_final).rstrip('/').lower()==safe(target).rstrip('/').lower())
+          if not target_ok:
+              raise SystemExit(f'K60 target preflight failed: code={target_code}, final={target_final}')
+
+          before_obj=bridge({'mode':'inspect','resource':'post','id':post_id,'changes':{}})['before']
+          before=before_obj['content']
+          Path(f'k21-k60-link-backups/{post_id}-before.html').write_text(before,encoding='utf-8')
+
+          result={
+              'post_id':post_id,
+              'source_url':before_obj['url'],
+              'target_url':target,
+              'target_http':target_code,
+              'target_final':target_final,
+              'title_before':before_obj['title'],
+              'yoast_title_before':before_obj.get('yoast_title',''),
+              'yoast_metadesc_before':before_obj.get('yoast_metadesc',''),
+              'status':'pending'
+          }
+
+          normalized_before=unquote(before).lower()
+          if unquote(target).lower() in normalized_before or marker in before:
+              result.update({'status':'noop','reason':'K60 link already present','pass':True})
+              Path('k21-k60-link-results/2026-09-07.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
+              raise SystemExit(0)
+
+          block=(
+              f'\n<!-- {marker} -->\n'
+              '<section aria-label="بررسی منبع پتاسیم مرتبط" style="direction:rtl;text-align:right;margin:28px 0;padding:18px 20px;border:1px solid #d9e7df;border-right:5px solid #17643a;border-radius:14px;background:#f7fbf8;line-height:2">'
+              '<h2 style="font-size:21px;line-height:1.7;margin:0 0 10px;color:#145a36">اگر به منبع پتاسیم بالا نیاز دارید</h2>'
+              f'<p style="margin:0">برای بررسی مشخصات و وضعیت خرید، صفحه <a href="{html.escape(target,quote=True)}">{anchor}</a> را ببینید. '
+              'این لینک به معنی توصیه به اختلاط مستقیم K60 با کود آهن نیست؛ سازگاری به فرمول محصول، کیفیت آب و دستور برچسب وابسته است و پیش از اختلاط باید تست جار انجام شود.</p>'
+              '</section>\n'
+          )
+
+          points=[m.start() for m in re.finditer(r'<h2[^>]*>\s*(?:پرسش|سوال|منابع|جمع‌بندی)',before,flags=re.I)]
+          if points:
+              after=before[:points[0]]+block+before[points[0]:]
+          elif '</article>' in before.lower():
+              pos=before.lower().rfind('</article>')
+              after=before[:pos]+block+before[pos:]
+          else:
+              after=before+block
+
+          bridge({'mode':'apply','resource':'post','id':post_id,'changes':{'content':after}})
+          time.sleep(2)
+          after_obj=bridge({'mode':'inspect','resource':'post','id':post_id,'changes':{}})['before']
+          public_code,public_final,public_body=get(before_obj['url']+'?k21k60=20260907')
+
+          content_ok=(marker in after_obj['content'] and unquote(target).lower() in unquote(after_obj['content']).lower())
+          metadata_unchanged=(
+              after_obj['title']==before_obj['title'] and
+              after_obj['slug']==before_obj['slug'] and
+              after_obj.get('yoast_title','')==before_obj.get('yoast_title','') and
+              after_obj.get('yoast_metadesc','')==before_obj.get('yoast_metadesc','')
+          )
+          public_ok=(public_code==200 and anchor in public_body and 'noindex' not in public_body.lower() and 'canonical' in public_body.lower())
+          ok=content_ok and metadata_unchanged and public_ok
+
+          if not ok:
+              bridge({'mode':'apply','resource':'post','id':post_id,'changes':{'content':before}})
+              result.update({
+                  'status':'rolled_back','pass':False,'content_ok':content_ok,
+                  'metadata_unchanged':metadata_unchanged,'public_http':public_code,
+                  'public_final':public_final,'public_ok':public_ok
+              })
+          else:
+              result.update({
+                  'status':'applied','pass':True,'content_ok':content_ok,
+                  'metadata_unchanged':metadata_unchanged,'public_http':public_code,
+                  'public_final':public_final,'public_ok':public_ok,
+                  'title_after':after_obj['title'],
+                  'yoast_title_after':after_obj.get('yoast_title',''),
+                  'yoast_metadesc_after':after_obj.get('yoast_metadesc','')
+              })
+
+          Path('k21-k60-link-results/2026-09-07.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
+          if not ok:
+              raise SystemExit('K60 contextual link QA failed; rollback executed')
+          PY
+      - name: Commit backup and QA report
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add k21-k60-link-results/ k21-k60-link-backups/
+          git commit -m 'seo: reinforce K60 with contextual internal link' || exit 0
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
