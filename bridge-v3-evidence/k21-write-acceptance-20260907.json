@@ -1,0 +1,34 @@
+{
+  "date": "2026-09-07",
+  "task": "K21 Bridge V3 Write Acceptance",
+  "status": "PASS",
+  "agent_version": "3.0.6",
+  "target": {
+    "resource": "attachment",
+    "id": 139864
+  },
+  "strategy": "idempotent no-op write using the exact live values returned by baseline inspect",
+  "baseline_request": "bridge-v3-queue/k21-write-acceptance-20260907-before.json",
+  "baseline_result": "bridge-v3-results/k21-write-acceptance-20260907-before.json",
+  "write_request": "bridge-v3-queue/k21-write-acceptance-20260907-apply.json",
+  "write_result": "bridge-v3-results/k21-write-acceptance-20260907-apply.json",
+  "readback_request": "bridge-v3-queue/k21-write-acceptance-20260907-readback.json",
+  "readback_result": "bridge-v3-results/k21-write-acceptance-20260907-readback.json",
+  "write_http_code": 200,
+  "write_curl_exit_code": 0,
+  "readback_http_code": 200,
+  "readback_curl_exit_code": 0,
+  "before_after_equal": true,
+  "readback_matches_expected": true,
+  "rollback_required": false,
+  "unexpected_changes": [],
+  "acceptance": {
+    "inspect_before": true,
+    "confirm_true_on_write": true,
+    "http_2xx": true,
+    "readback_after_write": true,
+    "exact_expected_value": true,
+    "evidence_recorded": true
+  },
+  "decision": "Bridge V3 is accepted as the primary WordPress operations path for subsequent controlled SEO batches; WPVibe remains backup until intentionally retired."
+}
