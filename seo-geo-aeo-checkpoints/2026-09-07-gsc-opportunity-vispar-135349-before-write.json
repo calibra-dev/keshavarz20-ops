@@ -1,0 +1,14 @@
+{
+  "date":"2026-09-07",
+  "task":"GSC CTR optimization canary",
+  "product_id":135349,
+  "product":"شیر توپی تک‌ضرب دسته فلزی ویسپار ۲ اینچ (۶۳ میلی‌متر)",
+  "gsc_window":"2026-08-10..2026-09-06",
+  "gsc":{"clicks":33,"impressions":747,"ctr":0.0442,"position":6.3668},
+  "current_yoast_title":"شیر توپی دسته فلزی ویسپار ۲ اینچ ۶۳ میلی‌متر | کشاورز بیست",
+  "current_yoast_metadesc":"خرید شیر توپی تک‌ضرب دسته فلزی ویسپار ۲ اینچ، معادل ۶۳ میلی‌متر و فشار ۶ بار؛ مناسب قطع و وصل خطوط آبیاری و انتقال آب.",
+  "proposed_change":{"yoast_title":"قیمت و خرید شیر توپی ویسپار ۲ اینچ ۶۳ | کشاورز بیست"},
+  "reason":"commercial page with high impressions, page-one position and below-potential CTR; add explicit قیمت و خرید intent without changing product identity or facts",
+  "unchanged":["post_title","slug","canonical","content","excerpt","price","stock","sku","brand","technical_specs","yoast_metadesc"],
+  "rollback":{"yoast_title":"شیر توپی دسته فلزی ویسپار ۲ اینچ ۶۳ میلی‌متر | کشاورز بیست"}
+}
