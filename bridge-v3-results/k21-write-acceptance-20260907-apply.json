@@ -1,0 +1,36 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-07T08:45:12.1786896Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/k21-write-acceptance-20260907-apply.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "apply",
+                     "resource":  "attachment",
+                     "before":  {
+                                    "id":  139864,
+                                    "url":  "https://keshavarz20.com/wp-content/uploads/2023/03/10104011400-1.jpg",
+                                    "mime_type":  "image/jpeg",
+                                    "title":  "اتصال ماده آبلوله 20 میلیمتر",
+                                    "caption":  "تصویر محصول اتصال ماده آبلوله 20 میلیمتر در کشاورز بیست",
+                                    "description":  "تصویر محصول اتصال ماده آبلوله 20 میلیمتر برای شناسایی ظاهری قطعه. پیش از خرید، سایز و نوع اتصال را با قطعه واقعی شبکه آبیاری تطبیق دهید.",
+                                    "alt":  "نمای محصول اتصال ماده آبلوله 20 میلیمتر",
+                                    "parent":  135479,
+                                    "width":  600,
+                                    "height":  600
+                                },
+                     "after":  {
+                                   "id":  139864,
+                                   "url":  "https://keshavarz20.com/wp-content/uploads/2023/03/10104011400-1.jpg",
+                                   "mime_type":  "image/jpeg",
+                                   "title":  "اتصال ماده آبلوله 20 میلیمتر",
+                                   "caption":  "تصویر محصول اتصال ماده آبلوله 20 میلیمتر در کشاورز بیست",
+                                   "description":  "تصویر محصول اتصال ماده آبلوله 20 میلیمتر برای شناسایی ظاهری قطعه. پیش از خرید، سایز و نوع اتصال را با قطعه واقعی شبکه آبیاری تطبیق دهید.",
+                                   "alt":  "نمای محصول اتصال ماده آبلوله 20 میلیمتر",
+                                   "parent":  135479,
+                                   "width":  600,
+                                   "height":  600
+                               }
+                 }
+}
