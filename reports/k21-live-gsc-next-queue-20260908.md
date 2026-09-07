@@ -87,3 +87,30 @@ Until the local agent resumes:
 - continue evidence analysis only;
 - do not fall back to WPVibe solely because the agent is stale;
 - no WordPress write should be reported as completed without a Bridge result + read-back.
+
+## Fresh P0 host evidence — 2026-09-08
+
+Search Console was queried again for fresh protocol/page evidence.
+
+- Window `2026-08-28` through `2026-09-08`, filter `protocol=http`: **0 rows**.
+- Wider window `2026-08-20` through `2026-09-08` shows only three HTTP rows, all for `http://www.keshavarz20.com/`:
+  - 2026-08-20: 2 impressions.
+  - 2026-08-23: 3 impressions.
+  - 2026-08-27: 1 impression.
+- Window `2026-08-28` through `2026-09-08`, page contains `https://www.keshavarz20.com/`: **0 rows**.
+
+Interpretation: the remaining Search Console signal currently looks more like historical residue than proof of an active canonical-host defect.
+
+Direct live-header verification was attempted from the current execution environment, but the site could not be resolved/fetched reliably from that environment. Therefore server redirect rules remain **HOLD / NO-OP** until a trustworthy direct header test proves a chain, loop, or wrong destination.
+
+P0 acceptance criteria remain unchanged: each old host/protocol variant must resolve by one direct 301 to `https://keshavarz20.com/`, with no chain/loop, and canonical/sitemap/internal links must emit the canonical host.
+
+## Fresh Bridge result existence check — 2026-09-08
+
+Direct repository reads were performed for the highest-priority pending results:
+
+- `bridge-v3-results/k21-sprint-next5-20260907-apply-vispar135349-title.json` -> not present.
+- `bridge-v3-results/k21-sprint-next5-20260907-readback-vispar135349.json` -> not present.
+- `bridge-v3-results/k21-sprint-next5-20260907-search-drip-calculator-post.json` -> not present.
+
+Decision: do not requeue these requests and do not claim the Vispar WordPress title write or internal-link source discovery as completed. The next WordPress mutation remains blocked on Local Bridge consumption and required read-back.
