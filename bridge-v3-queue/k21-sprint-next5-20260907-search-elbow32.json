@@ -1,0 +1,10 @@
+{
+  "mode": "list",
+  "resource": "product",
+  "changes": {
+    "search": "زانو پلی اتیلن یکسر ماده 32",
+    "per_page": 20,
+    "page": 1
+  },
+  "confirm": false
+}
