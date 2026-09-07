@@ -1,0 +1,10 @@
+{
+  "mode": "list",
+  "resource": "post",
+  "changes": {
+    "search": "نوار تیپ",
+    "per_page": 50,
+    "page": 1
+  },
+  "confirm": false
+}
