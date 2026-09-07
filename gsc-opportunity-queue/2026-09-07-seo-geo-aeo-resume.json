@@ -1,0 +1,56 @@
+{
+  "date": "2026-09-07",
+  "source": "Google Search Console via Windsor.ai",
+  "window": "2026-08-10..2026-09-06",
+  "resume_from": "K21 + 30-day SEO/AEO/GEO continuation checkpoint",
+  "rules": [
+    "Do not repeat closed schema/sitemap/robots/canonical/product batch work without new evidence",
+    "Use GitHub -> Local Bridge V3 -> WordPress for live site operations",
+    "No fabricated price, SKU, review, rating, GTIN, MPN or agronomic claims",
+    "Prefer minimal reversible edits with QA and rollback"
+  ],
+  "priority": [
+    {
+      "rank": 1,
+      "page": "https://keshavarz20.com/product/%DA%A9%D8%A7-%DB%B6%DB%B0-%D8%A7%DB%8C%DA%A9%D8%B3-%DA%AF%D8%B1%DB%8C%D9%86/",
+      "reason": "High-impression first-page queries with very low CTR; current title/meta already aligned, so internal-link reinforcement before another snippet rewrite",
+      "queries": [
+        {"query":"زمان مصرف کود k60","clicks":2,"impressions":154,"ctr":0.013,"position":6.9091},
+        {"query":"کود k60","clicks":0,"impressions":106,"ctr":0.0,"position":6.9057},
+        {"query":"خواص کود k60","clicks":0,"impressions":92,"ctr":0.0,"position":6.6522},
+        {"query":"قیمت کود k60","clicks":1,"impressions":87,"ctr":0.0115,"position":3.069}
+      ]
+    },
+    {
+      "rank": 2,
+      "page": "https://keshavarz20.com/%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C-%D8%AC%D8%A7%D9%85%D8%B9-%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D8%B7-%DA%A9%D9%88%D8%AF-%D8%A2%D9%87%D9%86-%D8%A8%D8%A7-%D8%B3%D8%A7%DB%8C%D8%B1-%DA%A9%D9%88%D8%AF/",
+      "reason": "Relevant support page for K60 and potassium intent; direct K60 link absent in live Bridge inspect",
+      "query": {"query":"ترکیب کود آهن و پتاس","clicks":1,"impressions":146,"ctr":0.0068,"position":7.363}
+    },
+    {
+      "rank": 3,
+      "page": "https://keshavarz20.com/drip-tape-length-fittings-calculator/",
+      "reason": "Strong authority asset to protect and use as a hub/internal-link source; no snippet rewrite",
+      "query": {"query":"ماشین حساب نوار تیپ","clicks":124,"impressions":907,"ctr":0.1367,"position":2.6439}
+    },
+    {
+      "rank": 4,
+      "page": "https://keshavarz20.com/product/%D8%B4%DB%8C%D8%B1-%D9%BE%D8%B1%D9%88%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D9%BE%D9%84%DB%8C%D9%85%D8%B1%DB%8C-%D8%A8%D8%A7-%D8%AF%D8%B3%D8%AA%D9%87-%D9%81%D9%84%D8%B2%DB%8C-%D9%88%DB%8C%D8%B3%D9%BE-2/",
+      "reason": "Commercial first-page query with weak CTR; inspect product and intent ownership before edit",
+      "query": {"query":"قیمت شیر فلکه پلی اتیلن 110","clicks":1,"impressions":95,"ctr":0.0105,"position":8.4421}
+    }
+  ],
+  "p0_remaining": [
+    "Verify Shop page 9 live output after prior Yoast title/meta write",
+    "Verify HTTP/www canonical hostname normalization",
+    "Verify sample news posts after global news noindex change"
+  ],
+  "p1_remaining": [
+    "Product-tag KEEP/MERGE/NOINDEX segmentation using GSC demand and cannibalization evidence",
+    "677-product internal-link graph and orphan/near-orphan detection",
+    "Business data queue: missing real SKU/price only, never auto-fill",
+    "Shared-media unit-specific caption review",
+    "Category/brand hub QA",
+    "Query-to-page CTR optimization after evidence checks"
+  ]
+}
