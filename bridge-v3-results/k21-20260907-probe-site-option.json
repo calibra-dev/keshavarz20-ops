@@ -1,0 +1,14 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-07T10:20:31.9172288Z",
+    "http_code":  400,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/k21-20260907-probe-site-option.json",
+    "response":  {
+                     "code":  "k20_invalid_resource",
+                     "message":  "Unsupported resource.",
+                     "data":  {
+                                  "status":  400
+                              }
+                 }
+}
