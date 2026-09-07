@@ -5,7 +5,7 @@ param(
 
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
-$AgentVersion = '3.0.2'
+$AgentVersion = '3.0.6'
 
 function ConvertFrom-ProtectedString {
     param([Parameter(Mandatory=$true)][string]$Protected)
@@ -49,7 +49,7 @@ function Get-GitHubContentFile {
     param([string]$Repo,[string]$Path,[string]$Ref,[hashtable]$Headers)
     $segments = ($Path -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }
     $encodedPath = $segments -join '/'
-    $uri = "https://api.github.com/repos/$Repo/contents/$encodedPath?ref=$([Uri]::EscapeDataString($Ref))"
+    $uri = "https://api.github.com/repos/$Repo/contents/$($encodedPath)?ref=$([Uri]::EscapeDataString($Ref))"
     Invoke-GitHubJson -Method GET -Uri $uri -Headers $Headers
 }
 
@@ -90,7 +90,12 @@ function Put-GitHubTextFile {
 }
 
 function Invoke-BridgeRequest {
-    param([pscustomobject]$Config,[hashtable]$GhHeaders,[string]$RequestPath,[string]$WpPassword)
+    param(
+        [pscustomobject]$Config,
+        [hashtable]$GhHeaders,
+        [string]$RequestPath,
+        [string]$WpPassword
+    )
 
     $name = [IO.Path]::GetFileNameWithoutExtension($RequestPath)
     $resultPath = "$($Config.result_dir)/$name.json"
@@ -101,51 +106,171 @@ function Invoke-BridgeRequest {
     }
 
     Write-AgentLog "Loading request: $RequestPath"
-    $requestFile = Get-GitHubContentFile -Repo $Config.repo -Path $RequestPath -Ref $Config.branch -Headers $GhHeaders
-    $requestJson = [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String(($requestFile.content -replace '\s','')))
 
-    try { $requestObject = $requestJson | ConvertFrom-Json }
-    catch { throw "Request is not valid JSON: $RequestPath" }
+    $requestFile = Get-GitHubContentFile `
+        -Repo $Config.repo `
+        -Path $RequestPath `
+        -Ref $Config.branch `
+        -Headers $GhHeaders
 
-    if (-not $requestObject.mode) { throw "Request has no mode: $RequestPath" }
+    $requestJson = [Text.Encoding]::UTF8.GetString(
+        [Convert]::FromBase64String(
+            ($requestFile.content -replace '\s','')
+        )
+    )
+
+    try {
+        $requestObject = $requestJson | ConvertFrom-Json
+    }
+    catch {
+        throw "Request is not valid JSON: $RequestPath"
+    }
+
+    if (-not $requestObject.mode) {
+        throw "Request has no mode: $RequestPath"
+    }
 
     $endpoint = "$($Config.wp_base_url.TrimEnd('/'))/wp-json/keshavarz20-ops/v2/execute"
-    $authText = "$($Config.wp_username):$WpPassword"
-    $authValue = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($authText))
+
+    $cleanWpPassword = [regex]::Replace(
+        $WpPassword,
+        '[\x00-\x20\x7F]',
+        ''
+    )
+
+    if ([string]::IsNullOrWhiteSpace($cleanWpPassword)) {
+        throw 'Stored WordPress Application Password is empty.'
+    }
+
+    $tempJson = Join-Path `
+        $env:TEMP `
+        ("k20-bridge-" + [Guid]::NewGuid().ToString('N') + ".json")
 
     $httpCode = 0
     $responseBody = '{}'
+    $curlExit = -1
+
     try {
-        $response = Invoke-WebRequest -Uri $endpoint -Method Post -Headers @{ Authorization = "Basic $authValue" } -ContentType 'application/json; charset=utf-8' -Body ([Text.Encoding]::UTF8.GetBytes($requestJson)) -UseBasicParsing -TimeoutSec 180
-        $httpCode = [int]$response.StatusCode
-        if (-not [string]::IsNullOrWhiteSpace($response.Content)) { $responseBody = $response.Content }
+        [IO.File]::WriteAllText(
+            $tempJson,
+            $requestJson,
+            (New-Object Text.UTF8Encoding($false))
+        )
+
+        $curlConfig = @"
+url = "$endpoint"
+request = "POST"
+user = "$($Config.wp_username):$cleanWpPassword"
+header = "Content-Type: application/json"
+header = "Expect:"
+data-binary = "@$tempJson"
+http1.1
+connect-timeout = 15
+max-time = 180
+silent
+show-error
+write-out = "\n__K20_HTTP_CODE__:%{http_code}"
+"@
+
+        $curlPath = $tempJson -replace '\\','/'
+        $curlConfig = $curlConfig.Replace($tempJson, $curlPath)
+
+        $psi = New-Object System.Diagnostics.ProcessStartInfo
+        $psi.FileName = 'curl.exe'
+        $psi.Arguments = '--config -'
+        $psi.UseShellExecute = $false
+        $psi.RedirectStandardInput = $true
+        $psi.RedirectStandardOutput = $true
+        $psi.RedirectStandardError = $true
+        $psi.CreateNoWindow = $true
+
+        $curlProcess = New-Object System.Diagnostics.Process
+        $curlProcess.StartInfo = $psi
+
+        [void]$curlProcess.Start()
+
+        $curlProcess.StandardInput.Write($curlConfig)
+        $curlProcess.StandardInput.Close()
+
+        $stdout = $curlProcess.StandardOutput.ReadToEnd()
+        $stderr = $curlProcess.StandardError.ReadToEnd()
+
+        $curlProcess.WaitForExit()
+
+        $curlExit = $curlProcess.ExitCode
+        $combined = $stdout
+
+        if (
+            $combined.IndexOf('__K20_HTTP_CODE__:') -lt 0 -and
+            -not [string]::IsNullOrWhiteSpace($stderr)
+        ) {
+            $combined = ($stdout + "`n" + $stderr).Trim()
+        }
+
+        $curlProcess.Dispose()
+
+        $marker = '__K20_HTTP_CODE__:'
+        $markerPos = $combined.LastIndexOf($marker)
+
+        if ($markerPos -ge 0) {
+            $responseBody = $combined.Substring(0, $markerPos).Trim()
+
+            $codeText = $combined.Substring(
+                $markerPos + $marker.Length
+            ).Trim()
+
+            $parsedCode = 0
+            if ([int]::TryParse($codeText, [ref]$parsedCode)) {
+                $httpCode = $parsedCode
+            }
+        }
+        else {
+            $responseBody = @{
+                error = 'curl did not return an HTTP status marker'
+                curl_exit_code = $curlExit
+                output = $combined
+            } | ConvertTo-Json -Compress
+        }
     }
     catch {
-        if ($_.Exception.Response) {
-            try { $httpCode = [int]$_.Exception.Response.StatusCode } catch { $httpCode = 0 }
-            try {
-                $stream = $_.Exception.Response.GetResponseStream()
-                $reader = New-Object IO.StreamReader($stream)
-                $responseBody = $reader.ReadToEnd()
-                $reader.Dispose(); $stream.Dispose()
-            }
-            catch { $responseBody = (@{ error = $_.Exception.Message } | ConvertTo-Json -Compress) }
+        $responseBody = @{
+            error = $_.Exception.Message
+            curl_exit_code = $curlExit
+        } | ConvertTo-Json -Compress
+    }
+    finally {
+        if (Test-Path -LiteralPath $tempJson) {
+            Remove-Item -LiteralPath $tempJson -Force -ErrorAction SilentlyContinue
         }
-        else { $responseBody = (@{ error = $_.Exception.Message } | ConvertTo-Json -Compress) }
+        Remove-Variable cleanWpPassword -ErrorAction SilentlyContinue
     }
 
-    try { $parsedResponse = $responseBody | ConvertFrom-Json }
-    catch { $parsedResponse = @{ raw = $responseBody } }
+    try {
+        $parsedResponse = $responseBody | ConvertFrom-Json
+    }
+    catch {
+        $parsedResponse = @{ raw = $responseBody }
+    }
 
     $resultObject = [ordered]@{
         agent_version = $AgentVersion
         processed_at_utc = [DateTime]::UtcNow.ToString('o')
         http_code = $httpCode
+        curl_exit_code = $curlExit
         request_file = $RequestPath
         response = $parsedResponse
     }
+
     $resultJson = $resultObject | ConvertTo-Json -Depth 100
-    Put-GitHubTextFile -Repo $Config.repo -Path $resultPath -Branch $Config.branch -Text $resultJson -Message "ops: record local Bridge v3 result for $name" -Headers $GhHeaders
+
+    Put-GitHubTextFile `
+        -Repo $Config.repo `
+        -Path $resultPath `
+        -Branch $Config.branch `
+        -Text $resultJson `
+        -Message "ops: record local Bridge v3 result for $name" `
+        -Headers $GhHeaders
+
     Write-AgentLog "Result recorded: $resultPath (HTTP $httpCode)"
 
     if ($httpCode -lt 200 -or $httpCode -ge 300) {
@@ -158,9 +283,11 @@ function Invoke-AgentCycle {
     $dirPath = $Config.queue_dir
     $segments = ($dirPath -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }
     $encodedDir = $segments -join '/'
-    $uri = "https://api.github.com/repos/$($Config.repo)/contents/$encodedDir?ref=$([Uri]::EscapeDataString($Config.branch))"
+    $uri = "https://api.github.com/repos/$($Config.repo)/contents/$($encodedDir)?ref=$([Uri]::EscapeDataString($Config.branch))"
 
-    try { $items = @(Invoke-GitHubJson -Method GET -Uri $uri -Headers $GhHeaders) }
+    try {
+        $items = Invoke-GitHubJson -Method GET -Uri $uri -Headers $GhHeaders
+    }
     catch {
         if ($_.Exception.Response -and [int]$_.Exception.Response.StatusCode -eq 404) {
             Write-AgentLog "Queue directory does not exist yet: $dirPath"
@@ -169,9 +296,18 @@ function Invoke-AgentCycle {
         throw
     }
 
-    $requests = @($items | Where-Object { $_.type -eq 'file' -and $_.name.EndsWith('.json') } | Sort-Object name)
+    $requests = @(
+        $items |
+        Where-Object { $_.type -eq 'file' -and $_.name.EndsWith('.json') } |
+        Sort-Object name
+    )
+
     foreach ($item in $requests) {
-        Invoke-BridgeRequest -Config $Config -GhHeaders $GhHeaders -RequestPath $item.path -WpPassword $WpPassword
+        Invoke-BridgeRequest `
+            -Config $Config `
+            -GhHeaders $GhHeaders `
+            -RequestPath $item.path `
+            -WpPassword $WpPassword
     }
 }
 
@@ -196,8 +332,12 @@ $ghHeaders = @{
 Write-AgentLog "Keshavarz20 local GitHub bridge v$AgentVersion started. Repo=$($config.repo), queue=$($config.queue_dir)"
 
 while ($true) {
-    try { Invoke-AgentCycle -Config $config -GhHeaders $ghHeaders -WpPassword $wpPassword }
-    catch { Write-AgentLog $_.Exception.Message 'ERROR' }
+    try {
+        Invoke-AgentCycle -Config $config -GhHeaders $ghHeaders -WpPassword $wpPassword
+    }
+    catch {
+        Write-AgentLog $_.Exception.Message 'ERROR'
+    }
 
     if ($Once) { break }
     $sleep = [Math]::Max([int]$config.poll_seconds, 10)
