@@ -1,0 +1,59 @@
+{
+  "date": "2026-09-07",
+  "scope": "Resume SEO/GEO/AEO from latest K21 checkpoint without repeating closed work",
+  "execution_path": "GitHub -> Local Bridge V3 -> WordPress; GSC via Windsor.ai; public HTML verification via web",
+  "completed_now": [
+    {
+      "item": "Shop SEO write verification",
+      "status": "PASS_WITH_NOTE",
+      "bridge": {
+        "page_id": 9,
+        "http_code": 200,
+        "yoast_title": "فروشگاه تجهیزات و نهاده‌های کشاورزی | کشاورز بیست",
+        "yoast_metadesc": "فروشگاه کشاورز بیست برای بررسی و خرید تجهیزات آبیاری، لوله و اتصالات، شیرآلات، بذر، کود و سم؛ با راهنمای انتخاب، مشاهده موجودی و دریافت پیش‌فاکتور."
+      },
+      "public_html": "Title is live and page renders 200; shop contains direct commercial category links"
+    },
+    {
+      "item": "Fresh GSC opportunity refresh",
+      "status": "PASS",
+      "window": "2026-08-10..2026-09-06",
+      "findings": [
+        "Drip tape calculator remains a strong authority asset: 124 clicks / 907 impressions / 13.67% CTR / position 2.64 for ماشین حساب نوار تیپ",
+        "K60 remains a high-priority CTR/internal-link opportunity",
+        "Iron+potassium mixing guide is a relevant supporting source for K60",
+        "Vispar/polyethylene valve query is a secondary commercial opportunity"
+      ]
+    },
+    {
+      "item": "K60 and support-page live inspect",
+      "status": "PASS",
+      "product_id": 140856,
+      "support_post_id": 142954,
+      "decision": "Do not rewrite K60 title/meta again; current snippet already covers price/buy/properties/timing. Prefer contextual internal-link reinforcement first."
+    }
+  ],
+  "new_critical_finding": {
+    "type": "Brand Entity / Seller identity inconsistency",
+    "severity": "P1-high",
+    "evidence": [
+      "Shop product cards still show legacy seller labels such as فروشگاه اینترنتی باران and کشاورز 20 on some products",
+      "A live polyethylene 110mm product page shows Seller = فروشگاه اینترنتی باران while site identity and shipping line use کشاورز بیست"
+    ],
+    "risk": "Conflicting seller/entity signals across visible HTML, product UX, schema/feed expectations and AI citation context",
+    "next_action": "Trace seller label source (post author/vendor/user/profile/theme field) through Git/Bridge before any global change; then normalize only proven legacy seller identities to the canonical Keshavarz20 seller identity with rollback and schema/public QA."
+  },
+  "remaining_order": [
+    "Trace and normalize legacy Seller labels",
+    "Finish K60 contextual internal-link reinforcement using Local Bridge V3 rather than GitHub-hosted Actions",
+    "Verify HTTP/www hostname normalization",
+    "Verify 3 sample news posts after global noindex-news change",
+    "Product-tag KEEP/MERGE/NOINDEX segmentation",
+    "677-product internal-link graph",
+    "Real business-data queue for missing price/SKU",
+    "Shared-media caption mismatch review",
+    "Category/Brand Hub QA",
+    "Vispar and other fresh GSC CTR opportunities",
+    "CWV/mobile/WCAG and Bing/AI visibility baseline"
+  ]
+}
