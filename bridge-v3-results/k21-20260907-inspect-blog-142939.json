@@ -1,0 +1,14 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-07T09:15:37.7247319Z",
+    "http_code":  404,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/k21-20260907-inspect-blog-142939.json",
+    "response":  {
+                     "code":  "k20_post_not_found",
+                     "message":  "Content item not found.",
+                     "data":  {
+                                  "status":  404
+                              }
+                 }
+}
