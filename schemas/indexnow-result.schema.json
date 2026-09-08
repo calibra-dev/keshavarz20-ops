@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://keshavarz20.com/schemas/indexnow-result.schema.json",
+  "title": "Keshavarz20 IndexNow bootstrap result",
+  "type": "object",
+  "required": [
+    "ok",
+    "site",
+    "official_plugin_active",
+    "auto_submission",
+    "api_key_present",
+    "api_key_marked_valid",
+    "key_file_http",
+    "key_file_verified",
+    "robots_http",
+    "sitemap_index_http",
+    "discovered_urls",
+    "submitted_urls",
+    "batches",
+    "completed_utc"
+  ],
+  "properties": {
+    "ok": { "const": true },
+    "site": { "type": "string", "pattern": "^https://keshavarz20\\.com/?$" },
+    "official_plugin_active": { "const": true },
+    "official_plugin_file": { "type": "string" },
+    "auto_submission": { "const": true },
+    "api_key_present": { "const": true },
+    "api_key_marked_valid": { "const": true },
+    "key_file_http": { "const": 200 },
+    "key_file_verified": { "const": true },
+    "robots_http": { "const": 200 },
+    "sitemap_index_http": { "type": "integer", "minimum": 200, "maximum": 299 },
+    "sitemaps_seen": { "type": "integer", "minimum": 1 },
+    "sitemap_sources": { "type": "array", "minItems": 1 },
+    "discovered_urls": { "type": "integer", "minimum": 1 },
+    "submitted_urls": { "type": "integer", "minimum": 1 },
+    "batches": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["batch", "url_count", "http_code", "ok"],
+        "properties": {
+          "batch": { "type": "integer", "minimum": 1 },
+          "url_count": { "type": "integer", "minimum": 1, "maximum": 10000 },
+          "http_code": { "enum": [200, 202] },
+          "ok": { "const": true },
+          "error": { "type": "string", "maxLength": 0 }
+        },
+        "additionalProperties": true
+      }
+    },
+    "errors": { "type": "array", "maxItems": 0 },
+    "completed_utc": { "type": ["string", "null"] }
+  },
+  "allOf": [
+    {
+      "description": "submitted_urls must be checked by the verifier to exactly equal discovered_urls; JSON Schema cannot portably express cross-field equality without extensions."
+    }
+  ],
+  "not": {
+    "anyOf": [
+      { "required": ["key"] },
+      { "required": ["api_key"] },
+      { "required": ["APIKey"] },
+      { "required": ["password"] },
+      { "required": ["token"] }
+    ]
+  },
+  "additionalProperties": true
+}
