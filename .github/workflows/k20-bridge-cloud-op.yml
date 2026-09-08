@@ -1,0 +1,84 @@
+name: Keshavarz20 Bridge Cloud Ops
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'bridge-cloud-ops/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-bridge-cloud-ops
+  cancel-in-progress: false
+
+jobs:
+  execute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+      WP_USERNAME: ${{ secrets.WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Execute changed Bridge requests
+        shell: bash
+        run: |
+          set -euo pipefail
+          before='${{ github.event.before }}'
+          if [[ -z "$before" || "$before" =~ ^0+$ ]]; then before='${{ github.sha }}^'; fi
+          mapfile -t requests < <(git diff --name-only "$before" '${{ github.sha }}' -- 'bridge-cloud-ops/*.json' | sort -u)
+          if [[ ${#requests[@]} -eq 0 ]]; then
+            echo 'No Bridge cloud request files found.' >&2
+            exit 5
+          fi
+          endpoint="${WP_BASE_URL%/}/wp-json/keshavarz20-ops/v2/execute"
+          mkdir -p bridge-cloud-results
+          failed=0
+          for req in "${requests[@]}"; do
+            name=$(basename "$req" .json)
+            tmp=$(mktemp)
+            code=$(curl -sS -o "$tmp" -w '%{http_code}' \
+              -u "$WP_USERNAME:$WP_APP_PASSWORD" \
+              -H 'Content-Type: application/json; charset=utf-8' \
+              --data-binary "@$req" \
+              --max-time 180 \
+              "$endpoint" || true)
+            out="bridge-cloud-results/$name.json"
+            python3 - "$req" "$code" "$tmp" "$out" <<'PY'
+          import json,sys,datetime
+          req,code,tmp,out=sys.argv[1:]
+          raw=open(tmp,'r',encoding='utf-8',errors='replace').read()
+          try: response=json.loads(raw)
+          except Exception: response={'raw':raw}
+          try: http_code=int(code)
+          except Exception: http_code=0
+          obj={
+            'processed_at_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),
+            'http_code':http_code,
+            'request_file':req,
+            'response':response,
+          }
+          with open(out,'w',encoding='utf-8') as f:
+            json.dump(obj,f,ensure_ascii=False,indent=2)
+          PY
+            rm -f "$tmp"
+            if [[ "$code" -lt 200 || "$code" -ge 300 ]]; then failed=1; fi
+          done
+          git config user.name 'keshavarz20-ops-bot'
+          git config user.email 'actions@users.noreply.github.com'
+          git add bridge-cloud-results/
+          git commit -m 'ops: record Bridge cloud results'
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            if git rebase origin/main && git push origin HEAD:main; then break; fi
+            git rebase --abort >/dev/null 2>&1 || true
+            sleep $((attempt*2))
+            if [[ $attempt -eq 5 ]]; then exit 6; fi
+          done
+          if [[ $failed -ne 0 ]]; then exit 4; fi
