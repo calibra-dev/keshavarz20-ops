@@ -1,0 +1,46 @@
+{
+  "manifest_version": 1,
+  "created_at": "2026-09-08",
+  "status": "STAGED_NO_LIVE_WORDPRESS_WRITES",
+  "total_target_products": 100,
+  "scopes": [
+    {
+      "batch": 2,
+      "positions": "51-100",
+      "count": 50,
+      "checkpoint": "checkpoints/k20-batch02-51-100-prep-20260908.json",
+      "list_queue": "bridge-v3-queue/k20-tags-batch02-20260908-list-products-v1.json",
+      "audit_request": "taxonomy-batch-requests/k20-batch02-51-100-audit-20260908.json",
+      "state": "PREP_IN_PROGRESS_WAITING_FOR_FRESH_READBACK"
+    },
+    {
+      "batch": 7,
+      "positions": "301-350",
+      "count": 50,
+      "checkpoint": "checkpoints/k20-batch07-301-350-prep-20260908.json",
+      "plan_template": "plans/k20-batch07-301-350-plan-template-20260908.json",
+      "list_queue": "bridge-v3-queue/k20-tags-batch07-20260908-list-products-v1.json",
+      "audit_request": "taxonomy-batch-requests/k20-batch07-301-350-audit-20260908.json",
+      "state": "WAITING_FOR_EXACT_LIVE_BASELINE"
+    }
+  ],
+  "allowed_write_fields": ["category_ids", "tag_ids", "yoast_focuskw"],
+  "protected_fields": ["id", "title", "slug", "url", "status", "featured_media", "sku", "regular_price", "sale_price", "stock_status", "manage_stock", "stock_quantity"],
+  "deploy_policy": {
+    "before_write": [
+      "successful live audit for both 50-product scopes",
+      "freeze exact IDs/order from current WooCommerce date-DESC universe",
+      "same-URL GSC/evidence review where available",
+      "taxonomy and cannibalization review",
+      "QA >=97 per product/batch plan"
+    ],
+    "write": "two independent bounded 50-product applies; never one unbounded sitewide mutation",
+    "after_write": [
+      "immediate product readback",
+      "protected-field comparison",
+      "commerce checksum",
+      "all rows PASS_UPDATED or PASS_NO_OP"
+    ]
+  },
+  "truth": "No live WordPress product mutation is represented by this staged manifest. It is a durable preparation/resume package for the owner's requested 100 products."
+}
