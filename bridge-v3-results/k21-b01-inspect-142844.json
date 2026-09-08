@@ -1,0 +1,14 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-08T11:16:41.2203866Z",
+    "http_code":  400,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/k21-b01-inspect-142844.json",
+    "response":  {
+                     "code":  "k20_invalid_id",
+                     "message":  "A positive id is required.",
+                     "data":  {
+                                  "status":  400
+                              }
+                 }
+}
