@@ -1,0 +1,33 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-08T10:17:36.9363355Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/k21-gsc-20260908-list-fisher-v1.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "list",
+                     "resource":  "product",
+                     "page":  1,
+                     "per_page":  50,
+                     "total":  1,
+                     "total_pages":  1,
+                     "items":  [
+                                   {
+                                       "id":  142029,
+                                       "post_type":  "product",
+                                       "title":  "کود ماهی مایع فیشر ایکس گرین ۲۰ لیتری (Fisher XGreen)",
+                                       "slug":  "%da%a9%d9%88%d8%af-%d9%85%d8%a7%d9%87%db%8c-%d9%81%db%8c%d8%b4%d8%b1-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%b3%d8%a8%d8%b2-%da%af%d9%84-20-%d9%84%db%8c%d8%aa%d8%b1%db%8c",
+                                       "status":  "publish",
+                                       "date_gmt":  "2024-08-07 07:30:11",
+                                       "modified_gmt":  "2026-09-02 18:25:32",
+                                       "url":  "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%d9%87%db%8c-%d9%81%db%8c%d8%b4%d8%b1-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%b3%d8%a8%d8%b2-%da%af%d9%84-20-%d9%84%db%8c%d8%aa%d8%b1%db%8c/",
+                                       "excerpt":  "\u003cdiv dir=\"rtl\" style=\"direction: rtl;text-align: right;font-family: inherit;line-height: 2;color: #263b43;background: linear-gradient(135deg,#e8f8ff 0%,#eefdf7 52%,#ffffff 100%);border: 1px solid #cddfe7;border-right: 6px solid #267fa5;border-radius: 22px;padding: 22px;margin: 8px 0\"\u003e\r\n\u003cdiv style=\"display: inline-block;background: #dff3fb;color: #286d8a;border: 1px solid #c4dfeb;border-radius: 999px;padding: 5px 13px;margin-bottom: 12px;font-size: 13px;font-weight: 800\"\u003eکود مایع دارای پایه ماهی\u003c/div\u003e\r\n\u003cdiv style=\"color: #2e6d80;font-size: 21px;line-height: 1.8;font-weight: 900;margin-bottom: 10px\"\u003eکود ماهی مایع فیشر ایکس گرین ۲۰ لیتری\u003c/div\u003e\r\n\u003cp style=\"margin: 0 0 15px\"\u003eفیشر یک کود مایع دارای پایه ماهی و آنالیز ۸-۵-۸ است که برای مصرف ریشه‌ای و کودآبیاری در باغ، مزرعه و گلخانه استفاده می‌شود. این محصول می‌تواند بخشی از نیتروژن، فسفر و پتاسیم مورد نیاز گیاه را تأمین کند و در برنامه مدیریت ماده آلی و فعالیت زیستی خاک قرار گیرد.\u003c/p\u003e\r\n\r\n\u003cdiv style=\"display: flex;flex-wrap: wrap;gap: 10px\"\u003e\r\n\u003cdiv style=\"flex: 1 1 205px;background: #fff;border: 1px solid #d9e5e9;border-radius: 14px;padding: 11px 13px\"\u003e✓ آنالیز قابل مشاهده ۸-۵-۸\u003c/div\u003e\r\n\u003cdiv style=\"flex: 1 1 205px;background: #fff;border: 1px solid #d9e5e9;border-radius: 14px;padding: 11px 13px\"\u003e✓ مناسب مصرف ریشه‌ای\u003c/div\u003e\r\n\u003cdiv style=\"flex: 1 1 205px;background: #fff;border: 1px solid #d9e5e9;border-radius: 14px;padding: 11px 13px\"\u003e✓ فرم مایع ۲۰ لیتری\u003c/div\u003e\r\n\u003cdiv style=\"flex: 1 1 205px;background: #fff;border: 1px solid #d9e5e9;border-radius: 14px;padding: 11px 13px\"\u003e✓ قابل استفاده در برنامه تغذیه چندمرحله‌ای\u003c/div\u003e\r\n\u003c/div\u003e\r\n\u003cdiv style=\"background: #fff3e4;color: #704917;border: 1px solid #efd1a1;border-right: 5px solid #dc8725;border-radius: 13px;padding: 12px 14px;margin-top: 16px;font-size: 14px\"\u003eکود ماهی ممکن است دارای نمک، بو و مواد معلق باشد. رقیق‌سازی، صافی مناسب، کنترل EC و شست‌وشوی خطوط پس از مصرف ضروری است.\u003c/div\u003e\r\n\u003c/div\u003e",
+                                       "featured_media":  142028,
+                                       "yoast_title":  "کود ماهی فیشر ایکس گرین ۲۰ لیتری | قیمت و خرید",
+                                       "yoast_metadesc":  "خرید کود ماهی مایع فیشر ایکس گرین ۲۰ لیتری با آنالیز ۸-۵-۸؛ مناسب کودآبیاری و مصرف ریشه‌ای، همراه با روش مصرف و نکات اختلاط.",
+                                       "yoast_focuskw":  "کود ماهی فیشر ایکس گرین"
+                                   }
+                               ]
+                 }
+}
