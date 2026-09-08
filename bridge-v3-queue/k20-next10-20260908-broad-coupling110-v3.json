@@ -1,0 +1,7 @@
+{
+  "mode": "list",
+  "resource": "product",
+  "query": {"search": "رابط 110", "status": "any", "per_page": 20, "page": 1},
+  "changes": {},
+  "confirm": false
+}
