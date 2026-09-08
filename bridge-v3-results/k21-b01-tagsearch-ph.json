@@ -1,0 +1,27 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-08T11:37:05.0564646Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/k21-b01-tagsearch-ph.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "list",
+                     "resource":  "product_tag",
+                     "items":  [
+                                   {
+                                       "id":  1896,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "تنظیم کننده pH",
+                                       "slug":  "%d8%aa%d9%86%d8%b8%db%8c%d9%85-%da%a9%d9%86%d9%86%d8%af%d9%87-ph",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  1,
+                                       "url":  "https://keshavarz20.com/product-tag/%d8%aa%d9%86%d8%b8%db%8c%d9%85-%da%a9%d9%86%d9%86%d8%af%d9%87-ph/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   }
+                               ]
+                 }
+}
