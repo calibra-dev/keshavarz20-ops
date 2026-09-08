@@ -1,0 +1,131 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-08T11:36:52.8833872Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/k21-b01-tagsearch-milwaukee.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "list",
+                     "resource":  "product_tag",
+                     "items":  [
+                                   {
+                                       "id":  1094,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "ابزار حرفه‌ای میلواکی",
+                                       "slug":  "%d8%a7%d8%a8%d8%b2%d8%a7%d8%b1-%d8%ad%d8%b1%d9%81%d9%87%d8%a7%db%8c-%d9%85%db%8c%d9%84%d9%88%d8%a7%da%a9%db%8c",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  1,
+                                       "url":  "https://keshavarz20.com/product-tag/%d8%a7%d8%a8%d8%b2%d8%a7%d8%b1-%d8%ad%d8%b1%d9%81%d9%87%d8%a7%db%8c-%d9%85%db%8c%d9%84%d9%88%d8%a7%da%a9%db%8c/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  1123,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "ابزار میلواکی",
+                                       "slug":  "%d8%a7%d8%a8%d8%b2%d8%a7%d8%b1-%d9%85%db%8c%d9%84%d9%88%d8%a7%da%a9%db%8c",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  2,
+                                       "url":  "https://keshavarz20.com/product-tag/%d8%a7%d8%a8%d8%b2%d8%a7%d8%b1-%d9%85%db%8c%d9%84%d9%88%d8%a7%da%a9%db%8c/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  1139,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "بیت درایور میلواکی",
+                                       "slug":  "%d8%a8%db%8c%d8%aa-%d8%af%d8%b1%d8%a7%db%8c%d9%88%d8%b1-%d9%85%db%8c%d9%84%d9%88%d8%a7%da%a9%db%8c",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  2,
+                                       "url":  "https://keshavarz20.com/product-tag/%d8%a8%db%8c%d8%aa-%d8%af%d8%b1%d8%a7%db%8c%d9%88%d8%b1-%d9%85%db%8c%d9%84%d9%88%d8%a7%da%a9%db%8c/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  1095,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "پک ابزار میلواکی",
+                                       "slug":  "%d9%be%da%a9-%d8%a7%d8%a8%d8%b2%d8%a7%d8%b1-%d9%85%db%8c%d9%84%d9%88%d8%a7%da%a9%db%8c",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  1,
+                                       "url":  "https://keshavarz20.com/product-tag/%d9%be%da%a9-%d8%a7%d8%a8%d8%b2%d8%a7%d8%b1-%d9%85%db%8c%d9%84%d9%88%d8%a7%da%a9%db%8c/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  1113,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "پک ایمپکت میلواکی",
+                                       "slug":  "%d9%be%da%a9-%d8%a7%db%8c%d9%85%d9%be%da%a9%d8%aa-%d9%85%db%8c%d9%84%d9%88%d8%a7%da%a9%db%8c",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  1,
+                                       "url":  "https://keshavarz20.com/product-tag/%d9%be%da%a9-%d8%a7%db%8c%d9%85%d9%be%da%a9%d8%aa-%d9%85%db%8c%d9%84%d9%88%d8%a7%da%a9%db%8c/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  1134,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "پک بیت میلواکی",
+                                       "slug":  "%d9%be%da%a9-%d8%a8%db%8c%d8%aa-%d9%85%db%8c%d9%84%d9%88%d8%a7%da%a9%db%8c",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  1,
+                                       "url":  "https://keshavarz20.com/product-tag/%d9%be%da%a9-%d8%a8%db%8c%d8%aa-%d9%85%db%8c%d9%84%d9%88%d8%a7%da%a9%db%8c/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  1101,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "ست بیت میلواکی",
+                                       "slug":  "%d8%b3%d8%aa-%d8%a8%db%8c%d8%aa-%d9%85%db%8c%d9%84%d9%88%d8%a7%da%a9%db%8c",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  1,
+                                       "url":  "https://keshavarz20.com/product-tag/%d8%b3%d8%aa-%d8%a8%db%8c%d8%aa-%d9%85%db%8c%d9%84%d9%88%d8%a7%da%a9%db%8c/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  1091,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "سری پیچ‌گوشتی میلواکی",
+                                       "slug":  "%d8%b3%d8%b1%db%8c-%d9%be%db%8c%da%86%da%af%d9%88%d8%b4%d8%aa%db%8c-%d9%85%db%8c%d9%84%d9%88%d8%a7%da%a9%db%8c",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  1,
+                                       "url":  "https://keshavarz20.com/product-tag/%d8%b3%d8%b1%db%8c-%d9%be%db%8c%da%86%da%af%d9%88%d8%b4%d8%aa%db%8c-%d9%85%db%8c%d9%84%d9%88%d8%a7%da%a9%db%8c/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  1088,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "میلواکی",
+                                       "slug":  "%d9%85%db%8c%d9%84%d9%88%d8%a7%da%a9%db%8c",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  2,
+                                       "url":  "https://keshavarz20.com/product-tag/%d9%85%db%8c%d9%84%d9%88%d8%a7%da%a9%db%8c/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   }
+                               ]
+                 }
+}
