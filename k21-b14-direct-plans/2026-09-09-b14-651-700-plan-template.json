@@ -1,0 +1,33 @@
+{
+  "status": "WAITING_FOR_AUDIT_LOCK",
+  "scope": "products 651-700 only",
+  "batch": "Batch14",
+  "purpose": "Staging template only. Do not apply until a successful live audit freezes the exact 50 product IDs and baselines.",
+  "allowed_change_keys": ["category_ids", "tag_ids", "yoast_focuskw"],
+  "protected_fields": [
+    "id", "title", "slug", "status", "url", "featured_media", "sku",
+    "regular_price", "sale_price", "stock_status", "manage_stock", "stock_quantity"
+  ],
+  "requirements_before_apply": [
+    "successful Batch14 audit evidence",
+    "exact 50 live IDs frozen in canonical order",
+    "current category/tag term readback available",
+    "each row reviewed for taxonomy and search intent",
+    "expected baseline populated for concurrency safety",
+    "no content/image/commerce changes present"
+  ],
+  "row_schema": {
+    "id": "integer from successful audit only",
+    "expected": {
+      "category_ids": "current list from audit",
+      "tag_ids": "current list from audit",
+      "yoast_focuskw": "current value from audit"
+    },
+    "changes": {
+      "category_ids": "optional reviewed list",
+      "tag_ids": "optional reviewed list",
+      "yoast_focuskw": "optional reviewed string"
+    }
+  },
+  "products": []
+}
