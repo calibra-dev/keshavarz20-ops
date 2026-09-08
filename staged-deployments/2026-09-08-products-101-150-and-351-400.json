@@ -1,0 +1,113 @@
+{
+  "package": "k21-taxonomy-100-products-2026-09-08",
+  "status": "STAGED_WAITING_FOR_ACTIONS_ACCESS",
+  "site": "https://keshavarz20.com",
+  "repository": "calibra-dev/keshavarz20-ops",
+  "total_products": 100,
+  "live_wordpress_writes_performed": false,
+  "scope_note": "User-designated 100-product package consisting of two independent 50-product batches: positions 101-150 and positions 351-400. Never expand scope outside these positions.",
+  "allowed_change_keys": [
+    "category_ids",
+    "tag_ids",
+    "yoast_focuskw"
+  ],
+  "protected_fields": [
+    "id",
+    "title",
+    "slug",
+    "status",
+    "url",
+    "featured_media",
+    "sku",
+    "regular_price",
+    "sale_price",
+    "stock_status",
+    "manage_stock",
+    "stock_quantity"
+  ],
+  "forbidden_changes": [
+    "product title",
+    "slug or permalink",
+    "product URL",
+    "product content or excerpt",
+    "featured image or gallery",
+    "SKU",
+    "regular or sale price",
+    "stock state or quantity",
+    "technical specifications or attributes",
+    "generic full-product refresh"
+  ],
+  "batches": [
+    {
+      "batch": "Batch03",
+      "positions": "101-150",
+      "count": 50,
+      "status": "STAGED_WAITING_FOR_LIVE_AUDIT",
+      "runner": "tools/k21_batch03_direct_taxonomy.py",
+      "workflow": ".github/workflows/k21-batch03-direct-taxonomy.yml",
+      "audit_request": "k21-b03-direct-requests/2026-09-08-b03-101-150-audit-v1.json",
+      "plan_template": "k21-b03-direct-plans/2026-09-08-b03-101-150-plan-template.json",
+      "exact_ids": [],
+      "exact_ids_status": "MUST_BE_FROZEN_FROM_SUCCESSFUL_LIVE_AUDIT",
+      "previous_order_guard": "Batch02 positions 51-100 are used to protect against pagination/order drift.",
+      "known_commits": {
+        "bridge_v2_request": "723e769d3277255b9474ea51b457e06f2597f918",
+        "safe_runner": "fb349c6cc457ce92d605841bba29a0350200138a"
+      },
+      "failed_access_runs": [
+        34249438484,
+        34249619180
+      ],
+      "access_failure_evidence": "GitHub job allocated no runner and executed no steps; no WordPress mutation occurred."
+    },
+    {
+      "batch": "Batch08",
+      "positions": "351-400",
+      "count": 50,
+      "status": "STAGED_WAITING_FOR_LIVE_AUDIT",
+      "runner": "tools/k21_batch08_direct_taxonomy.py",
+      "workflow": ".github/workflows/k21-batch08-direct-taxonomy.yml",
+      "audit_request": "k21-b08-direct-requests/2026-09-08-b08-351-400-audit-v1.json",
+      "plan_template": "k21-b08-direct-plans/2026-09-08-b08-351-400-plan-template.json",
+      "exact_ids": [],
+      "exact_ids_status": "MUST_BE_FROZEN_FROM_SUCCESSFUL_LIVE_AUDIT",
+      "ordering_method": "Canonical live product listing page 4, per_page=100; positions 351-400 are items 51-100 of that page.",
+      "previous_order_guard": "Positions 301-350 may be frozen as guard_previous_ids before apply.",
+      "known_commits": {
+        "safe_runner": "602562a8887b47c1520f31e59a2f8c79499683ff",
+        "workflow": "bb29cbb317ccaefe627646b9b1489c9a1ed9ff22",
+        "audit_request": "0d0f95d2785ba609ba398db1293418a330caacf8"
+      }
+    }
+  ],
+  "deployment_gates": [
+    "GitHub Actions or another approved authenticated runtime can reach WordPress using repository secrets.",
+    "Run read-only audit for Batch03 and Batch08 before any write.",
+    "Freeze exactly 50 live IDs for each batch in canonical order.",
+    "Read current category_ids, tag_ids, yoast_focuskw and all referenced category/tag terms.",
+    "Review every product for correct taxonomy, search intent and focus keyword using current live data.",
+    "Populate exact 50-row plan for each batch with expected baseline values.",
+    "Reject any plan containing fields outside category_ids, tag_ids or yoast_focuskw.",
+    "Apply Batch03 and Batch08 independently; never cross batch boundaries.",
+    "Immediately inspect/read back every product after any write.",
+    "Fail the batch if any protected field changes or any declared change does not match readback.",
+    "Require all 50 rows in each batch to finish PASS_UPDATED or PASS_NO_OP.",
+    "Run final commerce checksum and QA; target score is at least 97/100 per batch."
+  ],
+  "deployment_sequence_when_access_returns": [
+    "1. Health check WordPress Bridge.",
+    "2. Run Batch03 audit only and persist evidence.",
+    "3. Run Batch08 audit only and persist evidence.",
+    "4. Freeze and compare exact live IDs; abort on ordering drift.",
+    "5. Build/review exact taxonomy-intent plans for 50 + 50 products.",
+    "6. Apply Batch03 with per-product readback.",
+    "7. Apply Batch08 with per-product readback.",
+    "8. Verify 100/100 product outcomes plus protected-field checksum.",
+    "9. Run final QA and save evidence in repository."
+  ],
+  "completion_definition": {
+    "batch03": "50/50 PASS_UPDATED or PASS_NO_OP, zero protected-field mutations, QA >=97/100",
+    "batch08": "50/50 PASS_UPDATED or PASS_NO_OP, zero protected-field mutations, QA >=97/100",
+    "package": "100/100 verified after readback; no content/image/commerce fields modified"
+  }
+}
