@@ -1,0 +1,8 @@
+{
+  "action": "audit",
+  "page": 7,
+  "per_page": 50,
+  "status": "publish",
+  "scope": "products 301-350 only",
+  "notes": "Read-only baseline for Batch 07. No product mutation. Preserve title, slug, URL, price, SKU, stock, featured media and all commerce fields. Prepare taxonomy/search-intent/focus-keyphrase plan only after exact per-product baseline is available."
+}
