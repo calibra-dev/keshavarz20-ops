@@ -1,0 +1,96 @@
+name: Keshavarz20 Batch10 SelfHosted ReadOnly
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'k20-b10-readonly-requests/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-batch10-selfhosted-readonly
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 20
+    steps:
+      - name: Read Batch10 snapshots without site writes
+        shell: powershell
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          COMMIT_SHA: ${{ github.sha }}
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+          if ([string]::IsNullOrWhiteSpace($env:WP_BASE_URL) -or [string]::IsNullOrWhiteSpace($env:WP_USERNAME) -or [string]::IsNullOrWhiteSpace($env:WP_APP_PASSWORD)) { throw 'WordPress secrets are missing.' }
+
+          $ghHeaders = @{ Authorization = "Bearer $env:GH_TOKEN"; Accept = 'application/vnd.github+json'; 'X-GitHub-Api-Version' = '2022-11-28'; 'User-Agent' = 'k20-b10-readonly' }
+          $base = $env:WP_BASE_URL.TrimEnd('/')
+          $auth = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes("$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"))
+          $wpHeaders = @{ Authorization = "Basic $auth"; Accept = 'application/json' }
+
+          function Wp-Execute([object]$payload) {
+            $json = $payload | ConvertTo-Json -Depth 30 -Compress
+            return Invoke-RestMethod -Uri "$base/wp-json/keshavarz20-ops/v2/execute" -Method Post -Headers $wpHeaders -ContentType 'application/json; charset=utf-8' -Body ([Text.Encoding]::UTF8.GetBytes($json)) -TimeoutSec 180
+          }
+          function Gh-GetFile([string]$path,[string]$ref) {
+            $encoded = (($path -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+            $obj = Invoke-RestMethod -Uri "https://api.github.com/repos/$env:REPO/contents/$encoded`?ref=$ref" -Method Get -Headers $ghHeaders -TimeoutSec 60
+            return [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String(($obj.content -replace '\s','')))
+          }
+          function Gh-PutFile([string]$path,[string]$text,[string]$message) {
+            $encoded = (($path -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+            $api = "https://api.github.com/repos/$env:REPO/contents/$encoded"
+            $sha = $null
+            try { $old = Invoke-RestMethod -Uri "$api`?ref=main" -Method Get -Headers $ghHeaders -TimeoutSec 60; $sha = $old.sha } catch { if (-not ($_.Exception.Response -and [int]$_.Exception.Response.StatusCode -eq 404)) { throw } }
+            $p = [ordered]@{ message=$message; content=[Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($text)); branch='main' }
+            if ($sha) { $p.sha = $sha }
+            Invoke-RestMethod -Uri $api -Method Put -Headers $ghHeaders -ContentType 'application/json' -Body ($p | ConvertTo-Json -Depth 10) -TimeoutSec 60 | Out-Null
+          }
+
+          $event = Get-Content -Raw -LiteralPath $env:GITHUB_EVENT_PATH | ConvertFrom-Json
+          $paths = @($event.commits | ForEach-Object { @($_.added)+@($_.modified) } | Where-Object { $_ -and $_.StartsWith('k20-b10-readonly-requests/') -and $_.EndsWith('.json') } | Sort-Object -Unique)
+          if ($paths.Count -eq 0) { throw 'No Batch10 request file in push.' }
+          $requestPath = $paths[-1]
+          $cfg = (Gh-GetFile $requestPath $env:COMMIT_SHA) | ConvertFrom-Json
+          if ([int]$cfg.page -ne 10 -or [int]$cfg.per_page -ne 50 -or [string]$cfg.status -ne 'any') { throw 'Batch10 guard failed: expected page=10 per_page=50 status=any.' }
+
+          $listing = Wp-Execute @{ mode='list'; resource='product'; query=@{ status='any'; per_page=50; page=10 }; changes=@{}; confirm=$false }
+          $items = @($listing.items)
+          if ($items.Count -ne 50) { throw "Expected 50 products, received $($items.Count)." }
+
+          $products = @()
+          $catIds = New-Object 'System.Collections.Generic.HashSet[int]'
+          $tagIds = New-Object 'System.Collections.Generic.HashSet[int]'
+          foreach ($item in $items) {
+            $r = Wp-Execute @{ mode='inspect'; resource='product'; id=[int]$item.id; changes=@{}; query=@{}; confirm=$false }
+            if (-not $r.ok) { throw "Inspect failed for product $($item.id)" }
+            $p = $r.before
+            foreach ($x in @($p.category_ids)) { [void]$catIds.Add([int]$x) }
+            foreach ($x in @($p.tag_ids)) { [void]$tagIds.Add([int]$x) }
+            $products += [ordered]@{
+              id=[int]$p.id; title=[string]$p.title; slug=[string]$p.slug; status=[string]$p.status; url=[string]$p.url;
+              featured_media=$p.featured_media; yoast_title=[string]$p.yoast_title; yoast_metadesc=[string]$p.yoast_metadesc; yoast_focuskw=[string]$p.yoast_focuskw;
+              category_ids=@($p.category_ids); tag_ids=@($p.tag_ids); sku=[string]$p.sku; regular_price=[string]$p.regular_price; sale_price=[string]$p.sale_price;
+              stock_status=[string]$p.stock_status; manage_stock=$p.manage_stock; stock_quantity=$p.stock_quantity;
+              content_len=([string]$p.content).Length; excerpt_len=([string]$p.excerpt).Length
+            }
+          }
+
+          $cats = [ordered]@{}
+          foreach ($id in @($catIds) | Sort-Object) { $r=Wp-Execute @{mode='inspect';resource='product_category';id=$id;changes=@{};query=@{};confirm=$false}; if($r.ok){$cats[[string]$id]=$r.before} }
+          $tags = [ordered]@{}
+          foreach ($id in @($tagIds) | Sort-Object) { $r=Wp-Execute @{mode='inspect';resource='product_tag';id=$id;changes=@{};query=@{};confirm=$false}; if($r.ok){$tags[[string]$id]=$r.before} }
+
+          $result = [ordered]@{ ok=$true; scope='products 451-500 only'; batch='Batch10'; page=10; per_page=50; status='any'; total=$listing.total; total_pages=$listing.total_pages; captured_utc=[DateTime]::UtcNow.ToString('o'); products=$products; terms=@{product_category=$cats;product_tag=$tags}; site_write=$false }
+          $name=[IO.Path]::GetFileNameWithoutExtension($requestPath)
+          Gh-PutFile "k20-b10-readonly-results/$name.json" ($result | ConvertTo-Json -Depth 100) "ops: record Batch10 read-only live audit"
+          Write-Host "Batch10 read-only audit saved: $($products.Count) products."
