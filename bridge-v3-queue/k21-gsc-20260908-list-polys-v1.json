@@ -1,0 +1,7 @@
+{
+  "mode": "list",
+  "resource": "product",
+  "query": {"search": "پلی اس", "status": "any", "per_page": 50, "page": 1},
+  "changes": {},
+  "confirm": false
+}
