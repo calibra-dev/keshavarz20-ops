@@ -1,0 +1,132 @@
+{
+  "project": "keshavarz20.com",
+  "batch": "products-801-850",
+  "prepared_at": "2026-09-09",
+  "status": "PREPARED_AWAITING_LIVE_UNIVERSE_AND_APPLY",
+  "publication_policy": {
+    "live_write_allowed_now": false,
+    "release_group_size": 150,
+    "intended_release_group": "products-751-900",
+    "apply_only_after_user_instruction": true,
+    "mandatory_pre_apply_live_readback": true
+  },
+  "universe": {
+    "required_live_query": {
+      "post_type": "product",
+      "post_status": "any",
+      "orderby": "date",
+      "order": "DESC",
+      "offset": 800,
+      "per_page": 50
+    },
+    "count_expected": 50,
+    "live_ids": null,
+    "reason_live_ids_pending": "Current catalogue order must not be inferred from the 2026-08-08 WordPress export. Exact live 801-850 membership must be captured immediately before preparation finalization/apply."
+  },
+  "source_evidence": {
+    "archive": "WordPress.2026-08-08.xml",
+    "archive_generated": "2026-08-08 11:38 UTC",
+    "archive_role": "content/taxonomy identification and historical evidence only; not authoritative for current ordinal catalogue membership"
+  },
+  "k21_product_qa": {
+    "preserve_without_explicit_evidence": [
+      "slug",
+      "canonical_url",
+      "sku",
+      "regular_price",
+      "sale_price",
+      "stock_status",
+      "stock_quantity",
+      "brand",
+      "gtin",
+      "mpn",
+      "warranty",
+      "technical_claims",
+      "dosage_or_application_rates"
+    ],
+    "inspect_and_prepare_when_evidence_exists": [
+      "product_title",
+      "seo_title",
+      "meta_description",
+      "short_description",
+      "long_description",
+      "decision_summary",
+      "suitable_for",
+      "not_suitable_for",
+      "problem_solved",
+      "pre_order_information",
+      "technical_spec_table",
+      "compatibility",
+      "required_parts",
+      "complements",
+      "alternatives",
+      "common_buying_mistakes",
+      "faq_from_real_evidence",
+      "image_alt",
+      "image_caption_when_technical",
+      "internal_links",
+      "product_categories",
+      "product_tags",
+      "product_attributes",
+      "visible_schema_consistency",
+      "feed_field_consistency"
+    ],
+    "forbidden": [
+      "invented_specifications",
+      "invented_reviews",
+      "invented_prices",
+      "invented_stock",
+      "invented_warranty",
+      "invented_test_results",
+      "keyword_stuffing",
+      "duplicate_scaled_copy",
+      "schema_data_not_visible_on_page",
+      "url_change_without_redirect_plan"
+    ]
+  },
+  "per_product_acceptance_criteria": [
+    "live product identity confirmed",
+    "title and descriptions are unique and human-readable",
+    "no unsupported product claims",
+    "technical values either evidence-backed or explicitly left unknown",
+    "category/tag cleanup does not create cannibalization",
+    "image alt describes the actual product image without keyword stuffing",
+    "internal links are contextual and relevant",
+    "canonical and URL remain unchanged unless separately approved",
+    "visible price/availability and structured data do not contradict",
+    "mobile-readable Persian RTL copy",
+    "rollback snapshot captured before any live write"
+  ],
+  "pre_apply_validation": [
+    "capture exact live IDs 801-850",
+    "capture full before-state for all editable fields",
+    "compare current page content with stored preparation",
+    "refresh volatile price/stock/shipping data from live source",
+    "verify 200 status and self-consistent canonical",
+    "verify indexability and robots state",
+    "verify primary image and alt relationship",
+    "verify categories/tags/attributes against current taxonomy",
+    "verify schema/page/feed consistency",
+    "flag collisions and duplicate intent before write"
+  ],
+  "post_apply_validation": [
+    "read back all changed fields",
+    "sample public rendering",
+    "verify HTTP 200",
+    "verify canonical",
+    "verify indexability",
+    "verify no broken internal links",
+    "verify no schema regression",
+    "verify price/stock protected fields unchanged unless specifically intended",
+    "record changed/no-op counts and per-product diff"
+  ],
+  "rollback": {
+    "method": "restore per-product before-state captured immediately before apply",
+    "required_scope": "every changed field and taxonomy relationship",
+    "bulk_rollback_supported": true
+  },
+  "release_definition_of_done": {
+    "batch_801_850_ready": "50 live product identities confirmed and each product has evidence-backed final diff or explicit NO-OP",
+    "release_751_900_ready": "three consecutive 50-product batches are individually QA-passed, rollbackable, and re-read live immediately before the 150-product apply"
+  }
+}
