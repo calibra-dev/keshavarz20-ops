@@ -1,0 +1,37 @@
+{
+  "version": "2026-09-09.1",
+  "live_apply": false,
+  "release_unit_size": 150,
+  "this_chat_scope": ["51-100", "751-800"],
+  "prepared_count_in_this_chat": 100,
+  "batch02": {
+    "range": "51-100",
+    "state": "PRESERVED_PARTIAL_BASELINE_AND_QUEUED_INSPECTIONS",
+    "saved_inspection_commit": "5fa8350320e840d2f460a13ac6f5157c796beb2f",
+    "saved_audit_request_commit": "1a398644bbec965f358e72e2989fc546fc4a5d46",
+    "known_live_baseline_ids": [142485, 142481, 142480, 142476],
+    "known_cleanup_candidate": {
+      "id": 142476,
+      "issue": "15 existing tags; requires evidence-backed taxonomy cleanup after full live baseline"
+    },
+    "safety": "no live writes were performed"
+  },
+  "batch16": {
+    "range": "751-800",
+    "state": "OFFLINE_SCOPE_AND_QA_PACKAGE_PREPARED_NEEDS_LIVE_BASELINE",
+    "canonical_selection": {
+      "status": "any",
+      "orderby": "date",
+      "order": "DESC",
+      "per_page": 100,
+      "page": 8,
+      "slice": "items[50:100]"
+    },
+    "plan_path": "plans/k20-batch16-751-800-offline-prep-20260909.json",
+    "checkpoint_path": "checkpoints/k20-batch16-751-800-offline-prep-20260909.csv",
+    "live_revalidation_required": true
+  },
+  "release_rule": "Do not publish until an exact 150-product prepared release group has fresh live baselines and all rows pass guarded apply/readback QA.",
+  "protected_fields": ["title", "slug", "url", "canonical", "status", "price", "sku", "stock", "commerce"],
+  "next_live_step": "When access returns, freeze exact IDs/baselines for every prepared range, finalize only evidence-backed category/tag/focus-keyphrase changes, then apply each 150-product release unit with baseline guards and post-write readback."
+}
