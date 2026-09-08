@@ -1,0 +1,14 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-08T10:01:16.1887863Z",
+    "http_code":  400,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/access-20260908-1058-site-setting-inspect.json",
+    "response":  {
+                     "code":  "k20_invalid_id",
+                     "message":  "A positive id is required.",
+                     "data":  {
+                                  "status":  400
+                              }
+                 }
+}
