@@ -16,8 +16,8 @@ concurrency:
 
 jobs:
   execute:
-    runs-on: windows-latest
-    timeout-minutes: 25
+    runs-on: ubuntu-slim
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
@@ -42,7 +42,7 @@ jobs:
 
       - name: Validate direct runner
         shell: bash
-        run: python -m py_compile tools/k21_batch02_direct_taxonomy.py
+        run: python3 -m py_compile tools/k21_batch02_direct_taxonomy.py
 
       - name: Audit or apply products 51-100 only
         shell: bash
@@ -53,7 +53,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p k21-b02-direct-results
-          python tools/k21_batch02_direct_taxonomy.py '${{ steps.req.outputs.path }}' 'k21-b02-direct-results/${{ steps.req.outputs.name }}.json'
+          python3 tools/k21_batch02_direct_taxonomy.py '${{ steps.req.outputs.path }}' 'k21-b02-direct-results/${{ steps.req.outputs.name }}.json'
 
       - name: Commit Batch02 evidence
         if: always()
