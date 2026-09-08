@@ -1,0 +1,7 @@
+{
+  "mode": "list",
+  "resource": "product",
+  "query": {"status": "any", "orderby": "ID", "order": "ASC", "per_page": 50, "page": 4},
+  "changes": {},
+  "confirm": false
+}
