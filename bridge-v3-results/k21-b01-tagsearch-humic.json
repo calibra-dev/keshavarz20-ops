@@ -1,0 +1,66 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-08T11:36:28.9860362Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/k21-b01-tagsearch-humic.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "list",
+                     "resource":  "product_tag",
+                     "items":  [
+                                   {
+                                       "id":  995,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "کود پودری هیومیک اسید",
+                                       "slug":  "%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  1,
+                                       "url":  "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  994,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "کود پودری هیومیک اسید بلونا",
+                                       "slug":  "%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af-%d8%a8%d9%84%d9%88%d9%86%d8%a7",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  1,
+                                       "url":  "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af-%d8%a8%d9%84%d9%88%d9%86%d8%a7/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  838,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "مجیک هیومیک،هیومیک اسید،هیومیک اسید مجیک،ایکس گرین،کشاورز 20",
+                                       "slug":  "%d9%85%d8%ac%db%8c%da%a9-%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9%d8%8c%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af%d8%8c%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  3,
+                                       "url":  "https://keshavarz20.com/product-tag/%d9%85%d8%ac%db%8c%da%a9-%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9%d8%8c%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af%d8%8c%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  996,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "هیومیک اسید",
+                                       "slug":  "%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  3,
+                                       "url":  "https://keshavarz20.com/product-tag/%d9%87%db%8c%d9%88%d9%85%db%8c%da%a9-%d8%a7%d8%b3%db%8c%d8%af/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   }
+                               ]
+                 }
+}
