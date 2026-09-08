@@ -1,0 +1,66 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-08T11:36:34.5741258Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/k21-b01-tagsearch-iron.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "list",
+                     "resource":  "product_tag",
+                     "items":  [
+                                   {
+                                       "id":  873,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "کود آهن",
+                                       "slug":  "%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  6,
+                                       "url":  "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  1953,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "کود آهن باغی",
+                                       "slug":  "%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86-%d8%a8%d8%a7%d8%ba%db%8c",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  1,
+                                       "url":  "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86-%d8%a8%d8%a7%d8%ba%db%8c/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  872,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "کود آهن پودری",
+                                       "slug":  "%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86-%d9%be%d9%88%d8%af%d8%b1%db%8c",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  1,
+                                       "url":  "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86-%d9%be%d9%88%d8%af%d8%b1%db%8c/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  1949,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "کود آهن هکتور",
+                                       "slug":  "%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86-%d9%87%da%a9%d8%aa%d9%88%d8%b1",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  1,
+                                       "url":  "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%d8%a2%d9%87%d9%86-%d9%87%da%a9%d8%aa%d9%88%d8%b1/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   }
+                               ]
+                 }
+}
