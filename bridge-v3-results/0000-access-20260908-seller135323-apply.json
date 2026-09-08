@@ -1,0 +1,51 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-08T09:46:29.8131237Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/0000-access-20260908-seller135323-apply.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "apply",
+                     "resource":  "seller_identity",
+                     "before":  {
+                                    "product_id":  135323,
+                                    "product_title":  "شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱ اینچ (۳۲ میلی‌متر)",
+                                    "author_id":  59,
+                                    "identity":  {
+                                                     "user_found":  true,
+                                                     "author_id":  59,
+                                                     "user_login":  "baran",
+                                                     "user_nicename":  "baran",
+                                                     "display_name":  "کشاورز بیست",
+                                                     "nickname":  "کشاورز بیست",
+                                                     "first_name":  "کشاورز",
+                                                     "last_name":  "بیست",
+                                                     "matched_baran_meta_keys":  [
+
+                                                                                 ]
+                                                 }
+                                },
+                     "after":  {
+                                   "product_id":  135323,
+                                   "product_title":  "شیر توپی تک‌ضرب دسته پلیمری ویسپار ۱ اینچ (۳۲ میلی‌متر)",
+                                   "author_id":  59,
+                                   "identity":  {
+                                                    "user_found":  true,
+                                                    "author_id":  59,
+                                                    "user_login":  "baran",
+                                                    "user_nicename":  "baran",
+                                                    "display_name":  "کشاورز بیست",
+                                                    "nickname":  "کشاورز بیست",
+                                                    "first_name":  "کشاورز",
+                                                    "last_name":  "بیست",
+                                                    "matched_baran_meta_keys":  [
+
+                                                                                ]
+                                                },
+                                   "changes_applied":  [
+
+                                                       ]
+                               }
+                 }
+}
