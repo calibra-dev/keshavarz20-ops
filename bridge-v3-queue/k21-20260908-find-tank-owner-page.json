@@ -1,0 +1,12 @@
+{
+  "mode": "list",
+  "resource": "page",
+  "query": {
+    "search": "تانک کود",
+    "status": "any",
+    "per_page": 50,
+    "page": 1
+  },
+  "changes": {},
+  "confirm": false
+}
