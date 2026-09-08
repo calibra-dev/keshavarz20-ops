@@ -1,0 +1,60 @@
+{
+  "status": "WAITING_FOR_AUDIT_LOCK",
+  "scope": "products 901-950 only",
+  "batch": "Batch19",
+  "canonical_positions": [901, 950],
+  "selectors_must_agree": [
+    {"status":"any","per_page":50,"page":19,"take":"all 50"},
+    {"status":"any","per_page":100,"page":10,"take":"items 1-50"}
+  ],
+  "purpose": "Staging template only. No apply until the exact 50 live IDs and baselines are frozen and both selectors agree.",
+  "review_fields": [
+    "short_description", "main_content", "yoast_title", "yoast_metadesc", "yoast_focuskw",
+    "category_ids", "tag_ids", "featured_image_alt", "internal_links", "faqs", "verified_technical_data"
+  ],
+  "protected_fields": [
+    "id", "title", "slug", "status", "url", "canonical", "featured_media", "sku",
+    "regular_price", "sale_price", "stock_status", "manage_stock", "stock_quantity"
+  ],
+  "requirements_before_apply": [
+    "successful live read-only audit",
+    "exact 50 IDs frozen in canonical order",
+    "page19/per_page50 equals first 50 of page10/per_page100",
+    "current content/excerpt/Yoast/taxonomy/media baselines captured",
+    "evidence-sensitive specifications verified from label, manufacturer or official source",
+    "each row reviewed for search intent, buyer usefulness and internal linking",
+    "no speculative pressure, dose, composition, origin, standard, warranty or performance claim",
+    "no protected commerce or URL field changes",
+    "every future write followed by readback and commerce checksum"
+  ],
+  "row_schema": {
+    "id": "integer from successful audit only",
+    "expected": {
+      "status": "current value",
+      "title": "current value",
+      "slug": "current value",
+      "url": "current value",
+      "sku": "current value",
+      "regular_price": "current value",
+      "sale_price": "current value",
+      "stock_status": "current value",
+      "stock_quantity": "current value",
+      "category_ids": "current list",
+      "tag_ids": "current list",
+      "yoast_title": "current value",
+      "yoast_metadesc": "current value",
+      "yoast_focuskw": "current value"
+    },
+    "changes": {
+      "excerpt": "optional reviewed HTML/text",
+      "content": "optional reviewed HTML",
+      "yoast_title": "optional reviewed string",
+      "yoast_metadesc": "optional reviewed string",
+      "yoast_focuskw": "optional reviewed string",
+      "category_ids": "optional reviewed list",
+      "tag_ids": "optional reviewed list",
+      "featured_image_alt": "optional evidence-based string"
+    }
+  },
+  "products": []
+}
