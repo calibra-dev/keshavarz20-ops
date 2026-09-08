@@ -1,0 +1,7 @@
+{
+  "mode": "list",
+  "resource": "product_brand",
+  "query": {"search": "آبلوله", "per_page": 50, "page": 1},
+  "changes": {},
+  "confirm": false
+}
