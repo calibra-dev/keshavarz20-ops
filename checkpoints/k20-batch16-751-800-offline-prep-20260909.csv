@@ -1,0 +1,2 @@
+batch,start_position,end_position,count,canonical_selection,offline_status,live_apply,live_revalidation_required,protected_scope,notes
+16,751,800,50,"status:any; order:date DESC; per_page:100; page:8; slice:items[50:100]",OFFLINE_PREPARED_NEEDS_LIVE_BASELINE,FALSE,TRUE,"title|slug|url|canonical|status|price|sku|stock|commerce","Exact IDs and per-product baselines must be frozen when access returns; only category_ids, tag_ids and yoast_focuskw may be changed after QA>=97"
