@@ -1,0 +1,7 @@
+{
+  "mode": "list",
+  "resource": "product",
+  "query": {"search": "سرشلنگ فلزی 2 اینچ", "status": "any", "per_page": 20, "page": 1},
+  "changes": {},
+  "confirm": false
+}
