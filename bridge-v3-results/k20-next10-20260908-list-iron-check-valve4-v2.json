@@ -1,0 +1,33 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-08T10:01:32.6279117Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/k20-next10-20260908-list-iron-check-valve4-v2.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "list",
+                     "resource":  "product",
+                     "page":  1,
+                     "per_page":  20,
+                     "total":  1,
+                     "total_pages":  1,
+                     "items":  [
+                                   {
+                                       "id":  141527,
+                                       "post_type":  "product",
+                                       "title":  "سوپاپ آهنی 4 اینچ",
+                                       "slug":  "%d8%b3%d9%88%d9%be%d8%a7%d9%be-%d8%a2%d9%87%d9%86%db%8c-4-%d8%a7%db%8c%d9%86%da%86",
+                                       "status":  "publish",
+                                       "date_gmt":  "2024-07-02 10:34:52",
+                                       "modified_gmt":  "2026-09-05 09:04:33",
+                                       "url":  "https://keshavarz20.com/product/%d8%b3%d9%88%d9%be%d8%a7%d9%be-%d8%a2%d9%87%d9%86%db%8c-4-%d8%a7%db%8c%d9%86%da%86/",
+                                       "excerpt":  "سوپاپ آهنی ۴ اینچ برای مسیر مکش و کنترل برگشت جریان در شبکه انتقال آب و آبیاری استفاده می‌شود. پیش از خرید، سایز، نوع اتصال، جهت نصب و سازگاری آن با لوله و پمپ واقعی پروژه را بررسی کنید.",
+                                       "featured_media":  141577,
+                                       "yoast_title":  "سوپاپ آهنی ۴ اینچ | کشاورز بیست",
+                                       "yoast_metadesc":  "سوپاپ آهنی ۴ اینچ؛ کاربرد در مسیر مکش، نکات انتخاب سایز و اتصال و کنترل سازگاری با پمپ و لوله را در کشاورز بیست بررسی کنید.",
+                                       "yoast_focuskw":  "سوپاپ آهنی ۴ اینچ"
+                                   }
+                               ]
+                 }
+}
