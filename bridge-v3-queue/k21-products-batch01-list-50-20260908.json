@@ -1,0 +1,13 @@
+{
+  "mode": "list",
+  "resource": "product",
+  "query": {
+    "status": "publish",
+    "per_page": 50,
+    "page": 1,
+    "orderby": "ID",
+    "order": "ASC"
+  },
+  "changes": {},
+  "confirm": false
+}
