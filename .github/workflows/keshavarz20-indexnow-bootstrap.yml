@@ -11,12 +11,12 @@ permissions:
   contents: write
 
 concurrency:
-  group: keshavarz20-indexnow-bootstrap-v2
+  group: keshavarz20-indexnow-bootstrap-v3
   cancel-in-progress: false
 
 jobs:
   indexnow:
-    runs-on: windows-latest
+    runs-on: [self-hosted, Windows, X64]
     timeout-minutes: 20
     steps:
       - name: Install, configure, verify and bootstrap IndexNow
