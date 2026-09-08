@@ -1,0 +1,93 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-08T09:58:47.7123891Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/access-20260908-1058-page-list.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "list",
+                     "resource":  "page",
+                     "page":  1,
+                     "per_page":  5,
+                     "total":  36,
+                     "total_pages":  8,
+                     "items":  [
+                                   {
+                                       "id":  144241,
+                                       "post_type":  "page",
+                                       "title":  "تانک کود؛ راهنمای انتخاب مخزن تزریق کود ۱۰۰ و ۲۰۰ لیتری",
+                                       "slug":  "%d8%b1%d8%a7%d9%87%d9%86%d9%85%d8%a7%db%8c-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8-%d8%aa%d8%a7%d9%86%da%a9-%da%a9%d9%88%d8%af",
+                                       "status":  "publish",
+                                       "date_gmt":  "2026-09-08 07:06:23",
+                                       "modified_gmt":  "2026-09-08 07:06:23",
+                                       "url":  "https://keshavarz20.com/%d8%b1%d8%a7%d9%87%d9%86%d9%85%d8%a7%db%8c-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7%d8%a8-%d8%aa%d8%a7%d9%86%da%a9-%da%a9%d9%88%d8%af/",
+                                       "excerpt":  "راهنمای مقایسه تانک کود ۱۰۰ و ۲۰۰ لیتری کشاورز بیست بر اساس ظرفیت، سایز اتصال و اطلاعات ثبت‌شده هر مدل؛ برای انتخاب دقیق‌تر پیش از سفارش.",
+                                       "featured_media":  0,
+                                       "yoast_title":  "تانک کود ۱۰۰ و ۲۰۰ لیتری؛ راهنمای انتخاب | کشاورز بیست",
+                                       "yoast_metadesc":  "راهنمای انتخاب تانک کود ۱۰۰ و ۲۰۰ لیتری؛ ظرفیت، سایز ورودی و خروجی و تفاوت‌های ثبت‌شده دو مدل را مقایسه کنید و سپس مدل مناسب را بررسی کنید.",
+                                       "yoast_focuskw":  "تانک کود"
+                                   },
+                                   {
+                                       "id":  144239,
+                                       "post_type":  "page",
+                                       "title":  "راهنمای سازگاری و سبد اتصالات آبیاری | کمربند، شیر و لی‌فلت",
+                                       "slug":  "irrigation-fittings-compatibility-selector",
+                                       "status":  "publish",
+                                       "date_gmt":  "2026-09-08 04:50:04",
+                                       "modified_gmt":  "2026-09-08 04:51:08",
+                                       "url":  "https://keshavarz20.com/irrigation-fittings-compatibility-selector/",
+                                       "excerpt":  "نوع خط، سایز و کاری که می‌خواهید انجام دهید را انتخاب کنید تا محصولات واقعی کشاورز بیست برای بررسی سازگاری و تکمیل سبد نصب نمایش داده شوند؛ بدون حدس مشخصات فنی.",
+                                       "featured_media":  0,
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "انتخاب کمربند انشعاب، شیر پلیمری و اتصالات لی‌فلت بر اساس نوع خط، سایز و نیاز پروژه؛ مسیر محصول واقعی برای تکمیل سبد نصب بدون حدس مشخصات فنی.",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  144238,
+                                       "post_type":  "page",
+                                       "title":  "انتخاب‌گر فیلتر آبیاری | دبی، میکرون و سایز اتصال",
+                                       "slug":  "irrigation-filter-selector",
+                                       "status":  "publish",
+                                       "date_gmt":  "2026-09-08 04:42:28",
+                                       "modified_gmt":  "2026-09-08 04:42:28",
+                                       "url":  "https://keshavarz20.com/irrigation-filter-selector/",
+                                       "excerpt":  "برای انتخاب فیلتر آبیاری، دبی سیستم، منبع آب، نوع مصرف‌کننده پایین‌دست، درجه فیلتراسیون و سایز اتصال را کنار هم بررسی کنید. این ابزار چک‌لیست خرید می‌سازد و مشخصات فنی را حدس نمی‌زند.",
+                                       "featured_media":  0,
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "انتخاب فیلتر آبیاری بر اساس منبع آب، دبی، میکرون و سایز اتصال؛ چک‌لیست تصمیم خرید برای مقایسه مدل‌ها بدون حدس مشخصات فنی.",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  144236,
+                                       "post_type":  "page",
+                                       "title":  "ماشین حساب لی‌فلت و اتصالات آبیاری | برآورد خرید پروژه",
+                                       "slug":  "layflat-length-fittings-calculator",
+                                       "status":  "publish",
+                                       "date_gmt":  "2026-09-08 04:41:34",
+                                       "modified_gmt":  "2026-09-08 04:41:58",
+                                       "url":  "https://keshavarz20.com/layflat-length-fittings-calculator/",
+                                       "excerpt":  "برآورد طول لی‌فلت، تعداد رابط بین رول‌ها و چک‌لیست اتصالات پروژه بر اساس اطلاعاتی که خودتان از مزرعه وارد می‌کنید؛ بدون حدس فشار، دبی یا سایز فنی.",
+                                       "featured_media":  0,
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "ماشین حساب لی‌فلت و اتصالات آبیاری برای برآورد طول مسیر، تعداد رول، رابط بین رول‌ها و چک‌لیست خرید؛ بدون حدس فشار، دبی یا سایز فنی.",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  143710,
+                                       "post_type":  "page",
+                                       "title":  "دریافت پیش‌فاکتور کامل تجهیزات کشاورزی",
+                                       "slug":  "request-quotation",
+                                       "status":  "publish",
+                                       "date_gmt":  "2026-07-18 20:23:05",
+                                       "modified_gmt":  "2026-07-18 20:53:26",
+                                       "url":  "https://keshavarz20.com/request-quotation/",
+                                       "excerpt":  "",
+                                       "featured_media":  0,
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   }
+                               ]
+                 }
+}
