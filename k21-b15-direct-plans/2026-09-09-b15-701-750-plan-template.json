@@ -1,0 +1,38 @@
+{
+  "status": "WAITING_FOR_AUDIT_LOCK",
+  "scope": "products 701-750 only",
+  "batch": "Batch15",
+  "canonical_selection": {
+    "status": "any",
+    "per_page": 100,
+    "page": 8,
+    "slice": "items[0:50]",
+    "positions": "701-750"
+  },
+  "purpose": "Staging template only. Do not apply until a successful live audit freezes the exact 50 product IDs and baselines.",
+  "protected_fields": [
+    "id", "title", "slug", "status", "url", "canonical", "featured_media", "sku",
+    "regular_price", "sale_price", "stock_status", "manage_stock", "stock_quantity"
+  ],
+  "required_review": [
+    "product identity and title/slug mismatch review",
+    "short description and main content quality",
+    "Yoast title, meta description and focus keyphrase",
+    "category and tag hygiene",
+    "featured image ALT based on visible image evidence",
+    "internal links and complementary products",
+    "FAQ relevance",
+    "technical claims and label/manufacturer evidence",
+    "draft/pending status preservation",
+    "commerce checksum before and after apply"
+  ],
+  "requirements_before_apply": [
+    "successful Batch15 live audit evidence",
+    "exact 50 IDs frozen in canonical order",
+    "baseline snapshot for every product",
+    "evidence-sensitive claims verified or omitted",
+    "all intended writes reviewed product-by-product",
+    "no protected-field changes present"
+  ],
+  "products": []
+}
