@@ -1,0 +1,130 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-08T09:58:37.0561022Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/000-access-20260908-1058-seller.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "list",
+                     "resource":  "seller_identity",
+                     "published_products_scanned":  673,
+                     "unique_product_authors":  5,
+                     "authors":  [
+                                     {
+                                         "product_count":  377,
+                                         "sample_product_ids":  [
+                                                                    134980,
+                                                                    134982,
+                                                                    134984,
+                                                                    134992,
+                                                                    134994
+                                                                ],
+                                         "identity":  {
+                                                          "user_found":  true,
+                                                          "author_id":  59,
+                                                          "user_login":  "baran",
+                                                          "user_nicename":  "baran",
+                                                          "display_name":  "کشاورز بیست",
+                                                          "nickname":  "کشاورز بیست",
+                                                          "first_name":  "کشاورز",
+                                                          "last_name":  "بیست",
+                                                          "matched_baran_meta_keys":  [
+
+                                                                                      ]
+                                                      }
+                                     },
+                                     {
+                                         "product_count":  231,
+                                         "sample_product_ids":  [
+                                                                    135383,
+                                                                    140712,
+                                                                    140713,
+                                                                    140718,
+                                                                    140719
+                                                                ],
+                                         "identity":  {
+                                                          "user_found":  true,
+                                                          "author_id":  6,
+                                                          "user_login":  "reza",
+                                                          "user_nicename":  "reza",
+                                                          "display_name":  "کشاورز بیست",
+                                                          "nickname":  "کشاورز بیست",
+                                                          "first_name":  "کشاورز",
+                                                          "last_name":  "بیست",
+                                                          "matched_baran_meta_keys":  [
+
+                                                                                      ]
+                                                      }
+                                     },
+                                     {
+                                         "product_count":  24,
+                                         "sample_product_ids":  [
+                                                                    136172,
+                                                                    136176,
+                                                                    136179,
+                                                                    136182,
+                                                                    136185
+                                                                ],
+                                         "identity":  {
+                                                          "user_found":  true,
+                                                          "author_id":  58,
+                                                          "user_login":  "irankesht",
+                                                          "user_nicename":  "irankesht",
+                                                          "display_name":  "کشاورز بیست",
+                                                          "nickname":  "کشاورز بیست",
+                                                          "first_name":  "کشاورز",
+                                                          "last_name":  "بیست",
+                                                          "matched_baran_meta_keys":  [
+
+                                                                                      ]
+                                                      }
+                                     },
+                                     {
+                                         "product_count":  2,
+                                         "sample_product_ids":  [
+                                                                    142047,
+                                                                    142237
+                                                                ],
+                                         "identity":  {
+                                                          "user_found":  true,
+                                                          "author_id":  4,
+                                                          "user_login":  "roosta",
+                                                          "user_nicename":  "roosta",
+                                                          "display_name":  "کشاورز بیست",
+                                                          "nickname":  "کشاورز بیست",
+                                                          "first_name":  "کشاورز",
+                                                          "last_name":  "بیست",
+                                                          "matched_baran_meta_keys":  [
+                                                                                          "wp_product_import_error_log",
+                                                                                          "billing_company",
+                                                                                          "shipping_company"
+                                                                                      ]
+                                                      }
+                                     },
+                                     {
+                                         "product_count":  39,
+                                         "sample_product_ids":  [
+                                                                    142248,
+                                                                    142737,
+                                                                    142767,
+                                                                    142781,
+                                                                    142787
+                                                                ],
+                                         "identity":  {
+                                                          "user_found":  true,
+                                                          "author_id":  107,
+                                                          "user_login":  "Ebrahimi.M",
+                                                          "user_nicename":  "ebrahimi-m",
+                                                          "display_name":  "کشاورز بیست",
+                                                          "nickname":  "کشاورز بیست",
+                                                          "first_name":  "کشاورز",
+                                                          "last_name":  "بیست",
+                                                          "matched_baran_meta_keys":  [
+
+                                                                                      ]
+                                                      }
+                                     }
+                                 ]
+                 }
+}
