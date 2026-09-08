@@ -1,0 +1,12 @@
+{
+  "request_id": "k20-tags-batch07-20260908-list-products-v1",
+  "mode": "list",
+  "resource": "product",
+  "id": 0,
+  "query": {
+    "page": 7,
+    "per_page": 50,
+    "status": "publish"
+  },
+  "payload": {}
+}
