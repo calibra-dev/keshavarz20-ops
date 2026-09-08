@@ -1,0 +1,27 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-08T11:35:45.8580261Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/k21-b01-tagsearch-algae.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "list",
+                     "resource":  "product_tag",
+                     "items":  [
+                                   {
+                                       "id":  2101,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "عصاره جلبک دریایی",
+                                       "slug":  "%d8%b9%d8%b5%d8%a7%d8%b1%d9%87-%d8%ac%d9%84%d8%a8%da%a9-%d8%af%d8%b1%db%8c%d8%a7%db%8c%db%8c",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  1,
+                                       "url":  "https://keshavarz20.com/product-tag/%d8%b9%d8%b5%d8%a7%d8%b1%d9%87-%d8%ac%d9%84%d8%a8%da%a9-%d8%af%d8%b1%db%8c%d8%a7%db%8c%db%8c/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   }
+                               ]
+                 }
+}
