@@ -1,0 +1,8 @@
+{
+  "action": "audit",
+  "page": 2,
+  "per_page": 50,
+  "status": "publish",
+  "scope": "products 51-100 only",
+  "notes": "Read-only baseline for Batch 02. No product mutation. Preserve title, slug, URL, price, SKU, stock and commerce fields."
+}
