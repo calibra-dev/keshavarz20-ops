@@ -1,0 +1,40 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-08T11:36:40.6047709Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/k21-b01-tagsearch-mancozeb.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "list",
+                     "resource":  "product_tag",
+                     "items":  [
+                                   {
+                                       "id":  911,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "قارچکش مانکوزب هندی",
+                                       "slug":  "%d9%82%d8%a7%d8%b1%da%86%da%a9%d8%b4-%d9%85%d8%a7%d9%86%da%a9%d9%88%d8%b2%d8%a8-%d9%87%d9%86%d8%af%db%8c",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  1,
+                                       "url":  "https://keshavarz20.com/product-tag/%d9%82%d8%a7%d8%b1%da%86%da%a9%d8%b4-%d9%85%d8%a7%d9%86%da%a9%d9%88%d8%b2%d8%a8-%d9%87%d9%86%d8%af%db%8c/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  910,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "مانکوزب",
+                                       "slug":  "%d9%85%d8%a7%d9%86%da%a9%d9%88%d8%b2%d8%a8",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  1,
+                                       "url":  "https://keshavarz20.com/product-tag/%d9%85%d8%a7%d9%86%da%a9%d9%88%d8%b2%d8%a8/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   }
+                               ]
+                 }
+}
