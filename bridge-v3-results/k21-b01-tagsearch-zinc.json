@@ -1,0 +1,27 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-08T11:38:01.6331966Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/k21-b01-tagsearch-zinc.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "list",
+                     "resource":  "product_tag",
+                     "items":  [
+                                   {
+                                       "id":  1052,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "کلات روی",
+                                       "slug":  "%da%a9%d9%84%d8%a7%d8%aa-%d8%b1%d9%88%db%8c",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  1,
+                                       "url":  "https://keshavarz20.com/product-tag/%da%a9%d9%84%d8%a7%d8%aa-%d8%b1%d9%88%db%8c/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   }
+                               ]
+                 }
+}
