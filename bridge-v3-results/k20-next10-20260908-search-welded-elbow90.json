@@ -1,0 +1,14 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-08T06:30:09.0172749Z",
+    "http_code":  400,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/k20-next10-20260908-search-welded-elbow90.json",
+    "response":  {
+                     "code":  "k20_invalid_mode",
+                     "message":  "Unsupported mode.",
+                     "data":  {
+                                  "status":  400
+                              }
+                 }
+}
