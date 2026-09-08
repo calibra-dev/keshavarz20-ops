@@ -16,59 +16,213 @@ concurrency:
 
 jobs:
   execute:
-    runs-on: ubuntu-slim
+    runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+      WP_USERNAME: ${{ secrets.WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      COMMIT_SHA: ${{ github.sha }}
+      EVENT_PATH: ${{ github.event_path }}
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - name: Resolve Batch03 request
-        id: req
+      - name: Execute Batch03 without external actions
         shell: bash
         run: |
           set -euo pipefail
-          req=''
-          if [[ '${{ github.event_name }}' == 'push' ]]; then
-            req=$(git diff --name-only '${{ github.event.before }}' '${{ github.sha }}' -- 'k21-b03-direct-requests/*.json' | tail -n 1 || true)
-          fi
-          if [[ -z "$req" ]]; then
-            req=$(find k21-b03-direct-requests -maxdepth 1 -type f -name '*.json' | sort | tail -n 1)
-          fi
-          test -n "$req"
-          name=$(basename "$req" .json)
-          echo "path=$req" >> "$GITHUB_OUTPUT"
-          echo "name=$name" >> "$GITHUB_OUTPUT"
+          python3 - <<'PY'
+          import base64, json, os, time, urllib.error, urllib.parse, urllib.request
 
-      - name: Validate direct runner
-        shell: bash
-        run: python3 -m py_compile tools/k21_batch03_direct_taxonomy.py
+          repo = os.environ['REPO']
+          commit_sha = os.environ['COMMIT_SHA']
+          gh_token = os.environ['GH_TOKEN']
+          wp_base = os.environ['WP_BASE_URL'].rstrip('/')
+          wp_user = os.environ['WP_USERNAME']
+          wp_pass = os.environ['WP_APP_PASSWORD']
+          event = json.load(open(os.environ['EVENT_PATH'], encoding='utf-8'))
 
-      - name: Audit or apply products 101-150 only
-        shell: bash
-        env:
-          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
-          WP_USERNAME: ${{ secrets.WP_USERNAME }}
-          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
-        run: |
-          set -euo pipefail
-          mkdir -p k21-b03-direct-results
-          python3 tools/k21_batch03_direct_taxonomy.py '${{ steps.req.outputs.path }}' 'k21-b03-direct-results/${{ steps.req.outputs.name }}.json'
+          gh_headers = {
+              'Authorization': 'Bearer ' + gh_token,
+              'Accept': 'application/vnd.github+json',
+              'X-GitHub-Api-Version': '2022-11-28',
+              'User-Agent': 'k21-b03-direct-taxonomy/2.0',
+          }
 
-      - name: Commit Batch03 evidence
-        if: always()
-        shell: bash
-        run: |
-          set -euo pipefail
-          if [[ -z "$(git status --porcelain -- k21-b03-direct-results/)" ]]; then exit 0; fi
-          git config user.name 'keshavarz20-ops-bot'
-          git config user.email 'actions@users.noreply.github.com'
-          git add k21-b03-direct-results/
-          git commit -m 'seo: record Batch03 direct taxonomy evidence'
-          for attempt in 1 2 3 4 5; do
-            git fetch origin main
-            if git rebase origin/main && git push origin HEAD:main; then exit 0; fi
-            git rebase --abort >/dev/null 2>&1 || true
-            sleep $((attempt*2))
-          done
-          exit 1
+          def gh_json(url, method='GET', payload=None):
+              data = None if payload is None else json.dumps(payload).encode('utf-8')
+              req = urllib.request.Request(url, data=data, method=method, headers={**gh_headers, 'Content-Type':'application/json'})
+              with urllib.request.urlopen(req, timeout=120) as r:
+                  return json.loads(r.read().decode('utf-8'))
+
+          changed = []
+          for c in event.get('commits') or []:
+              changed += c.get('added') or []
+              changed += c.get('modified') or []
+          requests = sorted({p for p in changed if p.startswith('k21-b03-direct-requests/') and p.endswith('.json')})
+          if not requests:
+              raise RuntimeError('No Batch03 request file found in push.')
+          request_path = requests[-1]
+          request_name = request_path.rsplit('/',1)[-1][:-5]
+
+          def fetch_repo_file(path, ref='main'):
+              encoded = '/'.join(urllib.parse.quote(x, safe='') for x in path.split('/'))
+              obj = gh_json(f'https://api.github.com/repos/{repo}/contents/{encoded}?ref={urllib.parse.quote(ref, safe="")}')
+              content = base64.b64decode((obj['content'].replace('\n',''))).decode('utf-8')
+              return content, obj['sha']
+
+          request_text, _ = fetch_repo_file(request_path, commit_sha)
+          request_obj = json.loads(request_text)
+
+          wp_auth = base64.b64encode((wp_user + ':' + wp_pass).encode()).decode()
+          wp_headers = {
+              'Authorization':'Basic ' + wp_auth,
+              'Content-Type':'application/json; charset=utf-8',
+              'Accept':'application/json',
+              'User-Agent':'k21-b03-direct-taxonomy/2.0',
+          }
+
+          def wp_json(url, method='GET', payload=None, timeout=180):
+              data = None if payload is None else json.dumps(payload, ensure_ascii=False).encode('utf-8')
+              req = urllib.request.Request(url, data=data, method=method, headers=wp_headers)
+              try:
+                  with urllib.request.urlopen(req, timeout=timeout) as r:
+                      return json.loads(r.read().decode('utf-8'))
+              except urllib.error.HTTPError as e:
+                  body = e.read().decode('utf-8', errors='replace')
+                  raise RuntimeError(f'HTTP {e.code}: {body[:2000]}')
+
+          endpoint = wp_base + '/wp-json/keshavarz20-ops/v2/execute'
+          health = wp_json(wp_base + '/wp-json/keshavarz20-ops/v2/health')
+          if not health.get('ok'):
+              raise RuntimeError('Bridge health failed: ' + repr(health))
+
+          def bridge(payload):
+              return wp_json(endpoint, 'POST', payload)
+
+          def list_page(page, per_page=100):
+              r = bridge({'mode':'list','resource':'product','query':{'status':'any','per_page':per_page,'page':page},'changes':{},'confirm':False})
+              if not r.get('ok'):
+                  raise RuntimeError(f'list page {page} failed: {r}')
+              return r
+
+          p1 = list_page(1,100)
+          p2 = list_page(2,100)
+          items1 = p1.get('items') or []
+          items2 = p2.get('items') or []
+          if len(items1) != 100 or len(items2) < 50:
+              raise RuntimeError(f'Cannot resolve positions safely: p1={len(items1)} p2={len(items2)}')
+
+          previous = [int(x['id']) for x in items1[50:100]]
+          guard = [int(x) for x in (request_obj.get('guard_previous_ids') or [])]
+          if guard and previous != guard:
+              raise RuntimeError('Ordering guard failed: positions 51-100 changed from locked Batch02 universe.')
+
+          ids = [int(x['id']) for x in items2[:50]]
+          explicit = [int(x) for x in (request_obj.get('ids') or [])]
+          if explicit and explicit != ids:
+              raise RuntimeError('Explicit IDs do not match live positions 101-150.')
+          if len(ids) != 50 or len(set(ids)) != 50:
+              raise RuntimeError('Batch03 did not resolve to 50 unique IDs.')
+
+          def inspect_product(pid):
+              r = bridge({'mode':'inspect','resource':'product','id':int(pid),'changes':{},'query':{},'confirm':False})
+              if not r.get('ok') or 'before' not in r:
+                  raise RuntimeError(f'product inspect failed {pid}: {r}')
+              return r['before']
+
+          def inspect_term(resource, tid):
+              r = bridge({'mode':'inspect','resource':resource,'id':int(tid),'changes':{},'query':{},'confirm':False})
+              if not r.get('ok') or 'before' not in r:
+                  raise RuntimeError(f'term inspect failed {resource}/{tid}: {r}')
+              return r['before']
+
+          protected = ['id','title','slug','status','url','featured_media','sku','regular_price','sale_price','stock_status','manage_stock','stock_quantity']
+          allowed = {'category_ids','tag_ids','yoast_focuskw'}
+          action = request_obj.get('action','audit')
+          result = {'ok':False,'action':action,'scope':'products 101-150 only','request':request_obj,'health':health,'resolution':{'total':p1.get('total'),'total_pages':p1.get('total_pages'),'previous_guard_verified':bool(guard),'previous_ids':previous,'resolved_ids':ids},'products':[],'errors':[]}
+
+          if action == 'audit':
+              snapshots=[]
+              for pid in ids:
+                  try: snapshots.append(inspect_product(pid))
+                  except Exception as e: result['errors'].append({'id':pid,'type':'inspect_failed','message':str(e)})
+                  time.sleep(0.03)
+              cat_ids = sorted({int(x) for p in snapshots for x in (p.get('category_ids') or [])})
+              tag_ids = sorted({int(x) for p in snapshots for x in (p.get('tag_ids') or [])})
+              cats={}; tags={}
+              for tid in cat_ids:
+                  try: cats[str(tid)] = inspect_term('product_category',tid)
+                  except Exception as e: result['errors'].append({'id':tid,'type':'category_term_inspect_failed','message':str(e)})
+              for tid in tag_ids:
+                  try: tags[str(tid)] = inspect_term('product_tag',tid)
+                  except Exception as e: result['errors'].append({'id':tid,'type':'tag_term_inspect_failed','message':str(e)})
+              result['products']=snapshots
+              result['terms']={'product_category':cats,'product_tag':tags}
+              result['ok'] = len(snapshots)==50 and not result['errors']
+
+          elif action == 'apply':
+              plan_path = request_obj.get('plan_path')
+              if not plan_path: raise RuntimeError('plan_path required for apply')
+              plan_text,_ = fetch_repo_file(plan_path,'main')
+              rows = (json.loads(plan_text).get('products') or [])
+              if len(rows)!=50 or [int(r['id']) for r in rows] != ids:
+                  raise RuntimeError('Apply plan must exactly match live Batch03 IDs in order.')
+              for row in rows:
+                  pid=int(row['id']); changes=row.get('changes') or {}
+                  unknown=set(changes)-allowed
+                  if unknown:
+                      result['errors'].append({'id':pid,'type':'forbidden_change_keys','keys':sorted(unknown)})
+                      result['products'].append({'id':pid,'status':'FAIL_FORBIDDEN','changes':changes}); continue
+                  try:
+                      before=inspect_product(pid)
+                      expected=row.get('expected') or {}
+                      mismatch={k:{'expected':v,'actual':before.get(k)} for k,v in expected.items() if before.get(k)!=v}
+                      if mismatch:
+                          result['errors'].append({'id':pid,'type':'baseline_mismatch','fields':mismatch})
+                          result['products'].append({'id':pid,'status':'FAIL_BASELINE','before':before,'changes':changes}); continue
+                      if not changes:
+                          result['products'].append({'id':pid,'status':'PASS_NO_OP','before':before,'after':before,'changes':{}}); continue
+                      applied=bridge({'mode':'apply','resource':'product','id':pid,'changes':changes,'query':{},'confirm':True})
+                      if not applied.get('ok'):
+                          result['errors'].append({'id':pid,'type':'apply_failed','response':applied})
+                          result['products'].append({'id':pid,'status':'FAIL_APPLY','before':before,'changes':changes}); continue
+                      after=inspect_product(pid)
+                      protected_changes={k:{'before':before.get(k),'after':after.get(k)} for k in protected if before.get(k)!=after.get(k)}
+                      declared={}
+                      for key,val in changes.items():
+                          actual=after.get(key)
+                          if key in ('category_ids','tag_ids'):
+                              if sorted(int(x) for x in (actual or [])) != sorted(int(x) for x in (val or [])):
+                                  declared[key]={'expected':val,'actual':actual}
+                          elif actual != val:
+                              declared[key]={'expected':val,'actual':actual}
+                      status='PASS_UPDATED'
+                      if protected_changes or declared:
+                          result['errors'].append({'id':pid,'type':'readback_mismatch','protected':protected_changes,'declared':declared}); status='FAIL_READBACK'
+                      result['products'].append({'id':pid,'status':status,'before':before,'after':after,'changes':changes})
+                  except Exception as e:
+                      result['errors'].append({'id':pid,'type':'exception','message':str(e)})
+                      result['products'].append({'id':pid,'status':'FAIL_EXCEPTION','changes':changes})
+                  time.sleep(0.03)
+              result['ok'] = len(result['products'])==50 and not result['errors'] and all(x.get('status') in ('PASS_UPDATED','PASS_NO_OP') for x in result['products'])
+          else:
+              raise RuntimeError('Unsupported action: '+str(action))
+
+          result_path = f'k21-b03-direct-results/{request_name}.json'
+          result_json = json.dumps(result, ensure_ascii=False, indent=2)
+          encoded = '/'.join(urllib.parse.quote(x, safe='') for x in result_path.split('/'))
+          result_url = f'https://api.github.com/repos/{repo}/contents/{encoded}'
+          existing_sha = None
+          try:
+              existing = gh_json(result_url + '?ref=main')
+              existing_sha = existing.get('sha')
+          except urllib.error.HTTPError as e:
+              if e.code != 404: raise
+          payload={'message':f'seo: record Batch03 direct taxonomy evidence for {request_name}','content':base64.b64encode(result_json.encode('utf-8')).decode('ascii'),'branch':'main'}
+          if existing_sha: payload['sha']=existing_sha
+          gh_json(result_url,'PUT',payload)
+          print(json.dumps({'ok':result['ok'],'action':action,'resolved_ids':ids,'errors':result['errors']},ensure_ascii=False))
+          if not result['ok']:
+              raise SystemExit(3)
+          PY
