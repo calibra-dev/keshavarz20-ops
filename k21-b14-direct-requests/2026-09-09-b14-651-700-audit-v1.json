@@ -1,0 +1,6 @@
+{
+  "action": "audit",
+  "scope": "products 651-700 only",
+  "notes": "STAGED ONLY. Read-only audit. Resolve live positions 651-700 from canonical page 7 (items 51-100), inspect all 50 products plus category/tag terms, freeze exact IDs in evidence, and perform no WordPress mutation. Apply is forbidden until a successful audit freezes all 50 IDs and a reviewed exact-ID plan exists.",
+  "ids": []
+}
