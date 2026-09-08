@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "batch": 7,
+  "scope": "products 301-350 only",
+  "status": "TEMPLATE_WAITING_FOR_LIVE_AUDIT",
+  "position_slots": [301,302,303,304,305,306,307,308,309,310,311,312,313,314,315,316,317,318,319,320,321,322,323,324,325,326,327,328,329,330,331,332,333,334,335,336,337,338,339,340,341,342,343,344,345,346,347,348,349,350],
+  "required_row_count": 50,
+  "row_schema": {
+    "position": "integer 301..350",
+    "id": "freeze from successful live Page 7 audit only",
+    "expected": {
+      "id": "integer",
+      "title": "string",
+      "slug": "string",
+      "url": "string",
+      "status": "publish",
+      "featured_media": "integer",
+      "sku": "string|null",
+      "regular_price": "string|null",
+      "sale_price": "string|null",
+      "stock_status": "string|null",
+      "manage_stock": "boolean|null",
+      "stock_quantity": "number|null",
+      "category_ids": "integer[]",
+      "tag_ids": "integer[]",
+      "yoast_focuskw": "string|null"
+    },
+    "evidence": {
+      "same_url_gsc_12m": "object|null",
+      "identity_source": "live|label|official|legacy_export|family",
+      "intent_class": "exact|family|informational|irrelevant",
+      "notes": "string"
+    },
+    "proposal": {
+      "retain": "string[]",
+      "add": "string[]",
+      "remove": "string[]",
+      "cannibalization_check": "PASS|BLOCKED",
+      "qa_score": "integer"
+    },
+    "changes": {
+      "category_ids": "optional complete integer[] replacement",
+      "tag_ids": "optional complete integer[] replacement",
+      "yoast_focuskw": "optional string"
+    }
+  },
+  "write_boundary": ["category_ids", "tag_ids", "yoast_focuskw"],
+  "completion_gate": "exactly 50 rows; QA>=97 each; every row PASS_UPDATED or PASS_NO_OP after readback; protected fields unchanged",
+  "notes": "This template deliberately contains no guessed IDs or taxonomy changes. Populate only from the successful live audit queued at taxonomy-batch-requests/k20-batch07-301-350-audit-20260908.json."
+}
