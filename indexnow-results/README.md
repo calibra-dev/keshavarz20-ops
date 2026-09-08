@@ -25,3 +25,12 @@ Required final fields include:
 - errors, if any
 
 The IndexNow key itself and all WordPress/GitHub credentials must be omitted from committed evidence.
+
+## Current evidence status
+
+The directory is intentionally empty of result JSON until one of the two valid execution paths completes:
+
+1. GitHub workflow run `34246846507` (preferred self-hosted Windows/X64 path), or
+2. the staged WordPress fallback companion at `wordpress/keshavarz20-indexnow-bootstrap/keshavarz20-indexnow-bootstrap.php`.
+
+A sanitized health payload from the fallback companion may be committed alongside the full non-secret result after execution, but neither file is a substitute for actual IndexNow HTTP 200/202 acceptance evidence.
