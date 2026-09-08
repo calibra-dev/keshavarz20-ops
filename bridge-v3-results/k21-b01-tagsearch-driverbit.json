@@ -1,0 +1,53 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-08T11:36:09.9860783Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/k21-b01-tagsearch-driverbit.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "list",
+                     "resource":  "product_tag",
+                     "items":  [
+                                   {
+                                       "id":  1106,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "سری پیچ گوشتی",
+                                       "slug":  "%d8%b3%d8%b1%db%8c-%d9%be%db%8c%da%86-%da%af%d9%88%d8%b4%d8%aa%db%8c",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  1,
+                                       "url":  "https://keshavarz20.com/product-tag/%d8%b3%d8%b1%db%8c-%d9%be%db%8c%da%86-%da%af%d9%88%d8%b4%d8%aa%db%8c/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  1097,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "سری پیچ گوشتی دریل",
+                                       "slug":  "%d8%b3%d8%b1%db%8c-%d9%be%db%8c%da%86-%da%af%d9%88%d8%b4%d8%aa%db%8c-%d8%af%d8%b1%db%8c%d9%84",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  1,
+                                       "url":  "https://keshavarz20.com/product-tag/%d8%b3%d8%b1%db%8c-%d9%be%db%8c%da%86-%da%af%d9%88%d8%b4%d8%aa%db%8c-%d8%af%d8%b1%db%8c%d9%84/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  1122,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "سری پیچ گوشتی مقاوم",
+                                       "slug":  "%d8%b3%d8%b1%db%8c-%d9%be%db%8c%da%86-%da%af%d9%88%d8%b4%d8%aa%db%8c-%d9%85%d9%82%d8%a7%d9%88%d9%85",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  0,
+                                       "url":  "https://keshavarz20.com/product-tag/%d8%b3%d8%b1%db%8c-%d9%be%db%8c%da%86-%da%af%d9%88%d8%b4%d8%aa%db%8c-%d9%85%d9%82%d8%a7%d9%88%d9%85/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   }
+                               ]
+                 }
+}
