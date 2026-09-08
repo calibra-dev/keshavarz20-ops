@@ -1,0 +1,79 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-08T11:37:10.3966389Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/k21-b01-tagsearch-potassium.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "list",
+                     "resource":  "product_tag",
+                     "items":  [
+                                   {
+                                       "id":  908,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "کود پتاسیم",
+                                       "slug":  "%da%a9%d9%88%d8%af-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  9,
+                                       "url":  "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  1942,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "کود پتاسیم ایکس گرین",
+                                       "slug":  "%da%a9%d9%88%d8%af-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  1,
+                                       "url":  "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  1039,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "کود پتاسیم بالا",
+                                       "slug":  "%da%a9%d9%88%d8%af-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85-%d8%a8%d8%a7%d9%84%d8%a7",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  2,
+                                       "url":  "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85-%d8%a8%d8%a7%d9%84%d8%a7/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  1946,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "کود پتاسیم مایع",
+                                       "slug":  "%da%a9%d9%88%d8%af-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85-%d9%85%d8%a7%db%8c%d8%b9",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  2,
+                                       "url":  "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85-%d9%85%d8%a7%db%8c%d8%b9/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   },
+                                   {
+                                       "id":  907,
+                                       "taxonomy":  "product_tag",
+                                       "name":  "کود پتاسیم ولگرو رد",
+                                       "slug":  "%da%a9%d9%88%d8%af-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85-%d9%88%d9%84%da%af%d8%b1%d9%88-%d8%b1%d8%af",
+                                       "parent":  0,
+                                       "description":  "",
+                                       "count":  1,
+                                       "url":  "https://keshavarz20.com/product-tag/%da%a9%d9%88%d8%af-%d9%be%d8%aa%d8%a7%d8%b3%db%8c%d9%85-%d9%88%d9%84%da%af%d8%b1%d9%88-%d8%b1%d8%af/",
+                                       "yoast_title":  "",
+                                       "yoast_metadesc":  "",
+                                       "yoast_focuskw":  ""
+                                   }
+                               ]
+                 }
+}
