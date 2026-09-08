@@ -1,0 +1,12 @@
+{
+  "mode": "list",
+  "resource": "product",
+  "query": {
+    "search": "رابط مساوی 110 میلیمتر آبلوله",
+    "status": "any",
+    "per_page": 20,
+    "page": 1
+  },
+  "changes": {},
+  "confirm": false
+}
