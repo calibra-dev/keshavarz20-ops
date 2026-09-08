@@ -1,0 +1,25 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-08T09:58:32.1654839Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/000-access-20260908-1058-brand788.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "inspect",
+                     "resource":  "product_brand",
+                     "before":  {
+                                    "id":  788,
+                                    "taxonomy":  "product_brand",
+                                    "name":  "ویسپار (Vispar)",
+                                    "slug":  "%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1",
+                                    "parent":  0,
+                                    "description":  "محصولات ویسپار (Vispar) در کشاورز بیست\u003cstrong\u003eویسپار\u003c/strong\u003e برند شرکت پایا بسپار آریا و از تولیدکنندگان تجهیزات آبیاری است. در منابع رسمی خود ویسپار، خانواده‌هایی مانند لوله، اتصالات و شیرآلات پلیمری و U-PVC معرفی می‌شوند. در کشاورز بیست نیز محصولات مختلف این برند در سایزها و مدل‌های جداگانه عرضه شده‌اند.\u003cstrong\u003eبرای انتخاب سریع شیر ویسپار:\u003c/strong\u003e از \u003ca href=\"https://keshavarz20.com/irrigation-fittings-compatibility-selector/\"\u003eراهنمای سازگاری و سبد اتصالات آبیاری\u003c/a\u003e استفاده کنید؛ سایز خط و نوع شیر را مشخص کنید تا SKUهای واقعی ثبت‌شده برای بررسی نمایش داده شوند.شیرآلات ویسپار\u003ca href=\"https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/polyethylene-valves/polymeric-ball-valve/\"\u003eشیر توپی پلیمری\u003c/a\u003e؛ مدل‌های سایزی و نوع دسته را جداگانه بررسی کنید.\u003ca href=\"https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/polyethylene-valves/polymeric-butterfly-valve/\"\u003eشیر پروانه‌ای پلیمری\u003c/a\u003e؛ خانواده‌ای جدا از شیر توپی با SKUهای مستقل.\u003ca href=\"https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/polyethylene-valves/\"\u003eهمه شیرآلات پلی‌اتیلن/پلیمری فروشگاه\u003c/a\u003e برای مقایسه خانواده‌ها.چطور محصول درست ویسپار را انتخاب کنیم؟برای عبارت‌های عمومی مثل «شیر ویسپار» یا «شیر پلی‌اتیلن ویسپار» ابتدا نوع محصول را مشخص کنید؛ سپس سایز، نوع اتصال و در مدل‌های توپی نوع دسته را با عنوان و مشخصات همان SKU تطبیق دهید. یک شیر ۲ اینچ/۶۳ میلی‌متر با ۲½ اینچ/۷۵ میلی‌متر یا شیر توپی با شیر پروانه‌ای هم‌سایز، محصول یکسانی نیست.قبل از سفارشسایز واقعی خط و اتصال دو طرف را مشخص کنید.بین توپی و پروانه‌ای بر اساس نیاز پروژه انتخاب کنید.مشخصات فنی، فشار و جنس قطعه را فقط از صفحه همان محصول یا منبع رسمی همان مدل بخوانید.قیمت و موجودی را از صفحه زنده همان SKU بررسی کنید.این صفحه برای انتخاب خانواده محصول است؛ مشخصات یک مدل ویسپار به مدل دیگر تعمیم داده نمی‌شود.",
+                                    "count":  76,
+                                    "url":  "https://keshavarz20.com/product_brand/%d9%88%db%8c%d8%b3%d9%be%d8%a7%d8%b1/",
+                                    "yoast_title":  "ویسپار (Vispar) | شیرآلات و اتصالات آبیاری | کشاورز بیست",
+                                    "yoast_metadesc":  "محصولات ویسپار در کشاورز بیست؛ بررسی شیر توپی، شیر پروانه‌ای و اتصالات آبیاری بر اساس نوع، سایز و مدل واقعی هر محصول پیش از خرید.",
+                                    "yoast_focuskw":  "محصولات ویسپار"
+                                }
+                 }
+}
