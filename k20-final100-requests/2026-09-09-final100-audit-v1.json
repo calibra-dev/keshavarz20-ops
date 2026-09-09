@@ -1,0 +1,10 @@
+{
+  "action": "audit",
+  "scope": "products 951-1050 only",
+  "batches": [
+    {"batch": "Batch20", "positions": "951-1000", "page": 20, "per_page": 50},
+    {"batch": "Batch21", "positions": "1001-1050", "page": 21, "per_page": 50}
+  ],
+  "confirm": false,
+  "notes": "READ ONLY. Freeze exact live IDs and baselines for the final 100 products. No WordPress mutation."
+}
