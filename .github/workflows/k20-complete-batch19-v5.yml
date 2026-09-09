@@ -9,8 +9,6 @@ on:
 permissions:
   contents: read
 
-auto_cancel: false
-
 concurrency:
   group: k20-batch19-v5
   cancel-in-progress: false
