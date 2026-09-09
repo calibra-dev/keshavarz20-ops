@@ -1,0 +1,41 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-09T08:26:51.7658629Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/000-k20-b16-independent-inspect-136928-20260909.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "inspect",
+                     "resource":  "product",
+                     "before":  {
+                                    "id":  136928,
+                                    "post_type":  "product",
+                                    "title":  "كود كنترل ph بارفشان 1ليتري",
+                                    "slug":  "%d9%83%d9%88%d8%af-%d9%83%d9%86%d8%aa%d8%b1%d9%84-ph-%d8%a8%d8%a7%d8%b1%d9%81%d8%b4%d8%a7%d9%86-1%d9%84%d9%8a%d8%aa%d8%b1%d9%8a",
+                                    "status":  "draft",
+                                    "date_gmt":  "2023-12-28 06:05:41",
+                                    "modified_gmt":  "2026-07-18 19:38:35",
+                                    "url":  "https://keshavarz20.com/?post_type=product\u0026p=136928",
+                                    "excerpt":  "",
+                                    "featured_media":  139489,
+                                    "yoast_title":  "",
+                                    "yoast_metadesc":  "كود كنترل ph بارفشان 1ليتري کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+                                    "yoast_focuskw":  "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+                                    "content":  "\u003ch4\u003e\u003ca href=\"https://keshavarz20.com/\"\u003eپی اچ کنترل\u003c/a\u003e حاوی اسیدهای آلی به همراه مواد اصلاح کننده است که جهت تعدیل pH خاک و آب به کار برده می شود. یکی از فاکتورهای اساسی در جذب مواد غذایی توسط گیاهان از خاک، pHخاک است که به صورت مستقیم روی میکروارگانیسم های موجود در خاک و همچنین جذب مواد غذایی مختلف تاثیر می گذارد. PHمناسب برای اغلب گیاهان بین 6 تا 7 است و با توجه قلیایی بودن اکثر خاک های کشاورزی در ایران جذب عناصر غذایی از خاک دچار اختلال می شود، بنابراین استفاده از این محصول که باعث تعدیل خاک و آب در محیط اطراف ریشه گیاه می گردد از اهمیت ویژه ای برخوردار است.\u003c/h4\u003e\r\n\u003ch4\u003eمشکل ناسازگاری و تجزیه \u003ca href=\"https://keshavarz20.com/\"\u003eآفت کش ها و کودها\u003c/a\u003e در آب های قلیایی با کاهش PH آب بوسیله محصول \u003ca href=\"https://keshavarz20.com/\"\u003ePH Control\u003c/a\u003e حل می شود. به اینصورت که با افزودن آن ها به آبِ مخزن سم پاش و کاهش PH ، شرایط بهینه برای ماندگاری و اثرگذاری هرچه بهتر آنها فراهم می شود. و همچنین با کاربرد این محصول بصورت خاک مصرف و محلول در تانکر سم پاشی میتوان راندمان جذب سموم و کودهای مختلف را تا چندین برابر حالت اولیه افزایش داد .\u003c/h4\u003e\r\n\u003ca href=\"https://keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e با\u003ca href=\"https://keshavarz20.com/\"\u003e کشاورزش20\u003c/a\u003e\u003cbr\u003eكود كنترل ph بارفشان 1ليتري\u003cbr\u003e\r\n\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e با \u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورز2\u003c/a\u003e0\r\n\r\n\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eبرچسب ها\u003c/a\u003e : #\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eفروشگاه ایران کشت\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع بذر\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع سم\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع کود\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eلوازم ابیاری\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع نهاده های کشاورزی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود تقویتی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود ریشه زا\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود مخصوص گلدهی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسم قارچ کش\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسم حشره کش\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eگرین هاس\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eایکس گرین\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسمینیس\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسینجنتا\u003c/a\u003e                 \u003cbr\u003eکشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+                                    "category_ids":  [
+                                                         798,
+                                                         802
+                                                     ],
+                                    "tag_ids":  [
+                                                    557
+                                                ],
+                                    "sku":  "020159",
+                                    "regular_price":  "",
+                                    "sale_price":  "",
+                                    "stock_status":  "instock",
+                                    "manage_stock":  false,
+                                    "stock_quantity":  null
+                                }
+                 }
+}
