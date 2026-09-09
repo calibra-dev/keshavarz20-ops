@@ -1,0 +1,9 @@
+{
+  "scope": "original locked product positions 201-250, 451-500, 701-750, 901-950",
+  "locked_universe_total": 1064,
+  "confirm_apply": true,
+  "site_write": true,
+  "preserve": ["title","slug","status","url","featured_media","sku","regular_price","sale_price","stock_status","manage_stock","stock_quantity"],
+  "policy": "fail closed on universe guard, repair only weak content/SEO/excerpt/garbage tags, update ALT only when attachment parent matches product, read back every changed field",
+  "requested_utc": "2026-09-09T07:55:00Z"
+}
