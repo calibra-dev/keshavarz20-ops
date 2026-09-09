@@ -1,0 +1,41 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-09T08:10:06.9538043Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/k21-r100-audit-801-850-09-136780.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "inspect",
+                     "resource":  "product",
+                     "before":  {
+                                    "id":  136780,
+                                    "post_type":  "product",
+                                    "title":  "كود باسيلار ردسا 1ليتري",
+                                    "slug":  "%d9%83%d9%88%d8%af-%d8%a8%d8%a7%d8%b3%d9%8a%d9%84%d8%a7%d8%b1-%d8%b1%d8%af%d8%b3%d8%a7-1%d9%84%d9%8a%d8%aa%d8%b1%d9%8a",
+                                    "status":  "draft",
+                                    "date_gmt":  "2023-12-28 06:03:44",
+                                    "modified_gmt":  "2026-07-18 19:39:32",
+                                    "url":  "https://keshavarz20.com/?post_type=product\u0026p=136780",
+                                    "excerpt":  "",
+                                    "featured_media":  139537,
+                                    "yoast_title":  "",
+                                    "yoast_metadesc":  "كود باسيلار ردسا 1ليتري کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+                                    "yoast_focuskw":  "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+                                    "content":  "کود باسیلار باعث افزایش چشمگیر ریشه زایی، پیشگیری و کنترل بیماری‌های قارچی، آزادسازی فسفر تثبیت شده در خاک، افزایش حلالیت و جذب فسفر توسط گیاه می‌شود\u003ca href=\"https://keshavarz20.com/\"\u003e.\u003c/a\u003e\r\n\u003ch2\u003eکود \u003ca href=\"https://keshavarz20.com/\"\u003eباسیلار\u003c/a\u003e\u003c/h2\u003e\r\nکود باسیلار باعث افزایش چشمگیر ریشه زایی، پیشگیری و کنترل \u003ca href=\"https://keshavarz20.com/\" target=\"_blank\" rel=\"noopener\" data-mil=\"3005\"\u003e\u003cstrong\u003eبیماری‌های قارچی\u003c/strong\u003e\u003c/a\u003e، آزادسازی فسفر تثبیت شده در خاک، افزایش حلالیت و جذب فسفر توسط گیاه می‌شود. این کود حاوی مواد استخراج شده از فعالیت باکتری های مفید بخصوص \u003ca href=\"https://keshavarz20.com/\"\u003eBacillus subtilis\u003c/a\u003e است که پس از مصرف، به سرعت محیط اطراف ریشه را کلونیزه کرده و اجازه نفوذ قارچ های بیماری زا به ریشه را نخواهد داد.\r\n\r\nباسیلار ساخت کشور اسپانیا بوده که حاوی عناصر پرمصرف، کم مصرف، هورمون های رشد مورد نیاز گیاه، اسیدهای آمینه، ویتامین ها، عناصر تغذیه ای و سایر عواملی است که درفعال کردن رشد و توسعه سیستم ریشه و نیز افزایش فعالیت میکروارگانیسم های محیط اطراف ریشه موثرند.\r\n\r\nمصرف آن در خاک باعث افزایش مقاومت گیاه به انواع تنش های محیطی نظیر سرما، \u003ca href=\"https://keshavarz20.com/\"\u003eکم آبی\u003c/a\u003e، شوری و… و نیز باعث آزادسازی فسفر و سایر عناصر غذایی باقی مانده در خاک به فرم قابل استفاده برای گیاه میشود.\r\n\r\nاین کود در تمام مراحل رشدی گیاه قابل استفاده است ولی توصیه می شود در ابتدای فصل استفاده و در طول فصل تکرار شود. این محصول را می‌توان از طریق کود آبیاری و بذر مال برای گیاهان زراعی، باغات و گلخانه‌ها استفاده نمود.\r\n\r\n\u003cstrong\u003eبیماریهایی که توسط \u003ca href=\"https://keshavarz20.com/\"\u003eباسیلار\u003c/a\u003e میتوان کنترل کرد:\u003c/strong\u003e\r\n\r\nفوزاریوم، پیتیوم، \u003ca href=\"https://keshavarz20.com/\" target=\"_blank\" rel=\"noopener\" data-mil=\"3005\"\u003e\u003cstrong\u003eفیتوفترا\u003c/strong\u003e\u003c/a\u003e، \u003ca href=\"https://keshavarz20.com/\"\u003eریزوکتونیا\u003c/a\u003e یا لکه جزیره‌ای، بوتریتیس، هلمینتوسپوریوم، آلترناریا یا لکه موجی، \u003ca href=\"https://keshavarz20.com/\"\u003eکولتوتریکوم\u003c/a\u003e\r\n\r\nتوجه کنید که باسیلار با ترکیبات مسی و سموم باکتری کش ترکیب نگردد\u003ca href=\"https://keshavarz20.com/\"\u003e.\u003c/a\u003e\r\n\r\n\u003ca href=\"https://keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e با \u003ca href=\"https://keshavarz20.com/\"\u003eکشاورز20\u003c/a\u003e\u003cbr\u003eكود باسيلار ردسا 1ليتري\u003cbr\u003e\r\n\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e با \u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورز2\u003c/a\u003e0\r\n\r\n\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eبرچسب ها\u003c/a\u003e : #\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eفروشگاه ایران کشت\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع بذر\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع سم\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع کود\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eلوازم ابیاری\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع نهاده های کشاورزی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود تقویتی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود ریشه زا\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود مخصوص گلدهی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسم قارچ کش\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسم حشره کش\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eگرین هاس\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eایکس گرین\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسمینیس\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسینجنتا\u003c/a\u003e                 \u003cbr\u003eکشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+                                    "category_ids":  [
+                                                         798,
+                                                         802
+                                                     ],
+                                    "tag_ids":  [
+                                                    557
+                                                ],
+                                    "sku":  "020034",
+                                    "regular_price":  "",
+                                    "sale_price":  "",
+                                    "stock_status":  "instock",
+                                    "manage_stock":  false,
+                                    "stock_quantity":  null
+                                }
+                 }
+}
