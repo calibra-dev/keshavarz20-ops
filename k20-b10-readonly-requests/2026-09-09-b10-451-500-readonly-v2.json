@@ -1,0 +1,11 @@
+{
+  "action": "audit",
+  "scope": "products451-500",
+  "batch": "Batch10",
+  "page": 10,
+  "per_page": 50,
+  "status": "any",
+  "site_write": false,
+  "requested_utc": "2026-09-09T07:48:00Z",
+  "reason": "retrigger after self-hosted Windows runner confirmed Listening for Jobs"
+}
