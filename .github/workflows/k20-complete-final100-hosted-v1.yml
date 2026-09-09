@@ -1,0 +1,33 @@
+name: Keshavarz20 Final100 Hosted Completion V1
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'k20-final100-hosted-requests/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: k20-final100-hosted-apply
+  cancel-in-progress: false
+
+jobs:
+  execute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout exact trigger commit
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - name: Execute guarded final100 through WordPress Bridge
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: python3 tools/k20_complete_final100_v1.py
