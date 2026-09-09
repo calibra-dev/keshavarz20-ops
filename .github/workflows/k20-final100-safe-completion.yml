@@ -1,0 +1,39 @@
+name: K20 Final100 Safe Completion
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'k20-final100-safe-requests/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: k20-final100-safe-completion
+  cancel-in-progress: false
+
+jobs:
+  complete:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 60
+    env:
+      WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+      WP_USERNAME: ${{ secrets.WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+      GITHUB_TOKEN: ${{ github.token }}
+      GITHUB_REPOSITORY: ${{ github.repository }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Execute fail-closed final100 completion
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          python tools/k20_complete_final100_safe.py
+
+      - name: Show committed completion state
+        shell: powershell
+        run: |
+          Write-Host 'Final100 execution completed; result committed by runner.'
