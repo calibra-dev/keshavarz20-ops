@@ -1,0 +1,59 @@
+{
+  "project": "keshavarz20.com",
+  "created_at": "2026-09-09T11:47:00+03:30",
+  "parent_manifest": "batch-prep/k20-taxonomy-prep-313-20260909.manifest.json",
+  "reference_commit": "6e53358018798964ec38c7e86a9a4201dab69a67",
+  "scope": {
+    "universe": "non-trash WooCommerce products ordered by numeric ID ascending",
+    "ranges": [[151,200],[401,500],[601,650],[951,1063]],
+    "count": 313,
+    "excluded_position": 1064,
+    "boundary_guard": {"1063":143236,"1064":144243,"1065":144244,"1070":144249}
+  },
+  "ownership": {
+    "451-500": "owned by this 313 package for the next live apply; parallel checkpoint must not duplicate writes"
+  },
+  "safe_changes": {
+    "focus_keyword": {
+      "rule": "Only when current _yoast_wpseo_focuskw contains an ASCII or Persian comma, replace it with the exact current product title. This removes multi-keyword stuffing without inventing a new claim.",
+      "candidate_count": 119,
+      "groups": {
+        "151-200": [135659,136134,136140,136144,136147,136149,136160,136163,136166,136168],
+        "401-500": [136778,136780,136784,136786,136790,136792,136795,136797,136799,136802,136804,136806,136810,136814,136816,136823,136825,136829,136832,136834,136837,136841,136843,136846,136850,136852,136854,136860,136864,136875,136881,136883,136886,136888,136902,136908,136910,136912,136914,136917,136919,136922,136924,136926,136928,136933,136935,136937,136944,136952,136955,136957,136963,136967,136972,136974,136978,136984,136987,136989,136991,136993,136996,137004,137006,137008,137011,137013,137016,137018,137020,137022,137024,137026,137028,137030,137032,137039,137042,137045,137053,137055,137068,137070,137072,137074,137077,137079,137080,137082,137084,137086,137088,137093,137100,137102,137107,137110,137112,137114],
+        "601-650": [140339,140340],
+        "951-1063": [141861,141866,141869,141945,141993,141994,142043]
+      }
+    },
+    "remove_legacy_keyword_dump_tags": {
+      "rule": "Remove only the four proven comma-stuffed legacy tag terms from products inside this 313 scope; preserve every other tag.",
+      "terms": {
+        "657": [140371,140373,140374,140376,140380,140384,140385,140387,140389],
+        "659": [135699,135701,140414],
+        "683": [135679,135683,135685,135687,135689,135691],
+        "808": [141850,141855,141858,141861,141866,141867,141869,141879,141937,141945,141993,141994]
+      },
+      "affected_product_count": 30
+    },
+    "category": {
+      "product_id": 135659,
+      "expected_before": [724,789],
+      "proposed_complete": [724,789,792],
+      "evidence": "Title explicitly says فلکه چدنی and existing category 792 is اتصالات چدنی و آهنی. Existing categories are preserved."
+    }
+  },
+  "forbidden_changes": ["title","content","excerpt","slug","url","canonical","status","sku","regular_price","sale_price","stock_status","stock_quantity","manage_stock","featured_media"],
+  "write_guards": [
+    "Re-resolve all four positional ranges from the live ID-ascending non-trash universe.",
+    "Abort if positions 1063/1064/1065/1070 do not equal 143236/144243/144244/144249.",
+    "For each focus candidate, change only if its live focus keyword still contains a Persian or ASCII comma.",
+    "For each legacy tag, remove only that exact term ID and preserve the rest of the live tag set.",
+    "For product 135659, add category 792 only if live categories are exactly 724 and 789.",
+    "After writes, read back all changed products and compare protected commerce/content/URL fields against the immediate pre-write baseline."
+  ],
+  "rollback": {
+    "focus_keyword": "Restore prior values from the frozen bridge-v3-results k20-b05 universe source files referenced by the parent manifest.",
+    "tags": "Reattach exact legacy term IDs using the product mappings recorded in this file.",
+    "category_135659": "Restore categories [724,789]."
+  },
+  "status": "READY_FOR_CONTROLLED_LIVE_APPLY"
+}
