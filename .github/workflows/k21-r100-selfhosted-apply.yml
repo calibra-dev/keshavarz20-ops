@@ -1,0 +1,197 @@
+name: K21 Pending 100 SelfHosted Apply
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'k21-r100-live-requests/*-apply.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: k21-pending-r100-apply
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 45
+    steps:
+      - name: Apply bounded K21 fixes with baseline gate, readback and rollback evidence
+        shell: powershell
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          COMMIT_SHA: ${{ github.sha }}
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+          if ([string]::IsNullOrWhiteSpace($env:WP_BASE_URL) -or [string]::IsNullOrWhiteSpace($env:WP_USERNAME) -or [string]::IsNullOrWhiteSpace($env:WP_APP_PASSWORD)) { throw 'WordPress secrets are missing.' }
+
+          $ghHeaders = @{ Authorization = "Bearer $env:GH_TOKEN"; Accept = 'application/vnd.github+json'; 'X-GitHub-Api-Version' = '2022-11-28'; 'User-Agent' = 'k21-r100-apply' }
+          $base = $env:WP_BASE_URL.TrimEnd('/')
+          $auth = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes("$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"))
+          $wpHeaders = @{ Authorization = "Basic $auth"; Accept = 'application/json' }
+
+          function Wp-Execute([object]$payload) {
+            $json = $payload | ConvertTo-Json -Depth 50 -Compress
+            return Invoke-RestMethod -Uri "$base/wp-json/keshavarz20-ops/v2/execute" -Method Post -Headers $wpHeaders -ContentType 'application/json; charset=utf-8' -Body ([Text.Encoding]::UTF8.GetBytes($json)) -TimeoutSec 180
+          }
+          function Gh-GetFile([string]$path,[string]$ref='main') {
+            $encoded = (($path -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+            $obj = Invoke-RestMethod -Uri "https://api.github.com/repos/$env:REPO/contents/$encoded`?ref=$ref" -Method Get -Headers $ghHeaders -TimeoutSec 60
+            return [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String(($obj.content -replace '\s','')))
+          }
+          function Gh-PutFile([string]$path,[string]$text,[string]$message) {
+            $encoded = (($path -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+            $api = "https://api.github.com/repos/$env:REPO/contents/$encoded"
+            $sha = $null
+            try { $old = Invoke-RestMethod -Uri "$api`?ref=main" -Method Get -Headers $ghHeaders -TimeoutSec 60; $sha = $old.sha } catch { if (-not ($_.Exception.Response -and [int]$_.Exception.Response.StatusCode -eq 404)) { throw } }
+            $p = [ordered]@{ message=$message; content=[Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($text)); branch='main' }
+            if ($sha) { $p.sha = $sha }
+            Invoke-RestMethod -Uri $api -Method Put -Headers $ghHeaders -ContentType 'application/json' -Body ($p | ConvertTo-Json -Depth 10) -TimeoutSec 90 | Out-Null
+          }
+          function Normalize-Text([string]$s) { if ($null -eq $s) { return '' }; return (($s -replace '\s+',' ').Trim()) }
+          function Normalize-Fa([string]$s) { $t=Normalize-Text $s; return (($t -replace 'ي','ی') -replace 'ك','ک') }
+          function Contains-OldSpam([string]$s) {
+            if ([string]::IsNullOrWhiteSpace($s)) { return $false }
+            return ($s.Contains('فروشگاه ایران کشت') -or $s.Contains('کشاورزی بیست') -or $s.Contains('انواع بذر،انواع سم،انواع کود') -or $s.Contains('انواع بذر,انواع سم,انواع کود'))
+          }
+          function Comma-Count([string]$s) { if ([string]::IsNullOrWhiteSpace($s)) { return 0 }; return ([regex]::Matches($s,'[,،]').Count) }
+          function Is-GarbageTag([string]$name) {
+            $n=Normalize-Text $name
+            if([string]::IsNullOrWhiteSpace($n)){return $true}
+            if($n.Length -gt 80){return $true}
+            if((Comma-Count $n) -ge 2){return $true}
+            if(Contains-OldSpam $n){return $true}
+            return $false
+          }
+          function Same-IntArray($a,$b) {
+            $aa=@($a|ForEach-Object{[int]$_}); $bb=@($b|ForEach-Object{[int]$_})
+            if($aa.Count -ne $bb.Count){return $false}
+            for($i=0;$i -lt $aa.Count;$i++){if($aa[$i] -ne $bb[$i]){return $false}}
+            return $true
+          }
+          function Short-Title([string]$title) {
+            $t=Normalize-Fa $title
+            if($t.Length -le 58){return $t}
+            $cut=$t.Substring(0,58); $last=$cut.LastIndexOf(' '); if($last -gt 35){$cut=$cut.Substring(0,$last)}; return $cut.Trim()
+          }
+          function Has-UnbalancedParens([string]$s) {
+            if([string]::IsNullOrWhiteSpace($s)){return $false}
+            return (([regex]::Matches($s,'\(').Count) -ne ([regex]::Matches($s,'\)').Count))
+          }
+          function Safe-Meta([string]$title,[string]$batch) {
+            $t=Normalize-Fa $title
+            if($batch -eq '801-850'){ return "$t؛ برچسب، کاربرد ثبت‌شده یا اطلاعات محصول، هشدارهای لازم و نکات انتخاب را پیش از سفارش در کشاورز بیست بررسی کنید." }
+            return "$t؛ مشخصات، کاربرد و نکات انتخاب را پیش از سفارش در کشاورز بیست بررسی کنید و مدل، سایز یا بسته‌بندی را با نیاز خود تطبیق دهید."
+          }
+          function Safe-Excerpt([string]$title,[string]$type) {
+            $t=Normalize-Fa $title
+            if($type -eq 'fertilizer'){return "<div dir=\"rtl\"><p><strong>$t</strong> از نهاده‌های کشاورزی است. پیش از خرید و مصرف، برچسب رسمی همان بسته، ترکیبات، حجم یا وزن و دستور مصرف را بررسی کنید. مقدار مصرف و اختلاط باید براساس برچسب و شرایط کشت تعیین شود و از روی نام محصول حدس زده نشود.</p></div>"}
+            if($type -eq 'pesticide'){return "<div dir=\"rtl\"><p><strong>$t</strong> از محصولات حفاظت گیاه است. پیش از سفارش و مصرف، برچسب رسمی همان بسته، ماده مؤثره یا فرمولاسیون، کاربرد ثبت‌شده، دوره کارنس و هشدارهای ایمنی را کنترل کنید. مقدار مصرف و اختلاط را از روی نام محصول حدس نزنید.</p></div>"}
+            return "<div dir=\"rtl\"><p><strong>$t</strong>؛ پیش از سفارش، نام دقیق محصول، مدل، سایز یا بسته‌بندی و مشخصات درج‌شده روی خود کالا را با نیازتان تطبیق دهید. هر مشخصه فنی تأییدنشده باید از روی برچسب، بدنه یا مستند رسمی همان محصول بررسی شود.</p></div>"
+          }
+          function Get-PublicState([string]$url) {
+            $o=[ordered]@{http_code=0;canonical='';robots='';ok=$false}
+            if([string]::IsNullOrWhiteSpace($url)){return $o}
+            try{
+              $r=Invoke-WebRequest -Uri $url -Method Get -MaximumRedirection 5 -UseBasicParsing -TimeoutSec 60
+              $o.http_code=[int]$r.StatusCode; $html=[string]$r.Content
+              $m=[regex]::Match($html,'<link[^>]+rel=["'']canonical["''][^>]+href=["'']([^"'']+)["'']','IgnoreCase'); if(-not $m.Success){$m=[regex]::Match($html,'<link[^>]+href=["'']([^"'']+)["''][^>]+rel=["'']canonical["'']','IgnoreCase')}; if($m.Success){$o.canonical=$m.Groups[1].Value}
+              $mr=[regex]::Match($html,'<meta[^>]+name=["'']robots["''][^>]+content=["'']([^"'']+)["'']','IgnoreCase'); if($mr.Success){$o.robots=$mr.Groups[1].Value}
+              $canonOk=(-not [string]::IsNullOrWhiteSpace($o.canonical) -and $o.canonical.TrimEnd('/') -eq $url.TrimEnd('/'))
+              $o.ok=($o.http_code -eq 200 -and $canonOk -and -not $o.robots.ToLowerInvariant().Contains('noindex'))
+            }catch{if($_.Exception.Response){try{$o.http_code=[int]$_.Exception.Response.StatusCode}catch{}}}
+            return $o
+          }
+
+          $event=Get-Content -Raw -LiteralPath $env:GITHUB_EVENT_PATH|ConvertFrom-Json
+          $reqs=@($event.commits|ForEach-Object{@($_.added)+@($_.modified)}|Where-Object{$_ -and $_.StartsWith('k21-r100-live-requests/') -and $_.EndsWith('-apply.json')}|Sort-Object -Unique)
+          if($reqs.Count -eq 0){throw 'No apply request found.'}
+          $requestPath=$reqs[-1]; $cfg=(Gh-GetFile $requestPath $env:COMMIT_SHA)|ConvertFrom-Json
+          if(-not $cfg.confirm_apply -or -not $cfg.site_write){throw 'Apply request is not authorized.'}
+          if([int]$cfg.qa_minimum -lt 97){throw 'QA minimum must be at least 97.'}
+          $ids=@($cfg.ids|ForEach-Object{[int]$_}); if($ids.Count -ne 100 -or @($ids|Sort-Object -Unique).Count -ne 100){throw 'Apply request must contain 100 unique IDs.'}
+          $b501=@($cfg.batch_501_550_ids|ForEach-Object{[int]$_}); $fert=@($cfg.fertilizer_ids|ForEach-Object{[int]$_}); $pest=@($cfg.pesticide_ids|ForEach-Object{[int]$_})
+          if($b501.Count -ne 50 -or $fert.Count -ne 25 -or $pest.Count -ne 25){throw 'Batch/type mapping is invalid.'}
+          if([string]::IsNullOrWhiteSpace([string]$cfg.baseline_result_path)){throw 'baseline_result_path required.'}
+          if([string]::IsNullOrWhiteSpace([string]$cfg.gsc_baseline_path)){throw 'gsc_baseline_path required.'}
+          $null=Gh-GetFile ([string]$cfg.gsc_baseline_path) 'main'
+
+          $baselineText=Gh-GetFile ([string]$cfg.baseline_result_path) 'main'
+          $baseline=@{}; foreach($line in ($baselineText -split "`n")){if(-not [string]::IsNullOrWhiteSpace($line)){$o=$line|ConvertFrom-Json; $baseline[[string][int]$o.id]=$o}}
+          if($baseline.Count -ne 100){throw "Baseline must contain 100 products, got $($baseline.Count)."}
+
+          $protected=@('title','slug','status','url','featured_media','sku','regular_price','sale_price','stock_status','manage_stock','stock_quantity')
+          $pre=@{}; $preErrors=New-Object System.Collections.Generic.List[object]
+          foreach($pid in $ids){
+            $r=Wp-Execute @{mode='inspect';resource='product';id=$pid;changes=@{};query=@{};confirm=$false}; if(-not $r.ok){$preErrors.Add(@{id=$pid;type='inspect_failed'});continue}; $p=$r.before; $b=$baseline[[string]$pid]
+            $m=[ordered]@{}
+            foreach($k in $protected){if(($p.$k|ConvertTo-Json -Compress) -ne ($b.$k|ConvertTo-Json -Compress)){$m[$k]=@{baseline=$b.$k;live=$p.$k}}}
+            foreach($k in @('excerpt','yoast_focuskw','yoast_title','yoast_metadesc')){if([string]$p.$k -ne [string]$b.$k){$m[$k]=@{baseline=$b.$k;live=$p.$k}}}
+            if(-not (Same-IntArray @($p.category_ids) @($b.category_ids))){$m.category_ids=@{baseline=@($b.category_ids);live=@($p.category_ids)}}
+            if(-not (Same-IntArray @($p.tag_ids) @($b.tag_ids))){$m.tag_ids=@{baseline=@($b.tag_ids);live=@($p.tag_ids)}}
+            if($m.Count -gt 0){$preErrors.Add([ordered]@{id=$pid;type='baseline_drift';fields=$m})}
+            $pre[[string]$pid]=$p
+          }
+          if($preErrors.Count -gt 0){
+            $fail=[ordered]@{ok=$false;phase='preflight';errors=@($preErrors);site_write=$false;request_file=$requestPath}
+            $n=[IO.Path]::GetFileNameWithoutExtension($requestPath); Gh-PutFile "k21-r100-live-results/$n-summary.json" ($fail|ConvertTo-Json -Depth 100) "ops: record K21 pending 100 failed preflight"
+            throw "Fail-closed baseline drift on $($preErrors.Count) products."
+          }
+
+          $tagCache=@{}; $rows=New-Object System.Collections.Generic.List[object]; $errors=New-Object System.Collections.Generic.List[object]; $rollback=New-Object System.Collections.Generic.List[object]
+          $updated=0; $noop=0; $altUpdated=0; $garbageRemoved=0; $missingMedia=0; $unresolvedAlt=0; $weakContent=0
+          foreach($pid in $ids){
+            try{
+              $before=$pre[[string]$pid]; $batch=if($b501 -contains $pid){'501-550'}else{'801-850'}; $type=if($fert -contains $pid){'fertilizer'}elseif($pest -contains $pid){'pesticide'}else{'other'}; $title=Normalize-Fa([string]$before.title)
+              $changes=[ordered]@{}; $reasons=New-Object System.Collections.Generic.List[string]
+              $focus=Normalize-Text([string]$before.yoast_focuskw); if([string]::IsNullOrWhiteSpace($focus) -or (Contains-OldSpam $focus) -or (Comma-Count $focus) -gt 1 -or $focus.Length -gt 110){$changes.yoast_focuskw=$title;$reasons.Add('focuskw')}
+              $seo=Normalize-Text([string]$before.yoast_title); if([string]::IsNullOrWhiteSpace($seo) -or (Contains-OldSpam $seo) -or $seo.Length -gt 95 -or (Has-UnbalancedParens $seo)){$changes.yoast_title="$(Short-Title $title) | کشاورز بیست";$reasons.Add('yoast_title')}
+              $meta=Normalize-Text([string]$before.yoast_metadesc); if([string]::IsNullOrWhiteSpace($meta) -or (Contains-OldSpam $meta) -or (Comma-Count $meta) -gt 4 -or $meta.Length -gt 210){$changes.yoast_metadesc=Safe-Meta $title $batch;$reasons.Add('yoast_metadesc')}
+              $excerpt=[string]$before.excerpt; if([string]::IsNullOrWhiteSpace($excerpt) -or (Contains-OldSpam $excerpt) -or $excerpt.Length -lt 40){$changes.excerpt=Safe-Excerpt $title $type;$reasons.Add('excerpt')}
+
+              $oldTags=@($before.tag_ids|ForEach-Object{[int]$_}); $newTags=New-Object System.Collections.Generic.List[int]
+              foreach($tid in $oldTags){$k=[string]$tid;if(-not $tagCache.ContainsKey($k)){$tr=Wp-Execute @{mode='inspect';resource='product_tag';id=$tid;changes=@{};query=@{};confirm=$false};$tagCache[$k]=if($tr.ok){$tr.before}else{$null}};$term=$tagCache[$k];if($null -ne $term -and -not (Is-GarbageTag([string]$term.name))){$newTags.Add($tid)}}
+              if(-not (Same-IntArray $oldTags @($newTags))){$changes.tag_ids=@($newTags);$reasons.Add('garbage_tags');$garbageRemoved+=($oldTags.Count-@($newTags).Count)}
+
+              if(([string]$before.content).Length -lt 900){$weakContent++}
+              $rb=[ordered]@{id=$pid;changes=[ordered]@{}}
+              foreach($k in @($changes.Keys)){$rb.changes[$k]=$before.$k}
+
+              $resultStatus='PASS_NO_OP'; if($changes.Count -gt 0){$ap=Wp-Execute @{mode='apply';resource='product';id=$pid;changes=$changes;query=@{};confirm=$true};if(-not $ap.ok){throw "Apply failed for $pid"};$updated++;$resultStatus='PASS_UPDATED';$rollback.Add($rb)}else{$noop++}
+              $ar=Wp-Execute @{mode='inspect';resource='product';id=$pid;changes=@{};query=@{};confirm=$false};if(-not $ar.ok){throw "Readback failed for $pid"};$after=$ar.before
+              foreach($k in $protected){if(($before.$k|ConvertTo-Json -Compress) -ne ($after.$k|ConvertTo-Json -Compress)){throw "Protected field changed: $k"}}
+              foreach($k in @($changes.Keys)){if($k -eq 'tag_ids'){if(-not (Same-IntArray @($changes[$k]) @($after.tag_ids))){throw 'tag_ids readback mismatch'}}elseif([string]$after.$k -ne [string]$changes[$k]){throw "$k readback mismatch"}}
+              if(-not (Same-IntArray @($before.category_ids) @($after.category_ids))){throw 'category_ids changed unexpectedly'}
+
+              $altStatus='NO_MEDIA'; if([int]$after.featured_media -gt 0){
+                try{$m=Invoke-RestMethod -Uri "$base/wp-json/wp/v2/media/$([int]$after.featured_media)?context=edit" -Method Get -Headers $wpHeaders -TimeoutSec 60;if(-not [string]::IsNullOrWhiteSpace([string]$m.alt_text)){$altStatus='ALT_PRESENT'}elseif([int]$m.post -eq $pid){$oldAlt=[string]$m.alt_text;$body=@{alt_text=$title}|ConvertTo-Json -Compress;$m2=Invoke-RestMethod -Uri "$base/wp-json/wp/v2/media/$([int]$after.featured_media)" -Method Post -Headers $wpHeaders -ContentType 'application/json; charset=utf-8' -Body ([Text.Encoding]::UTF8.GetBytes($body)) -TimeoutSec 60;if([string]$m2.alt_text -ne $title){throw 'ALT readback mismatch'};$altStatus='ALT_UPDATED';$altUpdated++;$rollback.Add([ordered]@{id=$pid;media_id=[int]$after.featured_media;media_alt=$oldAlt})}else{$altStatus='ALT_PARENT_MISMATCH';$unresolvedAlt++}}catch{$altStatus='ALT_API_ERROR';$unresolvedAlt++}
+              }else{$missingMedia++}
+
+              $public=if([string]$after.status -eq 'publish'){Get-PublicState([string]$after.url)}else{[ordered]@{http_code=0;canonical='';robots='';ok=$true}}
+              if([string]$after.status -eq 'publish' -and -not $public.ok){throw "Public validation failed HTTP=$($public.http_code) canonical=$($public.canonical) robots=$($public.robots)"}
+
+              $badTag=$false; foreach($tid in @($after.tag_ids)){ $kk=[string][int]$tid; if($tagCache.ContainsKey($kk) -and $null -ne $tagCache[$kk] -and (Is-GarbageTag([string]$tagCache[$kk].name))){$badTag=$true} }
+              if([string]::IsNullOrWhiteSpace([string]$after.yoast_focuskw) -or [string]::IsNullOrWhiteSpace([string]$after.yoast_title) -or [string]::IsNullOrWhiteSpace([string]$after.yoast_metadesc) -or ([string]$after.excerpt).Length -lt 40 -or $badTag){throw 'Final K21 field validation failed'}
+
+              $rows.Add([ordered]@{id=$pid;batch=$batch;title=$title;status=[string]$after.status;result=$resultStatus;changed_fields=@($changes.Keys);reasons=@($reasons);yoast_focuskw=[string]$after.yoast_focuskw;yoast_title=[string]$after.yoast_title;yoast_metadesc=[string]$after.yoast_metadesc;excerpt_len=([string]$after.excerpt).Length;content_len=([string]$after.content).Length;category_ids=@($after.category_ids);tag_ids=@($after.tag_ids);featured_media=[int]$after.featured_media;alt_status=$altStatus;public=$public;sku=[string]$after.sku;regular_price=[string]$after.regular_price;sale_price=[string]$after.sale_price;stock_status=[string]$after.stock_status;stock_quantity=$after.stock_quantity;protected_ok=$true})
+            }catch{$errors.Add([ordered]@{id=$pid;message=$_.Exception.Message});$rows.Add([ordered]@{id=$pid;result='FAIL';error=$_.Exception.Message})}
+            Start-Sleep -Milliseconds 30
+          }
+
+          $passed=@($rows|Where-Object{$_.result -in @('PASS_UPDATED','PASS_NO_OP')}).Count
+          $qa=100; if($missingMedia -gt 0){$qa--}; if($unresolvedAlt -gt 0){$qa--}; if($weakContent -gt 0){$qa--}
+          $ok=($rows.Count -eq 100 -and $passed -eq 100 -and $errors.Count -eq 0 -and $qa -ge [int]$cfg.qa_minimum)
+          $summary=[ordered]@{ok=$ok;completed_utc=[DateTime]::UtcNow.ToString('o');request_file=$requestPath;requested=100;processed=$rows.Count;passed=$passed;updated=$updated;no_op=$noop;failed=$errors.Count;errors=@($errors);garbage_tags_removed=$garbageRemoved;alt_updated=$altUpdated;missing_featured_media=$missingMedia;unresolved_alt=$unresolvedAlt;weak_content_under_900=$weakContent;qa_score=$qa;qa_minimum=[int]$cfg.qa_minimum;protected_fields=$protected;categories_preserved=$true;drafts_preserved=$true;site_write=$true;gsc_baseline_path=[string]$cfg.gsc_baseline_path;baseline_result_path=[string]$cfg.baseline_result_path;rollback_entries=$rollback.Count}
+          $name=[IO.Path]::GetFileNameWithoutExtension($requestPath)
+          Gh-PutFile "k21-r100-live-results/$name-products.jsonl" (($rows|ForEach-Object{$_|ConvertTo-Json -Depth 30 -Compress}) -join "`n") "ops: record K21 pending 100 completion readback rows"
+          Gh-PutFile "k21-r100-live-results/$name-rollback.json" (([ordered]@{generated_utc=[DateTime]::UtcNow.ToString('o');source_request=$requestPath;items=@($rollback)})|ConvertTo-Json -Depth 100) "ops: record K21 pending 100 rollback plan"
+          Gh-PutFile "k21-r100-live-results/$name-summary.json" ($summary|ConvertTo-Json -Depth 100) "ops: record K21 pending 100 completion summary"
+          Write-Host ($summary|ConvertTo-Json -Depth 20)
+          if(-not $ok){throw "K21 pending 100 completion failed: passed=$passed errors=$($errors.Count) qa=$qa"}
