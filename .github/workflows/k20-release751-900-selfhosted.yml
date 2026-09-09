@@ -1,0 +1,171 @@
+name: Keshavarz20 Release 751-900 Selfhosted
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'k20-release751-900-requests/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: k20-release751-900-selfhosted
+  cancel-in-progress: false
+
+jobs:
+  execute:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 60
+    env:
+      WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+      WP_USERNAME: ${{ secrets.WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      EVENT_PATH: ${{ github.event_path }}
+      COMMIT_SHA: ${{ github.sha }}
+    steps:
+      - name: Guarded audit or apply for products 751-900
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $base = $env:WP_BASE_URL.TrimEnd('/')
+          $endpoint = "$base/wp-json/keshavarz20-ops/v2/execute"
+          $health = "$base/wp-json/keshavarz20-ops/v2/health"
+          $pair = "$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"
+          $auth = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($pair))
+          $wpHeaders = @{ Authorization = "Basic $auth"; Accept = 'application/json'; 'Content-Type' = 'application/json; charset=utf-8' }
+          $ghHeaders = @{ Authorization = "Bearer $($env:GH_TOKEN)"; Accept = 'application/vnd.github+json'; 'X-GitHub-Api-Version' = '2022-11-28'; 'User-Agent' = 'keshavarz20-release751-900/1.0' }
+
+          function Invoke-Bridge([hashtable]$payload) {
+            $body = $payload | ConvertTo-Json -Depth 40 -Compress
+            return Invoke-RestMethod -Method Post -Uri $endpoint -Headers $wpHeaders -Body ([Text.Encoding]::UTF8.GetBytes($body)) -TimeoutSec 180
+          }
+          function Inspect-Product([int]$id) {
+            $r = Invoke-Bridge @{mode='inspect';resource='product';id=$id;query=@{};changes=@{};confirm=$false}
+            if (-not $r.ok) { throw "inspect product $id failed" }
+            return $r.before
+          }
+          function Inspect-Term([string]$resource,[int]$id) {
+            $r = Invoke-Bridge @{mode='inspect';resource=$resource;id=$id;query=@{};changes=@{};confirm=$false}
+            if (-not $r.ok) { throw "inspect term $resource/$id failed" }
+            return $r.before
+          }
+          function Protected-Projection($p) {
+            return [ordered]@{
+              id=[int]$p.id; title=[string]$p.title; slug=[string]$p.slug; status=[string]$p.status; url=[string]$p.url;
+              featured_media=[int]$p.featured_media; sku=[string]$p.sku; regular_price=[string]$p.regular_price;
+              sale_price=[string]$p.sale_price; stock_status=[string]$p.stock_status; manage_stock=$p.manage_stock; stock_quantity=$p.stock_quantity
+            }
+          }
+          function Json-Equal($a,$b) { return (($a | ConvertTo-Json -Depth 20 -Compress) -eq ($b | ConvertTo-Json -Depth 20 -Compress)) }
+          function Put-Result([string]$path,[string]$message,[string]$text) {
+            $encodedPath = ($path -split '/' | ForEach-Object {[uri]::EscapeDataString($_)}) -join '/'
+            $url = "https://api.github.com/repos/$($env:REPO)/contents/$encodedPath"
+            $existingSha = $null
+            try { $existingSha = (Invoke-RestMethod -Method Get -Uri "$url`?ref=main" -Headers $ghHeaders -TimeoutSec 120).sha } catch { if ($_.Exception.Response.StatusCode.value__ -ne 404) { throw } }
+            $payload = @{message=$message;content=[Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($text));branch='main'}
+            if ($existingSha) { $payload.sha = $existingSha }
+            $body = $payload | ConvertTo-Json -Compress
+            Invoke-RestMethod -Method Put -Uri $url -Headers $ghHeaders -ContentType 'application/json' -Body ([Text.Encoding]::UTF8.GetBytes($body)) -TimeoutSec 120 | Out-Null
+          }
+
+          $event = Get-Content -Raw -Encoding UTF8 $env:EVENT_PATH | ConvertFrom-Json
+          $changed = @()
+          foreach ($c in @($event.commits)) { $changed += @($c.added); $changed += @($c.modified) }
+          $reqPath = @($changed | Where-Object { $_ -like 'k20-release751-900-requests/*.json' } | Sort-Object | Select-Object -Last 1)
+          if (-not $reqPath) { throw 'No release request file found in push.' }
+          $encodedReq = ($reqPath -split '/' | ForEach-Object {[uri]::EscapeDataString($_)}) -join '/'
+          $reqObj = Invoke-RestMethod -Method Get -Uri "https://api.github.com/repos/$($env:REPO)/contents/$encodedReq`?ref=$($env:COMMIT_SHA)" -Headers $ghHeaders -TimeoutSec 120
+          $request = [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String(($reqObj.content -replace '\s',''))) | ConvertFrom-Json
+          $action = [string]$request.action
+          if ($action -notin @('audit','apply')) { throw "Unsupported action $action" }
+
+          $healthData = Invoke-RestMethod -Method Get -Uri $health -Headers $wpHeaders -TimeoutSec 120
+          if (-not $healthData.ok) { throw 'Bridge health failed' }
+
+          $specs = @(
+            @{batch='Batch16';page=16;positions='751-800'},
+            @{batch='Batch17';page=17;positions='801-850'},
+            @{batch='Batch18';page=18;positions='851-900'}
+          )
+          $batches = @(); $allProducts = @()
+          foreach ($spec in $specs) {
+            $list = Invoke-Bridge @{mode='list';resource='product';query=@{status='any';per_page=50;page=$spec.page};changes=@{};confirm=$false}
+            if (-not $list.ok) { throw "list $($spec.batch) failed" }
+            $items = @($list.items)
+            if ($items.Count -ne 50) { throw "$($spec.batch) expected 50 products, got $($items.Count)" }
+            $ids = @($items | ForEach-Object {[int]$_.id})
+            if ((@($ids | Sort-Object -Unique)).Count -ne 50) { throw "$($spec.batch) IDs are not unique" }
+            $products = @(); foreach ($id in $ids) { $products += Inspect-Product $id }
+            $allProducts += $products
+            $batches += [ordered]@{batch=$spec.batch;positions=$spec.positions;page=$spec.page;ids=$ids;products=$products}
+          }
+          if ($allProducts.Count -ne 150) { throw "Expected 150 products, got $($allProducts.Count)" }
+          if ((@($allProducts.id | Sort-Object -Unique)).Count -ne 150) { throw 'Global IDs are not unique across 751-900' }
+
+          if ($action -eq 'audit') {
+            $catIds = @($allProducts | ForEach-Object {$_.category_ids} | ForEach-Object {[int]$_} | Sort-Object -Unique)
+            $tagIds = @($allProducts | ForEach-Object {$_.tag_ids} | ForEach-Object {[int]$_} | Sort-Object -Unique)
+            $cats = [ordered]@{}; foreach ($id in $catIds) { try { $cats[[string]$id] = Inspect-Term 'product_category' $id } catch { $cats[[string]$id] = @{error=$_.Exception.Message} } }
+            $tags = [ordered]@{}; foreach ($id in $tagIds) { try { $tags[[string]$id] = Inspect-Term 'product_tag' $id } catch { $tags[[string]$id] = @{error=$_.Exception.Message} } }
+            $result = [ordered]@{ok=$true;action='audit';scope='products 751-900 only';live_wordpress_writes_performed=$false;health=$healthData;product_count=150;batches=$batches;terms=[ordered]@{product_category=$cats;product_tag=$tags};protected_fields=@('id','title','slug','status','url','featured_media','sku','regular_price','sale_price','stock_status','manage_stock','stock_quantity')}
+            Put-Result 'k20-release751-900-results/2026-09-09-audit.json' 'seo: record live audit products 751-900' ($result | ConvertTo-Json -Depth 60)
+            Write-Host 'AUDIT_OK products=150'
+            exit 0
+          }
+
+          $planPath = [string]$request.plan_path
+          if (-not $planPath) { throw 'apply requires plan_path' }
+          $encodedPlan = ($planPath -split '/' | ForEach-Object {[uri]::EscapeDataString($_)}) -join '/'
+          $planObj = Invoke-RestMethod -Method Get -Uri "https://api.github.com/repos/$($env:REPO)/contents/$encodedPlan`?ref=$($env:COMMIT_SHA)" -Headers $ghHeaders -TimeoutSec 120
+          $plan = [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String(($planObj.content -replace '\s',''))) | ConvertFrom-Json
+          $rows = @($plan.products)
+          if ($rows.Count -ne 150) { throw "Apply plan must contain exactly 150 products; got $($rows.Count)" }
+          $rowIds = @($rows | ForEach-Object {[int]$_.id})
+          $liveIds = @($allProducts | ForEach-Object {[int]$_.id})
+          if ((Compare-Object -ReferenceObject ($liveIds | Sort-Object) -DifferenceObject ($rowIds | Sort-Object))) { throw 'Plan/live ID set mismatch' }
+
+          $results = @(); $updated = 0; $noop = 0
+          foreach ($row in $rows) {
+            $id = [int]$row.id
+            $before = @($allProducts | Where-Object {[int]$_.id -eq $id})[0]
+            if (-not $before) { throw "Missing live baseline for $id" }
+            $expected = $row.expected
+            foreach ($f in @('title','slug','status','url','featured_media','sku','regular_price','sale_price','stock_status','manage_stock','stock_quantity')) {
+              if ($null -ne $expected.$f) {
+                $a = $before.$f; $b = $expected.$f
+                if (($a | ConvertTo-Json -Compress) -ne ($b | ConvertTo-Json -Compress)) { throw "Stale baseline $id field $f" }
+              }
+            }
+            if ($null -ne $expected.category_ids -and -not (Json-Equal @($before.category_ids) @($expected.category_ids))) { throw "Stale baseline $id category_ids" }
+            if ($null -ne $expected.tag_ids -and -not (Json-Equal @($before.tag_ids) @($expected.tag_ids))) { throw "Stale baseline $id tag_ids" }
+            if ($null -ne $expected.yoast_focuskw -and ([string]$before.yoast_focuskw -ne [string]$expected.yoast_focuskw) { throw "Stale baseline $id yoast_focuskw" }
+
+            $changes = [ordered]@{}
+            if ($null -ne $row.changes.category_ids) { $changes.category_ids = @($row.changes.category_ids | ForEach-Object {[int]$_}) }
+            if ($null -ne $row.changes.tag_ids) { $changes.tag_ids = @($row.changes.tag_ids | ForEach-Object {[int]$_}) }
+            if ($null -ne $row.changes.yoast_focuskw) { $changes.yoast_focuskw = [string]$row.changes.yoast_focuskw }
+            $forbidden = @($row.changes.PSObject.Properties.Name | Where-Object { $_ -notin @('category_ids','tag_ids','yoast_focuskw') })
+            if ($forbidden.Count -gt 0) { throw "Forbidden change fields for $id: $($forbidden -join ',')" }
+
+            $protectedBefore = Protected-Projection $before
+            if ($changes.Count -eq 0) {
+              $after = Inspect-Product $id
+              if (-not (Json-Equal $protectedBefore (Protected-Projection $after))) { throw "Protected field drift during NO-OP $id" }
+              $results += [ordered]@{id=$id;status='PASS_NO_OP';changes=@{}}; $noop++; continue
+            }
+            $apply = Invoke-Bridge @{mode='apply';resource='product';id=$id;query=@{};changes=$changes;confirm=$true}
+            if (-not $apply.ok) { throw "Apply failed for product $id" }
+            $after = Inspect-Product $id
+            if (-not (Json-Equal $protectedBefore (Protected-Projection $after))) { throw "Protected field changed for $id" }
+            if ($changes.Contains('category_ids') -and -not (Json-Equal @($after.category_ids) @($changes.category_ids))) { throw "category readback mismatch $id" }
+            if ($changes.Contains('tag_ids') -and -not (Json-Equal @($after.tag_ids) @($changes.tag_ids))) { throw "tag readback mismatch $id" }
+            if ($changes.Contains('yoast_focuskw') -and ([string]$after.yoast_focuskw -ne [string]$changes.yoast_focuskw) { throw "focuskw readback mismatch $id" }
+            $results += [ordered]@{id=$id;status='PASS_UPDATED';changes=$changes}; $updated++
+          }
+
+          $final = [ordered]@{ok=$true;action='apply';scope='products 751-900 only';product_count=150;updated=$updated;no_op=$noop;results=$results;protected_fields_verified=$true;commerce_url_slug_status_unchanged=$true}
+          Put-Result 'k20-release751-900-results/2026-09-09-apply.json' 'seo: record guarded apply products 751-900' ($final | ConvertTo-Json -Depth 50)
+          Write-Host "APPLY_OK products=150 updated=$updated noop=$noop"
