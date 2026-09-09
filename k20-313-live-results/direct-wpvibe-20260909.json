@@ -1,0 +1,57 @@
+{
+  "project": "keshavarz20.com",
+  "completed_at": "2026-09-09",
+  "execution_path": "WPVibe direct WooCommerce REST + read-only WP database validation",
+  "scope": {
+    "universe": "non-trash WooCommerce products ordered by numeric ID ascending",
+    "ranges": [[151,200],[401,500],[601,650],[951,1063]],
+    "products_in_scope": 313,
+    "unique_products_effectively_changed": 143,
+    "scope_products_no_change_needed": 170,
+    "excluded_reference_position": 1064
+  },
+  "changes": {
+    "yoast_focus_keyword": {
+      "candidates": 119,
+      "rule": "replace only comma-stuffed focus keywords with exact current product title",
+      "remaining_comma_stuffed_after": 0
+    },
+    "legacy_keyword_dump_tags": {
+      "term_ids": [657,659,683,808],
+      "affected_products": 30,
+      "remaining_bad_tag_products_after": 0,
+      "other_tags_preserved": true
+    },
+    "category": {
+      "product_id": 135659,
+      "before": [724,789],
+      "after": [724,789,792],
+      "added_term": {"id":792,"name":"اتصالات چدنی و آهنی"}
+    }
+  },
+  "protected_fields": ["title","slug","status","sku","regular_price","sale_price","stock_status","stock_quantity","manage_stock"],
+  "protected_aggregate": {
+    "affected_product_count": 143,
+    "before_sha256": "7e9841169f9e7748de8467aa15784c7261f9c9f79c71cc14c89cb860ef35d839",
+    "after_sha256": "7e9841169f9e7748de8467aa15784c7261f9c9f79c71cc14c89cb860ef35d839",
+    "match": true
+  },
+  "boundary_guard_after": {
+    "1063": {"id":143236,"status":"publish"},
+    "1064": {"id":144243,"status":"draft"},
+    "1065": {"id":144244,"status":"publish"},
+    "1070": {"id":144249,"status":"publish"}
+  },
+  "dedupe": {
+    "parallel_range_451_500": "completed inside this package; do not write again",
+    "queued_guarded_action": "idempotent guards cause already-completed fields to become PASS_NO_OP; no effective duplicate write is required"
+  },
+  "validation": {
+    "focus_gate": "PASS",
+    "legacy_tag_gate": "PASS",
+    "category_gate": "PASS",
+    "protected_fields_gate": "PASS",
+    "reference_boundary_gate": "PASS"
+  },
+  "status": "VERIFIED_COMPLETE"
+}
