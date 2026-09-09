@@ -1,0 +1,89 @@
+name: K21 Staged 150 SelfHosted Apply
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'k21-r150-live-requests/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: k21-staged-150-apply
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 55
+    steps:
+      - name: Apply guarded 150-product SEO and taxonomy hygiene with readback
+        shell: powershell
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          COMMIT_SHA: ${{ github.sha }}
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          $ErrorActionPreference='Stop'
+          [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12
+          if([string]::IsNullOrWhiteSpace($env:WP_BASE_URL)-or[string]::IsNullOrWhiteSpace($env:WP_USERNAME)-or[string]::IsNullOrWhiteSpace($env:WP_APP_PASSWORD)){throw 'WordPress secrets are missing.'}
+          $ghHeaders=@{Authorization="Bearer $env:GH_TOKEN";Accept='application/vnd.github+json';'X-GitHub-Api-Version'='2022-11-28';'User-Agent'='k21-r150-apply'}
+          $base=$env:WP_BASE_URL.TrimEnd('/')
+          $auth=[Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes("$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"))
+          $wpHeaders=@{Authorization="Basic $auth";Accept='application/json'}
+          function Wp-Execute([object]$payload){$json=$payload|ConvertTo-Json -Depth 50 -Compress;return Invoke-RestMethod -Uri "$base/wp-json/keshavarz20-ops/v2/execute" -Method Post -Headers $wpHeaders -ContentType 'application/json; charset=utf-8' -Body ([Text.Encoding]::UTF8.GetBytes($json)) -TimeoutSec 180}
+          function Gh-GetFile([string]$path,[string]$ref){$encoded=(($path -split '/')|ForEach-Object{[Uri]::EscapeDataString($_)}) -join '/';$o=Invoke-RestMethod -Uri "https://api.github.com/repos/$env:REPO/contents/$encoded`?ref=$ref" -Headers $ghHeaders -TimeoutSec 60;return [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String(($o.content -replace '\s','')))}
+          function Gh-PutFile([string]$path,[string]$text,[string]$message){$encoded=(($path -split '/')|ForEach-Object{[Uri]::EscapeDataString($_)}) -join '/';$api="https://api.github.com/repos/$env:REPO/contents/$encoded";$sha=$null;try{$old=Invoke-RestMethod -Uri "$api`?ref=main" -Headers $ghHeaders -TimeoutSec 60;$sha=$old.sha}catch{if(-not($_.Exception.Response-and[int]$_.Exception.Response.StatusCode-eq404)){throw}};$p=[ordered]@{message=$message;content=[Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($text));branch='main'};if($sha){$p.sha=$sha};Invoke-RestMethod -Uri $api -Method Put -Headers $ghHeaders -ContentType 'application/json' -Body ($p|ConvertTo-Json -Depth 10) -TimeoutSec 90|Out-Null}
+          function N([string]$s){if($null-eq$s){return ''};return(($s-replace'\s+',' ').Trim())}
+          function Fa([string]$s){$t=N $s;return((($t-replace'ي','ی')-replace'ك','ک')-replace [char]0x200F,'')}
+          function Spam([string]$s){if([string]::IsNullOrWhiteSpace($s)){return $false};return($s.Contains('فروشگاه ایران کشت')-or$s.Contains('کشاورزی بیست')-or$s.Contains('انواع بذر،انواع سم،انواع کود')-or$s.Contains('انواع بذر,انواع سم,انواع کود'))}
+          function CCount([string]$s){if([string]::IsNullOrWhiteSpace($s)){return 0};return([regex]::Matches($s,'[,،]').Count)}
+          function BadTag([string]$s){$n=N $s;if([string]::IsNullOrWhiteSpace($n)){return $true};if($n.Length-gt80){return $true};if((CCount $n)-ge2){return $true};if(Spam $n){return $true};return $false}
+          function Same($a,$b){$aa=@($a|ForEach-Object{[int]$_});$bb=@($b|ForEach-Object{[int]$_});if($aa.Count-ne$bb.Count){return $false};for($i=0;$i-lt$aa.Count;$i++){if($aa[$i]-ne$bb[$i]){return $false}};return $true}
+          function Short([string]$s){$t=Fa $s;if($t.Length-le58){return$t};$c=$t.Substring(0,58);$p=$c.LastIndexOf(' ');if($p-gt35){$c=$c.Substring(0,$p)};return$c.Trim()}
+          function Unbalanced([string]$s){if([string]::IsNullOrWhiteSpace($s)){return $false};return(([regex]::Matches($s,'\(').Count)-ne([regex]::Matches($s,'\)').Count))}
+          function PType([string]$title){$t=Fa $title;if($t-match'(^|\s)سم(\s|$)|حشره.?کش|قارچ.?کش|علف.?کش|کنه.?کش|نماتد.?کش|حلزون.?کش|جونده.?کش'){return'pesticide'};if($t-match'کود|NPK|هیومیک|فولویک|جلبک|آمینو|کلات|نیترات|سولوپتاس|سولفات|گوگرد|فسفیت|کلسیم|بور|آهن|روی|منگنز|ریزمغذی'){return'fertilizer'};return'other'}
+          function Meta([string]$title){$t=Fa $title;return"$t؛ مشخصات درج‌شده روی محصول، بسته‌بندی، کاربرد ثبت‌شده و نکات انتخاب را پیش از سفارش در کشاورز بیست بررسی کنید."}
+          function Excerpt([string]$title,[string]$type){$t=Fa $title;if($type-eq'pesticide'){return"<div dir=\"rtl\"><p><strong>$t</strong> از محصولات حفاظت گیاه است. پیش از سفارش و مصرف، برچسب رسمی همان بسته، ماده مؤثره یا فرمولاسیون، کاربرد ثبت‌شده، دوره کارنس و هشدارهای ایمنی را کنترل کنید. مقدار مصرف و اختلاط را از روی نام محصول حدس نزنید.</p></div>"};if($type-eq'fertilizer'){return"<div dir=\"rtl\"><p><strong>$t</strong> از نهاده‌های کشاورزی است. پیش از خرید و مصرف، برچسب رسمی همان بسته، ترکیبات، حجم یا وزن و دستور مصرف را بررسی کنید. مقدار مصرف و اختلاط باید براساس برچسب و شرایط کشت تعیین شود و از روی نام محصول حدس زده نشود.</p></div>"};return"<div dir=\"rtl\"><p><strong>$t</strong>؛ پیش از سفارش، نام دقیق محصول، مدل، سایز یا بسته‌بندی و مشخصات درج‌شده روی خود کالا را با نیازتان تطبیق دهید. هر مشخصه فنی باید از روی برچسب، بدنه یا مستند رسمی همان محصول بررسی شود.</p></div>"}
+          function Public([string]$url){$o=[ordered]@{http_code=0;canonical='';robots='';ok=$false};if([string]::IsNullOrWhiteSpace($url)){return$o};try{$r=Invoke-WebRequest -Uri $url -Method Get -MaximumRedirection 5 -UseBasicParsing -TimeoutSec 60;$o.http_code=[int]$r.StatusCode;$h=[string]$r.Content;$m=[regex]::Match($h,'<link[^>]+rel=["'']canonical["''][^>]+href=["'']([^"'']+)["'']','IgnoreCase');if(-not$m.Success){$m=[regex]::Match($h,'<link[^>]+href=["'']([^"'']+)["''][^>]+rel=["'']canonical["'']','IgnoreCase')};if($m.Success){$o.canonical=$m.Groups[1].Value};$mr=[regex]::Match($h,'<meta[^>]+name=["'']robots["''][^>]+content=["'']([^"'']+)["'']','IgnoreCase');if($mr.Success){$o.robots=$mr.Groups[1].Value};$o.ok=($o.http_code-eq200-and$o.canonical.TrimEnd('/')-eq$url.TrimEnd('/')-and-not$o.robots.ToLowerInvariant().Contains('noindex'))}catch{if($_.Exception.Response){try{$o.http_code=[int]$_.Exception.Response.StatusCode}catch{}}};return$o}
+
+          $event=Get-Content -Raw -LiteralPath $env:GITHUB_EVENT_PATH|ConvertFrom-Json
+          $reqs=@($event.commits|ForEach-Object{@($_.added)+@($_.modified)}|Where-Object{$_-and$_.StartsWith('k21-r150-live-requests/')-and$_.EndsWith('.json')}|Sort-Object -Unique);if($reqs.Count-eq0){throw'No request found.'}
+          $requestPath=$reqs[-1];$cfg=(Gh-GetFile $requestPath $env:COMMIT_SHA)|ConvertFrom-Json
+          if(-not$cfg.confirm_apply-or-not$cfg.site_write-or[int]$cfg.target_count-ne150-or[int]$cfg.qa_minimum-lt97){throw'Request guard failed.'}
+          $b05=@($cfg.batch05_ids|ForEach-Object{[int]$_});if($b05.Count-ne50-or@($b05|Sort-Object -Unique).Count-ne50){throw'Batch05 ID guard failed.'}
+          $l10=Wp-Execute @{mode='list';resource='product';query=@{status='any';per_page=50;page=10};changes=@{};confirm=$false};if(-not$l10.ok-or@($l10.items).Count-ne50){throw'Batch10 live list guard failed.'};$b10=@($l10.items|ForEach-Object{[int]$_.id})
+          $l15=Wp-Execute @{mode='list';resource='product';query=@{status='any';per_page=100;page=8};changes=@{};confirm=$false};if(-not$l15.ok-or@($l15.items).Count-ne100){throw'Batch15 live list guard failed.'};$b15=@(@($l15.items)[0..49]|ForEach-Object{[int]$_.id})
+          $ids=@($b05)+@($b10)+@($b15);if($ids.Count-ne150-or@($ids|Sort-Object -Unique).Count-ne150){throw'150 unique ID guard failed.'}
+          $protected=@('title','slug','status','url','featured_media','sku','regular_price','sale_price','stock_status','manage_stock','stock_quantity')
+          $tagCache=@{};$rows=New-Object System.Collections.Generic.List[object];$errors=New-Object System.Collections.Generic.List[object];$rollback=New-Object System.Collections.Generic.List[object]
+          $updated=0;$noop=0;$altUpdated=0;$garbageRemoved=0;$missingMedia=0;$unresolvedAlt=0;$weakContent=0;$published=0;$publicPass=0
+          foreach($pid in $ids){
+            try{
+              $ir=Wp-Execute @{mode='inspect';resource='product';id=$pid;changes=@{};query=@{};confirm=$false};if(-not$ir.ok){throw"Inspect failed $pid"};$before=$ir.before;$title=Fa([string]$before.title);$type=PType $title;$changes=[ordered]@{};$reasons=New-Object System.Collections.Generic.List[string]
+              $focus=N([string]$before.yoast_focuskw);if([string]::IsNullOrWhiteSpace($focus)-or(Spam $focus)-or(CCount $focus)-gt1-or$focus.Length-gt110){$changes.yoast_focuskw=$title;$reasons.Add('focuskw')}
+              $seo=N([string]$before.yoast_title);if([string]::IsNullOrWhiteSpace($seo)-or(Spam $seo)-or$seo.Length-gt95-or(Unbalanced $seo)){$changes.yoast_title="$(Short $title) | کشاورز بیست";$reasons.Add('yoast_title')}
+              $meta=N([string]$before.yoast_metadesc);if([string]::IsNullOrWhiteSpace($meta)-or(Spam $meta)-or(CCount $meta)-gt4-or$meta.Length-gt210){$changes.yoast_metadesc=Meta $title;$reasons.Add('yoast_metadesc')}
+              $excerpt=[string]$before.excerpt;if([string]::IsNullOrWhiteSpace($excerpt)-or(Spam $excerpt)-or$excerpt.Length-lt40){$changes.excerpt=Excerpt $title $type;$reasons.Add('excerpt')}
+              $oldTags=@($before.tag_ids|ForEach-Object{[int]$_});$newTags=New-Object System.Collections.Generic.List[int];foreach($tid in $oldTags){$k=[string]$tid;if(-not$tagCache.ContainsKey($k)){$tr=Wp-Execute @{mode='inspect';resource='product_tag';id=$tid;changes=@{};query=@{};confirm=$false};$tagCache[$k]=if($tr.ok){$tr.before}else{$null}};$term=$tagCache[$k];if($null-ne$term-and-not(BadTag([string]$term.name))){$newTags.Add($tid)}};if(-not(Same $oldTags @($newTags))){$changes.tag_ids=@($newTags);$reasons.Add('garbage_tags');$garbageRemoved+=($oldTags.Count-@($newTags).Count)}
+              if(([string]$before.content).Length-lt900){$weakContent++}
+              $rb=[ordered]@{id=$pid;changes=[ordered]@{}};foreach($k in @($changes.Keys)){$rb.changes[$k]=$before.$k}
+              $status='PASS_NO_OP';if($changes.Count-gt0){$ap=Wp-Execute @{mode='apply';resource='product';id=$pid;changes=$changes;query=@{};confirm=$true};if(-not$ap.ok){throw"Apply failed $pid"};$updated++;$status='PASS_UPDATED';$rollback.Add($rb)}else{$noop++}
+              $ar=Wp-Execute @{mode='inspect';resource='product';id=$pid;changes=@{};query=@{};confirm=$false};if(-not$ar.ok){throw"Readback failed $pid"};$after=$ar.before
+              foreach($k in $protected){if(($before.$k|ConvertTo-Json -Compress)-ne($after.$k|ConvertTo-Json -Compress)){throw"Protected field changed: $k"}}
+              if(-not(Same @($before.category_ids) @($after.category_ids))){throw'category_ids changed unexpectedly'}
+              foreach($k in @($changes.Keys)){if($k-eq'tag_ids'){if(-not(Same @($changes[$k]) @($after.tag_ids))){throw'tag readback mismatch'}}elseif([string]$after.$k-ne[string]$changes[$k]){throw"$k readback mismatch"}}
+              $alt='NO_MEDIA';if([int]$after.featured_media-gt0){try{$m=Invoke-RestMethod -Uri "$base/wp-json/wp/v2/media/$([int]$after.featured_media)?context=edit" -Headers $wpHeaders -TimeoutSec 60;if(-not[string]::IsNullOrWhiteSpace([string]$m.alt_text)){$alt='ALT_PRESENT'}elseif([int]$m.post-eq$pid){$oldAlt=[string]$m.alt_text;$body=@{alt_text=$title}|ConvertTo-Json -Compress;$m2=Invoke-RestMethod -Uri "$base/wp-json/wp/v2/media/$([int]$after.featured_media)" -Method Post -Headers $wpHeaders -ContentType 'application/json; charset=utf-8' -Body ([Text.Encoding]::UTF8.GetBytes($body)) -TimeoutSec 60;if([string]$m2.alt_text-ne$title){throw'ALT readback mismatch'};$alt='ALT_UPDATED';$altUpdated++;$rollback.Add([ordered]@{id=$pid;media_id=[int]$after.featured_media;media_alt=$oldAlt})}else{$alt='ALT_PARENT_MISMATCH';$unresolvedAlt++}}catch{$alt='ALT_API_ERROR';$unresolvedAlt++}}else{$missingMedia++}
+              $pub=[ordered]@{http_code=0;canonical='';robots='';ok=$true};if([string]$after.status-eq'publish'){$published++;$pub=Public([string]$after.url);if(-not$pub.ok){throw"Public validation failed HTTP=$($pub.http_code)"};$publicPass++}
+              $rows.Add([ordered]@{id=$pid;batch=if($b05-contains$pid){'201-250'}elseif($b10-contains$pid){'451-500'}else{'701-750'};title=$title;status=$after.status;result=$status;reasons=@($reasons);type=$type;tag_count_before=$oldTags.Count;tag_count_after=@($after.tag_ids).Count;alt=$alt;content_len=([string]$after.content).Length;focuskw=[string]$after.yoast_focuskw;public=$pub})
+            }catch{$errors.Add([ordered]@{id=$pid;message=$_.Exception.Message});$rows.Add([ordered]@{id=$pid;result='FAIL';error=$_.Exception.Message})}
+            Start-Sleep -Milliseconds 40
+          }
+          $passed=@($rows|Where-Object{$_.result-in@('PASS_UPDATED','PASS_NO_OP')}).Count;$qa=100;if($missingMedia-gt0){$qa--};if($unresolvedAlt-gt0){$qa--};if($weakContent-gt0){$qa--}
+          $ok=($rows.Count-eq150-and$passed-eq150-and$errors.Count-eq0-and$qa-ge[int]$cfg.qa_minimum)
+          $summary=[ordered]@{ok=$ok;completed_utc=[DateTime]::UtcNow.ToString('o');request_file=$requestPath;requested=150;processed=$rows.Count;passed=$passed;updated=$updated;no_op=$noop;failed=$errors.Count;errors=@($errors);batch05_count=$b05.Count;batch10_count=$b10.Count;batch15_count=$b15.Count;batch10_ids=$b10;batch15_ids=$b15;garbage_tags_removed=$garbageRemoved;alt_updated=$altUpdated;missing_featured_media=$missingMedia;unresolved_alt=$unresolvedAlt;weak_content_under_900=$weakContent;published=$published;public_validated=$publicPass;qa_score=$qa;qa_minimum=[int]$cfg.qa_minimum;protected_fields=$protected;categories_preserved=$true;drafts_preserved=$true;commerce_preserved=$true;site_write=$true;rollback_entries=$rollback.Count}
+          $name=[IO.Path]::GetFileNameWithoutExtension($requestPath);Gh-PutFile "k21-r150-live-results/$name-products.jsonl" (($rows|ForEach-Object{$_|ConvertTo-Json -Depth 30 -Compress})-join"`n") 'ops: record staged 150 product readback rows';Gh-PutFile "k21-r150-live-results/$name-rollback.json" (([ordered]@{generated_utc=[DateTime]::UtcNow.ToString('o');source_request=$requestPath;items=@($rollback)})|ConvertTo-Json -Depth 100) 'ops: record staged 150 rollback plan';Gh-PutFile "k21-r150-live-results/$name-summary.json" ($summary|ConvertTo-Json -Depth 100) 'ops: record staged 150 completion summary';Write-Host($summary|ConvertTo-Json -Depth 20);if(-not$ok){throw'150-product completion gate failed.'}
