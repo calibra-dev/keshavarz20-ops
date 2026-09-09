@@ -1,0 +1,42 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-09T06:24:44.4338737Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/k20-b02-inspect-142454-20260908.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "inspect",
+                     "resource":  "product",
+                     "before":  {
+                                    "id":  142454,
+                                    "post_type":  "product",
+                                    "title":  "کود پودری هیومی 1 کیلویی لرد سبزگل (Humi Lord)",
+                                    "slug":  "%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%87%db%8c%d9%88%d9%85%db%8c-1-%da%a9%db%8c%d9%84%d9%88%db%8c%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-humi-lord",
+                                    "status":  "publish",
+                                    "date_gmt":  "2024-11-20 10:29:40",
+                                    "modified_gmt":  "2026-07-18 19:36:05",
+                                    "url":  "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%87%db%8c%d9%88%d9%85%db%8c-1-%da%a9%db%8c%d9%84%d9%88%db%8c%db%8c-%d9%84%d8%b1%d8%af-%d8%b3%d8%a8%d8%b2%da%af%d9%84-humi-lord/",
+                                    "excerpt":  "",
+                                    "featured_media":  142455,
+                                    "yoast_title":  "",
+                                    "yoast_metadesc":  "",
+                                    "yoast_focuskw":  "",
+                                    "content":  "\u003cdiv class=\"options ap77\"\u003e\r\n\r\nکود هیومی  از برند لرد میباشد و محصولی تولیدی از شرکت صنایع شیمیایی سبزگل سبزواران در بسته بندی 1 کیلویی است هیومی لرد پودری موجب افـــزایش ســطح طول، قطر، حجم و بیوماس ریشه می گردد. هیومی لرد، کلات کننده فسفر، کلسیم، آهن، روی و منگنز موجود در خاک می باشد، ضمن جذب و نگهداری عناصر مغذی در اطراف ریشه، دوران دسترسی ریشه گیاه به مواد غذایی را افزایش می دهد.\r\n\r\n\u003c/div\u003e\r\n\u003cdiv class=\"options\"\u003e\u003c/div\u003e",
+                                    "category_ids":  [
+                                                         798,
+                                                         802,
+                                                         860
+                                                     ],
+                                    "tag_ids":  [
+
+                                                ],
+                                    "sku":  "",
+                                    "regular_price":  "230000",
+                                    "sale_price":  "",
+                                    "stock_status":  "outofstock",
+                                    "manage_stock":  true,
+                                    "stock_quantity":  0
+                                }
+                 }
+}
