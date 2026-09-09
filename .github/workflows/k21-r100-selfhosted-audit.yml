@@ -1,0 +1,135 @@
+name: K21 Pending 100 SelfHosted Audit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'k21-r100-live-requests/*-audit.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: k21-pending-r100-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 30
+    steps:
+      - name: Audit exact 100 live products and record baseline
+        shell: powershell
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          COMMIT_SHA: ${{ github.sha }}
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+          if ([string]::IsNullOrWhiteSpace($env:WP_BASE_URL) -or [string]::IsNullOrWhiteSpace($env:WP_USERNAME) -or [string]::IsNullOrWhiteSpace($env:WP_APP_PASSWORD)) { throw 'WordPress secrets are missing.' }
+
+          $ghHeaders = @{ Authorization = "Bearer $env:GH_TOKEN"; Accept = 'application/vnd.github+json'; 'X-GitHub-Api-Version' = '2022-11-28'; 'User-Agent' = 'k21-r100-audit' }
+          $base = $env:WP_BASE_URL.TrimEnd('/')
+          $auth = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes("$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"))
+          $wpHeaders = @{ Authorization = "Basic $auth"; Accept = 'application/json' }
+
+          function Wp-Execute([object]$payload) {
+            $json = $payload | ConvertTo-Json -Depth 50 -Compress
+            return Invoke-RestMethod -Uri "$base/wp-json/keshavarz20-ops/v2/execute" -Method Post -Headers $wpHeaders -ContentType 'application/json; charset=utf-8' -Body ([Text.Encoding]::UTF8.GetBytes($json)) -TimeoutSec 180
+          }
+          function Gh-GetFile([string]$path,[string]$ref) {
+            $encoded = (($path -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+            $obj = Invoke-RestMethod -Uri "https://api.github.com/repos/$env:REPO/contents/$encoded`?ref=$ref" -Method Get -Headers $ghHeaders -TimeoutSec 60
+            return [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String(($obj.content -replace '\s','')))
+          }
+          function Gh-PutFile([string]$path,[string]$text,[string]$message) {
+            $encoded = (($path -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+            $api = "https://api.github.com/repos/$env:REPO/contents/$encoded"
+            $sha = $null
+            try { $old = Invoke-RestMethod -Uri "$api`?ref=main" -Method Get -Headers $ghHeaders -TimeoutSec 60; $sha = $old.sha } catch { if (-not ($_.Exception.Response -and [int]$_.Exception.Response.StatusCode -eq 404)) { throw } }
+            $p = [ordered]@{ message=$message; content=[Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($text)); branch='main' }
+            if ($sha) { $p.sha = $sha }
+            Invoke-RestMethod -Uri $api -Method Put -Headers $ghHeaders -ContentType 'application/json' -Body ($p | ConvertTo-Json -Depth 10) -TimeoutSec 90 | Out-Null
+          }
+          function Normalize-Text([string]$s) { if ($null -eq $s) { return '' }; return (($s -replace '\s+',' ').Trim()) }
+          function Contains-OldSpam([string]$s) {
+            if ([string]::IsNullOrWhiteSpace($s)) { return $false }
+            return ($s.Contains('فروشگاه ایران کشت') -or $s.Contains('کشاورزی بیست') -or $s.Contains('انواع بذر،انواع سم،انواع کود') -or $s.Contains('انواع بذر,انواع سم,انواع کود'))
+          }
+          function Comma-Count([string]$s) { if ([string]::IsNullOrWhiteSpace($s)) { return 0 }; return ([regex]::Matches($s,'[,،]').Count) }
+          function Get-HttpState([string]$url) {
+            $o=[ordered]@{http_code=0;canonical='';robots='';public_ok=$false}
+            if ([string]::IsNullOrWhiteSpace($url)) { return $o }
+            try {
+              $r=Invoke-WebRequest -Uri $url -Method Get -MaximumRedirection 5 -UseBasicParsing -TimeoutSec 60
+              $o.http_code=[int]$r.StatusCode; $o.public_ok=($o.http_code -eq 200)
+              $html=[string]$r.Content
+              $m=[regex]::Match($html,'<link[^>]+rel=["'']canonical["''][^>]+href=["'']([^"'']+)["'']','IgnoreCase')
+              if(-not $m.Success){$m=[regex]::Match($html,'<link[^>]+href=["'']([^"'']+)["''][^>]+rel=["'']canonical["'']','IgnoreCase')}
+              if($m.Success){$o.canonical=$m.Groups[1].Value}
+              $mr=[regex]::Match($html,'<meta[^>]+name=["'']robots["''][^>]+content=["'']([^"'']+)["'']','IgnoreCase')
+              if($mr.Success){$o.robots=$mr.Groups[1].Value}
+            } catch {
+              if($_.Exception.Response){try{$o.http_code=[int]$_.Exception.Response.StatusCode}catch{}}
+            }
+            return $o
+          }
+
+          $event = Get-Content -Raw -LiteralPath $env:GITHUB_EVENT_PATH | ConvertFrom-Json
+          $reqs=@($event.commits | ForEach-Object { @($_.added)+@($_.modified) } | Where-Object { $_ -and $_.StartsWith('k21-r100-live-requests/') -and $_.EndsWith('-audit.json') } | Sort-Object -Unique)
+          if($reqs.Count -eq 0){throw 'No audit request found.'}
+          $requestPath=$reqs[-1]
+          $cfg=(Gh-GetFile $requestPath $env:COMMIT_SHA)|ConvertFrom-Json
+          $ids=@($cfg.ids | ForEach-Object {[int]$_})
+          if($ids.Count -ne 100 -or @($ids|Sort-Object -Unique).Count -ne 100){throw 'Audit request must contain exactly 100 unique IDs.'}
+          $b501=@($cfg.batch_501_550_ids | ForEach-Object {[int]$_}); $b801=@($cfg.batch_801_850_ids | ForEach-Object {[int]$_})
+          if($b501.Count -ne 50 -or $b801.Count -ne 50){throw 'Each locked batch must contain exactly 50 IDs.'}
+          if((@($b501+$b801)|Sort-Object -Unique).Count -ne 100){throw 'Locked batches overlap.'}
+
+          $health=Invoke-RestMethod -Uri "$base/wp-json/keshavarz20-ops/v2/health" -Method Get -Headers $wpHeaders -TimeoutSec 60
+          if(-not $health.ok){throw 'Bridge health failed.'}
+
+          $tagCache=@{}; $rows=New-Object System.Collections.Generic.List[object]; $errors=New-Object System.Collections.Generic.List[object]
+          foreach($pid in $ids){
+            try{
+              $r=Wp-Execute @{mode='inspect';resource='product';id=$pid;changes=@{};query=@{};confirm=$false}
+              if(-not $r.ok -or $null -eq $r.before){throw "Inspect failed for $pid"}
+              $p=$r.before
+              $tagTerms=[ordered]@{}
+              foreach($tid0 in @($p.tag_ids)){
+                $tid=[int]$tid0; $k=[string]$tid
+                if(-not $tagCache.ContainsKey($k)){
+                  $tr=Wp-Execute @{mode='inspect';resource='product_tag';id=$tid;changes=@{};query=@{};confirm=$false}
+                  $tagCache[$k]=if($tr.ok){$tr.before}else{$null}
+                }
+                if($null -ne $tagCache[$k]){$tagTerms[$k]=[string]$tagCache[$k].name}
+              }
+              $media=[ordered]@{id=[int]$p.featured_media;alt='';parent=0;api_ok=$false}
+              if([int]$p.featured_media -gt 0){
+                try{$m=Invoke-RestMethod -Uri "$base/wp-json/wp/v2/media/$([int]$p.featured_media)?context=edit" -Method Get -Headers $wpHeaders -TimeoutSec 60; $media.alt=[string]$m.alt_text; $media.parent=[int]$m.post; $media.api_ok=$true}catch{}
+              }
+              $public=if([string]$p.status -eq 'publish'){Get-HttpState ([string]$p.url)}else{[ordered]@{http_code=0;canonical='';robots='';public_ok=$false}}
+              $content=[string]$p.content; $excerpt=[string]$p.excerpt; $focus=Normalize-Text([string]$p.yoast_focuskw); $yt=Normalize-Text([string]$p.yoast_title); $md=Normalize-Text([string]$p.yoast_metadesc)
+              $rows.Add([ordered]@{
+                id=$pid; batch=if($b501 -contains $pid){'501-550'}else{'801-850'}; title=[string]$p.title; slug=[string]$p.slug; status=[string]$p.status; url=[string]$p.url;
+                excerpt=$excerpt; excerpt_len=$excerpt.Length; content_len=$content.Length; content_old_spam=(Contains-OldSpam $content);
+                yoast_focuskw=[string]$p.yoast_focuskw; yoast_title=[string]$p.yoast_title; yoast_metadesc=[string]$p.yoast_metadesc;
+                focus_old_spam=(Contains-OldSpam $focus); focus_commas=(Comma-Count $focus); focus_len=$focus.Length;
+                title_old_spam=(Contains-OldSpam $yt); seo_title_len=$yt.Length; meta_old_spam=(Contains-OldSpam $md); meta_commas=(Comma-Count $md); meta_len=$md.Length;
+                category_ids=@($p.category_ids); tag_ids=@($p.tag_ids); tag_terms=$tagTerms; featured_media=[int]$p.featured_media; media=$media; public=$public;
+                sku=[string]$p.sku; regular_price=[string]$p.regular_price; sale_price=[string]$p.sale_price; stock_status=[string]$p.stock_status; manage_stock=$p.manage_stock; stock_quantity=$p.stock_quantity
+              })
+            }catch{$errors.Add([ordered]@{id=$pid;message=$_.Exception.Message})}
+            Start-Sleep -Milliseconds 25
+          }
+          $ok=($rows.Count -eq 100 -and $errors.Count -eq 0)
+          $summary=[ordered]@{ok=$ok;completed_utc=[DateTime]::UtcNow.ToString('o');request_file=$requestPath;requested=100;inspected=$rows.Count;errors=@($errors);health_ok=[bool]$health.ok;site_write=$false}
+          $name=[IO.Path]::GetFileNameWithoutExtension($requestPath)
+          Gh-PutFile "k21-r100-live-results/$name-products.jsonl" (($rows|ForEach-Object{$_|ConvertTo-Json -Depth 20 -Compress}) -join "`n") "ops: record K21 pending 100 live audit rows"
+          Gh-PutFile "k21-r100-live-results/$name-summary.json" ($summary|ConvertTo-Json -Depth 20) "ops: record K21 pending 100 live audit summary"
+          Write-Host ($summary|ConvertTo-Json -Depth 10)
+          if(-not $ok){throw "Audit incomplete: $($rows.Count)/100, errors=$($errors.Count)"}
