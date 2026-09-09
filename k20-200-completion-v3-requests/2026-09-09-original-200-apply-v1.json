@@ -1,0 +1,9 @@
+{
+  "scope": "locked original positions 201-250, 451-500, 701-750, 901-950",
+  "locked_universe_total": 1064,
+  "confirm_apply": true,
+  "site_write": true,
+  "preserve": ["title","slug","status","url","featured_media","sku","regular_price","sale_price","stock_status","manage_stock","stock_quantity"],
+  "policy": "fail closed on original-universe guard; preserve strong pages; surgically clean legacy text; rewrite only short or empty content; remove only obvious garbage tags; ALT only when evidence-safe; read back every write",
+  "requested_utc": "2026-09-09T08:15:00Z"
+}
