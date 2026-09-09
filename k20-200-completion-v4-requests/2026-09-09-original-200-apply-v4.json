@@ -1,0 +1,9 @@
+{
+  "scope": "locked original positions 201-250, 451-500, 701-750, 901-950",
+  "locked_universe_total": 1064,
+  "confirm_apply": true,
+  "site_write": true,
+  "runner": "PowerShell-native V4",
+  "preserve": ["title","slug","status","url","featured_media","sku","regular_price","sale_price","stock_status","manage_stock","stock_quantity"],
+  "policy": "fail closed on original-universe guard; preserve strong pages; rewrite only short or empty content using evidence-safe type-aware text; clean legacy SEO/text; remove only obvious garbage tags; evidence-safe ALT only; read back every write"
+}
