@@ -1,0 +1,20 @@
+{
+  "package": "Batch05+Batch10+Batch15 staged 150",
+  "target_count": 150,
+  "confirm_apply": true,
+  "site_write": true,
+  "qa_minimum": 97,
+  "batch05_range": "201-250",
+  "batch10_range": "451-500",
+  "batch15_range": "701-750",
+  "batch05_ids": [141523,141515,141516,141517,141518,141513,141505,141504,141503,141502,141506,141479,141480,141481,141482,141483,141471,141470,141469,141468,141467,141466,141448,141453,141452,141451,141455,141454,141444,141442,141367,141363,141356,141351,141298,141222,141221,141220,141218,141217,141216,141201,141202,141199,141197,141198,141196,141188,135383,141128],
+  "selection_guards": {
+    "batch10": {"status":"any","per_page":50,"page":10},
+    "batch15": {"status":"any","per_page":100,"page":8,"slice":"items[0:50]"}
+  },
+  "protected_fields": ["title","slug","status","url","featured_media","sku","regular_price","sale_price","stock_status","manage_stock","stock_quantity"],
+  "allowed_changes": ["yoast_focuskw","yoast_title","yoast_metadesc","excerpt","garbage_product_tags","empty_featured_image_alt"],
+  "preserve_categories": true,
+  "preserve_drafts": true,
+  "preserve_commerce": true
+}
