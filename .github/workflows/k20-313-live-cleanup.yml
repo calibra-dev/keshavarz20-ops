@@ -1,0 +1,155 @@
+name: K20 313 Guarded Live Cleanup
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'k20-313-live-requests/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: k20-313-live-cleanup
+  cancel-in-progress: false
+
+jobs:
+  execute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+      WP_USERNAME: ${{ secrets.WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      EVENT_PATH: ${{ github.event_path }}
+      COMMIT_SHA: ${{ github.sha }}
+    steps:
+      - name: Execute guarded cleanup
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import base64, json, os, time, urllib.error, urllib.parse, urllib.request
+
+          repo=os.environ['REPO']; token=os.environ['GH_TOKEN']; commit=os.environ['COMMIT_SHA']
+          wp_base=os.environ['WP_BASE_URL'].rstrip('/'); wp_user=os.environ['WP_USERNAME']; wp_pass=os.environ['WP_APP_PASSWORD']
+          event=json.load(open(os.environ['EVENT_PATH'],encoding='utf-8'))
+          ghh={'Authorization':'Bearer '+token,'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28','User-Agent':'k20-313-live-cleanup/1.0'}
+          def gh(url,method='GET',payload=None):
+              data=None if payload is None else json.dumps(payload).encode()
+              req=urllib.request.Request(url,data=data,method=method,headers={**ghh,'Content-Type':'application/json'})
+              with urllib.request.urlopen(req,timeout=120) as r: return json.loads(r.read().decode())
+          def repo_file(path,ref='main'):
+              enc='/'.join(urllib.parse.quote(x,safe='') for x in path.split('/'))
+              o=gh(f'https://api.github.com/repos/{repo}/contents/{enc}?ref={urllib.parse.quote(ref,safe="")}')
+              return base64.b64decode(o['content'].replace('\n','')).decode(),o['sha']
+
+          changed=[]
+          for c in event.get('commits') or []: changed += (c.get('added') or []) + (c.get('modified') or [])
+          reqs=sorted({p for p in changed if p.startswith('k20-313-live-requests/') and p.endswith('.json')})
+          if not reqs: raise RuntimeError('No request file in triggering push')
+          req_path=reqs[-1]; req_name=req_path.rsplit('/',1)[-1][:-5]
+          req_obj=json.loads(repo_file(req_path,commit)[0])
+          if req_obj.get('action')!='apply': raise RuntimeError('Only action=apply supported')
+          plan_path=req_obj.get('plan_path') or 'batch-prep/k20-313-live-cleanup-plan-20260909.json'
+          plan=json.loads(repo_file(plan_path,'main')[0])
+
+          auth=base64.b64encode((wp_user+':'+wp_pass).encode()).decode()
+          wph={'Authorization':'Basic '+auth,'Content-Type':'application/json; charset=utf-8','Accept':'application/json','User-Agent':'k20-313-live-cleanup/1.0'}
+          def wp(url,method='GET',payload=None,timeout=180):
+              data=None if payload is None else json.dumps(payload,ensure_ascii=False).encode()
+              rq=urllib.request.Request(url,data=data,method=method,headers=wph)
+              try:
+                  with urllib.request.urlopen(rq,timeout=timeout) as r: return json.loads(r.read().decode())
+              except urllib.error.HTTPError as e:
+                  raise RuntimeError(f'HTTP {e.code}: '+e.read().decode(errors='replace')[:2000])
+          endpoint=wp_base+'/wp-json/keshavarz20-ops/v2/execute'
+          health=wp(wp_base+'/wp-json/keshavarz20-ops/v2/health')
+          if not health.get('ok'): raise RuntimeError('Bridge health failed')
+          def bridge(payload): return wp(endpoint,'POST',payload)
+          def inspect(pid):
+              r=bridge({'mode':'inspect','resource':'product','id':int(pid),'changes':{},'query':{},'confirm':False})
+              if not r.get('ok') or 'before' not in r: raise RuntimeError(f'inspect failed {pid}: {r}')
+              return r['before']
+
+          # Guard the frozen 1064-item reference boundary and the six newer products.
+          boundary={143236:'ست ۶۰ عددی',144243:'درپوش انتهایی',144244:'لوله نخدار',144249:'لوله مه پاش'}
+          guard={}
+          for pid,needle in boundary.items():
+              p=inspect(pid); guard[str(pid)]={'id':p.get('id'),'title':p.get('title'),'status':p.get('status')}
+              if needle not in str(p.get('title','')): raise RuntimeError(f'boundary guard failed for {pid}')
+
+          groups=plan['safe_changes']['focus_keyword']['groups']
+          focus_ids=[]
+          for xs in groups.values(): focus_ids += [int(x) for x in xs]
+          if len(focus_ids)!=119 or len(set(focus_ids))!=119: raise RuntimeError('focus candidate set mismatch')
+          term_map={int(k):[int(x) for x in v] for k,v in plan['safe_changes']['remove_legacy_keyword_dump_tags']['terms'].items()}
+          remove_by_product={}
+          for tid,pids in term_map.items():
+              for pid in pids: remove_by_product.setdefault(pid,[]).append(tid)
+          if len(remove_by_product)!=30: raise RuntimeError('legacy tag product set mismatch')
+          cat=plan['safe_changes']['category']; cat_pid=int(cat['product_id'])
+          all_ids=sorted(set(focus_ids)|set(remove_by_product)|{cat_pid})
+
+          protected=['title','slug','status','url','featured_media','sku','regular_price','sale_price','stock_status','manage_stock','stock_quantity']
+          result={'ok':False,'request':req_obj,'plan_path':plan_path,'health':health,'boundary_guard':guard,'counts':{'focus_candidates':119,'tag_candidates':30,'union_products':len(all_ids)},'products':[],'errors':[]}
+          for pid in all_ids:
+              try:
+                  before=inspect(pid); changes={}; reasons=[]
+                  if pid in focus_ids:
+                      cur=str(before.get('yoast_focuskw') or '')
+                      if ',' in cur or '،' in cur:
+                          changes['yoast_focuskw']=before.get('title'); reasons.append('focus_keyword_cleanup')
+                  if pid in remove_by_product:
+                      current=[int(x) for x in (before.get('tag_ids') or [])]
+                      bad=set(remove_by_product[pid]); new=[x for x in current if x not in bad]
+                      if new!=current:
+                          changes['tag_ids']=new; reasons.append('remove_legacy_keyword_dump_tag')
+                  if pid==cat_pid:
+                      current=sorted(int(x) for x in (before.get('category_ids') or []))
+                      expected=sorted(int(x) for x in cat['expected_before']); proposed=sorted(int(x) for x in cat['proposed_complete'])
+                      if current==expected:
+                          changes['category_ids']=proposed; reasons.append('add_chodani_category')
+                      elif current==proposed:
+                          pass
+                      else:
+                          raise RuntimeError(f'category baseline unexpected: {current}')
+                  if not changes:
+                      result['products'].append({'id':pid,'status':'PASS_NO_OP','reasons':[],'before':before,'after':before}); continue
+                  applied=bridge({'mode':'apply','resource':'product','id':pid,'changes':changes,'query':{},'confirm':True})
+                  if not applied.get('ok'): raise RuntimeError(f'apply failed: {applied}')
+                  after=inspect(pid)
+                  pchg={k:{'before':before.get(k),'after':after.get(k)} for k in protected if before.get(k)!=after.get(k)}
+                  mismatch={}
+                  for k,v in changes.items():
+                      av=after.get(k)
+                      if k in ('tag_ids','category_ids'):
+                          if sorted(int(x) for x in (av or []))!=sorted(int(x) for x in (v or [])): mismatch[k]={'expected':v,'actual':av}
+                      elif av!=v: mismatch[k]={'expected':v,'actual':av}
+                  if pchg or mismatch: raise RuntimeError(f'readback mismatch protected={pchg} declared={mismatch}')
+                  result['products'].append({'id':pid,'status':'PASS_UPDATED','reasons':reasons,'changes':changes,'before':before,'after':after})
+              except Exception as e:
+                  result['errors'].append({'id':pid,'message':str(e)})
+                  result['products'].append({'id':pid,'status':'FAIL','message':str(e)})
+              time.sleep(0.03)
+
+          result['counts']['updated']=sum(1 for x in result['products'] if x['status']=='PASS_UPDATED')
+          result['counts']['no_op']=sum(1 for x in result['products'] if x['status']=='PASS_NO_OP')
+          result['counts']['failed']=sum(1 for x in result['products'] if x['status']=='FAIL')
+          result['ok']=not result['errors'] and len(result['products'])==len(all_ids)
+          out_path=f'k20-313-live-results/{req_name}.json'
+          out=json.dumps(result,ensure_ascii=False,indent=2)
+          enc='/'.join(urllib.parse.quote(x,safe='') for x in out_path.split('/'))
+          url=f'https://api.github.com/repos/{repo}/contents/{enc}'
+          old=None
+          try: old=gh(url+'?ref=main').get('sha')
+          except urllib.error.HTTPError as e:
+              if e.code!=404: raise
+          payload={'message':f'ops: record K20 313 live cleanup result {req_name}','content':base64.b64encode(out.encode()).decode(),'branch':'main'}
+          if old: payload['sha']=old
+          gh(url,'PUT',payload)
+          print(json.dumps({'ok':result['ok'],'counts':result['counts'],'errors':result['errors']},ensure_ascii=False))
+          if not result['ok']: raise SystemExit(3)
+          PY
