@@ -1,0 +1,41 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-09T08:26:09.1867321Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/000-k20-b16-independent-inspect-136912-20260909.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "inspect",
+                     "resource":  "product",
+                     "before":  {
+                                    "id":  136912,
+                                    "post_type":  "product",
+                                    "title":  "كود كاپريوس سميران 1ليتري",
+                                    "slug":  "%d9%83%d9%88%d8%af-%d9%83%d8%a7%d9%be%d8%b1%d9%8a%d9%88%d8%b3-%d8%b3%d9%85%d9%8a%d8%b1%d8%a7%d9%86-1%d9%84%d9%8a%d8%aa%d8%b1%d9%8a",
+                                    "status":  "draft",
+                                    "date_gmt":  "2023-12-28 06:05:29",
+                                    "modified_gmt":  "2026-07-18 19:38:35",
+                                    "url":  "https://keshavarz20.com/?post_type=product\u0026p=136912",
+                                    "excerpt":  "",
+                                    "featured_media":  139496,
+                                    "yoast_title":  "",
+                                    "yoast_metadesc":  "كود كاپريوس سميران 1ليتري کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+                                    "yoast_focuskw":  "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+                                    "content":  "\u003ca href=\"https://keshavarz20.com/\"\u003eشرکت سميران\u003c/a\u003e کود جدیدی با نام کاپریوس به بازار عرضه کرده است که علاوه بر داشتن نقش تغذیه ای عناصر مورد نیاز گیاه، با القای مقاومت گیاهی سبب افزایش تحمل به استرس های محیطی و بیماری های گیاهی می شود. کاپریوس کودی جدید، بصورت \u003ca href=\"https://keshavarz20.com/\"\u003eمحلول سوسپانسیونی\u003c/a\u003e قابل پخش در آب می باشد، این محصول بدلیل دارا بودن عناصر \u003ca href=\"https://keshavarz20.com/\"\u003eنیتروژن و فسفر\u003c/a\u003e بعنوان تقویت کننده گیاه کاربرد داشته، همچنین دارای عناصر مس و گوگرد با خاصیت قارچکشی نیز می باشد. گوگرد خاصیت یک قارچکش تماسی و مس خاصیت یک قارچکش سیستمیک را به این محصول داده است.\r\n\r\n\u003ca href=\"https://keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e با \u003ca href=\"https://keshavarz20.com/\"\u003eکشاورز20\u003c/a\u003e\u003cbr\u003eكود كاپريوس سميران 1ليتري\u003cbr\u003e\r\n\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e با \u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورز2\u003c/a\u003e0\r\n\r\n\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eبرچسب ها\u003c/a\u003e : #\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eفروشگاه ایران کشت\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع بذر\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع سم\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع کود\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eلوازم ابیاری\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع نهاده های کشاورزی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود تقویتی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود ریشه زا\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود مخصوص گلدهی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسم قارچ کش\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسم حشره کش\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eگرین هاس\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eایکس گرین\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسمینیس\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسینجنتا\u003c/a\u003e                 \u003cbr\u003eکشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+                                    "category_ids":  [
+                                                         798,
+                                                         802
+                                                     ],
+                                    "tag_ids":  [
+                                                    557
+                                                ],
+                                    "sku":  "020149",
+                                    "regular_price":  "",
+                                    "sale_price":  "",
+                                    "stock_status":  "instock",
+                                    "manage_stock":  false,
+                                    "stock_quantity":  null
+                                }
+                 }
+}
