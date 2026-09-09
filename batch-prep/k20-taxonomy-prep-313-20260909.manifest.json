@@ -1,0 +1,99 @@
+{
+  "project": "keshavarz20.com",
+  "created_at": "2026-09-09T11:29:00+03:30",
+  "purpose": "Offline preparation manifest for the next controlled taxonomy/search-intent/keyword deployment. No live product write is authorized by this manifest.",
+  "scope": {
+    "universe_definition": "WooCommerce products with post_status != trash, ordered by numeric product ID ascending",
+    "reference_snapshot_non_trash_total": 1064,
+    "reference_snapshot_time": "2026-09-08T15:41:00+03:30",
+    "ranges_inclusive": [
+      [151, 200],
+      [401, 500],
+      [601, 650],
+      [951, 1063]
+    ],
+    "expected_product_count": 313,
+    "excluded_positions": [1064]
+  },
+  "current_read_state": {
+    "bridge_result_processed_at_utc": "2026-09-09T06:25:43Z",
+    "current_non_trash_total": 1070,
+    "new_products_since_reference_snapshot": 6,
+    "handling": "Do not let products added after the 1064-product reference snapshot shift the requested positional ranges. Reconstruct requested positions against the reference universe before live apply."
+  },
+  "allowed_fields": [
+    "product_cat",
+    "product_tag",
+    "verified_brand_relation_if_supported_and_proven",
+    "safe_existing_focus_keyword_or_synonym_fields_when_evidence_is_strong"
+  ],
+  "forbidden_fields": [
+    "product_url",
+    "slug",
+    "canonical",
+    "noindex",
+    "product_title",
+    "product_content",
+    "price",
+    "sku",
+    "stock",
+    "unverified_specs",
+    "seller_identity"
+  ],
+  "taxonomy_write_rule": "When category_ids or tag_ids are changed, send the complete desired array because wp_set_object_terms(..., false) replaces the full term set.",
+  "per_product_preparation_required": [
+    "reference_position",
+    "product_id",
+    "title",
+    "status",
+    "url",
+    "slug",
+    "current_category_ids",
+    "current_tag_ids",
+    "current_focus_keyword_if_exposed",
+    "primary_search_intent",
+    "product_family",
+    "proposed_complete_category_ids",
+    "proposed_complete_tag_ids",
+    "evidence",
+    "decision",
+    "commerce_guard_baseline",
+    "readback_plan",
+    "qa_score"
+  ],
+  "deployment_gate": {
+    "live_write_now": false,
+    "apply_only_after_access_restored": true,
+    "before_each_write": "fresh inspect + compare against prepared baseline",
+    "after_each_write": "fresh readback",
+    "must_remain_unchanged": [
+      "sku",
+      "regular_price",
+      "sale_price",
+      "stock_status",
+      "manage_stock",
+      "stock_quantity",
+      "url",
+      "slug"
+    ],
+    "minimum_qa_score": 97,
+    "terminal_product_states": [
+      "PASS-UPDATED",
+      "PASS-NO-OP"
+    ]
+  },
+  "source_results": [
+    "bridge-v3-results/k20-b05-universe-p01-20260908.json",
+    "bridge-v3-results/k20-b05-universe-p02-20260908.json",
+    "bridge-v3-results/k20-b05-universe-p03-20260908.json",
+    "bridge-v3-results/k20-b05-universe-p04-20260908.json",
+    "bridge-v3-results/k20-b05-universe-p05-20260908.json",
+    "bridge-v3-results/k20-b05-universe-p06-20260908.json",
+    "bridge-v3-results/k20-b05-universe-p07-20260908.json",
+    "bridge-v3-results/k20-b05-universe-p08-20260908.json",
+    "bridge-v3-results/k20-b05-universe-p09-20260908.json",
+    "bridge-v3-results/k20-b05-universe-p10-20260908.json",
+    "bridge-v3-results/k20-b05-universe-p11-20260908.json"
+  ],
+  "status": "LOCKED_FOR_OFFLINE_PREPARATION"
+}
