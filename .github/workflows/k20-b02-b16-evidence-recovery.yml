@@ -1,0 +1,106 @@
+name: K20 Batch02 Batch16 Evidence Recovery
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/k20-b02-b16-evidence-recovery.yml'
+permissions:
+  contents: write
+concurrency:
+  group: k20-b02-b16-evidence-recovery
+  cancel-in-progress: false
+jobs:
+  recover:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 8
+    steps:
+      - name: Recover existing snapshots only; never write to WordPress
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -File {0}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $utf8 = New-Object Text.UTF8Encoding($false)
+          $root = Join-Path $env:RUNNER_TEMP ('k20-b02-b16-' + $env:GITHUB_RUN_ID)
+          New-Item -ItemType Directory -Path $root -Force | Out-Null
+          $curl = (Get-Command curl.exe -ErrorAction Stop).Source
+          function Curl-Request([string]$url,[string]$out,[string]$method='GET',[string]$body='') {
+            $args = @('--silent','--show-error','--location','--connect-timeout','15','--max-time','90','--header',"Authorization: Bearer $env:GH_TOKEN",'--header','Accept: application/vnd.github+json','--header','X-GitHub-Api-Version: 2022-11-28','--header','User-Agent: k20-b02-b16-evidence','--request',$method,'--output',$out,'--write-out','%{http_code}')
+            if ($body) { $args += @('--header','Content-Type: application/json','--data-binary',('@' + $body)) }
+            $code = & $curl @args $url
+            if ($LASTEXITCODE -ne 0 -or [int]$code -lt 200 -or [int]$code -ge 300) { throw "GitHub request failed: HTTP $code" }
+          }
+          function Publish-Text([string]$name,[string]$text) {
+            $path = "batch02-16-evidence/$env:GITHUB_RUN_ID/$name"
+            $payload = @{message="ops: recover Batch02/16 evidence $name";content=[Convert]::ToBase64String($utf8.GetBytes($text));branch='main'} | ConvertTo-Json -Compress
+            $body = Join-Path $root 'put.json'
+            [IO.File]::WriteAllText($body,$payload,$utf8)
+            Curl-Request "https://api.github.com/repos/$env:REPO/contents/$path" (Join-Path $root 'put-response.json') 'PUT' $body
+          }
+          $archive = Join-Path $root 'repo.zip'
+          Curl-Request "https://api.github.com/repos/$env:REPO/zipball/$env:GITHUB_SHA" $archive
+          Expand-Archive -LiteralPath $archive -DestinationPath (Join-Path $root 'repo') -Force
+          $repoRoot = (Get-ChildItem (Join-Path $root 'repo') -Directory | Select-Object -First 1).FullName
+          $ids02 = @(136220,136225,136227,136230,136234,136236,136258,136270,136278,136292,136304,136343,136346,142073,142075,142076,142182,142183,142184,142185,142192,142194,142195,142199,142203,142204,142237,142248,142254,142255,142415,142417,142433,142438,142439,142442,142445,142447,142450,142452,142454,142465,142466,142467,142470,142472,142476,142480,142481,142485)
+          $pagePath = Join-Path $repoRoot 'bridge-v3-results/k20-b15-universe-p08-first50-20260909.json'
+          $page = Get-Content -LiteralPath $pagePath -Raw -Encoding UTF8 | ConvertFrom-Json
+          if (-not $page.response.ok -or [int]$page.response.page -ne 8 -or [int]$page.response.per_page -ne 100 -or @($page.response.items).Count -ne 100) { throw 'Batch16 source snapshot guard failed.' }
+          $items16 = @($page.response.items)[50..99]
+          $ids16 = @($items16 | ForEach-Object { [int]$_.id })
+          $ids = @($ids02) + @($ids16)
+          if (@($ids | Sort-Object -Unique).Count -ne 100) { throw 'Scope must contain exactly 100 unique known IDs.' }
+          $snapshots = @{}
+          $terms = @{}
+          $sources = @{}
+          foreach ($file in Get-ChildItem (Join-Path $repoRoot 'bridge-v3-results') -Filter '*.json' -File) {
+            try { $r = Get-Content -LiteralPath $file.FullName -Raw -Encoding UTF8 | ConvertFrom-Json } catch { continue }
+            if (-not $r.response.ok) { continue }
+            $resource = [string]$r.response.resource
+            if ($resource -eq 'product' -and $r.response.before -and $ids -contains [int]$r.response.before.id) {
+              $p = $r.response.before
+              $id = [int]$p.id
+              if (-not $snapshots.ContainsKey($id) -or [string]$r.processed_at_utc -gt [string]$sources[$id].captured_utc) {
+                $snapshots[$id] = $p
+                $sources[$id] = @{file=('bridge-v3-results/' + $file.Name);captured_utc=$r.processed_at_utc}
+              }
+            }
+            if ($resource -in @('product_tag','product_category','product_brand')) {
+              $rows = @()
+              if ($r.response.before) { $rows += $r.response.before }
+              if ($r.response.items) { $rows += @($r.response.items) }
+              foreach ($term in $rows) { if ($term.id) { $terms[($resource + ':' + $term.id)] = $term } }
+            }
+          }
+          $listing16 = @{}
+          foreach ($p in $items16) { $listing16[[int]$p.id] = $p }
+          $report = @()
+          $missing = @()
+          $termIds = @{}
+          foreach ($id in $ids) {
+            $p = $snapshots[$id]
+            $batch = if ($ids02 -contains $id) { '02' } else { '16' }
+            if (-not $p) {
+              $missing += $id
+              $report += [ordered]@{id=$id;batch=$batch;title=$listing16[$id].title;state='NEEDS_INSPECT'}
+              continue
+            }
+            foreach ($x in @($p.category_ids)) { $termIds[('product_category:'+$x)] = $true }
+            foreach ($x in @($p.tag_ids)) { $termIds[('product_tag:'+$x)] = $true }
+            $report += [ordered]@{id=$id;batch=$batch;title=$p.title;status=$p.status;category_ids=@($p.category_ids);tag_ids=@($p.tag_ids);focuskw=$p.yoast_focuskw;source=$sources[$id];state='SAVED_BASELINE_AVAILABLE'}
+          }
+          $manifest = [ordered]@{scope=@('51-100','751-800');known_count=100;requested_count=150;unresolved_count=50;batch02_ids=$ids02;batch16_ids=$ids16;batch16_source='bridge-v3-results/k20-b15-universe-p08-first50-20260909.json';batch16_source_captured=$page.processed_at_utc;baseline_available=$snapshots.Count;missing_inspect_ids=$missing;site_write=$false;captured_utc=[DateTime]::UtcNow.ToString('o')}
+          Publish-Text 'manifest.json' ($manifest | ConvertTo-Json -Depth 20)
+          for ($i=0; $i -lt $report.Count; $i+=10) {
+            $end=[Math]::Min($i+9,$report.Count-1)
+            $lines=@($report[$i..$end] | ForEach-Object { $_ | ConvertTo-Json -Depth 20 -Compress }) -join "`n"
+            Publish-Text ('products-' + ([int]($i/10)+1).ToString('00') + '.jsonl') $lines
+          }
+          $knownTerms=@()
+          $missingTerms=@()
+          foreach ($key in @($termIds.Keys) | Sort-Object) {
+            if ($terms.ContainsKey($key)) { $t=$terms[$key];$knownTerms += [ordered]@{key=$key;id=$t.id;name=$t.name;slug=$t.slug;parent=$t.parent;count=$t.count} }
+            else { $missingTerms += $key }
+          }
+          Publish-Text 'terms.json' (@{known=$knownTerms;missing=$missingTerms} | ConvertTo-Json -Depth 20)
+          Write-Host "Saved existing evidence only. Known scope: 100; snapshots: $($snapshots.Count); missing: $($missing.Count). No WordPress requests or writes."
