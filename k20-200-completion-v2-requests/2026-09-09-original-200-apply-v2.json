@@ -1,0 +1,8 @@
+{
+  "scope": "locked original positions 201-250,451-500,701-750,901-950",
+  "locked_universe_total": 1064,
+  "confirm_apply": true,
+  "site_write": true,
+  "preserve": ["title","slug","status","url","featured_media","sku","regular_price","sale_price","stock_status","manage_stock","stock_quantity"],
+  "requested_utc": "2026-09-09T08:01:00Z"
+}
