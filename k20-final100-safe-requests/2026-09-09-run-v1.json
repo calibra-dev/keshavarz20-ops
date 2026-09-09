@@ -1,0 +1,10 @@
+{
+  "action": "complete",
+  "scope": "locked original products 951-1050 only",
+  "locked_universe_total": 1064,
+  "confirm_apply": true,
+  "allowed_product_fields": ["yoast_focuskw", "tag_ids"],
+  "protected_fields": ["id", "title", "slug", "status", "url", "featured_media", "sku", "regular_price", "sale_price", "stock_status", "manage_stock", "stock_quantity"],
+  "readback_after_every_write": true,
+  "fail_closed_on_guard_mismatch": true
+}
