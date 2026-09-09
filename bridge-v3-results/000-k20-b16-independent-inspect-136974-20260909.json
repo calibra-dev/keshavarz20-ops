@@ -1,0 +1,41 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-09T08:27:58.3836484Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/000-k20-b16-independent-inspect-136974-20260909.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "inspect",
+                     "resource":  "product",
+                     "before":  {
+                                    "id":  136974,
+                                    "post_type":  "product",
+                                    "title":  "كود گرين هاس 12-36-12 پلنت سه 10كيلويي",
+                                    "slug":  "%d9%83%d9%88%d8%af-%da%af%d8%b1%d9%8a%d9%86-%d9%87%d8%a7%d8%b3-12-36-12-%d9%be%d9%84%d9%86%d8%aa-%d8%b3%d9%87-10%d9%83%d9%8a%d9%84%d9%88%d9%8a%d9%8a",
+                                    "status":  "draft",
+                                    "date_gmt":  "2023-12-28 06:06:21",
+                                    "modified_gmt":  "2026-07-18 19:38:34",
+                                    "url":  "https://keshavarz20.com/?post_type=product\u0026p=136974",
+                                    "excerpt":  "",
+                                    "featured_media":  139897,
+                                    "yoast_title":  "",
+                                    "yoast_metadesc":  "كود گرين هاس 12-36-12 پلنت سه 10كيلويي کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+                                    "yoast_focuskw":  "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+                                    "content":  "کود کامل گرین پلنت 3 (12-36-12) محصولی با کیفیت از مجموعه کودهای گرین پلنت لاین گرین هاس ایتالیا، این کود میکروکریستالی محلول در آب که با مواد با کیفیت بالا و عاری از سدیم، کلرید، کربنات و سایر مواد نامحلول یا سمی تولید شده است.\r\n\r\nکود گرین پلنت 3 Green Plant با فرمول 12-36-12 NPK حاوی ۱۲ درصد از عناصر نیتروژن و پتاسیم بوده و همچنین حاوی ۳۶ درصد فسفر قابل حل در آب و مورد استفاده توسط گیاه است. تمامی عناصر ریز مغذی Micro element مورد نیاز گیاه نیز در کود گرین پلنت 3 Green Plant فراهم شده است.\r\n\r\nاین کود با درصد بالای فسفر همچنین وجود عناصر نیتروژن و پتاسیم و همچنین وجود عناصر ریزمغذی تمامی نیاز گیاهان را در ابتدای فصل رشدی و همچنین میانه فصل را تامین می‌کند.\r\n\r\nکودهایی که در لاین گرین پلنت تهیه می‌شوند، به دلیل اینکه ذرات کودی به صورت میکروکریستال تهیه می‌شوند هر دانه کود حاوی تمامی عناصر می‌باشد.\r\n\r\nاگر از کود گرین پلنت 3 Green Plant در اوایل فصل رشدی استفاده شود باعث افزایش قدرت ریشه زنی گیاه و بیشتر شدن حجم ریشه ی گیاهان می شود.\r\n\r\nاستفاده از این کود در میانه فصل موجب گل انگیزی و تولید غنچه های جدید بر روی گیاهان نیز می شود به خصوص در مورد صیفی جات مختلف می توان از این کود برای افزایش ثمر و بار استفاده کرد.\r\n\r\nکشاورزی بیست با کشاورز20\u003cbr\u003eكود گرين هاس 12-36-12 پلنت سه 10كيلويي\u003cbr\u003e\r\n\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e با \u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورز2\u003c/a\u003e0\r\n\r\n\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eبرچسب ها\u003c/a\u003e : #\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eفروشگاه ایران کشت\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع بذر\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع سم\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع کود\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eلوازم ابیاری\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع نهاده های کشاورزی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود تقویتی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود ریشه زا\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود مخصوص گلدهی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسم قارچ کش\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسم حشره کش\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eگرین هاس\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eایکس گرین\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسمینیس\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسینجنتا\u003c/a\u003e                 \u003cbr\u003eکشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+                                    "category_ids":  [
+                                                         798,
+                                                         802
+                                                     ],
+                                    "tag_ids":  [
+                                                    557
+                                                ],
+                                    "sku":  "020201",
+                                    "regular_price":  "",
+                                    "sale_price":  "",
+                                    "stock_status":  "instock",
+                                    "manage_stock":  false,
+                                    "stock_quantity":  null
+                                }
+                 }
+}
