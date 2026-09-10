@@ -1,1 +1,10 @@
-{"scope":["501-550","801-850"],"pages":[11,17],"expected_counts":[50,50],"expected_unique_ids":100,"preflight_only":true,"writes_allowed":false,"purpose":"diagnose failed guarded run 34446019800 before any retry"}
+{
+  "scope": ["501-550", "801-850"],
+  "pages": [11, 17],
+  "expected_counts": [50, 50],
+  "expected_unique_ids": 100,
+  "preflight_only": true,
+  "writes_allowed": false,
+  "purpose": "durable no-checkout preflight after setup failure in run 34448911447",
+  "trigger_nonce": "2026-09-10T08:03:00Z"
+}
