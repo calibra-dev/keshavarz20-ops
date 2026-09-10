@@ -1,0 +1,43 @@
+name: Keshavarz20 Final100 501-550 801-850 Hosted V2
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'k20-final100-501-550-801-850-requests/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: k20-final100-501-550-801-850-hosted-v2
+  cancel-in-progress: false
+
+jobs:
+  execute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout exact trigger commit
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - name: Execute isolated guarded final100
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
+        run: python3 tools/k20_final100_501_550_801_850_v2.py
+      - name: Commit evidence files
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add bridge-v3-results/final100-501-550-801-850/
+          if git diff --cached --quiet; then
+            echo "No evidence files to commit"
+          else
+            git commit -m "seo: record final100 501-550 801-850 hosted evidence"
+            git push
+          fi
