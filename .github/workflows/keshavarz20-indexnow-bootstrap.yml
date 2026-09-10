@@ -14,10 +14,11 @@ permissions:
 
 concurrency:
   group: keshavarz20-indexnow-bootstrap-v4
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   indexnow:
+    if: ${{ !contains(github.event.head_commit.message, '[release-session]') }}
     runs-on: [self-hosted, Windows, X64]
     timeout-minutes: 30
     steps:
