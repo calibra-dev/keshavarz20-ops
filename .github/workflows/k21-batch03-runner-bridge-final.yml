@@ -1,0 +1,275 @@
+name: Keshavarz20 Batch03 Runner Bridge Final
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'k21-b03-runner-bridge-requests/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-batch03-runner-bridge-final
+  cancel-in-progress: false
+
+jobs:
+  verify-and-repair:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 30
+    steps:
+      - name: Verify locked products 101-150 through WordPress Bridge
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -File {0}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          COMMIT_SHA: ${{ github.sha }}
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+
+          foreach ($key in @('GH_TOKEN','REPO','COMMIT_SHA','WP_BASE_URL','WP_USERNAME','WP_APP_PASSWORD')) {
+            if ([string]::IsNullOrWhiteSpace([Environment]::GetEnvironmentVariable($key))) { throw "Missing required environment value: $key" }
+          }
+
+          $ghHeaders = @{
+            Authorization = "Bearer $env:GH_TOKEN"
+            Accept = 'application/vnd.github+json'
+            'X-GitHub-Api-Version' = '2022-11-28'
+            'User-Agent' = 'keshavarz20-b03-runner-bridge-final'
+          }
+          $endpoint = "$($env:WP_BASE_URL.TrimEnd('/'))/wp-json/keshavarz20-ops/v2/execute"
+          $authText = "$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"
+          $authValue = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($authText))
+
+          function Invoke-Bridge([object]$payload) {
+            $body = $payload | ConvertTo-Json -Depth 30 -Compress
+            $response = Invoke-WebRequest -Uri $endpoint -Method Post -Headers @{ Authorization = "Basic $authValue" } -ContentType 'application/json; charset=utf-8' -Body ([Text.Encoding]::UTF8.GetBytes($body)) -UseBasicParsing -TimeoutSec 180
+            if ([int]$response.StatusCode -lt 200 -or [int]$response.StatusCode -ge 300) { throw "Bridge HTTP $($response.StatusCode)" }
+            $parsed = $response.Content | ConvertFrom-Json
+            if (-not $parsed.ok) { throw "Bridge returned ok=false for $($payload.mode)/$($payload.resource)" }
+            return $parsed
+          }
+
+          function Inspect-Resource([string]$resource,[int]$id) {
+            $r = Invoke-Bridge ([ordered]@{mode='inspect';resource=$resource;id=$id;query=@{};changes=@{};confirm=$false})
+            if ($null -eq $r.before) { throw "Missing before snapshot for $resource/$id" }
+            return $r.before
+          }
+
+          function Normalize-Text([object]$value) {
+            if ($null -eq $value) { return '' }
+            $s = [string]$value
+            $s = $s.Replace('ي','ی').Replace('ك','ک')
+            return ([regex]::Replace($s,'\s+',' ')).Trim()
+          }
+
+          function Comma-Count([string]$value) {
+            if ([string]::IsNullOrWhiteSpace($value)) { return 0 }
+            return ([regex]::Matches($value,'[,،]')).Count
+          }
+
+          function Is-BadFocus([string]$value) {
+            $n = Normalize-Text $value
+            if ([string]::IsNullOrWhiteSpace($n)) { return $true }
+            if ($n.Length -gt 110) { return $true }
+            if ((Comma-Count $n) -gt 1) { return $true }
+            foreach ($token in @('فروشگاه ایران کشت','کشاورزی بیست','انواع بذر،انواع سم،انواع کود','انواع بذر,انواع سم,انواع کود')) {
+              if ($n.Contains($token)) { return $true }
+            }
+            return $false
+          }
+
+          function Is-BadTag([string]$value) {
+            $n = Normalize-Text $value
+            if ([string]::IsNullOrWhiteSpace($n)) { return $true }
+            if ($n.Length -gt 80) { return $true }
+            if ((Comma-Count $n) -ge 2) { return $true }
+            foreach ($token in @('فروشگاه ایران کشت','کشاورزی بیست')) {
+              if ($n.Contains($token)) { return $true }
+            }
+            foreach ($exact in @('خرید','قیمت','کشاورزی','فروشگاه','محصولات کشاورزی','فروشگاه کشاورزی','کشاورز بیست','کشاورزی بیست','فروشگاه ایران کشت')) {
+              if ($n -eq $exact) { return $true }
+            }
+            return $false
+          }
+
+          function Canon([object]$value) {
+            if ($null -eq $value) { return '__NULL__' }
+            return ($value | ConvertTo-Json -Depth 30 -Compress)
+          }
+
+          $event = Get-Content -Raw -LiteralPath $env:GITHUB_EVENT_PATH | ConvertFrom-Json
+          $requestPaths = @($event.commits | ForEach-Object { @($_.added) + @($_.modified) } | Where-Object { $_ -and $_.StartsWith('k21-b03-runner-bridge-requests/') -and $_.EndsWith('.json') } | Sort-Object -Unique)
+          if ($requestPaths.Count -ne 1) { throw "Expected exactly one Batch03 request file, found $($requestPaths.Count)" }
+          $requestPath = $requestPaths[0]
+          $encodedRequestPath = (($requestPath -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+          $requestApi = "https://api.github.com/repos/$env:REPO/contents/$encodedRequestPath?ref=$env:COMMIT_SHA"
+          $requestFile = Invoke-RestMethod -Method Get -Uri $requestApi -Headers $ghHeaders -TimeoutSec 60
+          $requestJson = [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String(($requestFile.content -replace '\s','')))
+          $cfg = $requestJson | ConvertFrom-Json
+
+          if ($cfg.action -ne 'verify_and_repair') { throw 'Unsupported action' }
+          $lockedTotal = [int]$cfg.locked_total
+          $targetStart = [int]$cfg.target_start
+          $targetEnd = [int]$cfg.target_end
+          $expectedIds = @($cfg.expected_ids | ForEach-Object { [int]$_ })
+          if ($lockedTotal -ne 1064 -or $targetStart -ne 101 -or $targetEnd -ne 150 -or $expectedIds.Count -ne 50) { throw 'Batch03 request guard mismatch' }
+          if ((@($expectedIds | Sort-Object -Unique)).Count -ne 50) { throw 'Expected IDs are not unique' }
+
+          $list1 = Invoke-Bridge ([ordered]@{mode='list';resource='product';query=@{status='any';per_page=100;page=1};changes=@{};confirm=$false})
+          $list2 = Invoke-Bridge ([ordered]@{mode='list';resource='product';query=@{status='any';per_page=100;page=2};changes=@{};confirm=$false})
+          $liveTotal = [int]$list1.total
+          if ([int]$list2.total -ne $liveTotal) { throw 'Universe changed during scope resolution' }
+          $drift = $liveTotal - $lockedTotal
+          if ($drift -lt 0 -or $drift -gt 50) { throw "Unexpected universe drift: $drift" }
+          $first200 = @($list1.items) + @($list2.items)
+          $zeroStart = $drift + $targetStart - 1
+          $zeroEnd = $drift + $targetEnd - 1
+          if ($zeroEnd -ge $first200.Count) { throw 'Not enough live products to resolve locked slice' }
+          $sliceIds = @($first200[$zeroStart..$zeroEnd] | ForEach-Object { [int]$_.id })
+          $scopeDiff = Compare-Object -ReferenceObject @($expectedIds | Sort-Object) -DifferenceObject @($sliceIds | Sort-Object)
+          if ($scopeDiff) { throw 'Locked 101-150 scope no longer matches expected 50 IDs; fail closed' }
+
+          $protected = @('id','title','slug','status','url','excerpt','content','featured_media','yoast_title','yoast_metadesc','category_ids','sku','regular_price','sale_price','stock_status','manage_stock','stock_quantity')
+          $termCache = @{}
+          $rows = @()
+          $errors = @()
+          $updated = 0
+          $noOp = 0
+          $focusUpdated = 0
+          $tagRelationsUpdated = 0
+          $removedTagCount = 0
+
+          foreach ($pid in $expectedIds) {
+            $row = [ordered]@{id=$pid;started_at_utc=[DateTime]::UtcNow.ToString('o')}
+            try {
+              $before = Inspect-Resource 'product' $pid
+              $row.title = Normalize-Text $before.title
+              $row.status = $before.status
+              $changes = [ordered]@{}
+              $reasons = @()
+              $removedTags = @()
+
+              if (Is-BadFocus ([string]$before.yoast_focuskw)) {
+                $changes['yoast_focuskw'] = Normalize-Text $before.title
+                $reasons += 'replace_empty_or_legacy_focuskw_with_exact_live_title'
+              }
+
+              $oldTagIds = @($before.tag_ids | ForEach-Object { [int]$_ })
+              $newTagIds = @()
+              foreach ($tid in $oldTagIds) {
+                $cacheKey = [string]$tid
+                if (-not $termCache.ContainsKey($cacheKey)) {
+                  $termCache[$cacheKey] = Inspect-Resource 'product_tag' $tid
+                }
+                $term = $termCache[$cacheKey]
+                if (Is-BadTag ([string]$term.name)) {
+                  $removedTags += [ordered]@{id=$tid;name=$term.name}
+                } else {
+                  $newTagIds += $tid
+                }
+              }
+              if ((Canon @($oldTagIds | Sort-Object)) -ne (Canon @($newTagIds | Sort-Object))) {
+                $changes['tag_ids'] = @($newTagIds)
+                $reasons += 'remove_only_proven_generic_or_keyword_stuffed_tags'
+              }
+
+              if ($changes.Count -gt 0) {
+                $applyPayload = [ordered]@{mode='apply';resource='product';id=$pid;query=@{};changes=$changes;confirm=$true}
+                $null = Invoke-Bridge $applyPayload
+                $after = Inspect-Resource 'product' $pid
+                foreach ($key in $protected) {
+                  if ((Canon $before.$key) -ne (Canon $after.$key)) { throw "Protected field drift after write: $key" }
+                }
+                if ($changes.Contains('yoast_focuskw') -and (Normalize-Text $after.yoast_focuskw) -ne (Normalize-Text $changes.yoast_focuskw)) { throw 'Focus keyword readback mismatch' }
+                if ($changes.Contains('tag_ids') -and (Canon @($after.tag_ids | ForEach-Object {[int]$_} | Sort-Object)) -ne (Canon @($changes.tag_ids | Sort-Object))) { throw 'Tag readback mismatch' }
+                $row.result = 'PASS_UPDATED'
+                $updated++
+                if ($changes.Contains('yoast_focuskw')) { $focusUpdated++ }
+                if ($changes.Contains('tag_ids')) { $tagRelationsUpdated++; $removedTagCount += $removedTags.Count }
+              } else {
+                $after = Inspect-Resource 'product' $pid
+                foreach ($key in $protected) {
+                  if ((Canon $before.$key) -ne (Canon $after.$key)) { throw "Protected field changed during no-op: $key" }
+                }
+                $row.result = 'PASS_NO_OP'
+                $noOp++
+              }
+
+              if (Is-BadFocus ([string]$after.yoast_focuskw)) { throw 'Bad focus keyword remains after final readback' }
+              foreach ($tid in @($after.tag_ids | ForEach-Object { [int]$_ })) {
+                $cacheKey = [string]$tid
+                if (-not $termCache.ContainsKey($cacheKey)) { $termCache[$cacheKey] = Inspect-Resource 'product_tag' $tid }
+                if (Is-BadTag ([string]$termCache[$cacheKey].name)) { throw "Bad tag remains after final readback: $tid" }
+              }
+
+              if ($pid -eq 141805) {
+                $contentCheck = Normalize-Text $after.content
+                if (-not ($contentCheck.Contains('هایپرهیوم') -or $contentCheck.Contains('Hyper Hum'))) { throw 'Known 141805 identity text is missing' }
+                if ($contentCheck.Contains('Fisher XGreen') -or $contentCheck.Contains('کود ماهی فیشر')) { throw 'Known 141805 Fisher content mismatch still present' }
+              }
+
+              $row.changed_fields = @($changes.Keys)
+              $row.reasons = $reasons
+              $row.removed_tags = $removedTags
+              $row.final_focuskw = $after.yoast_focuskw
+              $row.final_tag_ids = @($after.tag_ids)
+              $row.protected_readback_ok = $true
+              $row.finished_at_utc = [DateTime]::UtcNow.ToString('o')
+            } catch {
+              $row.result = 'FAIL'
+              $row.error = $_.Exception.Message
+              $errors += [ordered]@{id=$pid;error=$_.Exception.Message}
+            }
+            $rows += [pscustomobject]$row
+          }
+
+          $passed = @($rows | Where-Object { $_.result -eq 'PASS_UPDATED' -or $_.result -eq 'PASS_NO_OP' }).Count
+          $result = [ordered]@{
+            ok = ($passed -eq 50 -and $errors.Count -eq 0)
+            scope = 'locked original products 101-150 only'
+            locked_universe_total = $lockedTotal
+            live_universe_total = $liveTotal
+            universe_drift = $drift
+            expected_ids = $expectedIds
+            resolved_slice_ids = $sliceIds
+            product_count = 50
+            passed = $passed
+            failed = $errors.Count
+            stats = [ordered]@{updated=$updated;no_op=$noOp;focuskw_updated=$focusUpdated;tag_relations_updated=$tagRelationsUpdated;tags_removed=$removedTagCount}
+            rules = [ordered]@{
+              writes_allowed = @('yoast_focuskw','tag_ids')
+              categories_preserved = $true
+              content_preserved = $true
+              commerce_preserved = $true
+              url_slug_title_image_preserved = $true
+              readback_after_every_write = $true
+              known_141805_content_mismatch_guard = $true
+            }
+            errors = $errors
+            rows = $rows
+            finished_at_utc = [DateTime]::UtcNow.ToString('o')
+          }
+
+          $resultName = [IO.Path]::GetFileNameWithoutExtension($requestPath)
+          $resultPath = "k21-b03-runner-bridge-results/$resultName.json"
+          $resultEncodedPath = (($resultPath -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+          $resultApi = "https://api.github.com/repos/$env:REPO/contents/$resultEncodedPath"
+          $existingSha = $null
+          try {
+            $existing = Invoke-RestMethod -Method Get -Uri "$resultApi?ref=main" -Headers $ghHeaders -TimeoutSec 60
+            $existingSha = $existing.sha
+          } catch {
+            if (-not ($_.Exception.Response -and [int]$_.Exception.Response.StatusCode -eq 404)) { throw }
+          }
+          $resultJson = $result | ConvertTo-Json -Depth 100
+          $putPayload = [ordered]@{message="audit: record final Git Runner Bridge gate for Batch03 101-150";content=[Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($resultJson));branch='main'}
+          if ($existingSha) { $putPayload['sha'] = $existingSha }
+          Invoke-RestMethod -Method Put -Uri $resultApi -Headers $ghHeaders -ContentType 'application/json' -Body ($putPayload | ConvertTo-Json -Depth 20) -TimeoutSec 60 | Out-Null
+
+          Write-Host "Batch03 final gate: passed=$passed failed=$($errors.Count) updated=$updated no_op=$noOp"
+          if (-not $result.ok) { throw "Batch03 final gate failed: passed=$passed failed=$($errors.Count)" }
