@@ -1,0 +1,1 @@
+{"action":"verify_and_repair","scope":"locked original products 101-150 only","source_of_scope":"exact 50 IDs from reference 1064-product snapshot","expected_count":50,"note":"Workflow v2 uses only the exact locked ID list and fails closed on any protected-field/readback error."}
