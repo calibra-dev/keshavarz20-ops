@@ -1,0 +1,93 @@
+name: Keshavarz20 Batch03 Runner Diagnostic
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'k21-b03-runner-diagnostic/*.json'
+
+permissions:
+  contents: read
+
+jobs:
+  diagnostic:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 12
+    steps:
+      - name: Runner alive
+        shell: powershell
+        run: |
+          $ErrorActionPreference='Stop'
+          Write-Host 'RUNNER_ALIVE'
+          Write-Host "Runner=$env:RUNNER_NAME OS=$env:RUNNER_OS Arch=$env:RUNNER_ARCH"
+
+      - name: Event file readable
+        shell: powershell
+        run: |
+          $ErrorActionPreference='Stop'
+          if (-not (Test-Path -LiteralPath $env:GITHUB_EVENT_PATH)) { throw 'GITHUB_EVENT_PATH missing' }
+          $event = Get-Content -Raw -LiteralPath $env:GITHUB_EVENT_PATH | ConvertFrom-Json
+          if ([string]::IsNullOrWhiteSpace([string]$event.after)) { throw 'Push event after SHA missing' }
+          Write-Host 'EVENT_OK'
+
+      - name: WordPress secrets present
+        shell: powershell
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          $ErrorActionPreference='Stop'
+          $missing=@()
+          if ([string]::IsNullOrWhiteSpace($env:WP_BASE_URL)) { $missing += 'WP_BASE_URL' }
+          if ([string]::IsNullOrWhiteSpace($env:WP_USERNAME)) { $missing += 'WP_USERNAME' }
+          if ([string]::IsNullOrWhiteSpace($env:WP_APP_PASSWORD)) { $missing += 'WP_APP_PASSWORD' }
+          if ($missing.Count -gt 0) { throw ('Missing secrets: ' + ($missing -join ',')) }
+          Write-Host 'WP_SECRETS_PRESENT'
+
+      - name: GitHub API reachable
+        shell: powershell
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          $ErrorActionPreference='Stop'
+          $headers=@{Authorization="Bearer $env:GH_TOKEN";Accept='application/vnd.github+json';'X-GitHub-Api-Version'='2022-11-28';'User-Agent'='keshavarz20-b03-diagnostic'}
+          $r=Invoke-RestMethod -Method Get -Uri "https://api.github.com/repos/$env:REPO/branches/main" -Headers $headers -TimeoutSec 45
+          if ([string]::IsNullOrWhiteSpace([string]$r.commit.sha)) { throw 'GitHub API returned no main SHA' }
+          Write-Host 'GITHUB_API_OK'
+
+      - name: WordPress Bridge list reachable
+        shell: powershell
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          $ErrorActionPreference='Stop'
+          [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12
+          $endpoint="$($env:WP_BASE_URL.TrimEnd('/'))/wp-json/keshavarz20-ops/v2/execute"
+          $pair="$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"
+          $auth=[Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($pair))
+          $payload=@{mode='list';resource='product';query=@{status='any';per_page=1;page=1};changes=@{};confirm=$false}|ConvertTo-Json -Depth 10 -Compress
+          $r=Invoke-RestMethod -Method Post -Uri $endpoint -Headers @{Authorization="Basic $auth";Accept='application/json'} -ContentType 'application/json; charset=utf-8' -Body ([Text.Encoding]::UTF8.GetBytes($payload)) -TimeoutSec 90
+          if (-not $r.ok) { throw 'Bridge list returned ok=false' }
+          if ([int]$r.total -lt 1000) { throw 'Bridge total unexpectedly low' }
+          Write-Host "BRIDGE_LIST_OK total=$($r.total)"
+
+      - name: WordPress Bridge inspect reachable
+        shell: powershell
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          $ErrorActionPreference='Stop'
+          [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12
+          $endpoint="$($env:WP_BASE_URL.TrimEnd('/'))/wp-json/keshavarz20-ops/v2/execute"
+          $pair="$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"
+          $auth=[Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($pair))
+          $payload=@{mode='inspect';resource='product';id=136218;query=@{};changes=@{};confirm=$false}|ConvertTo-Json -Depth 10 -Compress
+          $r=Invoke-RestMethod -Method Post -Uri $endpoint -Headers @{Authorization="Basic $auth";Accept='application/json'} -ContentType 'application/json; charset=utf-8' -Body ([Text.Encoding]::UTF8.GetBytes($payload)) -TimeoutSec 90
+          if (-not $r.ok -or [int]$r.before.id -ne 136218) { throw 'Bridge inspect validation failed' }
+          Write-Host 'BRIDGE_INSPECT_OK'
