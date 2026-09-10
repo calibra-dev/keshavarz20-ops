@@ -1,0 +1,68 @@
+name: Keshavarz20 Final100 501-550 801-850 Preflight V3
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'k20-final100-501-550-801-850-preflight-requests/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: k20-final100-501-550-801-850-preflight-v3
+  cancel-in-progress: false
+
+jobs:
+  preflight:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 30
+    steps:
+      - name: Checkout exact trigger commit
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+
+      - name: Run read-only Final100 preflight
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $python = Get-Command python -ErrorAction SilentlyContinue
+          if (-not $python) { $python = Get-Command py -ErrorAction SilentlyContinue }
+          if (-not $python) { throw 'Python is not available on self-hosted runner' }
+          if ($python.Name -eq 'py.exe' -or $python.Name -eq 'py') {
+            & $python.Source -3 tools/k20_final100_501_550_801_850_preflight_v3.py
+          } else {
+            & $python.Source tools/k20_final100_501_550_801_850_preflight_v3.py
+          }
+          if ($LASTEXITCODE -ne 0) { throw "Preflight script failed with exit code $LASTEXITCODE" }
+
+      - name: Preserve and commit preflight evidence
+        if: always()
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $source = 'bridge-v3-results/final100-501-550-801-850'
+          $stash = Join-Path $env:RUNNER_TEMP "k20-final100-preflight-$env:GITHUB_RUN_ID"
+          if (Test-Path $stash) { Remove-Item -Recurse -Force $stash }
+          New-Item -ItemType Directory -Force -Path $stash | Out-Null
+          if (Test-Path $source) { Copy-Item "$source/*" $stash -Recurse -Force }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          git checkout --force -B k20-final100-evidence origin/main
+          New-Item -ItemType Directory -Force -Path $source | Out-Null
+          if (Test-Path "$stash/*") { Copy-Item "$stash/*" $source -Recurse -Force }
+          git add $source
+          $cached = git diff --cached --name-only
+          if ([string]::IsNullOrWhiteSpace(($cached -join "`n"))) {
+            Write-Host 'No preflight evidence files to commit'
+          } else {
+            git commit -m "ops: record Final100 read-only preflight evidence $env:GITHUB_RUN_ID"
+            git push origin HEAD:main
+          }
