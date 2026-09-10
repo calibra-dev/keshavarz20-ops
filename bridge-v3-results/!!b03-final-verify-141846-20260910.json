@@ -1,0 +1,42 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-10T07:56:03.2668945Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/!!b03-final-verify-141846-20260910.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "inspect",
+                     "resource":  "product",
+                     "before":  {
+                                    "id":  141846,
+                                    "post_type":  "product",
+                                    "title":  "کود مایع کا ۴۰ ایکس گرین آمریکا 1 لیتری (K40 XGreen) مجموعه 12 عددی",
+                                    "slug":  "%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%da%a9%d8%a7-%db%b4%db%b0-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-k40-xgree",
+                                    "status":  "draft",
+                                    "date_gmt":  "2024-07-21 09:15:30",
+                                    "modified_gmt":  "2026-05-06 06:04:46",
+                                    "url":  "https://keshavarz20.com/?post_type=product\u0026p=141846",
+                                    "excerpt":  "\u003cdiv style=\"max-width: 800px; margin: 20px auto; padding: 20px; border: 2px solid #4CAF50; border-radius: 15px; background: #f1f8e9; font-family: sans-serif; line-height: 1.8; color: #2e7d32; box-shadow: 0 0 12px rgba(0,0,0,0.1);\"\u003e\r\n\u003cdiv style=\"font-size: 22px; font-weight: bold; text-align: center; color: #4caf50; margin-bottom: 15px;\"\u003e🌱 کود مایع کا ۴۰ ایکس گرین سبزگل | پتاسیم ۲۷٪ 🌱\u003c/div\u003e\r\n\u003cdiv style=\"margin-bottom: 15px;\"\u003e💧 کود مایع کا ۴۰ ایکس گرین با پتاسیم بالا، برای رفع کمبود پتاسیم و بهبود کیفیت میوه‌ها و گیاهان، به‌ویژه در شرایط تنش آب و کمبود مواد مغذی مناسب است. 🍎🍊\u003c/div\u003e\r\n\u003cdiv style=\"margin-bottom: 15px;\"\u003e✅ \u003cstrong\u003eمزایا:\u003c/strong\u003e افزایش بریکس، بهبود رنگ و طعم میوه‌ها 🍇🍑، افزایش تناژ محصول 🌾، کاهش پوکی و دوکی شدن میوه‌ها 🥒.\u003c/div\u003e\r\n\u003cdiv style=\"margin-bottom: 15px;\"\u003e📊 \u003cstrong\u003eراهنمای مصرف:\u003c/strong\u003e ۲-۲.۵ لیتر در ۱۰۰۰ لیتر آب برای درختان میوه 🍊 و ۳ لیتر در هکتار برای گیاهان زراعی 🌱.\u003c/div\u003e\r\n\u003cdiv style=\"font-size: 14px; color: #777; text-align: center; margin-top: 20px;\"\u003e🧪 شماره ثبت: ۲۶۴۴۳ | ساخت آمریکا 🇺🇸\u003c/div\u003e\r\n\u003c/div\u003e",
+                                    "featured_media":  141848,
+                                    "yoast_title":  "کشاورزی بیست،ایکس گرین،سبز گل،k40،کود",
+                                    "yoast_metadesc":  "کود مایع کا ۴۰ ایکس گرین سبزگل با پتاسیم ۲۷٪، به رفع کمبود پتاسیم، بهبود کیفیت میوه‌ها و افزایش عملکرد گیاهان در تمامی کشت‌های زراعی و باغی کمک می‌کند. این کود برای افزایش بریکس، رنگ، طعم و بهبود مقاومت گیاهان در برابر تنش‌های محیطی مؤثر است.",
+                                    "yoast_focuskw":  "کود مایع کا ۴۰ ایکس گرین سبزگل",
+                                    "content":  "\u003cdiv style=\"max-width: 800px; margin: 20px auto; padding: 20px; border: 2px solid #388E3C; border-radius: 15px; background: #f9f9f9; font-family: sans-serif; line-height: 1.8; color: #333; box-shadow: 0 0 12px rgba(0,0,0,0.1);\"\u003e\r\n\u003cdiv style=\"font-size: 22px; font-weight: bold; color: #388e3c; text-align: center; margin-bottom: 20px;\"\u003e🌱 کود مایع کا ۴۰ ایکس گرین سبزگل آمریکا 1 لیتری (K40 XGreen) مجموعه 12 عددی 🌱\u003c/div\u003e\r\n\u003cdiv style=\"margin-bottom: 15px;\"\u003e✨ کود مایع کا ۴۰ ایکس گرین حاوی عنصر پتاسیم به فرم‌های هیدروکسید پتاسیم و سیترات پتاسیم است که باعث بهبود کیفیت میوه‌ها، افزایش مقاومت گیاه و افزایش عملکرد محصولات کشاورزی می‌شود. این کود برای تمامی کشت‌های زراعی، باغی و گلخانه‌ای کاربرد دارد. 🍓🍇\u003c/div\u003e\r\n\u003cdiv style=\"margin-bottom: 15px;\"\u003e💧 \u003cstrong\u003eترکیبات:\u003c/strong\u003e\u003c/div\u003e\r\n\u003cul style=\"padding-left: 20px; margin-bottom: 20px;\"\u003e\r\n \t\u003cli\u003e🧬 پتاسیم (K₂O): ۲۷٪ وزن به وزن، ۴۰٪ وزن به حجم\u003c/li\u003e\r\n\u003c/ul\u003e\r\n\u003cdiv style=\"font-weight: bold; color: #388e3c; margin-top: 20px; margin-bottom: 10px;\"\u003e✅ مزایا و کاربردها:\u003c/div\u003e\r\n\u003cul style=\"padding-left: 20px; margin-bottom: 20px;\"\u003e\r\n \t\u003cli\u003e⚡ رفع سریع کمبود پتاسیم و افزایش کارایی مصرف آب گیاهان\u003c/li\u003e\r\n \t\u003cli\u003e🍏 برطرف‌کردن عوارض کلفتی پوست و بی‌طعمی میوه‌ها\u003c/li\u003e\r\n \t\u003cli\u003e🍊 بهبود رنگ، عطر، طعم و بریکس میوه‌ها\u003c/li\u003e\r\n \t\u003cli\u003e📈 افزایش تناژ محصول\u003c/li\u003e\r\n \t\u003cli\u003e🥒 رفع عوارض پفکی و پوکی میوه، دوکی شدن میوه خیار\u003c/li\u003e\r\n \t\u003cli\u003e🍉 رسیدگی نامنظم میوه هندوانه و کچلی نوک بلال ذرت\u003c/li\u003e\r\n \t\u003cli\u003e🌾 کاهش چروکیدگی دانه و خوابیدگی ساقه غلات\u003c/li\u003e\r\n \t\u003cli\u003e🌰 افزایش درصد پروتئین دانه‌های روغنی و غلات\u003c/li\u003e\r\n \t\u003cli\u003e🍞 بهبود کشسانی خمیر نان و افزایش پف کردن\u003c/li\u003e\r\n \t\u003cli\u003e🥜 افزایش روغن‌دهی مغز پسته\u003c/li\u003e\r\n\u003c/ul\u003e\r\n\u003cdiv style=\"font-weight: bold; color: #388e3c; margin-top: 20px; margin-bottom: 10px;\"\u003e📋 راهنمای مصرف:\u003c/div\u003e\r\n\u003cdiv style=\"overflow-x: auto; margin-bottom: 20px;\"\u003e\r\n\u003ctable style=\"width: 100%; border-collapse: collapse;\"\u003e\r\n\u003cthead\u003e\r\n\u003ctr style=\"background: #388E3C; color: #fff;\"\u003e\r\n\u003cth style=\"padding: 10px; border: 1px solid #ccc;\"\u003e🌿 نوع محصول\u003c/th\u003e\r\n\u003cth style=\"padding: 10px; border: 1px solid #ccc;\"\u003e💦 محلول‌پاشی\u003c/th\u003e\r\n\u003cth style=\"padding: 10px; border: 1px solid #ccc;\"\u003e🚿 کود آبیاری\u003c/th\u003e\r\n\u003c/tr\u003e\r\n\u003c/thead\u003e\r\n\u003ctbody\u003e\r\n\u003ctr\u003e\r\n\u003ctd style=\"padding: 10px; border: 1px solid #ccc;\"\u003e🍊 مرکبات، انبه، انگور، موز و درختان میوه\u003c/td\u003e\r\n\u003ctd style=\"padding: 10px; border: 1px solid #ccc;\"\u003e۲-۲.۵ لیتر در ۱۰۰۰ لیتر آب\u003c/td\u003e\r\n\u003ctd style=\"padding: 10px; border: 1px solid #ccc;\"\u003e۹ لیتر در هکتار\u003c/td\u003e\r\n\u003c/tr\u003e\r\n\u003ctr\u003e\r\n\u003ctd style=\"padding: 10px; border: 1px solid #ccc;\"\u003e🌾 گیاهان زراعی (یونجه، چغندر، سیب‌زمینی)\u003c/td\u003e\r\n\u003ctd style=\"padding: 10px; border: 1px solid #ccc;\"\u003e۳ لیتر در هکتار\u003c/td\u003e\r\n\u003ctd style=\"padding: 10px; border: 1px solid #ccc;\"\u003e۱۰ لیتر در هکتار\u003c/td\u003e\r\n\u003c/tr\u003e\r\n\u003ctr\u003e\r\n\u003ctd style=\"padding: 10px; border: 1px solid #ccc;\"\u003e🏡 گلخانه خاکی\u003c/td\u003e\r\n\u003ctd style=\"padding: 10px; border: 1px solid #ccc;\"\u003e۲ لیتر در ۱۰۰۰ لیتر آب\u003c/td\u003e\r\n\u003ctd style=\"padding: 10px; border: 1px solid #ccc;\"\u003e۵ لیتر در هکتار\u003c/td\u003e\r\n\u003c/tr\u003e\r\n\u003c/tbody\u003e\r\n\u003c/table\u003e\r\n\u003c/div\u003e\r\n\u003cdiv style=\"font-weight: bold; color: #388e3c; margin-top: 20px; margin-bottom: 10px;\"\u003e⚠️ ملاحظات عمومی:\u003c/div\u003e\r\n\u003cul style=\"padding-left: 20px; margin-bottom: 10px;\"\u003e\r\n \t\u003cli\u003e📌 در محیط کم نور، خنک و خشک نگهداری شود.\u003c/li\u003e\r\n \t\u003cli\u003e🌿 محلول‌پاشی در هوای خنک و آرام (صبح زود یا غروب آفتاب) انجام شود.\u003c/li\u003e\r\n \t\u003cli\u003e🧪 آزمایش اختلاط‌پذیری قبل از استفاده توصیه می‌شود.\u003c/li\u003e\r\n\u003c/ul\u003e\r\n\u003cdiv style=\"text-align: center; font-size: 14px; color: #777; margin-top: 30px;\"\u003e📦 شماره ثبت: ۲۶۴۴۳ | محصول شرکت سبزگل آمریکا 🇺🇸\u003c/div\u003e\r\n\u003c/div\u003e",
+                                    "category_ids":  [
+                                                         798,
+                                                         802,
+                                                         846
+                                                     ],
+                                    "tag_ids":  [
+
+                                                ],
+                                    "sku":  "",
+                                    "regular_price":  "",
+                                    "sale_price":  "",
+                                    "stock_status":  "outofstock",
+                                    "manage_stock":  true,
+                                    "stock_quantity":  0
+                                }
+                 }
+}
