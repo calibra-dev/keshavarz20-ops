@@ -64,7 +64,7 @@ jobs:
           foreach ($req in $requests) {
             $name = [System.IO.Path]::GetFileNameWithoutExtension($req)
             $encodedPath = (($req -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
-            $requestApi = "https://api.github.com/repos/$env:REPO/contents/$encodedPath?ref=$env:COMMIT_SHA"
+            $requestApi = "https://api.github.com/repos/$env:REPO/contents/$($encodedPath)?ref=$($env:COMMIT_SHA)"
 
             Write-Host "Loading request file: $req"
             $requestFile = Invoke-RestMethod -Method Get -Uri $requestApi -Headers $ghHeaders -TimeoutSec 60
@@ -124,7 +124,7 @@ jobs:
 
             $existingSha = $null
             try {
-              $existing = Invoke-RestMethod -Method Get -Uri "$resultApi?ref=main" -Headers $ghHeaders -TimeoutSec 60
+              $existing = Invoke-RestMethod -Method Get -Uri "$($resultApi)?ref=main" -Headers $ghHeaders -TimeoutSec 60
               $existingSha = $existing.sha
             }
             catch {
