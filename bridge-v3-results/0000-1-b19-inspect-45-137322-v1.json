@@ -1,0 +1,41 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-10T05:40:55.8957165Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/0000-1-b19-inspect-45-137322-v1.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "inspect",
+                     "resource":  "product",
+                     "before":  {
+                                    "id":  137322,
+                                    "post_type":  "product",
+                                    "title":  "سم استامي پرايد شيماگرو 250گرمي",
+                                    "slug":  "%d8%b3%d9%85-%d8%a7%d8%b3%d8%aa%d8%a7%d9%85%d9%8a-%d9%be%d8%b1%d8%a7%d9%8a%d8%af-%d8%b4%d9%8a%d9%85%d8%a7%da%af%d8%b1%d9%88-250%da%af%d8%b1%d9%85%d9%8a",
+                                    "status":  "draft",
+                                    "date_gmt":  "2023-12-28 05:58:04",
+                                    "modified_gmt":  "2026-07-18 19:41:52",
+                                    "url":  "https://keshavarz20.com/?post_type=product\u0026p=137322",
+                                    "excerpt":  "",
+                                    "featured_media":  139656,
+                                    "yoast_title":  "",
+                                    "yoast_metadesc":  "سم استامي پرايد شيماگرو 250گرمي کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+                                    "yoast_focuskw":  "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+                                    "content":  "\u003ca href=\"https://keshavarz20.com/\"\u003eحشره کش استامی پراید\u003c/a\u003e با نام تجاری موسپیلان دارای اثر سیستمیک و نفوذی با تاثیر تماسی، گوارشی می باشد.\r\n\r\nاین سم به صورت سیستمیک از طریق ریشه جذب و در گیاه منتشر می شود.\r\n\r\nفرمولاسیون این سم SP 20% است که به صورت پودر بسیار نرم با کمی ماده خیس کننده می باشد.\r\n\r\nاین پودر به آسانی در آب حل شده و یک محلول زلال به دست می آید\u003ca href=\"https://keshavarz20.com/\"\u003e.\u003c/a\u003e\r\n\r\nمزیت این فرمولاسیون این است که در هنگام مخلوط کردن با آب نیازی به هم زدن مداوم ندارد، چون رسوب نمی کند.\r\n\r\nاین ترکیب با وجود قابلیت حل در آب خاصیت چربی دوستی نیز دارد. این ویژگی سبب افزایش نفوذ به لایه موم سطح برگ می شود و حلالیت آن نیز باعث جریان در شیره ی گیاه و سیستم آوندی برای سیستمیک بودن را فراهم می کند\u003ca href=\"https://keshavarz20.com/\"\u003e.\u003c/a\u003e\r\n\r\n\u0026nbsp;\r\n\r\n\u003cstrong\u003eموارد مصرف:\u003c/strong\u003e\r\n\r\nعلیه مینوزلکه گردسیب-پسیل پسته وکرم سیب.\r\n\r\n\u0026nbsp;\r\n\r\n\u003cstrong\u003eمقدار مصرف:\u003c/strong\u003e\r\n\r\n500گرم درهزار برای کنترل \u003ca href=\"https://keshavarz20.com/\"\u003eمینوز\u003c/a\u003e سیب\r\n\r\n250-200گرم درهزار لیترآب برای کنترل پسیل پسته\r\n\r\n500گرم در هزار لیترآب برای کنترل \u003ca href=\"https://keshavarz20.com/\"\u003eکرم سیب\u003c/a\u003e در مناطق کوهستانی برای مبارزه با نسل اول کرم سیب.\r\n\r\n\u003ca href=\"https://keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e با \u003ca href=\"https://keshavarz20.com/\"\u003eکشاورز20\u003c/a\u003e\r\n\r\n\u0026nbsp;\u003cbr\u003eسم استامي پرايد شيماگرو 250گرمي\u003cbr\u003e\r\n\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e با \u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورز2\u003c/a\u003e0\r\n\r\n\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eبرچسب ها\u003c/a\u003e : #\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eفروشگاه ایران کشت\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع بذر\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع سم\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع کود\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eلوازم ابیاری\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع نهاده های کشاورزی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود تقویتی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود ریشه زا\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود مخصوص گلدهی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسم قارچ کش\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسم حشره کش\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eگرین هاس\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eایکس گرین\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسمینیس\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسینجنتا\u003c/a\u003e\r\nسم های کشاورزی\r\n                 \r\n                 \u003cbr\u003eکشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+                                    "category_ids":  [
+                                                         801,
+                                                         798
+                                                     ],
+                                    "tag_ids":  [
+                                                    555
+                                                ],
+                                    "sku":  "010023",
+                                    "regular_price":  "",
+                                    "sale_price":  "",
+                                    "stock_status":  "instock",
+                                    "manage_stock":  false,
+                                    "stock_quantity":  null
+                                }
+                 }
+}
