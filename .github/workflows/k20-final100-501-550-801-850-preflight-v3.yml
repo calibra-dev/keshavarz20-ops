@@ -11,58 +11,85 @@ permissions:
 
 concurrency:
   group: k20-final100-501-550-801-850-preflight-v3
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   preflight:
     runs-on: [self-hosted, Windows, X64]
     timeout-minutes: 30
     steps:
-      - name: Checkout exact trigger commit
-        uses: actions/checkout@v4
-        with:
-          ref: ${{ github.sha }}
-
-      - name: Run read-only Final100 preflight
+      - name: Execute durable read-only Final100 preflight
         shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
         env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          COMMIT_SHA: ${{ github.sha }}
           WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
           WP_USERNAME: ${{ secrets.WP_USERNAME }}
           WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
           GITHUB_RUN_ID: ${{ github.run_id }}
         run: |
           $ErrorActionPreference = 'Stop'
+          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+
+          $headers = @{
+            Authorization = "Bearer $env:GH_TOKEN"
+            Accept = 'application/vnd.github+json'
+            'X-GitHub-Api-Version' = '2022-11-28'
+            'User-Agent' = 'keshavarz20-final100-preflight'
+          }
+
+          $root = Join-Path $env:RUNNER_TEMP ("final100-preflight-" + $env:GITHUB_RUN_ID)
+          if (Test-Path $root) { Remove-Item -Recurse -Force $root }
+          $tools = Join-Path $root 'tools'
+          New-Item -ItemType Directory -Force -Path $tools | Out-Null
+
+          function Get-RepoTextFile([string]$repoPath, [string]$destPath) {
+            $encodedPath = (($repoPath -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+            $uri = "https://api.github.com/repos/$env:REPO/contents/$encodedPath`?ref=$env:COMMIT_SHA"
+            $blob = Invoke-RestMethod -Method Get -Uri $uri -Headers $headers -TimeoutSec 60
+            $text = [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String(($blob.content -replace '\s','')))
+            [IO.File]::WriteAllText($destPath, $text, (New-Object Text.UTF8Encoding($false)))
+          }
+
+          Get-RepoTextFile 'tools/k20_complete_final100_v1.py' (Join-Path $tools 'k20_complete_final100_v1.py')
+          Get-RepoTextFile 'tools/k20_final100_501_550_801_850_preflight_v3.py' (Join-Path $tools 'k20_final100_501_550_801_850_preflight_v3.py')
+
+          Set-Location $root
           $python = Get-Command python -ErrorAction SilentlyContinue
           if (-not $python) { $python = Get-Command py -ErrorAction SilentlyContinue }
           if (-not $python) { throw 'Python is not available on self-hosted runner' }
           if ($python.Name -eq 'py.exe' -or $python.Name -eq 'py') {
-            & $python.Source -3 tools/k20_final100_501_550_801_850_preflight_v3.py
+            & $python.Source -3 (Join-Path $tools 'k20_final100_501_550_801_850_preflight_v3.py')
           } else {
-            & $python.Source tools/k20_final100_501_550_801_850_preflight_v3.py
+            & $python.Source (Join-Path $tools 'k20_final100_501_550_801_850_preflight_v3.py')
           }
-          if ($LASTEXITCODE -ne 0) { throw "Preflight script failed with exit code $LASTEXITCODE" }
 
-      - name: Preserve and commit preflight evidence
-        if: always()
-        shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
-        run: |
-          $ErrorActionPreference = 'Stop'
-          $source = 'bridge-v3-results/final100-501-550-801-850'
-          $stash = Join-Path $env:RUNNER_TEMP "k20-final100-preflight-$env:GITHUB_RUN_ID"
-          if (Test-Path $stash) { Remove-Item -Recurse -Force $stash }
-          New-Item -ItemType Directory -Force -Path $stash | Out-Null
-          if (Test-Path $source) { Copy-Item "$source/*" $stash -Recurse -Force }
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git fetch origin main
-          git checkout --force -B k20-final100-evidence origin/main
-          New-Item -ItemType Directory -Force -Path $source | Out-Null
-          if (Test-Path "$stash/*") { Copy-Item "$stash/*" $source -Recurse -Force }
-          git add $source
-          $cached = git diff --cached --name-only
-          if ([string]::IsNullOrWhiteSpace(($cached -join "`n"))) {
-            Write-Host 'No preflight evidence files to commit'
-          } else {
-            git commit -m "ops: record Final100 read-only preflight evidence $env:GITHUB_RUN_ID"
-            git push origin HEAD:main
+          $resultPath = Join-Path $root ("bridge-v3-results/final100-501-550-801-850/preflight-" + $env:GITHUB_RUN_ID + ".json")
+          if (-not (Test-Path $resultPath)) { throw "Preflight evidence missing: $resultPath" }
+          $resultText = Get-Content -Raw -LiteralPath $resultPath -Encoding UTF8
+          $result = $resultText | ConvertFrom-Json
+
+          $repoResultPath = "bridge-v3-results/final100-501-550-801-850/preflight-$env:GITHUB_RUN_ID.json"
+          $encodedResultPath = (($repoResultPath -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+          $resultApi = "https://api.github.com/repos/$env:REPO/contents/$encodedResultPath"
+          $existingSha = $null
+          try {
+            $existing = Invoke-RestMethod -Method Get -Uri "$resultApi`?ref=main" -Headers $headers -TimeoutSec 60
+            $existingSha = $existing.sha
+          } catch {
+            if (-not ($_.Exception.Response -and [int]$_.Exception.Response.StatusCode -eq 404)) { throw }
           }
+          $payload = [ordered]@{
+            message = "ops: persist Final100 read-only preflight $env:GITHUB_RUN_ID"
+            content = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($resultText))
+            branch = 'main'
+          }
+          if ($existingSha) { $payload.sha = $existingSha }
+          Invoke-RestMethod -Method Put -Uri $resultApi -Headers $headers -ContentType 'application/json' -Body ($payload | ConvertTo-Json -Depth 10) -TimeoutSec 60 | Out-Null
+
+          Write-Host "Preflight evidence published: $repoResultPath"
+          if (-not $result.ok) { throw "Final100 preflight guard failed: $($result.error)" }
+          if ([int]$result.unique_id_count -ne 100) { throw 'Final100 preflight did not lock 100 unique IDs' }
+          if ([int]$result.page17_draft_count -ne 50) { throw 'Final100 preflight draft guard is not 50/50' }
+          if ([int]$result.blocked_prewrite_count -ne 0) { throw 'Final100 preflight contains blocked products' }
