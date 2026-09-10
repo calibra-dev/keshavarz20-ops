@@ -1,0 +1,41 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-10T05:39:33.0139959Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/0000-1-b19-inspect-29-136425-v1.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "inspect",
+                     "resource":  "product",
+                     "before":  {
+                                    "id":  136425,
+                                    "post_type":  "product",
+                                    "title":  "سم پروفنوفوس آرياشيمي 1ليتري",
+                                    "slug":  "%d8%b3%d9%85-%d9%be%d8%b1%d9%88%d9%81%d9%86%d9%88%d9%81%d9%88%d8%b3-%d8%a2%d8%b1%d9%8a%d8%a7%d8%b4%d9%8a%d9%85%d9%8a-1%d9%84%d9%8a%d8%aa%d8%b1%d9%8a",
+                                    "status":  "draft",
+                                    "date_gmt":  "2023-12-28 05:58:45",
+                                    "modified_gmt":  "2026-07-18 19:41:51",
+                                    "url":  "https://keshavarz20.com/?post_type=product\u0026p=136425",
+                                    "excerpt":  "",
+                                    "featured_media":  139643,
+                                    "yoast_title":  "",
+                                    "yoast_metadesc":  "سم پروفنوفوس آرياشيمي 1ليتري کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+                                    "yoast_focuskw":  "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+                                    "content":  "\u003cul\u003e\r\n \t\u003cli\u003e\u003caside\u003e\u003ca href=\"https://keshavarz20.com/\"\u003eپروفنوفوس\u003c/a\u003e حشره کشی از گروه ارگانو فسفات ها می باشد.\u003c/aside\u003e\u003c/li\u003e\r\n \t\u003cli\u003e\u003caside\u003eپروفنوفوس دارای اثر فوری و دوام طولانی و وسیع الطیف می باشد.\u003c/aside\u003e\u003c/li\u003e\r\n \t\u003cli\u003e\u003caside\u003eبا نفوذ به بافت های گیاهی، حشراتی (مانند \u003ca href=\"https://keshavarz20.com/\"\u003eمینوز\u003c/a\u003e) را که درون بافت های گیاهی به سر می برند، کنترل می کند.\u003c/aside\u003e\u003c/li\u003e\r\n \t\u003cli\u003e\u003caside\u003eفاصله بین آخرین سمپاشی تا برداشت محصول نباید از ۱۴ روز کمتر باشد.\u003c/aside\u003e\u003c/li\u003e\r\n\u003c/ul\u003e\r\n\u003ca href=\"https://keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e با \u003ca href=\"https://keshavarz20.com/\"\u003eکشاورز20\u003c/a\u003e\u003cbr\u003eسم پروفنوفوس آرياشيمي 1ليتري\u003cbr\u003e\r\n\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e با \u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورز2\u003c/a\u003e0\r\n\r\n\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eبرچسب ها\u003c/a\u003e : #\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eفروشگاه ایران کشت\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع بذر\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع سم\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع کود\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eلوازم ابیاری\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع نهاده های کشاورزی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود تقویتی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود ریشه زا\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود مخصوص گلدهی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسم قارچ کش\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسم حشره کش\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eگرین هاس\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eایکس گرین\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسمینیس\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسینجنتا\u003c/a\u003e\r\nسم های کشاورزی\r\n                 \r\n                 \u003cbr\u003eکشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+                                    "category_ids":  [
+                                                         801,
+                                                         798
+                                                     ],
+                                    "tag_ids":  [
+                                                    555
+                                                ],
+                                    "sku":  "010080",
+                                    "regular_price":  "",
+                                    "sale_price":  "",
+                                    "stock_status":  "instock",
+                                    "manage_stock":  false,
+                                    "stock_quantity":  null
+                                }
+                 }
+}
