@@ -1,0 +1,22 @@
+{
+  "request": "complete_and_verify_final100_501_550_801_850",
+  "created_date": "2026-09-10",
+  "attempt": 2,
+  "scope": {
+    "page11": "positions 501-550",
+    "page17": "positions 801-850",
+    "count": 100
+  },
+  "runner": ["self-hosted", "Windows", "X64"],
+  "guards": {
+    "exact_100_unique_ids": true,
+    "page17_must_remain_draft": true,
+    "protected_fields_must_not_change": true,
+    "tags_must_be_preserved": true,
+    "baseline_before_write": true,
+    "immediate_readback": true,
+    "independent_final_readback": true,
+    "rollback_on_failure": true,
+    "minimum_qa": 97
+  }
+}
