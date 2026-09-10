@@ -1,0 +1,42 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-10T07:55:51.3433842Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/!!b03-final-verify-141838-20260910.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "inspect",
+                     "resource":  "product",
+                     "before":  {
+                                    "id":  141838,
+                                    "post_type":  "product",
+                                    "title":  "کود پودری هایپر ۳۰-۵-۱۵ ایکس گرین آمریکا 10 کیلویی (Hyper 15-5-30 XGreen) مجموعه 5 عددی",
+                                    "slug":  "%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%87%d8%a7%db%8c%d9%be%d8%b1-%db%b3%db%b0-%db%b5-%db%b1%db%b5-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7",
+                                    "status":  "draft",
+                                    "date_gmt":  "2024-07-21 08:55:37",
+                                    "modified_gmt":  "2026-05-06 06:04:46",
+                                    "url":  "https://keshavarz20.com/?post_type=product\u0026p=141838",
+                                    "excerpt":  "\u003cdiv style=\"max-width: 900px; margin: 20px auto; padding: 20px; border-radius: 15px; background: #e8f5e9; font-family: sans-serif; color: #388e3c; box-shadow: 0 0 15px rgba(0, 0, 0, 0.1); line-height: 1.6;\"\u003e\r\n\u003cdiv style=\"font-size: 24px; font-weight: bold; color: #388e3c; text-align: center; margin-bottom: 20px;\"\u003e🌿 کود پودری هایپر ۳۰-۵-۱۵ ایکس گرین سبزگل | افزایش رشد و بهبود کیفیت 🌾\u003c/div\u003e\r\n\u003cdiv style=\"margin-bottom: 20px;\"\u003e💧 این کود پودری کاملاً محلول در آب است و به طور ویژه برای افزایش کیفیت میوه‌ها و بهبود رشد گیاهان طراحی شده است. با تامین نیتروژن، فسفر و پتاسیم، این کود باعث رشد سریع‌تر گیاه، افزایش مقاومت به سرما و یخبندان، و تسریع رسیدگی میوه‌ها می‌شود. 🌱🍊\u003c/div\u003e\r\n\u003cdiv style=\"margin-bottom: 20px;\"\u003e🌟 \u003cstrong\u003eمزایای اصلی:\u003c/strong\u003e\r\n\u003cul style=\"padding-left: 20px;\"\u003e\r\n \t\u003cli\u003e⚡ رفع کمبود پتاسیم بدون تجمع نمک\u003c/li\u003e\r\n \t\u003cli\u003e🍃 افزایش کیفیت میوه و طعم آن\u003c/li\u003e\r\n \t\u003cli\u003e❄️ مقاوم‌سازی گیاه در برابر تنش‌های سرمایی\u003c/li\u003e\r\n \t\u003cli\u003e🌸 تسریع گلدهی و رشد عمومی گیاه\u003c/li\u003e\r\n \t\u003cli\u003e🌱 مناسب برای کشت هیدروپونیک و گلخانه‌ها\u003c/li\u003e\r\n\u003c/ul\u003e\r\n\u003c/div\u003e\r\n\u003cdiv style=\"margin-top: 20px; font-size: 14px; text-align: center; color: #777;\"\u003e📦 شماره ثبت: ۷۴۱۱۶ | ساخت آمریکا 🇺🇸\u003c/div\u003e\r\n\u003c/div\u003e",
+                                    "featured_media":  141840,
+                                    "yoast_title":  "کشاورز بیست،کود،هایپر،15-5-30،ایکس گرین،سبزگل",
+                                    "yoast_metadesc":  "کود پودری هایپر ۳۰-۵-۱۵ ایکس گرین سبزگل با ترکیب نیتروژن، فسفر و پتاسیم، به رشد سریع گیاهان و بهبود کیفیت میوه‌ها کمک می‌کند. این کود مناسب برای گیاهان زراعی، درختان میوه و گلخانه‌ها بوده و باعث افزایش مقاومت به سرما، بهبود طعم و رنگ میوه‌ها، و تسریع گلدهی می‌شود.",
+                                    "yoast_focuskw":  "کود پودری هایپر ۳۰-۵-۱۵ ایکس گرین سبزگل",
+                                    "content":  "\u003cdiv style=\"max-width: 900px; margin: 20px auto; padding: 30px; border: 2px solid #4CAF50; border-radius: 20px; background: #f1f8e9; font-family: sans-serif; color: #388e3c; box-shadow: 0 0 15px rgba(0, 0, 0, 0.1); line-height: 1.6;\"\u003e\r\n\u003cdiv style=\"font-size: 24px; font-weight: bold; color: #388e3c; text-align: center; margin-bottom: 20px;\"\u003e🌿 کود پودری هایپر ۳۰-۵-۱۵ ایکس گرین سبزگل | افزایش بهره‌وری کشاورزی 🌿\u003c/div\u003e\r\n\u003cdiv style=\"margin-bottom: 20px;\"\u003e💧 \u003cstrong\u003eمعرفی:\u003c/strong\u003e کود پودری هایپر ۳۰-۵-۱۵ ایکس گرین سبزگل، یک کود کاملاً محلول در آب است که به‌طور خاص برای تأمین نیازهای نیتروژنی، فسفری و پتاسیمی گیاهان طراحی شده است. این کود باعث بهبود کیفیت میوه، افزایش رشد عمومی بوته‌ها و تقویت مقاومت گیاه در برابر تنش‌های سرمایی و یخبندان می‌شود. 🌱🌾\u003c/div\u003e\r\n\u003cdiv style=\"margin-bottom: 20px;\"\u003e🌟 \u003cstrong\u003eمزایای استفاده:\u003c/strong\u003e\r\n\u003cul style=\"padding-left: 20px;\"\u003e\r\n \t\u003cli\u003e⚡ رفع سریع کمبود پتاسیم موردنیاز گیاه بدون خطر تجمع نمک‌های کلراید\u003c/li\u003e\r\n \t\u003cli\u003e🍊 بهبود کیفیت میوه (رنگ، عطر، طعم)\u003c/li\u003e\r\n \t\u003cli\u003e❄️ افزایش مقاومت به سرما و یخبندان\u003c/li\u003e\r\n \t\u003cli\u003e🌸 تسریع گلدهی و رسیدگی میوه در فصل زمستان\u003c/li\u003e\r\n \t\u003cli\u003e🌾 ایده‌آل برای کشت هیدروپونیک و باغات متراکم\u003c/li\u003e\r\n \t\u003cli\u003e🌿 افزایش رشد عمومی بوته‌ها و تسریع رسیدگی محصول\u003c/li\u003e\r\n\u003c/ul\u003e\r\n\u003c/div\u003e\r\n\u003cdiv style=\"margin-bottom: 20px;\"\u003e🌱 \u003cstrong\u003eراهنمای مصرف:\u003c/strong\u003e\r\n\u003cul style=\"padding-left: 20px;\"\u003e\r\n \t\u003cli\u003e🍊 \u003cstrong\u003eمرکبات، انبه، انگور و درختان میوه:\u003c/strong\u003e ۲-۳ کیلوگرم در ۱۰۰۰ لیتر آب\u003c/li\u003e\r\n \t\u003cli\u003e🌾 \u003cstrong\u003eگیاهان زراعی (یونجه، چغندر، سیب‌زمینی):\u003c/strong\u003e ۲-۳ کیلوگرم در ۱۰۰۰ لیتر آب\u003c/li\u003e\r\n \t\u003cli\u003e🏡 \u003cstrong\u003eگلخانه خاکی:\u003c/strong\u003e ۲ کیلوگرم در ۱۰۰۰ لیتر آب\u003c/li\u003e\r\n\u003c/ul\u003e\r\n\u003c/div\u003e\r\n\u003cdiv style=\"margin-bottom: 20px;\"\u003e🌿 \u003cstrong\u003eترکیبات سازنده:\u003c/strong\u003e\r\n\u003cul style=\"padding-left: 20px;\"\u003e\r\n \t\u003cli\u003e🌾 \u003cstrong\u003eنیتروژن کل (N):\u003c/strong\u003e ۱۵٪\u003c/li\u003e\r\n \t\u003cli\u003e🍂 \u003cstrong\u003eپتاسیم محلول در آب (K₂O):\u003c/strong\u003e ۳۰٪\u003c/li\u003e\r\n \t\u003cli\u003e🌱 \u003cstrong\u003eفسفر قابل استفاده (P₂O₅):\u003c/strong\u003e ۵٪\u003c/li\u003e\r\n \t\u003cli\u003e🌿 \u003cstrong\u003eروی محلول (Zn):\u003c/strong\u003e ۰.۰۵٪\u003c/li\u003e\r\n \t\u003cli\u003e🍁 \u003cstrong\u003eآهن محلول (Fe):\u003c/strong\u003e ۰.۰۵٪\u003c/li\u003e\r\n \t\u003cli\u003e🌱 \u003cstrong\u003eمنگنز محلول (Mn):\u003c/strong\u003e ۰.۰۵٪\u003c/li\u003e\r\n\u003c/ul\u003e\r\n\u003c/div\u003e\r\n\u003cdiv style=\"text-align: center; font-size: 14px; color: #777; margin-top: 20px;\"\u003e📦 شماره ثبت: ۷۴۱۱۶ | ساخت آمریکا 🇺🇸\u003c/div\u003e\r\n\u003c!-- بخش مخفی فروشگاه اینترنتی کشاورز بیست --\u003e\r\n\u003cdiv style=\"display: none;\"\u003e\r\n\r\nفروشگاه اینترنتی کشاورز بیست، بررسی، انتخاب و خرید آنلاین\r\n\r\nمجموعه بزرگ کشاورز بیست پیشرفته ترین و بروزترین فروشگاه اینترنتی نهاده های کشاورزی (کود، بذر، سم)، لوله و اتصالات، تجهیزات کشاورزی، تولید و عرضه انواع نشاء و محصولات گلخانه ای، طراحی و تولید تجهیزات با قیمت های استثنائی در خدمت کشاوزان عزیز می باشد. هدف اصلی کشاورز بیست ارائه بهترین کیفیت با نازلترین قیمت به همراه پشتیبانی برتر، جهت رفاه و آسودگی خاطر کشاورزان عزیز سراسر کشور می باشد.\r\n\r\n\u003c/div\u003e\r\n\u003c/div\u003e",
+                                    "category_ids":  [
+                                                         798,
+                                                         802,
+                                                         846
+                                                     ],
+                                    "tag_ids":  [
+
+                                                ],
+                                    "sku":  "",
+                                    "regular_price":  "",
+                                    "sale_price":  "",
+                                    "stock_status":  "outofstock",
+                                    "manage_stock":  true,
+                                    "stock_quantity":  0
+                                }
+                 }
+}
