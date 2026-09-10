@@ -1,0 +1,42 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-10T07:55:45.3793857Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/!!b03-final-verify-141832-20260910.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "inspect",
+                     "resource":  "product",
+                     "before":  {
+                                    "id":  141832,
+                                    "post_type":  "product",
+                                    "title":  "کود پودری هایپر ۴۰-۸-۸ ایکس گرین آمریکا 10 کیلویی (Hyper 8-8-40 XGreen) مجموعه 5 عددی",
+                                    "slug":  "%da%a9%d9%88%d8%af-%d9%be%d9%88%d8%af%d8%b1%db%8c-%d9%87%d8%a7%db%8c%d9%be%d8%b1-%db%b4%db%b0-%db%b8-%db%b8-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-10",
+                                    "status":  "draft",
+                                    "date_gmt":  "2024-07-21 08:50:15",
+                                    "modified_gmt":  "2026-05-06 06:04:46",
+                                    "url":  "https://keshavarz20.com/?post_type=product\u0026p=141832",
+                                    "excerpt":  "\u003cdiv style=\"background-color: #f9f9f9; padding: 20px; border-radius: 8px; border: 1px solid #ddd; font-family: Arial, sans-serif;\"\u003e\r\n\u003cp style=\"font-size: 16px; color: #555;\"\u003e🌿 \u003cstrong\u003eکود پودری هایپر ۴۰-۸-۸ ایکس گرین سبزگل آمریکا\u003c/strong\u003e (10 کیلویی) محصولی عالی برای رفع سریع کمبود پتاسیم در گیاهان است. این کود با جذب سریع و کیفیت بالای مواد، باعث افزایش کارایی مصرف آب و بهبود کیفیت میوه‌ها (رنگ، طعم و بریکس) می‌شود. 🌱\u003c/p\u003e\r\n\u003cp style=\"font-size: 16px; color: #555;\"\u003e🍊 \u003cstrong\u003eمزایا:\u003c/strong\u003e افزایش تناژ محصول، رفع مشکلات پوکی و پُفکی میوه‌ها، بهبود کیفیت و طعم محصولات، افزایش مقاومت به تنش‌های سرمایی و یخبندان، به‌ویژه مناسب برای گیاهان زراعی و گلخانه‌ها. 💧\u003c/p\u003e\r\n\u003cp style=\"font-size: 16px; color: #555;\"\u003e🌾 \u003cstrong\u003eراهنمای مصرف:\u003c/strong\u003e مناسب برای درختان میوه، گیاهان زراعی و گلخانه‌ها. مصرف به‌صورت محلول‌پاشی و آبیاری در دوزهای مختلف بسته به نوع محصول. 🌻\u003c/p\u003e\r\n\r\n\u003c/div\u003e",
+                                    "featured_media":  141837,
+                                    "yoast_title":  "کشاورزی بیست،ایکس گرین،کود، 8-8-40،سبزگل",
+                                    "yoast_metadesc":  "کود پودری هایپر ۴۰-۸-۸ ایکس گرین سبزگل آمریکا با ترکیبات نیتروژن، فسفر و پتاسیم، باعث بهبود کیفیت میوه، افزایش کارایی مصرف آب و رفع کمبود پتاسیم در گیاهان می‌شود. این محصول برای افزایش تناژ، بهبود طعم و رنگ میوه‌ها و تقویت رشد گیاهان در شرایط مختلف، از جمله در گلخانه‌ها و مزارع، مناسب است.",
+                                    "yoast_focuskw":  "کود پودری هایپر ۴۰-۸-۸ ایکس گرین سبزگل آمریکا",
+                                    "content":  "\u003cdiv style=\"background-color: #f9f9f9; padding: 20px; border-radius: 8px; border: 1px solid #ddd; font-family: Arial, sans-serif;\"\u003e\r\n\u003ch2 style=\"color: #2a9d8f; font-size: 24px;\"\u003eکود پودری هایپر ۴۰-۸-۸ ایکس گرین سبزگل آمریکا 10 کیلویی (Hyper 8-8-40 XGreen)\u003c/h2\u003e\r\n\u003cp style=\"font-size: 16px; color: #555;\"\u003e\u003cstrong\u003eمعرفی:\u003c/strong\u003e سری کودهای جامد هایپر Hyper کاملاً محلول در آب با درجه خلوص بالای کیفیت و مواد مرغوب، بدون ناخالصی و با جذب سریع. این کود برای کشاورزان، متخصصان و مشاوران تغذیه گیاه، به‌منظور بهبود بهره‌وری گیاهان بر اساس استانداردهای جهانی تولید شده است.\u003c/p\u003e\r\n\r\n\u003cdiv style=\"background-color: #e4f5f1; padding: 15px; margin-top: 10px; border-radius: 8px; border: 1px solid #ddd;\"\u003e\r\n\u003ch3 style=\"color: #1d3557; font-size: 20px;\"\u003eترکیبات سازنده\u003c/h3\u003e\r\n\u003cul style=\"font-size: 16px; color: #555;\"\u003e\r\n \t\u003cli\u003eنیتروژن کل (N): ۸%\u003c/li\u003e\r\n \t\u003cli\u003eفسفر قابل استفاده (P₂O₅): ۸%\u003c/li\u003e\r\n \t\u003cli\u003eپتاسیم محلول در آب (K₂O): ۴۰%\u003c/li\u003e\r\n \t\u003cli\u003eروی محلول (Zn): ۰.۰۵%\u003c/li\u003e\r\n \t\u003cli\u003eآهن محلول (Fe): ۰.۰۵%\u003c/li\u003e\r\n \t\u003cli\u003eمنگنز محلول (Mn): ۰.۰۵%\u003c/li\u003e\r\n\u003c/ul\u003e\r\n\u003c/div\u003e\r\n\u003cp style=\"font-size: 16px; color: #555;\"\u003e\u003cstrong\u003eمزایا و کاربردها:\u003c/strong\u003e\r\nاین کود باعث رفع سریع کمبود پتاسیم و افزایش کارایی مصرف آب گیاهان می‌شود. بهبود کیفیت میوه‌ها (رنگ، طعم، بریکس) و افزایش تناژ محصول، رفع عوارض پُفکی و پوک شدن میوه‌ها و همچنین تسریع رسیدگی میوه‌ها و افزایش رشد عمومی گیاه از دیگر مزایای آن است.\r\nاین محصول برای دوره رشد سبزی و صیفی، مناسب در گلخانه‌ها و مزارع مختلف است.\u003c/p\u003e\r\n\r\n\u003cdiv style=\"background-color: #f1f1f1; padding: 15px; border-radius: 8px; border: 1px solid #ddd;\"\u003e\r\n\u003ch3 style=\"color: #1d3557; font-size: 20px;\"\u003eراهنمای مصرف\u003c/h3\u003e\r\n\u003ctable style=\"width: 100%; font-size: 16px; color: #555; border-collapse: collapse;\"\u003e\r\n\u003ctbody\u003e\r\n\u003ctr\u003e\r\n\u003cth style=\"border: 1px solid #ddd; padding: 10px; background-color: #e4f5f1;\"\u003eنوع محصول\u003c/th\u003e\r\n\u003cth style=\"border: 1px solid #ddd; padding: 10px; background-color: #e4f5f1;\"\u003eمیزان مصرف محلولپاشی\u003c/th\u003e\r\n\u003cth style=\"border: 1px solid #ddd; padding: 10px; background-color: #e4f5f1;\"\u003eمیزان مصرف کود آبیاری\u003c/th\u003e\r\n\u003c/tr\u003e\r\n\u003ctr\u003e\r\n\u003ctd style=\"border: 1px solid #ddd; padding: 10px;\"\u003eمرکبات، انبه، انگور، موز و سایر درختان میوه\u003c/td\u003e\r\n\u003ctd style=\"border: 1px solid #ddd; padding: 10px;\"\u003e۳-۲ کیلوگرم در ۱۰۰۰ لیتر آب\u003c/td\u003e\r\n\u003ctd style=\"border: 1px solid #ddd; padding: 10px;\"\u003e۳۰-۱۰ کیلوگرم در هکتار\u003c/td\u003e\r\n\u003c/tr\u003e\r\n\u003ctr\u003e\r\n\u003ctd style=\"border: 1px solid #ddd; padding: 10px;\"\u003eگیاهان زراعی (یونجه، چغندرقند، سیب‌زمینی و …)\u003c/td\u003e\r\n\u003ctd style=\"border: 1px solid #ddd; padding: 10px;\"\u003e۳-۲ کیلوگرم در ۱۰۰۰ لیتر آب\u003c/td\u003e\r\n\u003ctd style=\"border: 1px solid #ddd; padding: 10px;\"\u003e۳۰-۱۰ کیلوگرم در هکتار\u003c/td\u003e\r\n\u003c/tr\u003e\r\n\u003ctr\u003e\r\n\u003ctd style=\"border: 1px solid #ddd; padding: 10px;\"\u003eگلخانه خاکی\u003c/td\u003e\r\n\u003ctd style=\"border: 1px solid #ddd; padding: 10px;\"\u003e۲ کیلوگرم در ۱۰۰۰ لیتر آب\u003c/td\u003e\r\n\u003ctd style=\"border: 1px solid #ddd; padding: 10px;\"\u003e۲۰-۱۰ کیلوگرم در هکتار\u003c/td\u003e\r\n\u003c/tr\u003e\r\n\u003c/tbody\u003e\r\n\u003c/table\u003e\r\n\u003c/div\u003e\r\n\u003cp style=\"font-size: 16px; color: #555;\"\u003e\u003cstrong\u003eملاحظات عمومی:\u003c/strong\u003e در محیط کم نور، خنک، خشک، دور از دسترس کودکان و در دمای بین ۳۰-۵ درجه سانتیگراد نگهداری شود. محلول‌پاشی در هوای خنک و آرام (صبح زود یا هنگام غروب آفتاب) انجام شود.\u003c/p\u003e\r\n\r\n\u003cdiv style=\"background-color: #f9f9f9; padding: 20px; border-radius: 8px; border: 1px solid #ddd; margin-top: 20px;\"\u003e\r\n\u003ch3 style=\"color: #2a9d8f; font-size: 18px;\"\u003eفروشگاه اینترنتی کشاورز بیست، بررسی، انتخاب و خرید آنلاین\u003c/h3\u003e\r\n\u003cp style=\"font-size: 16px; color: #555;\"\u003eمجموعه بزرگ کشاورز بیست پیشرفته‌ترین و بروزترین فروشگاه اینترنتی نهاده‌های کشاورزی (کود، بذر، سم)، لوله و اتصالات، تجهیزات کشاورزی، تولید و عرضه انواع نشاء و محصولات گلخانه‌ای، طراحی و تولید تجهیزات با قیمت‌های استثنائی در خدمت کشاورزان عزیز می‌باشد. هدف اصلی کشاورز بیست ارائه بهترین کیفیت با نازل‌ترین قیمت به همراه پشتیبانی برتر، جهت رفاه و آسودگی خاطر کشاورزان عزیز سراسر کشور می‌باشد.\u003c/p\u003e\r\n\r\n\u003c/div\u003e\r\n\u003c/div\u003e",
+                                    "category_ids":  [
+                                                         798,
+                                                         802,
+                                                         846
+                                                     ],
+                                    "tag_ids":  [
+
+                                                ],
+                                    "sku":  "",
+                                    "regular_price":  "",
+                                    "sale_price":  "",
+                                    "stock_status":  "outofstock",
+                                    "manage_stock":  true,
+                                    "stock_quantity":  0
+                                }
+                 }
+}
