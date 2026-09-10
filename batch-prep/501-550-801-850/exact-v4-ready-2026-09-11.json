@@ -1,0 +1,57 @@
+{
+  "project": "keshavarz20.com",
+  "date": "2026-09-11",
+  "scope": ["501-550", "801-850"],
+  "product_count": 100,
+  "state": "READY_NOT_LIVE_VERIFIED",
+  "live_writes_performed_by_v4": 0,
+  "worker": "tools/k20_exact_501_550_801_850_v4.py",
+  "worker_commit": "020042ce47c91f754f66a5d0d9f99c6a8339f7c2",
+  "workflow": ".github/workflows/k20-exact-501-550-801-850-v4.yml",
+  "workflow_commit": "0b08fa3e9bd4b66c92bcd3e4744b417baa935498",
+  "trigger_path": "k20-exact-501-550-801-850-v4-requests/*.json",
+  "guards": {
+    "exact_id_lock": true,
+    "page_11_exact_50": true,
+    "page_17_exact_50": true,
+    "page_17_must_remain_draft": true,
+    "protected_fields": ["id", "title", "slug", "status", "url", "featured_media", "sku", "regular_price", "sale_price", "stock_status", "manage_stock", "stock_quantity"],
+    "before_snapshot": true,
+    "prewrite_reinspect": true,
+    "immediate_readback": true,
+    "independent_final_readback_100": true,
+    "rollback_on_failure": true
+  },
+  "allowed_changes": ["excerpt", "yoast_title", "yoast_metadesc", "yoast_focuskw", "tag_ids"],
+  "known_narrow_repairs_501_550": {
+    "135489": ["remove tag 683 if present", "repair bad Yoast focus/title/meta from live title"],
+    "abلووله_tag_659_ids": [135511,135513,135515,135519,135521,135523,135525,135527,135529,135531,135533,135581,135583,135585,135587],
+    "known_malformed_yoast_title_ids": [135521,135523,135525]
+  },
+  "policy_801_850": {
+    "keep_draft": true,
+    "do_not_change_visible_product_title": true,
+    "do_not_change_long_description": true,
+    "do_not_change_slug_url_canonical": true,
+    "do_not_change_categories_or_tags": true,
+    "do_not_change_media": true,
+    "do_not_change_sku_price_stock": true,
+    "replace_only_empty_spam_or_title_only_seo_fields": true,
+    "fill_only_empty_short_description_with_non_inferential_safe_copy": true
+  },
+  "current_execution_blocker": {
+    "wpvibe_runtime": "disabled during tool invocation",
+    "self_hosted_windows": "queued with no runner executing",
+    "local_bridge_v3": "queue accepted but no result produced",
+    "github_hosted_probe": "failed before first step"
+  },
+  "completion_contract": {
+    "required_total": 100,
+    "allowed_final_statuses": ["PASS-UPDATED", "PASS-NO-OP"],
+    "fail_required": 0,
+    "protected_diff_required": 0,
+    "exact_membership_readback_required": true,
+    "page_17_all_draft_required": true,
+    "claim_complete_only_after_live_readback": true
+  }
+}
