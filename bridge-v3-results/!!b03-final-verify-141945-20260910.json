@@ -1,0 +1,42 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-10T07:57:10.7353165Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/!!b03-final-verify-141945-20260910.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "inspect",
+                     "resource":  "product",
+                     "before":  {
+                                    "id":  141945,
+                                    "post_type":  "product",
+                                    "title":  "کود مایع فوستر ایکس گرین آمریکا 5 لیتری (Foster Plants XGreen) مجموعه 4 عددی",
+                                    "slug":  "%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%81%d9%88%d8%b3%d8%aa%d8%b1-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-5-%d9%84%db%8c%d8%aa%d8%b1%db%8c-fost",
+                                    "status":  "draft",
+                                    "date_gmt":  "2024-07-31 05:59:39",
+                                    "modified_gmt":  "2026-09-09 08:45:15",
+                                    "url":  "https://keshavarz20.com/?post_type=product\u0026p=141945",
+                                    "excerpt":  "\u003cdiv style=\"border: 2px solid #4CAF50; padding: 15px; border-radius: 10px; background: #f9fff9; color: #333; font-size: 16px; line-height: 1.8; text-align: justify;\"\u003e\u003cspan style=\"font-size: 18px; font-weight: bold; color: #2e7d32;\"\u003e🌱 کود مایع فوستر ایکس گرین - تغذیه‌ای کامل برای گیاهان شما! 🇺🇸\u003c/span\u003eیک کود فوق‌العاده غنی، حاوی \u003cspan style=\"color: #1b5e20; font-weight: bold;\"\u003eنیتروژن، فسفر و گوگرد\u003c/span\u003e برای رشد سریع و سالم گیاهان! 🍃 مناسب برای افزایش سبزینگی، بهبود ریشه‌زایی 🌿، تقویت گلدهی 🌸، رفع کمبود عناصر غذایی و افزایش مقاومت گیاهان در برابر تنش‌های محیطی ☀️❄️. ایده‌آل برای درختان میوه 🍊، گیاهان زراعی 🌾 و محصولات گلخانه‌ای 🏡، با فرمولاسیونی کاملاً محلول در آب 💧 و جذب سریع 🚀.\r\n\r\n\u003c/div\u003e",
+                                    "featured_media":  141946,
+                                    "yoast_title":  "ود مایع فوستر ایکس گرین، کود نیتروژن دار، کود فسفر دار، کود گوگرد دار، تقویت گیاه،",
+                                    "yoast_metadesc":  "کود مایع فوستر ایکس گرین آمریکا ترکیبی از نیتروژن، فسفر و گوگرد است که موجب رشد سریع گیاه، بهبود ریشه‌زایی، افزایش گلدهی، بهبود کیفیت محصول و تقویت مقاومت گیاه در برابر تنش‌های محیطی می‌شود. مناسب برای درختان میوه، محصولات زراعی و گلخانه‌ای.",
+                                    "yoast_focuskw":  "کود مایع فوستر ایکس گرین آمریکا 5 لیتری (Foster Plants XGreen) مجموعه 4 عددی",
+                                    "content":  "\u003cdiv style=\"font-family: Arial, sans-serif; direction: rtl; text-align: right; padding: 20px; background-color: #ffffff; border-radius: 10px; box-shadow: 0 0 15px rgba(0,0,0,0.1); line-height: 1.8;\"\u003e\r\n\u003cdiv style=\"color: #2e7d32; font-size: 22px; font-weight: bold; text-align: center;\"\u003e🌿 کود مایع فوستر ایکس گرین سبزگل آمریکا 5 لیتری (Foster Plants XGreen) 🌿\u003c/div\u003e\r\n\u003cdiv style=\"color: #333; font-size: 16px; margin-top: 10px;\"\u003eمخلوط شیمیایی مایع کاملاً محلول در آب و حاوی عناصر نیتروژن، فسفر و گوگرد با درصد بالا می‌باشد که به صورت کود آبیاری و مصرف خاکی جهت پیشگیری و رفع سریع کمبود نیتروژن، فسفر و گوگرد گیاهان استفاده می‌شود.\u003c/div\u003e\r\n\u003cdiv style=\"color: #1b5e20; font-size: 18px; font-weight: bold; margin-top: 15px;\"\u003e🔬 ترکیبات سازنده:\u003c/div\u003e\r\n\u003cdiv style=\"background: #e3f2fd; padding: 15px; border-radius: 5px;\"\u003e\r\n\u003cul style=\"margin: 0; padding-left: 20px;\"\u003e\r\n \t\u003cli\u003eنیتروژن کل (N): ۱۰٪ وزن به وزن - ۱۶٪ وزن به حجم\u003c/li\u003e\r\n \t\u003cli\u003eفسفر قابل استفاده (P₂O₅): ۲۰٪ وزن به وزن - ۳۲٪ وزن به حجم\u003c/li\u003e\r\n \t\u003cli\u003eگوگرد محلول (SO₄): ۱۰٪ وزن به وزن - ۱۶٪ وزن به حجم\u003c/li\u003e\r\n\u003c/ul\u003e\r\n\u003c/div\u003e\r\n\u003cdiv style=\"color: #1b5e20; font-size: 18px; font-weight: bold; margin-top: 15px;\"\u003e💡 مزایا و کاربردها:\u003c/div\u003e\r\n\u003cdiv style=\"background: #fff3e0; padding: 15px; border-radius: 5px;\"\u003e\r\n\u003cul style=\"margin: 0; padding-left: 20px;\"\u003e\r\n \t\u003cli\u003e🚀 رفع سریع کمبود نیتروژن، فسفر و گوگرد\u003c/li\u003e\r\n \t\u003cli\u003e🌱 استارتر عالی برای ابتدای فصل رشد\u003c/li\u003e\r\n \t\u003cli\u003e🌿 افزایش رشد و سبزینگی گیاهان\u003c/li\u003e\r\n \t\u003cli\u003e🌱 بهبود ریشه‌زایی و افزایش حجم سیستم ریشه‌ای\u003c/li\u003e\r\n \t\u003cli\u003e🌾 افزایش گلدهی و جلوگیری از ریزش گل‌ها\u003c/li\u003e\r\n \t\u003cli\u003e🍏 بهبود طعم، اندازه و کیفیت میوه\u003c/li\u003e\r\n \t\u003cli\u003e📈 افزایش درصد پر شدن مغز گردو، فندق، بادام و سایر محصولات\u003c/li\u003e\r\n \t\u003cli\u003e🌾 افزایش تحمل به آفات، بیماری‌ها و تنش‌های محیطی\u003c/li\u003e\r\n \t\u003cli\u003e💧 افزایش کارایی مصرف آب\u003c/li\u003e\r\n \t\u003cli\u003e🛡️ تقویت ساقه‌ها و افزایش استحکام گیاه\u003c/li\u003e\r\n\u003c/ul\u003e\r\n\u003c/div\u003e\r\n\u003cdiv style=\"color: #1b5e20; font-size: 18px; font-weight: bold; margin-top: 15px;\"\u003e🛠 راهنمای مصرف:\u003c/div\u003e\r\n\u003cdiv style=\"background: #e3f2fd; padding: 15px; border-radius: 5px;\"\u003e\r\n\u003cul style=\"margin: 0; padding-left: 20px;\"\u003e\r\n \t\u003cli\u003e🌳 مرکبات، انبه، انگور، موز و سایر درختان میوه: ۱۵ لیتر در هکتار\u003c/li\u003e\r\n \t\u003cli\u003e🌾 گیاهان زراعی (یونجه، چغندرقند، سیب‌زمینی و ...): ۱۵ لیتر در هکتار\u003c/li\u003e\r\n \t\u003cli\u003e🏡 گلخانه خاکی: ۱۰ لیتر در هکتار\u003c/li\u003e\r\n\u003c/ul\u003e\r\n\u003c/div\u003e\r\n\u003cdiv style=\"color: #1b5e20; font-size: 18px; font-weight: bold; margin-top: 15px;\"\u003e⚠️ ملاحظات عمومی:\u003c/div\u003e\r\n\u003cdiv style=\"background: #fff3e0; padding: 15px; border-radius: 5px;\"\u003e❌ در محیط خشک و خنک (دمای ۵ تا ۳۰ درجه سانتی‌گراد) و به دور از تابش مستقیم نور آفتاب نگهداری شود.\r\n❌ از اختلاط با ترکیبات اسیدی و قلیایی قوی، مس و روغن‌های معدنی خودداری گردد.\u003c/div\u003e\r\n\u003cdiv style=\"display: none; color: #2e7d32; font-size: 22px; font-weight: bold; text-align: center; margin-top: 20px;\"\u003e🛒 فروشگاه اینترنتی کشاورز بیست، بررسی، انتخاب و خرید آنلاین 🚜\u003c/div\u003e\r\n\u003cdiv style=\"display: none; color: #444; font-size: 16px; text-align: justify;\"\u003eمجموعه بزرگ کشاورز بیست پیشرفته‌ترین و به‌روزترین فروشگاه اینترنتی نهاده‌های کشاورزی شامل کود، بذر، سم، لوله و اتصالات، تجهیزات کشاورزی، تولید و عرضه انواع نشاء و محصولات گلخانه‌ای است. ما با ارائه بهترین کیفیت و نازل‌ترین قیمت به همراه پشتیبانی برتر، در خدمت کشاورزان عزیز سراسر کشور هستیم. 🌱🎯\u003c/div\u003e\r\n\u003cdiv style=\"display: none; color: #1b5e20; font-size: 18px; font-weight: bold; text-align: center; margin-top: 15px;\"\u003e🌾 کشاورزی بیست با کشاورز 20 🌾\u003c/div\u003e\r\n\u003c/div\u003e\r\n\u003c!-- کلمات کلیدی --\u003e\r\n\u003cdiv style=\"display: none;\"\u003eکود مایع فوستر ایکس گرین، کود نیتروژن دار، کود فسفر دار، کود گوگرد دار، تقویت گیاه، رشد رویشی، افزایش ریشه‌زایی، بهبود جوانه‌زنی، افزایش گلدهی، استحکام ساقه، بهبود طعم میوه، کاهش pH خاک، افزایش پروتئین، کود آبیاری، کشاورز بیست\u003c/div\u003e\r\n\u003c!-- خلاصه متا --\u003e\r\n\u003cdiv style=\"display: none;\"\u003eکود مایع فوستر ایکس گرین آمریکا ترکیبی از نیتروژن، فسفر و گوگرد است که موجب رشد سریع گیاه، بهبود ریشه‌زایی، افزایش گلدهی، بهبود کیفیت محصول و تقویت مقاومت گیاه در برابر تنش‌های محیطی می‌شود. مناسب برای درختان میوه، محصولات زراعی و گلخانه‌ای. 🌱🚀\u003c/div\u003e",
+                                    "category_ids":  [
+                                                         798,
+                                                         802,
+                                                         846
+                                                     ],
+                                    "tag_ids":  [
+
+                                                ],
+                                    "sku":  "",
+                                    "regular_price":  "",
+                                    "sale_price":  "",
+                                    "stock_status":  "outofstock",
+                                    "manage_stock":  true,
+                                    "stock_quantity":  0
+                                }
+                 }
+}
