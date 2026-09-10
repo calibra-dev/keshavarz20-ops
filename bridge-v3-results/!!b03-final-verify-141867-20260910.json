@@ -1,0 +1,42 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-10T07:56:36.3068392Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/!!b03-final-verify-141867-20260910.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "inspect",
+                     "resource":  "product",
+                     "before":  {
+                                    "id":  141867,
+                                    "post_type":  "product",
+                                    "title":  "کود مایع هاروست ایکس گرین آمریکا 1 لیتری (Harvest XGreen) مجموعه 12 عددی",
+                                    "slug":  "%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%87%d8%a7%d8%b1%d9%88%d8%b3%d8%aa-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c",
+                                    "status":  "draft",
+                                    "date_gmt":  "2024-07-22 07:55:24",
+                                    "modified_gmt":  "2026-09-09 08:45:14",
+                                    "url":  "https://keshavarz20.com/?post_type=product\u0026p=141867",
+                                    "excerpt":  "\u003cdiv style=\"border-radius: 12px; padding: 16px; background: linear-gradient(to right,#f0fff0,#e0ffe0); color: #1c4b2f; font-family: \u0027Vazirmatn\u0027,Tahoma,sans-serif; font-size: 15px; line-height: 1.8; box-shadow: 0 2px 10px rgba(0,0,0,0.05); max-width: 600px; margin: auto;\"\u003e\r\n\u003cdiv style=\"font-size: 17px; font-weight: bold; color: #147a3c; margin-bottom: 10px;\"\u003e🌿 کود مایع هاروست ایکس گرین | غنی از NPK + ریزمغذی‌ها + عصاره جلبک 🌊\u003c/div\u003e\r\n\u003cdiv\u003eکود مایع \u003cstrong\u003eHarvest XGreen\u003c/strong\u003e یک تقویت‌کننده فوق‌العاده برای افزایش رشد، گلدهی و میوه‌دهی در گیاهان زراعی و باغی است. 🌾 این محصول با ترکیب ۳ عنصر اصلی نیتروژن، فسفر و پتاسیم، همراه با عناصر ریزمغذی مانند آهن، روی، منگنز و مواد آلی مثل هیومیک، فولویک و عصاره جلبک دریایی، باعث تقویت ریشه، برگ و کاهش تنش‌های محیطی می‌شود. 🍃 ایده‌آل برای تغذیه گیاهان در تمام مراحل رشد و افزایش عملکرد و کیفیت محصول نهایی! 🍇🍅🌸\u003c/div\u003e\r\n\u003c/div\u003e",
+                                    "featured_media":  141874,
+                                    "yoast_title":  "کشاورزی بیست،ایکس گرین،سبزگل،کشاورز 20،کود،هاروست",
+                                    "yoast_metadesc":  "کود مایع هاروست ایکس گرین آمریکا، ترکیبی قدرتمند از NPK (نیتروژن، فسفر، پتاسیم) با درصد بالا، به همراه عناصر ریزمغذی، اسیدهای هیومیک و فولویک، عصاره جلبک دریایی و اسیدهای آمینه است که با تأمین کامل تغذیه گیاه، موجب افزایش رشد، بهبود گلدهی و میوه‌دهی، تقویت ریشه و کاهش تنش‌های محیطی در محصولات زراعی و باغی می‌گردد. مناسب برای مراحل مختلف رشد و قابل استفاده در سیستم‌های محلول‌پاشی و آبیاری.",
+                                    "yoast_focuskw":  "کود مایع هاروست ایکس گرین",
+                                    "content":  "\u003cdiv style=\"border: 2px solid #28a745; border-radius: 16px; padding: 20px; background: linear-gradient(135deg,#f9fff9,#e8ffe8); font-family: Tahoma, sans-serif; font-size: 15px; line-height: 1.9; color: #2d2d2d;\"\u003e\r\n\u003cdiv style=\"font-size: 18px; font-weight: bold; color: #1c7c29; margin-bottom: 12px;\"\u003e🌱 کود مایع هاروست ایکس گرین آمریکا ۱ لیتری (Harvest XGreen) – مجموعه ۱۲ عددی\u003c/div\u003e\r\n\u003cdiv style=\"margin-bottom: 15px;\"\u003eکود مایع \u003cstrong\u003eهاروست ایکس گرین\u003c/strong\u003e یک ترکیب کامل و پیشرفته است که به عنوان یک \u003cstrong\u003eمحرک رشد همه‌جانبه\u003c/strong\u003e در کشاورزی مدرن شناخته می‌شود. این کود با دارا بودن مقادیر بالای \u003cstrong\u003eنیتروژن، فسفر، پتاسیم (NPK)\u003c/strong\u003e و ترکیب فوق‌العاده‌ای از \u003cstrong\u003eهیومیک اسید، فولویک اسید، عصاره جلبک دریایی و اسیدهای آمینه\u003c/strong\u003e، نه تنها تغذیه کامل گیاه را تأمین می‌کند، بلکه موجب تقویت سیستم دفاعی و کاهش استرس‌های محیطی (گرما، خشکی، شوری) می‌شود. 🌊💪\u003c/div\u003e\r\n\u003cdiv style=\"margin-bottom: 12px; color: #155724;\"\u003e\u003cstrong\u003e✨ ترکیبات مؤثر:\u003c/strong\u003e\u003c/div\u003e\r\n\u003cul style=\"padding-left: 20px; margin-bottom: 15px;\"\u003e\r\n \t\u003cli\u003e🔹 نیتروژن کل (N): ۱۰٪\u003c/li\u003e\r\n \t\u003cli\u003e🔹 فسفر قابل استفاده (P₂O₅): ۲۰٪\u003c/li\u003e\r\n \t\u003cli\u003e🔹 پتاسیم محلول (K₂O): ۵۰٪\u003c/li\u003e\r\n \t\u003cli\u003e🔹 هیومیک اسید: ۸٪ – فولویک اسید: ۲٪\u003c/li\u003e\r\n \t\u003cli\u003e🔹 عناصر ریز مغذی: آهن، روی، منگنز\u003c/li\u003e\r\n \t\u003cli\u003e🔹 کربن آلی: ۶٪\u003c/li\u003e\r\n\u003c/ul\u003e\r\n\u003cdiv style=\"margin-bottom: 12px; color: #155724;\"\u003e\u003cstrong\u003e🎯 مزایا و کاربردها:\u003c/strong\u003e\u003c/div\u003e\r\n\u003cul style=\"padding-left: 20px; margin-bottom: 15px;\"\u003e\r\n \t\u003cli\u003e🌾 تأمین کامل عناصر اصلی و ریزمغذی مورد نیاز گیاه\u003c/li\u003e\r\n \t\u003cli\u003e🛡️ افزایش مقاومت گیاه در برابر استرس‌های محیطی و بیماری‌ها\u003c/li\u003e\r\n \t\u003cli\u003e🌿 تحریک رشد رویشی و زایشی در تمام مراحل\u003c/li\u003e\r\n \t\u003cli\u003e🌼 افزایش گلدهی، میوه‌دهی، طعم و رنگ میوه‌ها\u003c/li\u003e\r\n \t\u003cli\u003e🧪 بهبود جذب مواد مغذی و فعالیت میکروارگانیسم‌های مفید خاک\u003c/li\u003e\r\n \t\u003cli\u003e✅ مناسب برای همه محصولات باغی، زراعی، گلخانه‌ای و نهال‌ها\u003c/li\u003e\r\n\u003c/ul\u003e\r\n\u003cdiv style=\"margin-bottom: 12px; color: #155724;\"\u003e\u003cstrong\u003e📋 راهنمای مصرف:\u003c/strong\u003e\u003c/div\u003e\r\n\u003cdiv style=\"margin-bottom: 10px;\"\u003eبرای انواع محصولات زراعی و باغی، مقدار مصرف پیشنهادی \u003cstrong\u003e۱ تا ۲ لیتر در ۱۰۰۰ لیتر آب\u003c/strong\u003e به‌صورت محلول‌پاشی یا \u003cstrong\u003e۵ تا ۱۰ لیتر در هکتار\u003c/strong\u003e برای مصرف از طریق آبیاری توصیه می‌شود.\u003c/div\u003e\r\n\u003cdiv style=\"margin-bottom: 12px; color: #155724;\"\u003e\u003cstrong\u003e⚠️ نکات مهم:\u003c/strong\u003e\u003c/div\u003e\r\n\u003cul style=\"padding-left: 20px;\"\u003e\r\n \t\u003cli\u003e🧊 در جای خشک، خنک و به دور از نور مستقیم خورشید نگهداری شود.\u003c/li\u003e\r\n \t\u003cli\u003e☁️ بهترین زمان مصرف: صبح زود یا عصر هنگام در هوای آرام\u003c/li\u003e\r\n \t\u003cli\u003e🧪 پیش از استفاده ترکیب با سایر کودها و سموم، آزمایش اختلاط انجام شود.\u003c/li\u003e\r\n\u003c/ul\u003e\r\n\u003cdiv style=\"margin-top: 20px; padding: 15px; background-color: #d4edda; border-radius: 12px; border: 1px dashed #28a745; color: #1c5e27;\"\u003e✅ محصولی از برند معتبر \u003cstrong\u003eXGreen USA\u003c/strong\u003e و عرضه شده توسط فروشگاه تخصصی \u003cstrong\u003eکشاورز بیست\u003c/strong\u003e – ارائه‌دهنده بهترین نهاده‌های کشاورزی با ضمانت اصالت کالا و مشاوره تخصصی رایگان 🌍📦\u003c/div\u003e\r\n\u003c/div\u003e",
+                                    "category_ids":  [
+                                                         798,
+                                                         802,
+                                                         846
+                                                     ],
+                                    "tag_ids":  [
+
+                                                ],
+                                    "sku":  "",
+                                    "regular_price":  "",
+                                    "sale_price":  "",
+                                    "stock_status":  "outofstock",
+                                    "manage_stock":  true,
+                                    "stock_quantity":  0
+                                }
+                 }
+}
