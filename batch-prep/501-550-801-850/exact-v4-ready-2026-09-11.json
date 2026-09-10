@@ -25,7 +25,7 @@
   "allowed_changes": ["excerpt", "yoast_title", "yoast_metadesc", "yoast_focuskw", "tag_ids"],
   "known_narrow_repairs_501_550": {
     "135489": ["remove tag 683 if present", "repair bad Yoast focus/title/meta from live title"],
-    "abلووله_tag_659_ids": [135511,135513,135515,135519,135521,135523,135525,135527,135529,135531,135533,135581,135583,135585,135587],
+    "ablooleh_tag_659_ids": [135511,135513,135515,135519,135521,135523,135525,135527,135529,135531,135533,135581,135583,135585,135587],
     "known_malformed_yoast_title_ids": [135521,135523,135525]
   },
   "policy_801_850": {
