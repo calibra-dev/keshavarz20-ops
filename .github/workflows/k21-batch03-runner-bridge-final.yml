@@ -13,34 +13,37 @@ permissions:
 
 concurrency:
   group: keshavarz20-batch03-runner-bridge-final
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   verify-and-repair:
     runs-on: [self-hosted, Windows, X64]
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - name: Runner and secrets gate
+      - name: Execute exact locked products 101-150 through Windows Runner and Bridge
         shell: powershell -NoProfile -ExecutionPolicy Bypass -File {0}
         env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          COMMIT_SHA: ${{ github.sha }}
           WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
           WP_USERNAME: ${{ secrets.WP_USERNAME }}
           WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
         run: |
           $ErrorActionPreference='Stop'
-          foreach ($k in @('WP_BASE_URL','WP_USERNAME','WP_APP_PASSWORD')) {
-            if ([string]::IsNullOrWhiteSpace([Environment]::GetEnvironmentVariable($k))) { throw "Missing required secret: $k" }
+          [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12
+          foreach ($k in @('GH_TOKEN','REPO','COMMIT_SHA','WP_BASE_URL','WP_USERNAME','WP_APP_PASSWORD')) {
+            if ([string]::IsNullOrWhiteSpace([Environment]::GetEnvironmentVariable($k))) { throw "Missing required execution context: $k" }
           }
           Write-Host "RUNNER_READY name=$env:RUNNER_NAME os=$env:RUNNER_OS arch=$env:RUNNER_ARCH"
-          Write-Host 'WP_SECRETS_PRESENT'
-      - name: Verify exact locked products 101-150 through Bridge
-        shell: powershell -NoProfile -ExecutionPolicy Bypass -File {0}
-        env:
-          GH_TOKEN: ${{ github.token }}
-          REPO: ${{ github.repository }}
-          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
-          WP_USERNAME: ${{ secrets.WP_USERNAME }}
-          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
-        run: |
-          & "$env:GITHUB_WORKSPACE\scripts\k21-batch03-runner-bridge-final-v3.ps1"
+          $headers=@{Authorization="Bearer $env:GH_TOKEN";Accept='application/vnd.github+json';'X-GitHub-Api-Version'='2022-11-28';'User-Agent'='keshavarz20-b03-final-bootstrap'}
+          $path='scripts/k21-batch03-runner-bridge-final-v3.ps1'
+          $encoded=(($path -split '/')|ForEach-Object{[Uri]::EscapeDataString($_)}) -join '/'
+          $uri="https://api.github.com/repos/$env:REPO/contents/$encoded`?ref=$env:COMMIT_SHA"
+          $f=Invoke-RestMethod -Method Get -Uri $uri -Headers $headers -TimeoutSec 60
+          if ([string]::IsNullOrWhiteSpace([string]$f.content)) { throw 'Durable Batch03 script content missing' }
+          $script=[Text.Encoding]::UTF8.GetString([Convert]::FromBase64String(($f.content -replace '\s','')))
+          $scriptPath=Join-Path $env:RUNNER_TEMP 'k21-batch03-runner-bridge-final-v3.ps1'
+          [IO.File]::WriteAllText($scriptPath,$script,(New-Object Text.UTF8Encoding($false)))
+          & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $scriptPath
+          if ($LASTEXITCODE -ne 0) { throw "Batch03 durable script exit code $LASTEXITCODE" }
