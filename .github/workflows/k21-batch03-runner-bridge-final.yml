@@ -44,6 +44,8 @@ jobs:
           if ([string]::IsNullOrWhiteSpace([string]$f.content)) { throw 'Durable Batch03 script content missing' }
           $script=[Text.Encoding]::UTF8.GetString([Convert]::FromBase64String(($f.content -replace '\s','')))
           $scriptPath=Join-Path $env:RUNNER_TEMP 'k21-batch03-runner-bridge-final-v3.ps1'
-          [IO.File]::WriteAllText($scriptPath,$script,(New-Object Text.UTF8Encoding($false)))
+          # Windows PowerShell 5.1 interprets BOM-less UTF-8 scripts as the active ANSI codepage.
+          # The durable script intentionally contains Persian validation literals, so write UTF-8 with BOM.
+          [IO.File]::WriteAllText($scriptPath,$script,(New-Object Text.UTF8Encoding($true)))
           & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $scriptPath
           if ($LASTEXITCODE -ne 0) { throw "Batch03 durable script exit code $LASTEXITCODE" }
