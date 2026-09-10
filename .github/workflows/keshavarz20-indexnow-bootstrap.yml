@@ -3,7 +3,9 @@ name: Keshavarz20 IndexNow Bootstrap
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches:
+      - main
+      - ops/indexnow-v4-durable-2026-09-10
     paths:
       - 'indexnow-ops/*.json'
 
