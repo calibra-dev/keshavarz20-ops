@@ -1,0 +1,14 @@
+{
+  "action": "verify_and_repair",
+  "locked_total": 1064,
+  "target_start": 101,
+  "target_end": 150,
+  "expected_ids": [
+    136218,136215,136212,136206,136209,136187,136185,136182,136179,136176,
+    136172,142056,142055,142049,142047,142045,142043,142041,142039,142037,
+    142032,142031,142030,142029,142023,142000,142001,141994,141993,141945,
+    141937,141879,141869,141868,141867,141866,141861,141858,141855,141850,
+    141846,141842,141838,141832,141829,141824,141806,141805,141804,141803
+  ],
+  "notes": "Final isolated verification for locked original products 101-150. Fail closed on scope drift. Only yoast_focuskw and tag_ids may be changed, followed by Bridge readback."
+}
