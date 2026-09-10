@@ -1,6 +1,6 @@
 {
   "action": "bootstrap",
-  "validation_retry": 2,
+  "validation_retry": 3,
   "sitemaps": [
     "https://keshavarz20.com/sitemap_index.xml",
     "https://keshavarz20.com/wp-sitemap.xml"
