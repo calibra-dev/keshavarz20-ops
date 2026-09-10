@@ -15,70 +15,141 @@ concurrency:
 
 jobs:
   execute:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Windows, X64]
     timeout-minutes: 20
-    env:
-      WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
-      WP_USERNAME: ${{ secrets.WP_USERNAME }}
-      WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-
-      - name: Execute changed Bridge requests
-        shell: bash
+      - name: Execute changed Bridge requests on Windows runner
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -File {0}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          COMMIT_SHA: ${{ github.sha }}
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
         run: |
-          set -euo pipefail
-          before='${{ github.event.before }}'
-          if [[ -z "$before" || "$before" =~ ^0+$ ]]; then before='${{ github.sha }}^'; fi
-          mapfile -t requests < <(git diff --name-only "$before" '${{ github.sha }}' -- 'bridge-cloud-ops/*.json' | sort -u)
-          if [[ ${#requests[@]} -eq 0 ]]; then
-            echo 'No Bridge cloud request files found.' >&2
-            exit 5
-          fi
-          endpoint="${WP_BASE_URL%/}/wp-json/keshavarz20-ops/v2/execute"
-          mkdir -p bridge-cloud-results
-          failed=0
-          for req in "${requests[@]}"; do
-            name=$(basename "$req" .json)
-            tmp=$(mktemp)
-            code=$(curl -sS -o "$tmp" -w '%{http_code}' \
-              -u "$WP_USERNAME:$WP_APP_PASSWORD" \
-              -H 'Content-Type: application/json; charset=utf-8' \
-              --data-binary "@$req" \
-              --max-time 180 \
-              "$endpoint" || true)
-            out="bridge-cloud-results/$name.json"
-            python3 - "$req" "$code" "$tmp" "$out" <<'PY'
-          import json,sys,datetime
-          req,code,tmp,out=sys.argv[1:]
-          raw=open(tmp,'r',encoding='utf-8',errors='replace').read()
-          try: response=json.loads(raw)
-          except Exception: response={'raw':raw}
-          try: http_code=int(code)
-          except Exception: http_code=0
-          obj={
-            'processed_at_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),
-            'http_code':http_code,
-            'request_file':req,
-            'response':response,
+          $ErrorActionPreference = 'Stop'
+          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+
+          if ([string]::IsNullOrWhiteSpace($env:WP_BASE_URL) -or [string]::IsNullOrWhiteSpace($env:WP_USERNAME) -or [string]::IsNullOrWhiteSpace($env:WP_APP_PASSWORD)) {
+            throw 'WordPress Bridge secrets are missing.'
           }
-          with open(out,'w',encoding='utf-8') as f:
-            json.dump(obj,f,ensure_ascii=False,indent=2)
-          PY
-            rm -f "$tmp"
-            if [[ "$code" -lt 200 || "$code" -ge 300 ]]; then failed=1; fi
-          done
-          git config user.name 'keshavarz20-ops-bot'
-          git config user.email 'actions@users.noreply.github.com'
-          git add bridge-cloud-results/
-          git commit -m 'ops: record Bridge cloud results'
-          for attempt in 1 2 3 4 5; do
-            git fetch origin main
-            if git rebase origin/main && git push origin HEAD:main; then break; fi
-            git rebase --abort >/dev/null 2>&1 || true
-            sleep $((attempt*2))
-            if [[ $attempt -eq 5 ]]; then exit 6; fi
-          done
-          if [[ $failed -ne 0 ]]; then exit 4; fi
+
+          $ghHeaders = @{
+            Authorization = "Bearer $env:GH_TOKEN"
+            Accept = 'application/vnd.github+json'
+            'X-GitHub-Api-Version' = '2022-11-28'
+            'User-Agent' = 'keshavarz20-windows-bridge-runner'
+          }
+
+          $event = Get-Content -Raw -LiteralPath $env:GITHUB_EVENT_PATH | ConvertFrom-Json
+          $requests = @(
+            $event.commits | ForEach-Object {
+              @($_.added) + @($_.modified)
+            } | Where-Object {
+              $_ -and $_.StartsWith('bridge-cloud-ops/') -and $_.EndsWith('.json')
+            } | Sort-Object -Unique
+          )
+
+          Write-Host "Detected Bridge request files: $($requests.Count)"
+          if ($requests.Count -eq 0) {
+            Write-Error 'No Bridge cloud request files found in this push.'
+            exit 5
+          }
+
+          $endpoint = "$($env:WP_BASE_URL.TrimEnd('/'))/wp-json/keshavarz20-ops/v2/execute"
+          $authText = "$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"
+          $authValue = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($authText))
+
+          foreach ($req in $requests) {
+            $name = [System.IO.Path]::GetFileNameWithoutExtension($req)
+            $encodedPath = (($req -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+            $requestApi = "https://api.github.com/repos/$env:REPO/contents/$encodedPath?ref=$env:COMMIT_SHA"
+
+            Write-Host "Loading request file: $req"
+            $requestFile = Invoke-RestMethod -Method Get -Uri $requestApi -Headers $ghHeaders -TimeoutSec 60
+            $requestJson = [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String(($requestFile.content -replace '\s','')))
+
+            $httpCode = 0
+            $responseBody = '{}'
+
+            try {
+              $response = Invoke-WebRequest `
+                -Uri $endpoint `
+                -Method Post `
+                -Headers @{ Authorization = "Basic $authValue" } `
+                -ContentType 'application/json; charset=utf-8' `
+                -Body ([Text.Encoding]::UTF8.GetBytes($requestJson)) `
+                -UseBasicParsing `
+                -TimeoutSec 180
+
+              $httpCode = [int]$response.StatusCode
+              if (-not [string]::IsNullOrWhiteSpace($response.Content)) {
+                $responseBody = $response.Content
+              }
+            }
+            catch {
+              if ($_.Exception.Response) {
+                try { $httpCode = [int]$_.Exception.Response.StatusCode } catch { $httpCode = 0 }
+                try {
+                  $stream = $_.Exception.Response.GetResponseStream()
+                  $reader = New-Object IO.StreamReader($stream)
+                  $responseBody = $reader.ReadToEnd()
+                  $reader.Dispose()
+                  $stream.Dispose()
+                }
+                catch {
+                  $responseBody = (@{ error = $_.Exception.Message } | ConvertTo-Json -Compress)
+                }
+              }
+              else {
+                $responseBody = (@{ error = $_.Exception.Message } | ConvertTo-Json -Compress)
+              }
+            }
+
+            try { $parsedResponse = $responseBody | ConvertFrom-Json }
+            catch { $parsedResponse = @{ raw = $responseBody } }
+
+            $resultObject = [ordered]@{
+              processed_at_utc = [DateTime]::UtcNow.ToString('o')
+              runner = 'self-hosted-windows'
+              http_code = $httpCode
+              request_file = $req
+              response = $parsedResponse
+            }
+            $resultJson = $resultObject | ConvertTo-Json -Depth 100
+            $resultPath = "bridge-cloud-results/$name.json"
+            $resultEncodedPath = (($resultPath -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+            $resultApi = "https://api.github.com/repos/$env:REPO/contents/$resultEncodedPath"
+
+            $existingSha = $null
+            try {
+              $existing = Invoke-RestMethod -Method Get -Uri "$resultApi?ref=main" -Headers $ghHeaders -TimeoutSec 60
+              $existingSha = $existing.sha
+            }
+            catch {
+              if (-not ($_.Exception.Response -and [int]$_.Exception.Response.StatusCode -eq 404)) { throw }
+            }
+
+            $payload = [ordered]@{
+              message = "ops: record Windows Bridge result for $name"
+              content = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($resultJson))
+              branch = 'main'
+            }
+            if ($existingSha) { $payload.sha = $existingSha }
+
+            Invoke-RestMethod `
+              -Method Put `
+              -Uri $resultApi `
+              -Headers $ghHeaders `
+              -ContentType 'application/json' `
+              -Body ($payload | ConvertTo-Json -Depth 10) `
+              -TimeoutSec 60 | Out-Null
+
+            Write-Host "Bridge result recorded: $resultPath (HTTP $httpCode)"
+
+            if ($httpCode -lt 200 -or $httpCode -ge 300) {
+              Write-Error "Bridge request failed for $req with HTTP $httpCode"
+              exit 4
+            }
+          }
