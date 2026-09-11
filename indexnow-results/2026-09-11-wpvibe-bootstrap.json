@@ -1,0 +1,73 @@
+{
+  "ok": true,
+  "execution_id": "wpvibe-indexnow-bootstrap-20260911T183629Z",
+  "execution_path": "wpvibe-wordpress-fallback",
+  "site": "https://keshavarz20.com/",
+  "fallback_companion_version": "1.0.0",
+  "official_plugin": {
+    "name": "IndexNow",
+    "file": "indexnow/indexnow-url-submission.php",
+    "version": "1.0.4",
+    "active": true,
+    "auto_submission": true,
+    "api_key_present": true,
+    "api_key_marked_valid": true
+  },
+  "key_file_http": 200,
+  "key_file_verified": true,
+  "robots_http": 200,
+  "robots": {
+    "global_disallow_all": false,
+    "sitemap_declared": "https://keshavarz20.com/sitemap_index.xml",
+    "oai_searchbot_allowed": true,
+    "googlebot_covered_by_user_agent_star": true,
+    "bingbot_covered_by_user_agent_star": true
+  },
+  "sitemap_index_http": 200,
+  "sitemaps_seen": 9,
+  "sitemap_sources": [
+    {"url":"https://keshavarz20.com/sitemap_index.xml","http_code":200,"root":"sitemapindex","loc_count":7,"urls_added":0},
+    {"url":"https://keshavarz20.com/wp-sitemap.xml","http_code":200,"root":"sitemapindex","loc_count":7,"urls_added":0},
+    {"url":"https://keshavarz20.com/post-sitemap.xml","http_code":200,"root":"urlset","loc_count":77,"urls_added":77},
+    {"url":"https://keshavarz20.com/page-sitemap.xml","http_code":200,"root":"urlset","loc_count":236,"urls_added":236},
+    {"url":"https://keshavarz20.com/product-sitemap.xml","http_code":200,"root":"urlset","loc_count":1331,"urls_added":1330},
+    {"url":"https://keshavarz20.com/news-sitemap.xml","http_code":200,"root":"urlset","loc_count":87,"urls_added":87},
+    {"url":"https://keshavarz20.com/category-sitemap.xml","http_code":200,"root":"urlset","loc_count":7,"urls_added":7},
+    {"url":"https://keshavarz20.com/product_cat-sitemap.xml","http_code":200,"root":"urlset","loc_count":61,"urls_added":61},
+    {"url":"https://keshavarz20.com/product_brand-sitemap.xml","http_code":200,"root":"urlset","loc_count":18,"urls_added":18}
+  ],
+  "discovered_urls": 1816,
+  "submitted_urls": 1816,
+  "batches": [
+    {"batch":1,"url_count":1816,"http_code":200,"ok":true,"error":""}
+  ],
+  "official_plugin_post_run_stats": {
+    "FailedSubmissionCount": 0,
+    "PassedSubmissionCount": 0,
+    "error_type": "",
+    "note": "The full bootstrap acceptance proof is the direct IndexNow batch HTTP 200 above. The official plugin remains enabled for automatic ongoing submissions; its current rolling stats report no failures."
+  },
+  "representative_rechecks": [
+    {"type":"home","url":"https://keshavarz20.com/","robots_index":"index","robots_follow":"follow","canonical":"https://keshavarz20.com/","verified":true},
+    {"type":"product_category","id":790,"url":"https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/","robots_index":"index","robots_follow":"follow","canonical":"https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/","verified":true},
+    {"type":"product","id":140414,"url":"https://keshavarz20.com/product/%d8%b1%d8%a7%d8%a8%d8%b7-%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-63-x-110-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%da%a9%d9%be%db%8c/","robots_index":"index","robots_follow":"follow","canonical":"https://keshavarz20.com/product/رابط-تبدیل-آبلوله-63-x-110-میلیمتر-کپی/","verified":true},
+    {"type":"content","id":143869,"url":"https://keshavarz20.com/polyethylene-pipe-size-flow-pressure-guide/","robots_index":"index","robots_follow":"follow","canonical":"https://keshavarz20.com/polyethylene-pipe-size-flow-pressure-guide/","verified":true}
+  ],
+  "wordpress_bridge": {
+    "route": "/wp-json/keshavarz20-ops/v2/health",
+    "ok": true,
+    "plugin": "Keshavarz20 Content Ops Bridge",
+    "version": "1.1.0",
+    "woocommerce": true,
+    "yoast": true,
+    "arbitrary_code": false,
+    "verified_time_gmt": "2026-09-11 18:38:12"
+  },
+  "bing_webmaster_tools": {
+    "authenticated_dashboard_checked": false,
+    "reason": "No authenticated Bing Webmaster Tools connector was available in this execution path; this does not affect the verified IndexNow HTTP acceptance."
+  },
+  "started_utc": "2026-09-11T18:36:29+00:00",
+  "completed_utc": "2026-09-11T18:37:05+00:00",
+  "errors": []
+}
