@@ -4,6 +4,11 @@
   "execution_path": "wpvibe-wordpress-fallback",
   "site": "https://keshavarz20.com/",
   "fallback_companion_version": "1.0.0",
+  "official_plugin_active": true,
+  "official_plugin_file": "indexnow/indexnow-url-submission.php",
+  "auto_submission": true,
+  "api_key_present": true,
+  "api_key_marked_valid": true,
   "official_plugin": {
     "name": "IndexNow",
     "file": "indexnow/indexnow-url-submission.php",
