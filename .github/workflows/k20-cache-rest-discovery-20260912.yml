@@ -27,10 +27,10 @@ jobs:
           $headers=@{ Authorization="Basic $auth"; Accept='application/json' }
           $url="$($env:WP_BASE_URL.TrimEnd('/'))/wp-json/"
           $root=Invoke-RestMethod -Method Get -Uri $url -Headers $headers -TimeoutSec 60
-          $matches=New-Object System.Collections.Generic.List[string]
+          $matches=@()
           foreach ($prop in $root.routes.PSObject.Properties) {
             $route=[string]$prop.Name
-            if ($route -match '(?i)(litespeed|cache|purge)') { [void]$matches.Add($route) }
+            if ($route -match '(?i)(litespeed|cache|purge)') { $matches += $route }
           }
           $routeArray=@($matches | Sort-Object -Unique)
           $out=[ordered]@{
