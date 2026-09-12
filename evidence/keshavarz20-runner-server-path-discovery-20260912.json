@@ -1,0 +1,40 @@
+﻿{
+    "generated_at_utc":  "2026-09-12T10:05:01.0463527Z",
+    "runner":  "keshavarz20-windows-runner",
+    "machine":  "DESKTOP-5737R7A",
+    "ssh_client_available":  true,
+    "curl_available":  true,
+    "ssh_config_present":  false,
+    "ssh_host_aliases":  [
+
+                         ],
+    "common_private_key_files_present":  {
+                                             "id_ed25519":  false,
+                                             "id_rsa":  false,
+                                             "id_ecdsa":  false
+                                         },
+    "tcp_reachability":  {
+                             "21":  true,
+                             "22":  false,
+                             "2222":  true,
+                             "443":  true
+                         },
+    "directadmin_https_2222_probe":  {
+                                         "attempted":  true,
+                                         "status":  null,
+                                         "final_url":  null,
+                                         "error":  "curl: (35) schannel: next InitializeSecurityContext failed: SEC_E_INVALID_TOKEN (0x80090308) - The token supplied to the function is invalid"
+                                     },
+    "directadmin_http_2222_probe":  {
+                                        "attempted":  true,
+                                        "status":  "302",
+                                        "final_url":  "http://keshavarz20.com:2222/",
+                                        "error":  null
+                                    },
+    "credentials_exposed":  false,
+    "notes":  [
+                  "No credential values, key contents, passwords, tokens, or SSH config hostnames/users are emitted.",
+                  "curl probes bypass the local runner proxy only for the public DirectAdmin endpoint test.",
+                  "This probe only establishes whether a non-WPVibe route may already exist from the self-hosted Windows runner."
+              ]
+}
