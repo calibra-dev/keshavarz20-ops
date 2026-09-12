@@ -1,0 +1,89 @@
+name: Keshavarz20 Final100 Complete V5
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'k20-final100-complete-requests/*.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: k20-final100-501-550-801-850-preflight-v3
+  cancel-in-progress: true
+
+jobs:
+  preflight-and-apply:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 60
+    steps:
+      - name: Checkout exact trigger commit
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+
+      - name: Provision Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Read-only preflight
+        shell: powershell
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          python tools/k20_final100_501_550_801_850_preflight_v3.py
+          if ($LASTEXITCODE -ne 0) { throw "Preflight process failed with exit code $LASTEXITCODE" }
+          $path = "bridge-v3-results/final100-501-550-801-850/preflight-$env:GITHUB_RUN_ID.json"
+          if (-not (Test-Path -LiteralPath $path)) { throw "Missing preflight evidence: $path" }
+          $d = Get-Content -Raw -LiteralPath $path -Encoding UTF8 | ConvertFrom-Json
+          if ($d.ok -ne $true) { throw "Preflight guard failed: $($d.error)" }
+          if ([int]$d.writes_performed -ne 0) { throw 'Preflight performed a write' }
+          if ([int]$d.unique_id_count -ne 100) { throw 'Expected exactly 100 unique IDs' }
+          if ([int]$d.page17_draft_count -ne 50) { throw 'Expected all 50 page-17 products to remain draft' }
+          if ([int]$d.blocked_prewrite_count -ne 0) { throw 'Preflight has blocked products' }
+          Write-Host "PREFLIGHT_OK planned_change_count=$($d.planned_change_count)"
+
+      - name: Exact guarded apply and readback verification
+        shell: powershell
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          python tools/k20_exact_501_550_801_850_v4.py
+          if ($LASTEXITCODE -ne 0) { throw "Exact V4 failed with exit code $LASTEXITCODE" }
+          $path = "bridge-v3-results/exact-501-550-801-850-v4/result-$env:GITHUB_RUN_ID.json"
+          if (-not (Test-Path -LiteralPath $path)) { throw "Missing final evidence: $path" }
+          $d = Get-Content -Raw -LiteralPath $path -Encoding UTF8 | ConvertFrom-Json
+          if ($d.ok -ne $true -or $d.complete -ne $true) { throw "Final verification did not complete: $($d.stage)" }
+          if ($d.stage -ne 'COMPLETE_VERIFIED') { throw "Unexpected final stage: $($d.stage)" }
+          if ([int]$d.product_count -ne 100) { throw 'Final product_count must be 100' }
+          if ($d.page_membership_readback_ok -ne $true) { throw 'Final page membership readback failed' }
+          if ($d.page17_all_draft -ne $true) { throw 'Draft status guard failed after apply' }
+          if ($d.rollback_executed -eq $true) { throw 'Unexpected rollback on successful completion' }
+          Write-Host "FINAL100_COMPLETE updated=$($d.pass_updated) noop=$($d.pass_noop) fail=$($d.fail)"
+
+      - name: Commit durable evidence
+        if: always()
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add bridge-v3-results/final100-501-550-801-850/ bridge-v3-results/exact-501-550-801-850-v4/
+          $cached = git diff --cached --name-only
+          if ([string]::IsNullOrWhiteSpace(($cached -join "`n"))) {
+            Write-Host 'No evidence files to commit'
+          } else {
+            git commit -m "seo: complete and verify Final100 501-550 801-850 $env:GITHUB_RUN_ID"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          }
