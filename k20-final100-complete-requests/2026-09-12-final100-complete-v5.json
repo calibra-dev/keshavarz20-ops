@@ -1,0 +1,9 @@
+{
+  "scope": ["501-550", "801-850"],
+  "mode": "preflight-then-guarded-apply",
+  "expected_products": 100,
+  "require_page17_all_draft": true,
+  "require_zero_blocked_prewrite": true,
+  "rollback_on_failure": true,
+  "requested_utc": "2026-09-12T06:45:00Z"
+}
