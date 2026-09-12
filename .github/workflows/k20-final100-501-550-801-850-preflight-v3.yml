@@ -18,6 +18,11 @@ jobs:
     runs-on: [self-hosted, Windows, X64]
     timeout-minutes: 30
     steps:
+      - name: Provision Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
       - name: Execute durable read-only Final100 preflight
         shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
         env:
@@ -93,16 +98,29 @@ jobs:
             $pythonPath = $null
             $pythonMode = $null
 
-            $launcherCandidates = @(
-              (Get-Command py.exe -All -ErrorAction SilentlyContinue),
-              (Get-Command py -All -ErrorAction SilentlyContinue)
-            ) | Where-Object { $_ -and $_.Source -and $_.Source -notmatch '(?i)\\WindowsApps\\' }
-            foreach ($launcher in $launcherCandidates) {
-              & $launcher.Source -3 -c "import sys; print(sys.executable)" | Out-Null
-              if ($LASTEXITCODE -eq 0) {
-                $pythonPath = $launcher.Source
-                $pythonMode = 'py'
-                break
+            if (-not [string]::IsNullOrWhiteSpace($env:pythonLocation)) {
+              $setupPython = Join-Path $env:pythonLocation 'python.exe'
+              if (Test-Path $setupPython) {
+                & $setupPython -c "import sys; assert sys.version_info.major == 3; print(sys.executable)" | Out-Null
+                if ($LASTEXITCODE -eq 0) {
+                  $pythonPath = $setupPython
+                  $pythonMode = 'python'
+                }
+              }
+            }
+
+            if (-not $pythonPath) {
+              $launcherCandidates = @(
+                (Get-Command py.exe -All -ErrorAction SilentlyContinue),
+                (Get-Command py -All -ErrorAction SilentlyContinue)
+              ) | Where-Object { $_ -and $_.Source -and $_.Source -notmatch '(?i)\\WindowsApps\\' }
+              foreach ($launcher in $launcherCandidates) {
+                & $launcher.Source -3 -c "import sys; print(sys.executable)" | Out-Null
+                if ($LASTEXITCODE -eq 0) {
+                  $pythonPath = $launcher.Source
+                  $pythonMode = 'py'
+                  break
+                }
               }
             }
 
