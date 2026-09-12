@@ -1,0 +1,219 @@
+name: Keshavarz20 Query Ownership Bridge ReadOnly 20260912
+
+on:
+  workflow_dispatch:
+    inputs:
+      request_path:
+        description: Query ownership request JSON path
+        required: true
+        default: query-ownership-requests/2026-09-12-batch01.json
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: keshavarz20-query-ownership-bridge-readonly
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 30
+    steps:
+      - name: Resolve query ownership candidates through read-only Bridge
+        shell: powershell
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          REQUEST_PATH: ${{ inputs.request_path }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+
+          if ([string]::IsNullOrWhiteSpace($env:WP_BASE_URL) -or
+              [string]::IsNullOrWhiteSpace($env:WP_USERNAME) -or
+              [string]::IsNullOrWhiteSpace($env:WP_APP_PASSWORD)) {
+            throw 'WordPress Bridge secrets are missing.'
+          }
+          if ([string]::IsNullOrWhiteSpace($env:REQUEST_PATH)) { throw 'request_path is required.' }
+
+          $ghHeaders = @{
+            Authorization = "Bearer $env:GH_TOKEN"
+            Accept = 'application/vnd.github+json'
+            'X-GitHub-Api-Version' = '2022-11-28'
+            'User-Agent' = 'keshavarz20-query-ownership-readonly'
+          }
+          $base = $env:WP_BASE_URL.TrimEnd('/')
+          $auth = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes("$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"))
+          $wpHeaders = @{ Authorization = "Basic $auth"; Accept = 'application/json' }
+
+          function Wp-Execute([object]$payload) {
+            if ([bool]$payload.confirm) { throw 'Safety guard: confirm=true is forbidden in this workflow.' }
+            $json = $payload | ConvertTo-Json -Depth 40 -Compress
+            return Invoke-RestMethod -Uri "$base/wp-json/keshavarz20-ops/v2/execute" -Method Post -Headers $wpHeaders -ContentType 'application/json; charset=utf-8' -Body ([Text.Encoding]::UTF8.GetBytes($json)) -TimeoutSec 180
+          }
+
+          function Gh-GetFile([string]$path) {
+            $encoded = (($path -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+            $obj = Invoke-RestMethod -Uri "https://api.github.com/repos/$env:REPO/contents/$encoded`?ref=main" -Method Get -Headers $ghHeaders -TimeoutSec 60
+            return [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String(($obj.content -replace '\s','')))
+          }
+
+          function Gh-PutFile([string]$path,[string]$text,[string]$message) {
+            $encoded = (($path -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+            $api = "https://api.github.com/repos/$env:REPO/contents/$encoded"
+            $sha = $null
+            try {
+              $old = Invoke-RestMethod -Uri "$api`?ref=main" -Method Get -Headers $ghHeaders -TimeoutSec 60
+              $sha = $old.sha
+            } catch {
+              if (-not ($_.Exception.Response -and [int]$_.Exception.Response.StatusCode -eq 404)) { throw }
+            }
+            $p = [ordered]@{
+              message = $message
+              content = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($text))
+              branch = 'main'
+            }
+            if ($sha) { $p.sha = $sha }
+            Invoke-RestMethod -Uri $api -Method Put -Headers $ghHeaders -ContentType 'application/json' -Body ($p | ConvertTo-Json -Depth 10) -TimeoutSec 60 | Out-Null
+          }
+
+          function Normalize-Text([string]$value) {
+            if ([string]::IsNullOrWhiteSpace($value)) { return '' }
+            $s = $value
+            try { $s = [Uri]::UnescapeDataString($s) } catch {}
+            $s = $s.ToLowerInvariant().Replace('ي','ی').Replace('ك','ک').Replace([char]0x200C,' ')
+            $from = '۰۱۲۳۴۵۶۷۸۹'
+            $to = '0123456789'
+            for ($i = 0; $i -lt 10; $i++) { $s = $s.Replace($from[$i], $to[$i]) }
+            return ($s -replace '[\s_\-\/\(\)]+','').Trim()
+          }
+
+          function Product-SlugFromUrl([string]$url) {
+            if ([string]::IsNullOrWhiteSpace($url)) { return '' }
+            try {
+              $u = [Uri]$url
+              if (-not $u.AbsolutePath.Contains('/product/')) { return '' }
+              $parts = @($u.AbsolutePath.Trim('/') -split '/')
+              if ($parts.Count -lt 2) { return '' }
+              return Normalize-Text $parts[-1]
+            } catch { return '' }
+          }
+
+          $cfg = (Gh-GetFile $env:REQUEST_PATH) | ConvertFrom-Json
+          if (-not [bool]$cfg.read_only) { throw 'Safety guard: request must declare read_only=true.' }
+          $candidates = @($cfg.candidates)
+          if ($candidates.Count -lt 1 -or $candidates.Count -gt 10) { throw 'Candidate count must be between 1 and 10.' }
+
+          # Enumerate products with the already verified Bridge list contract. No site writes.
+          $allItems = @()
+          $first = Wp-Execute @{ mode='list'; resource='product'; query=@{ status='any'; per_page=50; page=1 }; changes=@{}; confirm=$false }
+          if (-not $first.ok) { throw 'Initial product list failed.' }
+          $totalPages = [int]$first.total_pages
+          if ($totalPages -lt 1 -or $totalPages -gt 100) { throw "Unexpected total_pages=$totalPages" }
+          $allItems += @($first.items)
+          for ($page = 2; $page -le $totalPages; $page++) {
+            $listing = Wp-Execute @{ mode='list'; resource='product'; query=@{ status='any'; per_page=50; page=$page }; changes=@{}; confirm=$false }
+            if (-not $listing.ok) { throw "Product list failed on page $page" }
+            $allItems += @($listing.items)
+          }
+
+          $candidateResults = @()
+          $globalCategoryIds = New-Object 'System.Collections.Generic.HashSet[int]'
+          $globalTagIds = New-Object 'System.Collections.Generic.HashSet[int]'
+
+          foreach ($candidate in $candidates) {
+            $wantedSlugs = New-Object 'System.Collections.Generic.HashSet[string]'
+            foreach ($url in @($candidate.candidate_urls)) {
+              $slug = Product-SlugFromUrl ([string]$url)
+              if ($slug) { [void]$wantedSlugs.Add($slug) }
+            }
+
+            $matchedIds = New-Object 'System.Collections.Generic.HashSet[int]'
+            foreach ($item in $allItems) {
+              $itemSlug = Normalize-Text ([string]$item.slug)
+              if ($wantedSlugs.Contains($itemSlug)) { [void]$matchedIds.Add([int]$item.id) }
+            }
+
+            $products = @()
+            $categoryIds = New-Object 'System.Collections.Generic.HashSet[int]'
+            $tagIds = New-Object 'System.Collections.Generic.HashSet[int]'
+            foreach ($id in @($matchedIds) | Sort-Object) {
+              $r = Wp-Execute @{ mode='inspect'; resource='product'; id=[int]$id; changes=@{}; query=@{}; confirm=$false }
+              if (-not $r.ok) { throw "Product inspect failed for $id" }
+              $p = $r.before
+              foreach ($x in @($p.category_ids)) {
+                [void]$categoryIds.Add([int]$x)
+                [void]$globalCategoryIds.Add([int]$x)
+              }
+              foreach ($x in @($p.tag_ids)) {
+                [void]$tagIds.Add([int]$x)
+                [void]$globalTagIds.Add([int]$x)
+              }
+              $products += [ordered]@{
+                id = [int]$p.id
+                title = [string]$p.title
+                slug = [string]$p.slug
+                status = [string]$p.status
+                url = [string]$p.url
+                category_ids = @($p.category_ids)
+                tag_ids = @($p.tag_ids)
+                yoast_title = [string]$p.yoast_title
+                yoast_metadesc = [string]$p.yoast_metadesc
+                yoast_focuskw = [string]$p.yoast_focuskw
+                sku = [string]$p.sku
+                stock_status = [string]$p.stock_status
+                content_len = ([string]$p.content).Length
+                excerpt_len = ([string]$p.excerpt).Length
+              }
+            }
+
+            $candidateResults += [ordered]@{
+              id = [string]$candidate.id
+              query_cluster = @($candidate.query_cluster)
+              intent = [string]$candidate.intent
+              expected_owner_type = [string]$candidate.expected_owner_type
+              decision_before_bridge = [string]$candidate.decision_before_bridge
+              candidate_urls = @($candidate.candidate_urls)
+              exact_product_urls_requested = $wantedSlugs.Count
+              matched_product_count = $products.Count
+              matched_products = $products
+              category_ids = @($categoryIds) | Sort-Object
+              tag_ids = @($tagIds) | Sort-Object
+              bridge_goal = [string]$candidate.bridge_goal
+            }
+          }
+
+          $categories = [ordered]@{}
+          foreach ($id in @($globalCategoryIds) | Sort-Object) {
+            $r = Wp-Execute @{ mode='inspect'; resource='product_category'; id=[int]$id; changes=@{}; query=@{}; confirm=$false }
+            if ($r.ok) { $categories[[string]$id] = $r.before }
+          }
+
+          $tags = [ordered]@{}
+          foreach ($id in @($globalTagIds) | Sort-Object) {
+            $r = Wp-Execute @{ mode='inspect'; resource='product_tag'; id=[int]$id; changes=@{}; query=@{}; confirm=$false }
+            if ($r.ok) { $tags[[string]$id] = $r.before }
+          }
+
+          $result = [ordered]@{
+            ok = $true
+            batch = [string]$cfg.batch
+            request_path = $env:REQUEST_PATH
+            captured_utc = [DateTime]::UtcNow.ToString('o')
+            product_universe_seen = $allItems.Count
+            product_total_reported = [int]$first.total
+            product_total_pages = $totalPages
+            candidate_results = $candidateResults
+            terms = @{ product_category=$categories; product_tag=$tags }
+            site_write = $false
+            bridge_modes_used = @('list','inspect')
+          }
+
+          $name = [IO.Path]::GetFileNameWithoutExtension($env:REQUEST_PATH)
+          Gh-PutFile "query-ownership-results/$name.json" ($result | ConvertTo-Json -Depth 100) "ops: record query ownership Bridge read-only evidence"
+          Write-Host "Query ownership read-only evidence saved. Products enumerated: $($allItems.Count); candidates: $($candidates.Count)."
