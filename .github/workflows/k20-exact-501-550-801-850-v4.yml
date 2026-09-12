@@ -33,13 +33,40 @@ jobs:
           GITHUB_RUN_ID: ${{ github.run_id }}
         run: |
           $ErrorActionPreference = 'Stop'
-          $python = Get-Command python -ErrorAction SilentlyContinue
-          if (-not $python) { $python = Get-Command py -ErrorAction SilentlyContinue }
-          if (-not $python) { throw 'Python is not available on self-hosted runner' }
-          if ($python.Name -eq 'py.exe' -or $python.Name -eq 'py') {
-            & $python.Source -3 tools/k20_exact_501_550_801_850_v4.py
+          $pythonPath = $null
+          $pythonMode = $null
+
+          $launcher = Get-Command py.exe -All -ErrorAction SilentlyContinue | Select-Object -First 1
+          if (-not $launcher) { $launcher = Get-Command py -All -ErrorAction SilentlyContinue | Select-Object -First 1 }
+          if ($launcher) {
+            & $launcher.Source -3 -c "import sys; print(sys.executable)" | Out-Null
+            if ($LASTEXITCODE -eq 0) {
+              $pythonPath = $launcher.Source
+              $pythonMode = 'py'
+            }
+          }
+
+          if (-not $pythonPath) {
+            $pythonCmd = Get-Command python.exe -All -ErrorAction SilentlyContinue | Where-Object { $_.Source -notmatch '\\WindowsApps\\' } | Select-Object -First 1
+            if (-not $pythonCmd) {
+              $pythonCmd = Get-Command python -All -ErrorAction SilentlyContinue | Where-Object { $_.Source -notmatch '\\WindowsApps\\' } | Select-Object -First 1
+            }
+            if ($pythonCmd) {
+              & $pythonCmd.Source -c "import sys; print(sys.executable)" | Out-Null
+              if ($LASTEXITCODE -eq 0) {
+                $pythonPath = $pythonCmd.Source
+                $pythonMode = 'python'
+              }
+            }
+          }
+
+          if (-not $pythonPath) { throw 'A working Python 3 interpreter is not available on self-hosted runner' }
+          Write-Host "PYTHON_RESOLVED mode=$pythonMode path=$pythonPath"
+
+          if ($pythonMode -eq 'py') {
+            & $pythonPath -3 tools/k20_exact_501_550_801_850_v4.py
           } else {
-            & $python.Source tools/k20_exact_501_550_801_850_v4.py
+            & $pythonPath tools/k20_exact_501_550_801_850_v4.py
           }
           if ($LASTEXITCODE -ne 0) { throw "Exact V4 script failed with exit code $LASTEXITCODE" }
 
