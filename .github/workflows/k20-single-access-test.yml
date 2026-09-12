@@ -1,0 +1,121 @@
+name: Keshavarz20 Single Access Test
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/k20-single-access-test.yml'
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  cancel-all-other-runs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Cancel every other active or queued run
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          CURRENT_RUN_ID: ${{ github.run_id }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo "Current test run: ${CURRENT_RUN_ID}"
+
+          mapfile -t RUN_IDS < <(
+            gh api --paginate "/repos/${REPO}/actions/runs?per_page=100" \
+              --jq ".workflow_runs[] | select(.status != \"completed\" and (.id|tostring) != \"${CURRENT_RUN_ID}\") | .id"
+          )
+
+          echo "Other active/queued runs found: ${#RUN_IDS[@]}"
+          for id in "${RUN_IDS[@]}"; do
+            echo "Cancelling run ${id}"
+            gh api --method POST "/repos/${REPO}/actions/runs/${id}/cancel" >/dev/null 2>&1 || true
+          done
+
+          sleep 8
+
+          for attempt in {1..12}; do
+            mapfile -t REMAINING < <(
+              gh api --paginate "/repos/${REPO}/actions/runs?per_page=100" \
+                --jq ".workflow_runs[] | select(.status != \"completed\" and (.id|tostring) != \"${CURRENT_RUN_ID}\") | .id"
+            )
+
+            if [ "${#REMAINING[@]}" -eq 0 ]; then
+              echo "All other runs are stopped."
+              exit 0
+            fi
+
+            echo "Still active after cancel: ${REMAINING[*]}"
+            for id in "${REMAINING[@]}"; do
+              echo "Force-cancelling run ${id}"
+              gh api --method POST "/repos/${REPO}/actions/runs/${id}/force-cancel" >/dev/null 2>&1 || true
+            done
+            sleep 5
+          done
+
+          echo "ERROR: some runs are still active after cancel/force-cancel attempts."
+          gh api --paginate "/repos/${REPO}/actions/runs?per_page=100" \
+            --jq ".workflow_runs[] | select(.status != \"completed\" and (.id|tostring) != \"${CURRENT_RUN_ID}\") | [.id,.name,.status] | @tsv"
+          exit 1
+
+  runner-bridge-wordpress-test:
+    needs: cancel-all-other-runs
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 5
+    steps:
+      - name: Read-only Runner to Bridge to WordPress test
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -File {0}
+        env:
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+
+          if ([string]::IsNullOrWhiteSpace($env:WP_BASE_URL) -or [string]::IsNullOrWhiteSpace($env:WP_USERNAME) -or [string]::IsNullOrWhiteSpace($env:WP_APP_PASSWORD)) {
+            throw 'WordPress Bridge secrets are missing.'
+          }
+
+          $endpoint = "$($env:WP_BASE_URL.TrimEnd('/'))/wp-json/keshavarz20-ops/v2/execute"
+          $authText = "$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"
+          $authValue = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($authText))
+
+          $request = [ordered]@{
+            mode = 'list'
+            resource = 'product'
+            query = [ordered]@{
+              status = 'any'
+              per_page = 1
+              page = 1
+            }
+            changes = @{}
+            confirm = $false
+          }
+          $json = $request | ConvertTo-Json -Depth 10 -Compress
+
+          $response = Invoke-WebRequest `
+            -Uri $endpoint `
+            -Method Post `
+            -Headers @{ Authorization = "Basic $authValue" } `
+            -ContentType 'application/json; charset=utf-8' `
+            -Body ([Text.Encoding]::UTF8.GetBytes($json)) `
+            -UseBasicParsing `
+            -TimeoutSec 120
+
+          if ([int]$response.StatusCode -lt 200 -or [int]$response.StatusCode -ge 300) {
+            throw "Bridge returned HTTP $($response.StatusCode)"
+          }
+
+          $parsed = $response.Content | ConvertFrom-Json
+          Write-Host "ACCESS_TEST_OK"
+          Write-Host "HTTP_STATUS=$($response.StatusCode)"
+          Write-Host "RUNNER=$env:RUNNER_NAME"
+          Write-Host "BRIDGE_ENDPOINT=$endpoint"
+          if ($null -ne $parsed) {
+            Write-Host "WORDPRESS_RESPONSE_RECEIVED=true"
+          }
