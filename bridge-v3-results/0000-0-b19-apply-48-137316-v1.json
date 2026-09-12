@@ -1,0 +1,70 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-12T05:15:33.1454783Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/0000-0-b19-apply-48-137316-v1.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "apply",
+                     "resource":  "product",
+                     "before":  {
+                                    "id":  137316,
+                                    "post_type":  "product",
+                                    "title":  "سم آكتارا پلاس 250گرمي",
+                                    "slug":  "%d8%b3%d9%85-%d8%a2%d9%83%d8%aa%d8%a7%d8%b1%d8%a7-%d9%be%d9%84%d8%a7%d8%b3-250%da%af%d8%b1%d9%85%d9%8a",
+                                    "status":  "draft",
+                                    "date_gmt":  "2023-12-28 05:58:01",
+                                    "modified_gmt":  "2026-07-18 19:41:52",
+                                    "url":  "https://keshavarz20.com/?post_type=product\u0026p=137316",
+                                    "excerpt":  "",
+                                    "featured_media":  139659,
+                                    "yoast_title":  "",
+                                    "yoast_metadesc":  "سم آكتارا پلاس 250گرمي کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+                                    "yoast_focuskw":  "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+                                    "content":  "\u003cdiv class=\"entry-summary column two-fifth\"\u003e\r\n\u003cdiv class=\"mcb-column-inner\"\u003e\r\n\u003cdiv class=\"woocommerce-product-details__short-description\"\u003e\r\n\r\n\u003ca href=\"https://keshavarz20.com/\"\u003e\u003cstrong\u003eآکتـارا\u003c/strong\u003e\u003c/a\u003e حشره کشی تماسی و گوارشی است که در گیاه به صورت سیستمیک آفات مکنده را به راحتی کنترل مینماید. آکتارا حاوی ۵۰ گرم در کیلوگرم تیامتوکسام است که به صورت گرانول قابل حل در آب فرموله شده است و با بهرهگیری از تکنولوژی پیت بدون ایجاد و پراکنش گرد در زمان خروج ماده سمی از بستهبندی اصلی، به سرعت در آب پخش و حل شده و آمادهی کاربری میشود. \u003ca href=\"https://keshavarz20.com/\"\u003eتیامتوکسام\u003c/a\u003e از خانوادهی نئونیکوتینوییدها است و با تاثیر بر سیستم عصبی حشره منجر به فلج سریع در حشره میگردد. دقایقی پس از تغذیهی آفت از میزبان تیمار شده با آکتارا، ً فلج شده و سرانجام حشره تمایل به تغذیه را از دست داده، کمیبعد پوره و حشره بالغ واهند مرد. فرموالسیون گرانول قابل حل در آب آکتارا به این آفت کش اجازه میدهد تا به خوبی در آب حل شده و خطرات برگ وزی و اثرات سوء مانند لکه و سوختگی بر میوههای تازه تشکیل شده نداشته باشد. ً جذب گیاه شده در تمام اندامهای گیاهی منتشر میگردد \u003ca href=\"https://keshavarz20.com/\"\u003eآکتارا\u003c/a\u003e پس از محلولپاشی سریعا و با ورود به سیستم آوند چوبی، به سایر اندامهای بالیی گیاه نیز منتقل و محافظت از گیاه را آغاز می نماید\u003ca href=\"https://keshavarz20.com/\"\u003e.\u003c/a\u003e\r\n\r\n\u003ca href=\"https://keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e با \u003ca href=\"https://keshavarz20.com/\"\u003eکشاورز20\u003c/a\u003e\r\n\r\n\u003c/div\u003e\r\n\u003cp class=\"price\"\u003e\u003c/p\u003e\r\n\r\n\u003c/div\u003e\r\n\u003c/div\u003e\u003cbr\u003eسم آكتارا پلاس 250گرمي\u003cbr\u003e\r\n\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e با \u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورز2\u003c/a\u003e0\r\n\r\n\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eبرچسب ها\u003c/a\u003e : #\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eفروشگاه ایران کشت\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع بذر\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع سم\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع کود\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eلوازم ابیاری\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع نهاده های کشاورزی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود تقویتی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود ریشه زا\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود مخصوص گلدهی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسم قارچ کش\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسم حشره کش\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eگرین هاس\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eایکس گرین\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسمینیس\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسینجنتا\u003c/a\u003e\r\nسم های کشاورزی\r\n                 \r\n                 \u003cbr\u003eکشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+                                    "category_ids":  [
+                                                         801,
+                                                         798
+                                                     ],
+                                    "tag_ids":  [
+                                                    555
+                                                ],
+                                    "sku":  "010016",
+                                    "regular_price":  "",
+                                    "sale_price":  "",
+                                    "stock_status":  "instock",
+                                    "manage_stock":  false,
+                                    "stock_quantity":  null
+                                },
+                     "after":  {
+                                   "id":  137316,
+                                   "post_type":  "product",
+                                   "title":  "سم آكتارا پلاس 250گرمي",
+                                   "slug":  "%d8%b3%d9%85-%d8%a2%d9%83%d8%aa%d8%a7%d8%b1%d8%a7-%d9%be%d9%84%d8%a7%d8%b3-250%da%af%d8%b1%d9%85%d9%8a",
+                                   "status":  "draft",
+                                   "date_gmt":  "2023-12-28 05:58:01",
+                                   "modified_gmt":  "2026-09-12 05:20:38",
+                                   "url":  "https://keshavarz20.com/?post_type=product\u0026p=137316",
+                                   "excerpt":  "\u003cdiv dir=\"rtl\"\u003e\u003cp\u003e\u003cstrong\u003eسم آکتارا پلاس ۲۵۰ گرمی\u003c/strong\u003e باید با برچسب رسمی همان بسته تطبیق داده شود. ماده مؤثره، غلظت و فرمولاسیون، شماره ثبت، کاربرد، دوز، کارنس و اختلاط را پیش از استفاده کنترل کنید.\u003c/p\u003e\u003c/div\u003e",
+                                   "featured_media":  139659,
+                                   "yoast_title":  "سم آکتارا پلاس ۲۵۰ گرمی | کشاورز بیست",
+                                   "yoast_metadesc":  "سم آکتارا پلاس ۲۵۰ گرمی؛ راهنمای بررسی برچسب، انتخاب و مصرف ایمن. دوز، کارنس و اختلاط فقط مطابق برچسب رسمی همان بسته.",
+                                   "yoast_focuskw":  "سم آکتارا پلاس ۲۵۰ گرمی",
+                                   "content":  "\u003cdiv dir=\"rtl\"\u003e\u003ch2\u003eراهنمای خرید و مصرف ایمن سم آکتارا پلاس ۲۵۰ گرمی\u003c/h2\u003e\u003cp\u003eمتن قدیمی صفحه حاوی مشخصات فنی و ادعاهایی بود که بدون تطبیق با بسته فعلی قابل اتکا نیست. نسخه جدید فقط بر کنترل برچسب رسمی همان فرآورده تکیه دارد.\u003c/p\u003e\u003ch3\u003eچک‌لیست پیش از خرید\u003c/h3\u003e\u003cul\u003e\u003cli\u003eنام تجاری و سازنده\u003c/li\u003e\u003cli\u003eماده مؤثره، غلظت و نوع فرمولاسیون\u003c/li\u003e\u003cli\u003eشماره ثبت و تاریخ مصرف\u003c/li\u003e\u003cli\u003eمحصول و آفت هدف مجاز\u003c/li\u003e\u003cli\u003eدوز، کارنس و محدودیت اختلاط\u003c/li\u003e\u003c/ul\u003e\u003ch3\u003eمصرف\u003c/h3\u003e\u003cp\u003eمقدار، زمان و تکرار مصرف را فقط از برچسب همین بسته بردارید. دستور نسخه یا برند مشابه جایگزین برچسب نیست.\u003c/p\u003e\u003ch3\u003eایمنی\u003c/h3\u003e\u003cp\u003eدر بسته اصلی و دور از غذا، کودکان، حیوانات و منابع آب نگهداری شود و تجهیزات حفاظت فردی و دفع بسته طبق برچسب رعایت گردد.\u003c/p\u003e\u003c/div\u003e",
+                                   "category_ids":  [
+                                                        801,
+                                                        798
+                                                    ],
+                                   "tag_ids":  [
+                                                   555
+                                               ],
+                                   "sku":  "010016",
+                                   "regular_price":  "",
+                                   "sale_price":  "",
+                                   "stock_status":  "instock",
+                                   "manage_stock":  false,
+                                   "stock_quantity":  null
+                               }
+                 }
+}
