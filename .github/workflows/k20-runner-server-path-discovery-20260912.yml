@@ -1,0 +1,94 @@
+name: Keshavarz20 Runner Server Path Discovery 20260912
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/k20-runner-server-path-discovery-20260912.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  discover:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Discover safe server access paths without exposing credentials
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $sshCmd = Get-Command ssh.exe -ErrorAction SilentlyContinue
+          $curlCmd = Get-Command curl.exe -ErrorAction SilentlyContinue
+          $profile = $env:USERPROFILE
+          $sshDir = if ($profile) { Join-Path $profile '.ssh' } else { $null }
+          $sshConfig = if ($sshDir) { Join-Path $sshDir 'config' } else { $null }
+
+          $hostAliases = @()
+          if ($sshConfig -and (Test-Path -LiteralPath $sshConfig)) {
+            $hostAliases = @(Get-Content -LiteralPath $sshConfig -ErrorAction SilentlyContinue |
+              Where-Object { $_ -match '^\s*Host\s+(.+)$' } |
+              ForEach-Object { ([regex]::Match($_, '^\s*Host\s+(.+)$')).Groups[1].Value.Trim() })
+          }
+
+          $keyPresence = [ordered]@{}
+          foreach ($n in @('id_ed25519','id_rsa','id_ecdsa')) {
+            $keyPresence[$n] = [bool]($sshDir -and (Test-Path -LiteralPath (Join-Path $sshDir $n)))
+          }
+
+          $ports = [ordered]@{}
+          foreach ($p in @(21,22,2222,443)) {
+            try {
+              $t = Test-NetConnection -ComputerName 'keshavarz20.com' -Port $p -InformationLevel Quiet -WarningAction SilentlyContinue
+              $ports["$p"] = [bool]$t
+            } catch {
+              $ports["$p"] = $false
+            }
+          }
+
+          $directAdminProbe = [ordered]@{ attempted = $false; status = $null; final_url = $null; error = $null }
+          if ($curlCmd -and $ports['2222']) {
+            $directAdminProbe.attempted = $true
+            try {
+              $fmt = '%{http_code}|%{url_effective}'
+              $raw = & curl.exe -k -sS -o NUL -w $fmt --max-time 15 'https://keshavarz20.com:2222/' 2>&1
+              $parts = ($raw -join '') -split '\|',2
+              if ($parts.Count -ge 1) { $directAdminProbe.status = $parts[0] }
+              if ($parts.Count -ge 2) { $directAdminProbe.final_url = $parts[1] }
+            } catch {
+              $directAdminProbe.error = $_.Exception.Message
+            }
+          }
+
+          $out = [ordered]@{
+            generated_at_utc = [DateTime]::UtcNow.ToString('o')
+            runner = $env:RUNNER_NAME
+            machine = $env:COMPUTERNAME
+            ssh_client_available = [bool]$sshCmd
+            curl_available = [bool]$curlCmd
+            ssh_config_present = [bool]($sshConfig -and (Test-Path -LiteralPath $sshConfig))
+            ssh_host_aliases = $hostAliases
+            common_private_key_files_present = $keyPresence
+            tcp_reachability = $ports
+            directadmin_https_2222_probe = $directAdminProbe
+            credentials_exposed = $false
+            notes = @(
+              'No credential values, key contents, passwords, tokens, or SSH config hostnames/users are emitted.',
+              'This probe only establishes whether a non-WPVibe route may already exist from the self-hosted Windows runner.'
+            )
+          }
+
+          New-Item -ItemType Directory -Force -Path evidence | Out-Null
+          $path = 'evidence/keshavarz20-runner-server-path-discovery-20260912.json'
+          $out | ConvertTo-Json -Depth 8 | Out-File -LiteralPath $path -Encoding utf8
+          Get-Content -LiteralPath $path
+      - name: Persist discovery evidence
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
+        run: |
+          $ErrorActionPreference = 'Stop'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add evidence/keshavarz20-runner-server-path-discovery-20260912.json
+          if (-not (git diff --cached --quiet)) {
+            git commit -m 'evidence: record runner server access discovery 20260912'
+            git push origin HEAD:main
+          }
