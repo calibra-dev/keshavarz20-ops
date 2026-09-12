@@ -51,9 +51,20 @@ jobs:
             } | Sort-Object -Unique
           )
 
+          if ($requests.Count -eq 0) {
+            Write-Host 'Push event did not expose changed request files; falling back to the triggering commit file list.'
+            $commitApi = "https://api.github.com/repos/$env:REPO/commits/$env:COMMIT_SHA"
+            $commit = Invoke-RestMethod -Method Get -Uri $commitApi -Headers $ghHeaders -TimeoutSec 60
+            $requests = @(
+              $commit.files | ForEach-Object { $_.filename } | Where-Object {
+                $_ -and $_.StartsWith('bridge-cloud-ops/') -and $_.EndsWith('.json')
+              } | Sort-Object -Unique
+            )
+          }
+
           Write-Host "Detected Bridge request files: $($requests.Count)"
           if ($requests.Count -eq 0) {
-            Write-Error 'No Bridge cloud request files found in this push.'
+            Write-Error 'No Bridge cloud request files found in this push or triggering commit.'
             exit 5
           }
 
