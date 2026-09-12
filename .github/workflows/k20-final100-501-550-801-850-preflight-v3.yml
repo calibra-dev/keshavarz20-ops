@@ -24,11 +24,87 @@ jobs:
           ref: ${{ github.sha }}
 
       - name: Provision Python 3.12
+        id: setup_python
+        continue-on-error: true
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
+      - name: Persist sanitized Python provisioning diagnostic
+        if: steps.setup_python.outcome == 'failure'
+        shell: powershell
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+          function Probe([string]$url) {
+            try {
+              $r = Invoke-WebRequest -Uri $url -Method Get -UseBasicParsing -TimeoutSec 30
+              return [ordered]@{ ok = $true; http = [int]$r.StatusCode }
+            } catch {
+              $code = 0
+              if ($_.Exception.Response) { try { $code = [int]$_.Exception.Response.StatusCode } catch {} }
+              return [ordered]@{ ok = $false; http = $code; error_type = $_.Exception.GetType().FullName }
+            }
+          }
+          function CommandPath([string]$name) {
+            try { return (Get-Command $name -ErrorAction Stop).Source } catch { return $null }
+          }
+          $toolCache = [string]$env:RUNNER_TOOL_CACHE
+          $toolCacheExists = (-not [string]::IsNullOrWhiteSpace($toolCache)) -and (Test-Path -LiteralPath $toolCache)
+          $toolCacheWritable = $false
+          if ($toolCacheExists) {
+            try {
+              $probePath = Join-Path $toolCache ('.k20-write-probe-' + [guid]::NewGuid().ToString('N'))
+              [IO.File]::WriteAllText($probePath,'ok',[Text.Encoding]::ASCII)
+              Remove-Item -LiteralPath $probePath -Force
+              $toolCacheWritable = $true
+            } catch {}
+          }
+          $pythonPath = CommandPath 'python.exe'
+          $pyPath = CommandPath 'py.exe'
+          $diag = [ordered]@{
+            ok = $false
+            stage = 'provision_python_3_12'
+            setup_python_outcome = '${{ steps.setup_python.outcome }}'
+            run_id = [string]$env:GITHUB_RUN_ID
+            runner_os = [string]$env:RUNNER_OS
+            runner_arch = [string]$env:RUNNER_ARCH
+            tool_cache_configured = -not [string]::IsNullOrWhiteSpace($toolCache)
+            tool_cache_exists = $toolCacheExists
+            tool_cache_writable = $toolCacheWritable
+            python_command_found = -not [string]::IsNullOrWhiteSpace($pythonPath)
+            python_is_windowsapps_alias = (-not [string]::IsNullOrWhiteSpace($pythonPath)) -and $pythonPath.Contains('\Microsoft\WindowsApps\')
+            py_launcher_found = -not [string]::IsNullOrWhiteSpace($pyPath)
+            proxy_configured = (-not [string]::IsNullOrWhiteSpace([string]$env:HTTPS_PROXY)) -or (-not [string]::IsNullOrWhiteSpace([string]$env:HTTP_PROXY))
+            python_versions_manifest = Probe 'https://raw.githubusercontent.com/actions/python-versions/main/versions-manifest.json'
+            github_api = Probe 'https://api.github.com/repos/actions/python-versions/releases/latest'
+            read_only = $true
+            writes_performed = 0
+            recorded_at_utc = [DateTime]::UtcNow.ToString('o')
+          }
+          $resultPath = "bridge-v3-results/final100-501-550-801-850/diagnostic-$env:GITHUB_RUN_ID.json"
+          $encoded = (($resultPath -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+          $api = "https://api.github.com/repos/$env:REPO/contents/$encoded"
+          $headers = @{ Authorization = "Bearer $env:GH_TOKEN"; Accept = 'application/vnd.github+json'; 'X-GitHub-Api-Version' = '2022-11-28'; 'User-Agent' = 'k20-final100-python-diagnostic' }
+          $existingSha = $null
+          try {
+            $existing = Invoke-RestMethod -Method Get -Uri "$($api)?ref=main" -Headers $headers -TimeoutSec 60
+            $existingSha = $existing.sha
+          } catch {
+            if (-not ($_.Exception.Response -and [int]$_.Exception.Response.StatusCode -eq 404)) { throw }
+          }
+          $json = $diag | ConvertTo-Json -Depth 20
+          $payload = [ordered]@{ message = "diag: persist Final100 Python provisioning failure $env:GITHUB_RUN_ID"; content = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($json)); branch = 'main' }
+          if ($existingSha) { $payload.sha = $existingSha }
+          Invoke-RestMethod -Method Put -Uri $api -Headers $headers -ContentType 'application/json' -Body ($payload | ConvertTo-Json -Depth 10) -TimeoutSec 60 | Out-Null
+          throw 'Python 3.12 provisioning failed; durable sanitized diagnostic persisted.'
+
       - name: Execute read-only Final100 preflight
+        if: steps.setup_python.outcome == 'success'
         shell: powershell
         env:
           WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
@@ -41,6 +117,7 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw "Preflight Python failed with exit code $LASTEXITCODE" }
 
       - name: Verify zero-write gates
+        if: steps.setup_python.outcome == 'success'
         shell: powershell
         env:
           GITHUB_RUN_ID: ${{ github.run_id }}
@@ -58,7 +135,7 @@ jobs:
           Write-Host "PREFLIGHT_OK planned_change_count=$($d.planned_change_count)"
 
       - name: Commit durable preflight evidence
-        if: always()
+        if: always() && steps.setup_python.outcome == 'success'
         shell: powershell
         run: |
           $ErrorActionPreference = 'Stop'
