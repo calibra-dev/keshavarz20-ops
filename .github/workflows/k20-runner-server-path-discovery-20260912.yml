@@ -45,17 +45,30 @@ jobs:
             }
           }
 
-          $directAdminProbe = [ordered]@{ attempted = $false; status = $null; final_url = $null; error = $null }
+          $directAdminHttps = [ordered]@{ attempted = $false; status = $null; final_url = $null; error = $null }
+          $directAdminHttp = [ordered]@{ attempted = $false; status = $null; final_url = $null; error = $null }
           if ($curlCmd -and $ports['2222']) {
-            $directAdminProbe.attempted = $true
-            try {
-              $fmt = '%{http_code}|%{url_effective}'
-              $raw = & curl.exe -k -sS -o NUL -w $fmt --max-time 15 'https://keshavarz20.com:2222/' 2>&1
-              $parts = ($raw -join '') -split '\|',2
-              if ($parts.Count -ge 1) { $directAdminProbe.status = $parts[0] }
-              if ($parts.Count -ge 2) { $directAdminProbe.final_url = $parts[1] }
-            } catch {
-              $directAdminProbe.error = $_.Exception.Message
+            foreach ($probe in @(
+              @{ Name='https'; Url='https://keshavarz20.com:2222/' },
+              @{ Name='http'; Url='http://keshavarz20.com:2222/' }
+            )) {
+              $target = if ($probe.Name -eq 'https') { $directAdminHttps } else { $directAdminHttp }
+              $target.attempted = $true
+              try {
+                $fmt = '%{http_code}|%{url_effective}'
+                $raw = & curl.exe --noproxy '*' -k -sS -o NUL -w $fmt --max-time 15 $probe.Url 2>&1
+                $exit = $LASTEXITCODE
+                $joined = ($raw -join '')
+                if ($exit -eq 0) {
+                  $parts = $joined -split '\|',2
+                  if ($parts.Count -ge 1) { $target.status = $parts[0] }
+                  if ($parts.Count -ge 2) { $target.final_url = $parts[1] }
+                } else {
+                  $target.error = $joined
+                }
+              } catch {
+                $target.error = $_.Exception.Message
+              }
             }
           }
 
@@ -69,10 +82,12 @@ jobs:
             ssh_host_aliases = $hostAliases
             common_private_key_files_present = $keyPresence
             tcp_reachability = $ports
-            directadmin_https_2222_probe = $directAdminProbe
+            directadmin_https_2222_probe = $directAdminHttps
+            directadmin_http_2222_probe = $directAdminHttp
             credentials_exposed = $false
             notes = @(
               'No credential values, key contents, passwords, tokens, or SSH config hostnames/users are emitted.',
+              'curl probes bypass the local runner proxy only for the public DirectAdmin endpoint test.',
               'This probe only establishes whether a non-WPVibe route may already exist from the self-hosted Windows runner.'
             )
           }
