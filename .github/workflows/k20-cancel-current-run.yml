@@ -10,6 +10,10 @@ permissions:
   actions: write
   contents: read
 
+concurrency:
+  group: keshavarz20-batch03-runner-bridge-final
+  cancel-in-progress: true
+
 jobs:
   cancel-current:
     runs-on: ubuntu-latest
