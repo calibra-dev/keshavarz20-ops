@@ -1,12 +1,11 @@
 {
-  "mode": "list",
-  "resource": "product",
-  "query": {
-    "status": "any",
-    "per_page": 1,
-    "page": 1
-  },
-  "changes": {},
-  "confirm": false
+    "mode": "list",
+    "resource": "product",
+    "query": {
+        "status": "any",
+        "per_page": 1,
+        "page": 1
+    },
+    "changes": {},
+    "confirm": false
 }
-
