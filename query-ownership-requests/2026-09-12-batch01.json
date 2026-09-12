@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "site": "https://keshavarz20.com",
+  "date": "2026-09-12",
+  "batch": "Batch01",
+  "read_only": true,
+  "purpose": "Resolve stable WordPress product/category evidence for new Search Console cannibalization candidates without any site write.",
+  "do_not_recheck": [
+    "شیر توپی پلیمری",
+    "لوله نخدار",
+    "نوار تیپ",
+    "آبیاری قطره‌ای same-name tag",
+    "لوله پلی‌اتیلن 90mm/16atm missing-product gap",
+    "global product-tag noindex"
+  ],
+  "candidates": [
+    {
+      "id": "QO-01",
+      "query_cluster": ["قیمت کمربند پلی اتیلن 63", "کمربند پلی اتیلن 63"],
+      "intent": "commercial-size-family",
+      "expected_owner_type": "category-or-family-landing",
+      "decision_before_bridge": "TBD_AFTER_BRIDGE",
+      "match_terms": ["کمربند", "63"],
+      "candidate_urls": [
+        "https://keshavarz20.com/product/%DA%A9%D9%85%D8%B1%D8%A8%D9%86%D8%AF-%D8%A7%D9%86%D8%B4%D8%B9%D8%A7%D8%A8-%D9%BE%D9%84%DB%8C-%D8%A7%D8%AA%DB%8C%D9%84%D9%86-63-x-63-2/",
+        "https://keshavarz20.com/product/%DA%A9%D9%85%D8%B1%D8%A8%D9%86%D8%AF-%D8%A7%D9%86%D8%B4%D8%B9%D8%A7%D8%A8-%D9%BE%D9%84%DB%8C-%D8%A7%D8%AA%DB%8C%D9%84%D9%86-20-x-63-%D8%A2%D8%A8%D9%84%D9%88%D9%84%D9%87/",
+        "https://keshavarz20.com/product-tag/%D9%82%DB%8C%D9%85%D8%AA-%DA%A9%D9%85%D8%B1%D8%A8%D9%86%D8%AF-%D9%BE%D9%84%DB%8C-%D8%A7%D8%AA%DB%8C%D9%84%D9%86-63/"
+      ],
+      "gsc_90d": [
+        {"page_type":"product","impressions":46,"clicks":1,"position":9.3261},
+        {"page_type":"product","impressions":24,"clicks":0,"position":10.0},
+        {"page_type":"legacy_noindex_tag","impressions":9,"clicks":0,"position":10.0}
+      ],
+      "bridge_goal": "Resolve both product IDs, current category memberships, family category term, Yoast fields and status. Do not choose an exact SKU as owner until outlet-size ambiguity is resolved."
+    },
+    {
+      "id": "QO-02",
+      "query_cluster": ["قیمت محصولات سبز گل"],
+      "intent": "commercial-brand-or-family",
+      "expected_owner_type": "review-entity-first",
+      "decision_before_bridge": "ENTITY_MISMATCH_REVIEW",
+      "match_terms": ["سبز گل", "ایکس گرین", "XGreen"],
+      "candidate_urls": [
+        "https://keshavarz20.com/product-category/%D9%86%D9%87%D8%A7%D8%AF%D9%87-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/%D9%83%D9%88%D8%AF%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/%D8%A7%DB%8C%DA%A9%D8%B3-%DA%AF%D8%B1%DB%8C%D9%86-xgreen/",
+        "https://keshavarz20.com/product/%D8%B3%DB%8C%D9%84%DB%8C%DA%A9%D8%A7%D8%AA-%DB%B7%DB%B0-%D8%A7%DB%8C%DA%A9%D8%B3-%DA%AF%D8%B1%DB%8C%D9%86/"
+      ],
+      "gsc_90d": [
+        {"page_type":"category","impressions":41,"clicks":4,"position":7.0732},
+        {"page_type":"product","impressions":15,"clicks":0,"position":3.7333}
+      ],
+      "bridge_goal": "Verify actual category name/term ID and product taxonomy/brand relationship. Do not rewrite entities or brand names unless WordPress/source evidence proves the relationship."
+    },
+    {
+      "id": "QO-03",
+      "query_cluster": ["شیر پروانه ای پلیمری", "قیمت شیر پروانه ای پلیمری"],
+      "intent": "generic-commercial-family",
+      "expected_owner_type": "product_category",
+      "decision_before_bridge": "CANNIBALIZATION_CANDIDATE",
+      "match_terms": ["شیر", "پروانه", "پلیمری"],
+      "candidate_urls": [
+        "https://keshavarz20.com/product-category/agricultural-equipment-supplies/polyethylene-fittings/compression-polyethylene-fittings/polyethylene-valves/polymeric-butterfly-valve/",
+        "https://keshavarz20.com/product/%D8%B4%DB%8C%D8%B1-%D9%BE%D8%B1%D9%88%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D9%BE%D9%84%DB%8C%D9%85%D8%B1%DB%8C-%D8%A8%D8%A7-%D8%AF%D8%B3%D8%AA%D9%87-%D9%81%D9%84%D8%B2%DB%8C-%D9%88%DB%8C%D8%B3%D9%BE-2/",
+        "https://keshavarz20.com/product/%D8%B4%DB%8C%D8%B1-%D9%BE%D8%B1%D9%88%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D9%BE%D9%84%DB%8C%D9%85%D8%B1%DB%8C-%D8%A8%D8%A7-%D8%AF%D8%B3%D8%AA%D9%87-%D9%81%D9%84%D8%B2%DB%8C-%D9%88%DB%8C%D8%B3%D9%BE-3/"
+      ],
+      "gsc_90d": [
+        {"page_type":"category","query":"شیر پروانه ای پلیمری","impressions":1,"clicks":0,"position":50.0},
+        {"page_type":"product","query":"شیر پروانه ای پلیمری","impressions":35,"clicks":0,"position":9.0286},
+        {"page_type":"product","query":"قیمت شیر پروانه ای پلیمری","impressions":46,"clicks":0,"position":8.3696},
+        {"page_type":"second_product","query":"شیر پروانه ای پلیمری","impressions":6,"clicks":0,"position":30.6667},
+        {"page_type":"second_product","query":"قیمت شیر پروانه ای پلیمری","impressions":3,"clicks":0,"position":14.0}
+      ],
+      "bridge_goal": "Resolve exact product IDs and current family category term. Inspect category and products before any owner-strengthening action."
+    }
+  ]
+}
