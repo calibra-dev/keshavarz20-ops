@@ -4,14 +4,11 @@
   "read_only": true,
   "writes_performed": 0,
   "run_id": "34679558406",
-  "generated_at_utc": "2026-09-12T06:55:10.592019+00:00",
+  "generated_at_utc": "2026-09-12T09:46:21.247656+00:00",
   "scope": {
     "501-550": {
       "page": 11,
       "ids": [
-        140222,
-        140223,
-        140224,
         140225,
         140226,
         140227,
@@ -58,16 +55,16 @@
         135529,
         135581,
         135583,
-        135585
+        135585,
+        135587,
+        135589,
+        135591
       ],
       "count": 50
     },
     "801-850": {
       "page": 17,
       "ids": [
-        136804,
-        136802,
-        136799,
         136797,
         136795,
         136792,
@@ -114,7 +111,10 @@
         136692,
         136690,
         136688,
-        136686
+        136686,
+        136684,
+        136682,
+        136679
       ],
       "count": 50
     }
@@ -156,7 +156,7 @@
       "news_cat",
       "product_brand"
     ],
-    "time_gmt": "2026-09-12 07:00:19",
+    "time_gmt": "2026-09-12 09:51:29",
     "destructive_delete": false,
     "user_management": false,
     "plugin_management": false,
@@ -192,171 +192,15 @@
   },
   "blocked_prewrite_count": 0,
   "blocked_ids": [],
-  "planned_change_count": 39,
+  "planned_change_count": 3,
   "planned_change_ids": [
-    136776,
-    136773,
-    136771,
-    136769,
-    136765,
-    136763,
-    136758,
-    136754,
-    136752,
-    136750,
-    136748,
-    136745,
-    137337,
-    137334,
-    137332,
-    136743,
-    136741,
-    136739,
-    136735,
-    136733,
-    136731,
-    136725,
-    136724,
-    136721,
-    136719,
-    136715,
-    136711,
-    136709,
-    136706,
-    136704,
-    136702,
-    136700,
-    136698,
-    136696,
-    136694,
-    136692,
-    136690,
-    136688,
-    136686
+    136684,
+    136682,
+    136679
   ],
-  "planned_focus_change_count": 39,
+  "planned_focus_change_count": 3,
   "planned_category_change_count": 0,
   "plan_entries": [
-    {
-      "id": 140222,
-      "title": "کود مایع روی ( ترینوکس روی ) بنیز",
-      "status": "publish",
-      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%b1%d9%88%db%8c-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%b1%d9%88%db%8c-%d8%a8%d9%86%db%8c%d8%b2/",
-      "current_focuskw": "کود مایع روی ( ترینوکس روی ) بنیز",
-      "desired_focuskw": "کود مایع روی ( ترینوکس روی ) بنیز",
-      "current_category_ids": [
-        798,
-        802
-      ],
-      "desired_category_ids": [
-        798,
-        802
-      ],
-      "tag_ids_preserved": [],
-      "changes": {},
-      "reasons": [],
-      "blocked": [],
-      "protected_before": {
-        "id": 140222,
-        "title": "کود مایع روی ( ترینوکس روی ) بنیز",
-        "slug": "%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%b1%d9%88%db%8c-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%b1%d9%88%db%8c-%d8%a8%d9%86%db%8c%d8%b2",
-        "status": "publish",
-        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d8%b1%d9%88%db%8c-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d8%b1%d9%88%db%8c-%d8%a8%d9%86%db%8c%d8%b2/",
-        "featured_media": 140245,
-        "sku": "",
-        "regular_price": "",
-        "sale_price": "",
-        "stock_status": "instock",
-        "manage_stock": false,
-        "stock_quantity": null
-      },
-      "evidence": [
-        "live_product_title",
-        "live_product_taxonomy",
-        "locked_live_batch_snapshot"
-      ],
-      "wave": "501-550"
-    },
-    {
-      "id": 140223,
-      "title": "کود مایع گوگرد ( ترینوکس گوگرد ) بنیز",
-      "status": "publish",
-      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%da%af%d9%88%da%af%d8%b1%d8%af-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%da%af%d9%88%da%af%d8%b1%d8%af-%d8%a8%d9%86%db%8c%d8%b2/",
-      "current_focuskw": "کود مایع گوگرد ( ترینوکس گوگرد ) بنیز",
-      "desired_focuskw": "کود مایع گوگرد ( ترینوکس گوگرد ) بنیز",
-      "current_category_ids": [
-        798,
-        802
-      ],
-      "desired_category_ids": [
-        798,
-        802
-      ],
-      "tag_ids_preserved": [],
-      "changes": {},
-      "reasons": [],
-      "blocked": [],
-      "protected_before": {
-        "id": 140223,
-        "title": "کود مایع گوگرد ( ترینوکس گوگرد ) بنیز",
-        "slug": "%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%da%af%d9%88%da%af%d8%b1%d8%af-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%da%af%d9%88%da%af%d8%b1%d8%af-%d8%a8%d9%86%db%8c%d8%b2",
-        "status": "publish",
-        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%da%af%d9%88%da%af%d8%b1%d8%af-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%da%af%d9%88%da%af%d8%b1%d8%af-%d8%a8%d9%86%db%8c%d8%b2/",
-        "featured_media": 140243,
-        "sku": "",
-        "regular_price": "",
-        "sale_price": "",
-        "stock_status": "instock",
-        "manage_stock": false,
-        "stock_quantity": null
-      },
-      "evidence": [
-        "live_product_title",
-        "live_product_taxonomy",
-        "locked_live_batch_snapshot"
-      ],
-      "wave": "501-550"
-    },
-    {
-      "id": 140224,
-      "title": "کود مایع مس ( ترینوکس مس ) بنیز",
-      "status": "publish",
-      "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%85%d8%b3-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d9%85%d8%b3-%d8%a8%d9%86%db%8c%d8%b2/",
-      "current_focuskw": "کود مایع مس ( ترینوکس مس ) بنیز",
-      "desired_focuskw": "کود مایع مس ( ترینوکس مس ) بنیز",
-      "current_category_ids": [
-        798,
-        802
-      ],
-      "desired_category_ids": [
-        798,
-        802
-      ],
-      "tag_ids_preserved": [],
-      "changes": {},
-      "reasons": [],
-      "blocked": [],
-      "protected_before": {
-        "id": 140224,
-        "title": "کود مایع مس ( ترینوکس مس ) بنیز",
-        "slug": "%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%85%d8%b3-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d9%85%d8%b3-%d8%a8%d9%86%db%8c%d8%b2",
-        "status": "publish",
-        "url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%85%d8%a7%db%8c%d8%b9-%d9%85%d8%b3-%d8%aa%d8%b1%db%8c%d9%86%d9%88%da%a9%d8%b3-%d9%85%d8%b3-%d8%a8%d9%86%db%8c%d8%b2/",
-        "featured_media": 140241,
-        "sku": "",
-        "regular_price": "",
-        "sale_price": "",
-        "stock_status": "instock",
-        "manage_stock": false,
-        "stock_quantity": null
-      },
-      "evidence": [
-        "live_product_title",
-        "live_product_taxonomy",
-        "locked_live_batch_snapshot"
-      ],
-      "wave": "501-550"
-    },
     {
       "id": 140225,
       "title": "کود مایع منگنز ( ترینوکس منگنز ) بنیز",
@@ -2466,130 +2310,148 @@
       "wave": "501-550"
     },
     {
-      "id": 136804,
-      "title": "کود تریکوران پی بیورن 1کیلویی",
-      "status": "draft",
-      "url": "https://keshavarz20.com/?post_type=product&p=136804",
-      "current_focuskw": "کود تریکوران پی بیورن 1کیلویی",
-      "desired_focuskw": "کود تریکوران پی بیورن 1کیلویی",
+      "id": 135587,
+      "title": "سه راه مساوی آبلوله 50 میلیمتر پلی اتیلن (1.1/2 اینچ)",
+      "status": "publish",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-50-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "current_focuskw": "سه راه مساوی آبلوله 50 میلیمتر پلی اتیلن (1.1/2 اینچ)",
+      "desired_focuskw": "سه راه مساوی آبلوله 50 میلیمتر پلی اتیلن (1.1/2 اینچ)",
       "current_category_ids": [
-        798,
-        802
+        724,
+        749,
+        776,
+        789,
+        790,
+        791
       ],
       "desired_category_ids": [
-        798,
-        802
+        724,
+        749,
+        776,
+        789,
+        790,
+        791
       ],
-      "tag_ids_preserved": [
-        557
-      ],
+      "tag_ids_preserved": [],
       "changes": {},
       "reasons": [],
       "blocked": [],
       "protected_before": {
-        "id": 136804,
-        "title": "كود تريكوران پي بيورن 1كيلويي",
-        "slug": "%d9%83%d9%88%d8%af-%d8%aa%d8%b1%d9%8a%d9%83%d9%88%d8%b1%d8%a7%d9%86-%d9%be%d9%8a-%d8%a8%d9%8a%d9%88%d8%b1%d9%86-1%d9%83%d9%8a%d9%84%d9%88%d9%8a%d9%8a",
-        "status": "draft",
-        "url": "https://keshavarz20.com/?post_type=product&p=136804",
-        "featured_media": 139529,
-        "sku": "020055",
-        "regular_price": "",
+        "id": 135587,
+        "title": "سه راه مساوی آبلوله 50 میلیمتر پلی اتیلن (1.1/2 اینچ)",
+        "slug": "%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-50-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86",
+        "status": "publish",
+        "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-50-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+        "featured_media": 141308,
+        "sku": "110010023",
+        "regular_price": "985000",
         "sale_price": "",
         "stock_status": "instock",
-        "manage_stock": false,
-        "stock_quantity": null
+        "manage_stock": true,
+        "stock_quantity": 34
       },
       "evidence": [
         "live_product_title",
         "live_product_taxonomy",
         "locked_live_batch_snapshot"
       ],
-      "wave": "801-850"
+      "wave": "501-550"
     },
     {
-      "id": 136802,
-      "title": "کود تراست کمپلکس ردسا ۱ لیتری",
-      "status": "draft",
-      "url": "https://keshavarz20.com/?post_type=product&p=136802",
-      "current_focuskw": "کود تراست کمپلکس ردسا ۱ لیتری",
-      "desired_focuskw": "کود تراست کمپلکس ردسا ۱ لیتری",
+      "id": 135589,
+      "title": "سه راه مساوی آبلوله 75 میلیمتر پلی اتیلن (2.1/2 اینچ)",
+      "status": "publish",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "current_focuskw": "سه راه مساوی آبلوله 75 میلیمتر پلی اتیلن (2.1/2 اینچ)",
+      "desired_focuskw": "سه راه مساوی آبلوله 75 میلیمتر پلی اتیلن (2.1/2 اینچ)",
       "current_category_ids": [
-        798,
-        802
+        724,
+        749,
+        776,
+        789,
+        790,
+        791
       ],
       "desired_category_ids": [
-        798,
-        802
+        724,
+        749,
+        776,
+        789,
+        790,
+        791
       ],
-      "tag_ids_preserved": [
-        557
-      ],
+      "tag_ids_preserved": [],
       "changes": {},
       "reasons": [],
       "blocked": [],
       "protected_before": {
-        "id": 136802,
-        "title": "کود تراست کمپلکس ردسا ۱ لیتری",
-        "slug": "%d9%83%d9%88%d8%af-%d8%aa%d8%b1%d8%a7%d8%b3%d8%aa-%d9%83%d9%85%d9%be%d9%84%d9%83%d8%b3-%d8%b1%d8%af%d8%b3%d8%a7-1%d9%84%d9%8a%d8%aa%d8%b1%d9%8a",
-        "status": "draft",
-        "url": "https://keshavarz20.com/?post_type=product&p=136802",
-        "featured_media": 139905,
-        "sku": "020054",
-        "regular_price": "",
+        "id": 135589,
+        "title": "سه راه مساوی آبلوله 75 میلیمتر پلی اتیلن (2.1/2 اینچ)",
+        "slug": "%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86",
+        "status": "publish",
+        "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+        "featured_media": 141309,
+        "sku": "110010025",
+        "regular_price": "2460000",
         "sale_price": "",
         "stock_status": "instock",
-        "manage_stock": false,
-        "stock_quantity": null
+        "manage_stock": true,
+        "stock_quantity": 3
       },
       "evidence": [
         "live_product_title",
         "live_product_taxonomy",
         "locked_live_batch_snapshot"
       ],
-      "wave": "801-850"
+      "wave": "501-550"
     },
     {
-      "id": 136799,
-      "title": "کود تراست تریپل ردسا 1لیتری",
-      "status": "draft",
-      "url": "https://keshavarz20.com/?post_type=product&p=136799",
-      "current_focuskw": "کود تراست تریپل ردسا 1لیتری",
-      "desired_focuskw": "کود تراست تریپل ردسا 1لیتری",
+      "id": 135591,
+      "title": "سه راه مساوی آبلوله 90 میلیمتر پلی اتیلن (3 اینچ)",
+      "status": "publish",
+      "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+      "current_focuskw": "سه راه مساوی آبلوله 90 میلیمتر پلی اتیلن (3 اینچ)",
+      "desired_focuskw": "سه راه مساوی آبلوله 90 میلیمتر پلی اتیلن (3 اینچ)",
       "current_category_ids": [
-        798,
-        802
+        724,
+        749,
+        776,
+        789,
+        790,
+        791
       ],
       "desired_category_ids": [
-        798,
-        802
+        724,
+        749,
+        776,
+        789,
+        790,
+        791
       ],
-      "tag_ids_preserved": [
-        557
-      ],
+      "tag_ids_preserved": [],
       "changes": {},
       "reasons": [],
       "blocked": [],
       "protected_before": {
-        "id": 136799,
-        "title": "كود تراست تريپل ردسا 1ليتري",
-        "slug": "%d9%83%d9%88%d8%af-%d8%aa%d8%b1%d8%a7%d8%b3%d8%aa-%d8%aa%d8%b1%d9%8a%d9%be%d9%84-%d8%b1%d8%af%d8%b3%d8%a7-1%d9%84%d9%8a%d8%aa%d8%b1%d9%8a",
-        "status": "draft",
-        "url": "https://keshavarz20.com/?post_type=product&p=136799",
-        "featured_media": 139530,
-        "sku": "020052",
-        "regular_price": "",
+        "id": 135591,
+        "title": "سه راه مساوی آبلوله 90 میلیمتر پلی اتیلن (3 اینچ)",
+        "slug": "%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86",
+        "status": "publish",
+        "url": "https://keshavarz20.com/product/%d8%b3%d9%87-%d8%b1%d8%a7%d9%87-%d9%85%d8%b3%d8%a7%d9%88%db%8c-%d8%a2%d8%a8%d9%84%d9%88%d9%84%d9%87-90-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1-%d9%be%d9%84%db%8c-%d8%a7%d8%aa%db%8c%d9%84%d9%86/",
+        "featured_media": 141311,
+        "sku": "110010026",
+        "regular_price": "3680000",
         "sale_price": "",
         "stock_status": "instock",
-        "manage_stock": false,
-        "stock_quantity": null
+        "manage_stock": true,
+        "stock_quantity": 11
       },
       "evidence": [
         "live_product_title",
         "live_product_taxonomy",
         "locked_live_batch_snapshot"
       ],
-      "wave": "801-850"
+      "wave": "501-550"
     },
     {
       "id": 136797,
@@ -2932,7 +2794,7 @@
       "title": "کود آمینواسید بوتانیکا ردسا 1کیلویی",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136776",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+      "current_focuskw": "کود آمینواسید بوتانیکا ردسا 1کیلویی",
       "desired_focuskw": "کود آمینواسید بوتانیکا ردسا 1کیلویی",
       "current_category_ids": [
         798,
@@ -2945,12 +2807,8 @@
       "tag_ids_preserved": [
         557
       ],
-      "changes": {
-        "yoast_focuskw": "کود آمینواسید بوتانیکا ردسا 1کیلویی"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136776,
@@ -2978,7 +2836,7 @@
       "title": "کود ارت 23 سیفو 1لیتری",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136773",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+      "current_focuskw": "کود ارت 23 سیفو 1لیتری",
       "desired_focuskw": "کود ارت 23 سیفو 1لیتری",
       "current_category_ids": [
         798,
@@ -2991,12 +2849,8 @@
       "tag_ids_preserved": [
         557
       ],
-      "changes": {
-        "yoast_focuskw": "کود ارت 23 سیفو 1لیتری"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136773,
@@ -3024,7 +2878,7 @@
       "title": "کود اکوکوئل روی فروغ دشت 1کیلویی",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136771",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+      "current_focuskw": "کود اکوکوئل روی فروغ دشت 1کیلویی",
       "desired_focuskw": "کود اکوکوئل روی فروغ دشت 1کیلویی",
       "current_category_ids": [
         798,
@@ -3037,12 +2891,8 @@
       "tag_ids_preserved": [
         557
       ],
-      "changes": {
-        "yoast_focuskw": "کود اکوکوئل روی فروغ دشت 1کیلویی"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136771,
@@ -3070,7 +2920,7 @@
       "title": "کود اکورمون فروغ دشت 0/5لیتری",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136769",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+      "current_focuskw": "کود اکورمون فروغ دشت 0/5لیتری",
       "desired_focuskw": "کود اکورمون فروغ دشت 0/5لیتری",
       "current_category_ids": [
         798,
@@ -3083,12 +2933,8 @@
       "tag_ids_preserved": [
         557
       ],
-      "changes": {
-        "yoast_focuskw": "کود اکورمون فروغ دشت 0/5لیتری"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136769,
@@ -3116,7 +2962,7 @@
       "title": "کود اوره فیت بارفشان 1لیتری",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136765",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+      "current_focuskw": "کود اوره فیت بارفشان 1لیتری",
       "desired_focuskw": "کود اوره فیت بارفشان 1لیتری",
       "current_category_ids": [
         798,
@@ -3129,12 +2975,8 @@
       "tag_ids_preserved": [
         557
       ],
-      "changes": {
-        "yoast_focuskw": "کود اوره فیت بارفشان 1لیتری"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136765,
@@ -3162,7 +3004,7 @@
       "title": "کود انرژیل A100 سیفو 1لیتری",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136763",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+      "current_focuskw": "کود انرژیل A100 سیفو 1لیتری",
       "desired_focuskw": "کود انرژیل A100 سیفو 1لیتری",
       "current_category_ids": [
         798,
@@ -3175,12 +3017,8 @@
       "tag_ids_preserved": [
         557
       ],
-      "changes": {
-        "yoast_focuskw": "کود انرژیل A100 سیفو 1لیتری"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136763,
@@ -3208,7 +3046,7 @@
       "title": "کود ارگانومیت 5لیتری",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136758",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+      "current_focuskw": "کود ارگانومیت 5لیتری",
       "desired_focuskw": "کود ارگانومیت 5لیتری",
       "current_category_ids": [
         798,
@@ -3221,12 +3059,8 @@
       "tag_ids_preserved": [
         557
       ],
-      "changes": {
-        "yoast_focuskw": "کود ارگانومیت 5لیتری"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136758,
@@ -3254,7 +3088,7 @@
       "title": "کود ارگاسنس اسپانیا 5لیتری",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136754",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+      "current_focuskw": "کود ارگاسنس اسپانیا 5لیتری",
       "desired_focuskw": "کود ارگاسنس اسپانیا 5لیتری",
       "current_category_ids": [
         798,
@@ -3267,12 +3101,8 @@
       "tag_ids_preserved": [
         557
       ],
-      "changes": {
-        "yoast_focuskw": "کود ارگاسنس اسپانیا 5لیتری"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136754,
@@ -3300,7 +3130,7 @@
       "title": "کود آهن مستر فروغ دشت 1کیلویی",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136752",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+      "current_focuskw": "کود آهن مستر فروغ دشت 1کیلویی",
       "desired_focuskw": "کود آهن مستر فروغ دشت 1کیلویی",
       "current_category_ids": [
         798,
@@ -3313,12 +3143,8 @@
       "tag_ids_preserved": [
         557
       ],
-      "changes": {
-        "yoast_focuskw": "کود آهن مستر فروغ دشت 1کیلویی"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136752,
@@ -3346,7 +3172,7 @@
       "title": "کود آهن گلدن فر فروغ دشت 1کیلویی",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136750",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+      "current_focuskw": "کود آهن گلدن فر فروغ دشت 1کیلویی",
       "desired_focuskw": "کود آهن گلدن فر فروغ دشت 1کیلویی",
       "current_category_ids": [
         798,
@@ -3359,12 +3185,8 @@
       "tag_ids_preserved": [
         557
       ],
-      "changes": {
-        "yoast_focuskw": "کود آهن گلدن فر فروغ دشت 1کیلویی"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136750,
@@ -3392,7 +3214,7 @@
       "title": "کود آهن گرومور آمریکا 1کیلویی",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136748",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+      "current_focuskw": "کود آهن گرومور آمریکا 1کیلویی",
       "desired_focuskw": "کود آهن گرومور آمریکا 1کیلویی",
       "current_category_ids": [
         798,
@@ -3405,12 +3227,8 @@
       "tag_ids_preserved": [
         557
       ],
-      "changes": {
-        "yoast_focuskw": "کود آهن گرومور آمریکا 1کیلویی"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136748,
@@ -3438,7 +3256,7 @@
       "title": "کود آهن آیرون کارب بارفشان 1کیلویی",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136745",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+      "current_focuskw": "کود آهن آیرون کارب بارفشان 1کیلویی",
       "desired_focuskw": "کود آهن آیرون کارب بارفشان 1کیلویی",
       "current_category_ids": [
         798,
@@ -3451,12 +3269,8 @@
       "tag_ids_preserved": [
         557
       ],
-      "changes": {
-        "yoast_focuskw": "کود آهن آیرون کارب بارفشان 1کیلویی"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136745,
@@ -3484,7 +3298,7 @@
       "title": "کود آهن اینوست ردسا 1کیلویی",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=137337",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+      "current_focuskw": "کود آهن اینوست ردسا 1کیلویی",
       "desired_focuskw": "کود آهن اینوست ردسا 1کیلویی",
       "current_category_ids": [
         798,
@@ -3497,12 +3311,8 @@
       "tag_ids_preserved": [
         557
       ],
-      "changes": {
-        "yoast_focuskw": "کود آهن اینوست ردسا 1کیلویی"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 137337,
@@ -3530,7 +3340,7 @@
       "title": "کود آلکورنین ردسا 1لیتری",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=137334",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+      "current_focuskw": "کود آلکورنین ردسا 1لیتری",
       "desired_focuskw": "کود آلکورنین ردسا 1لیتری",
       "current_category_ids": [
         798,
@@ -3543,12 +3353,8 @@
       "tag_ids_preserved": [
         557
       ],
-      "changes": {
-        "yoast_focuskw": "کود آلکورنین ردسا 1لیتری"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 137334,
@@ -3576,7 +3382,7 @@
       "title": "کود آهن مایع آلمندو 60سی سی",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=137332",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،کود کشاورزی",
+      "current_focuskw": "کود آهن مایع آلمندو 60سی سی",
       "desired_focuskw": "کود آهن مایع آلمندو 60سی سی",
       "current_category_ids": [
         798,
@@ -3589,12 +3395,8 @@
       "tag_ids_preserved": [
         557
       ],
-      "changes": {
-        "yoast_focuskw": "کود آهن مایع آلمندو 60سی سی"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 137332,
@@ -3622,7 +3424,7 @@
       "title": "سم مانکوزب کیمیا گوهر",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136743",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "سم مانکوزب کیمیا گوهر",
       "desired_focuskw": "سم مانکوزب کیمیا گوهر",
       "current_category_ids": [
         798,
@@ -3635,12 +3437,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "سم مانکوزب کیمیا گوهر"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136743,
@@ -3668,7 +3466,7 @@
       "title": "گلایفوزیت شیمی کشاورز",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136741",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "گلایفوزیت شیمی کشاورز",
       "desired_focuskw": "گلایفوزیت شیمی کشاورز",
       "current_category_ids": [
         798,
@@ -3681,12 +3479,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "گلایفوزیت شیمی کشاورز"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136741,
@@ -3714,7 +3508,7 @@
       "title": "سم لیسک حلزون سمیران",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136739",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "سم لیسک حلزون سمیران",
       "desired_focuskw": "سم لیسک حلزون سمیران",
       "current_category_ids": [
         798,
@@ -3727,12 +3521,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "سم لیسک حلزون سمیران"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136739,
@@ -3760,7 +3550,7 @@
       "title": "سم اکوشن پرو 200گرمی رهپاک",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136735",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "سم اکوشن پرو 200گرمی رهپاک",
       "desired_focuskw": "سم اکوشن پرو 200گرمی رهپاک",
       "current_category_ids": [
         798,
@@ -3773,12 +3563,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "سم اکوشن پرو 200گرمی رهپاک"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136735,
@@ -3806,7 +3592,7 @@
       "title": "قرص سراتینکس رها اندیش یک کیلویی",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136733",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "قرص سراتینکس رها اندیش یک کیلویی",
       "desired_focuskw": "قرص سراتینکس رها اندیش یک کیلویی",
       "current_category_ids": [
         798,
@@ -3819,12 +3605,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "قرص سراتینکس رها اندیش یک کیلویی"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136733,
@@ -3852,7 +3634,7 @@
       "title": "اورتوس (فن پروکسی میت ) اکسیر",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136731",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "اورتوس (فن پروکسی میت ) اکسیر",
       "desired_focuskw": "اورتوس (فن پروکسی میت ) اکسیر",
       "current_category_ids": [
         798,
@@ -3865,12 +3647,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "اورتوس (فن پروکسی میت ) اکسیر"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136731,
@@ -3898,7 +3676,7 @@
       "title": "سم افوریا کاوش( تیاترین) یک لیتری",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136725",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "سم افوریا کاوش( تیاترین) یک لیتری",
       "desired_focuskw": "سم افوریا کاوش( تیاترین) یک لیتری",
       "current_category_ids": [
         798,
@@ -3911,12 +3689,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "سم افوریا کاوش( تیاترین) یک لیتری"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136725,
@@ -3944,7 +3718,7 @@
       "title": "سم نئورون آریا شیمی",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136724",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "سم نئورون آریا شیمی",
       "desired_focuskw": "سم نئورون آریا شیمی",
       "current_category_ids": [
         798,
@@ -3957,12 +3731,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "سم نئورون آریا شیمی"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136724,
@@ -3990,7 +3760,7 @@
       "title": "سم استامی پراید 400 گرمی صفاتاریم اگریکم",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136721",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "سم استامی پراید 400 گرمی صفاتاریم اگریکم",
       "desired_focuskw": "سم استامی پراید 400 گرمی صفاتاریم اگریکم",
       "current_category_ids": [
         798,
@@ -4003,12 +3773,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "سم استامی پراید 400 گرمی صفاتاریم اگریکم"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136721,
@@ -4036,7 +3802,7 @@
       "title": "سم انویدور 250( اسپیرودیکوفن ) سی سی کاوش",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136719",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "سم انویدور 250( اسپیرودیکوفن ) سی سی کاوش",
       "desired_focuskw": "سم انویدور 250( اسپیرودیکوفن ) سی سی کاوش",
       "current_category_ids": [
         798,
@@ -4049,12 +3815,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "سم انویدور 250( اسپیرودیکوفن ) سی سی کاوش"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136719,
@@ -4082,7 +3844,7 @@
       "title": "سم ریوالدیو یک لیتری",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136715",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "سم ریوالدیو یک لیتری",
       "desired_focuskw": "سم ریوالدیو یک لیتری",
       "current_category_ids": [
         798,
@@ -4095,12 +3857,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "سم ریوالدیو یک لیتری"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136715,
@@ -4128,7 +3886,7 @@
       "title": "سم یونیفرم 250 cc",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136711",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "سم یونیفرم 250 cc",
       "desired_focuskw": "سم یونیفرم 250 cc",
       "current_category_ids": [
         798,
@@ -4141,12 +3899,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "سم یونیفرم 250 cc"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136711,
@@ -4174,7 +3928,7 @@
       "title": "سم داکونیل گلسم",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136709",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "سم داکونیل گلسم",
       "desired_focuskw": "سم داکونیل گلسم",
       "current_category_ids": [
         798,
@@ -4187,12 +3941,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "سم داکونیل گلسم"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136709,
@@ -4220,7 +3970,7 @@
       "title": "سم رورال کیمیا گوهر چین",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136706",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "سم رورال کیمیا گوهر چین",
       "desired_focuskw": "سم رورال کیمیا گوهر چین",
       "current_category_ids": [
         798,
@@ -4233,12 +3983,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "سم رورال کیمیا گوهر چین"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136706,
@@ -4266,7 +4012,7 @@
       "title": "سم بردوفیکس یک لیتری",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136704",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "سم بردوفیکس یک لیتری",
       "desired_focuskw": "سم بردوفیکس یک لیتری",
       "current_category_ids": [
         798,
@@ -4279,12 +4025,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "سم بردوفیکس یک لیتری"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136704,
@@ -4312,7 +4054,7 @@
       "title": "سم کرون 36 درصد رهپاک",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136702",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "سم کرون 36 درصد رهپاک",
       "desired_focuskw": "سم کرون 36 درصد رهپاک",
       "current_category_ids": [
         798,
@@ -4325,12 +4067,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "سم کرون 36 درصد رهپاک"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136702,
@@ -4358,7 +4096,7 @@
       "title": "سم دیسپرکلروفیل داتیس0/5 پاکتی",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136700",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "سم دیسپرکلروفیل داتیس0/5 پاکتی",
       "desired_focuskw": "سم دیسپرکلروفیل داتیس0/5 پاکتی",
       "current_category_ids": [
         798,
@@ -4371,12 +4109,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "سم دیسپرکلروفیل داتیس0/5 پاکتی"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136700,
@@ -4404,7 +4138,7 @@
       "title": "سم آوانت آریا شیمی 250 سی سی",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136698",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "سم آوانت آریا شیمی 250 سی سی",
       "desired_focuskw": "سم آوانت آریا شیمی 250 سی سی",
       "current_category_ids": [
         798,
@@ -4417,12 +4151,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "سم آوانت آریا شیمی 250 سی سی"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136698,
@@ -4450,7 +4180,7 @@
       "title": "سم سیدلی تاپ سینجینتا 250 سی سی",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136696",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "سم سیدلی تاپ سینجینتا 250 سی سی",
       "desired_focuskw": "سم سیدلی تاپ سینجینتا 250 سی سی",
       "current_category_ids": [
         798,
@@ -4463,12 +4193,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "سم سیدلی تاپ سینجینتا 250 سی سی"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136696,
@@ -4496,7 +4222,7 @@
       "title": "اکوشن پرو 5/. آریا شیمی",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136694",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "اکوشن پرو 5/. آریا شیمی",
       "desired_focuskw": "اکوشن پرو 5/. آریا شیمی",
       "current_category_ids": [
         798,
@@ -4509,12 +4235,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "اکوشن پرو 5/. آریا شیمی"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136694,
@@ -4542,7 +4264,7 @@
       "title": "سم آکروبات ام زد",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136692",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "سم آکروبات ام زد",
       "desired_focuskw": "سم آکروبات ام زد",
       "current_category_ids": [
         798,
@@ -4555,12 +4277,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "سم آکروبات ام زد"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136692,
@@ -4588,7 +4306,7 @@
       "title": "سم تاچی گیتا",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136690",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "سم تاچی گیتا",
       "desired_focuskw": "سم تاچی گیتا",
       "current_category_ids": [
         798,
@@ -4601,12 +4319,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "سم تاچی گیتا"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136690,
@@ -4634,7 +4348,7 @@
       "title": "آبامکتین کیمیا گوهر نیم لیتری",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136688",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "آبامکتین کیمیا گوهر نیم لیتری",
       "desired_focuskw": "آبامکتین کیمیا گوهر نیم لیتری",
       "current_category_ids": [
         798,
@@ -4647,12 +4361,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "آبامکتین کیمیا گوهر نیم لیتری"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136688,
@@ -4680,7 +4390,7 @@
       "title": "نوینو سمیران",
       "status": "draft",
       "url": "https://keshavarz20.com/?post_type=product&p=136686",
-      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "current_focuskw": "نوینو سمیران",
       "desired_focuskw": "نوینو سمیران",
       "current_category_ids": [
         798,
@@ -4693,12 +4403,8 @@
       "tag_ids_preserved": [
         555
       ],
-      "changes": {
-        "yoast_focuskw": "نوینو سمیران"
-      },
-      "reasons": [
-        "replace_legacy_or_empty_focus_with_exact_live_product_title"
-      ],
+      "changes": {},
+      "reasons": [],
       "blocked": [],
       "protected_before": {
         "id": 136686,
@@ -4708,6 +4414,144 @@
         "url": "https://keshavarz20.com/?post_type=product&p=136686",
         "featured_media": 139571,
         "sku": "010344",
+        "regular_price": "",
+        "sale_price": "",
+        "stock_status": "instock",
+        "manage_stock": false,
+        "stock_quantity": null
+      },
+      "evidence": [
+        "live_product_title",
+        "live_product_taxonomy",
+        "locked_live_batch_snapshot"
+      ],
+      "wave": "801-850"
+    },
+    {
+      "id": 136684,
+      "title": "سم دیسپر کلروفیل",
+      "status": "draft",
+      "url": "https://keshavarz20.com/?post_type=product&p=136684",
+      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "desired_focuskw": "سم دیسپر کلروفیل",
+      "current_category_ids": [
+        798,
+        801
+      ],
+      "desired_category_ids": [
+        798,
+        801
+      ],
+      "tag_ids_preserved": [
+        555
+      ],
+      "changes": {
+        "yoast_focuskw": "سم دیسپر کلروفیل"
+      },
+      "reasons": [
+        "replace_legacy_or_empty_focus_with_exact_live_product_title"
+      ],
+      "blocked": [],
+      "protected_before": {
+        "id": 136684,
+        "title": "سم ديسپر كلروفيل",
+        "slug": "%d8%b3%d9%85-%d8%af%d9%8a%d8%b3%d9%be%d8%b1-%d9%83%d9%84%d8%b1%d9%88%d9%81%d9%8a%d9%84",
+        "status": "draft",
+        "url": "https://keshavarz20.com/?post_type=product&p=136684",
+        "featured_media": 139572,
+        "sku": "010343",
+        "regular_price": "",
+        "sale_price": "",
+        "stock_status": "instock",
+        "manage_stock": false,
+        "stock_quantity": null
+      },
+      "evidence": [
+        "live_product_title",
+        "live_product_taxonomy",
+        "locked_live_batch_snapshot"
+      ],
+      "wave": "801-850"
+    },
+    {
+      "id": 136682,
+      "title": "سم سنکور ایرانی کیمیا",
+      "status": "draft",
+      "url": "https://keshavarz20.com/?post_type=product&p=136682",
+      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "desired_focuskw": "سم سنکور ایرانی کیمیا",
+      "current_category_ids": [
+        798,
+        801
+      ],
+      "desired_category_ids": [
+        798,
+        801
+      ],
+      "tag_ids_preserved": [
+        555
+      ],
+      "changes": {
+        "yoast_focuskw": "سم سنکور ایرانی کیمیا"
+      },
+      "reasons": [
+        "replace_legacy_or_empty_focus_with_exact_live_product_title"
+      ],
+      "blocked": [],
+      "protected_before": {
+        "id": 136682,
+        "title": "سم سنكور ايراني كيميا",
+        "slug": "%d8%b3%d9%85-%d8%b3%d9%86%d9%83%d9%88%d8%b1-%d8%a7%d9%8a%d8%b1%d8%a7%d9%86%d9%8a-%d9%83%d9%8a%d9%85%d9%8a%d8%a7",
+        "status": "draft",
+        "url": "https://keshavarz20.com/?post_type=product&p=136682",
+        "featured_media": 139573,
+        "sku": "010341",
+        "regular_price": "",
+        "sale_price": "",
+        "stock_status": "instock",
+        "manage_stock": false,
+        "stock_quantity": null
+      },
+      "evidence": [
+        "live_product_title",
+        "live_product_taxonomy",
+        "locked_live_batch_snapshot"
+      ],
+      "wave": "801-850"
+    },
+    {
+      "id": 136679,
+      "title": "سم مچ پرتو نار",
+      "status": "draft",
+      "url": "https://keshavarz20.com/?post_type=product&p=136679",
+      "current_focuskw": "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+      "desired_focuskw": "سم مچ پرتو نار",
+      "current_category_ids": [
+        798,
+        801
+      ],
+      "desired_category_ids": [
+        798,
+        801
+      ],
+      "tag_ids_preserved": [
+        555
+      ],
+      "changes": {
+        "yoast_focuskw": "سم مچ پرتو نار"
+      },
+      "reasons": [
+        "replace_legacy_or_empty_focus_with_exact_live_product_title"
+      ],
+      "blocked": [],
+      "protected_before": {
+        "id": 136679,
+        "title": "سم مچ پرتو نار",
+        "slug": "%d8%b3%d9%85-%d9%85%da%86-%d9%be%d8%b1%d8%aa%d9%88-%d9%86%d8%a7%d8%b1",
+        "status": "draft",
+        "url": "https://keshavarz20.com/?post_type=product&p=136679",
+        "featured_media": 139574,
+        "sku": "010339",
         "regular_price": "",
         "sale_price": "",
         "stock_status": "instock",
