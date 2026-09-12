@@ -1,8 +1,15 @@
 #!/usr/bin/env python3
 import json
 import os
+import sys
 from collections import Counter
 from pathlib import Path
+
+# The Windows embeddable Python distribution runs in isolated path mode and
+# does not automatically add the script directory to sys.path. Add this
+# repository-local tools directory explicitly so the existing helper module
+# can be imported without installing packages or changing product data.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from k20_complete_final100_v1 import (
     WordPressBridge,
@@ -34,6 +41,7 @@ def main():
     doc = {
         "ok": False,
         "preflight_only": True,
+        "read_only": True,
         "writes_performed": 0,
         "run_id": RUN_ID,
         "generated_at_utc": utc_now(),
@@ -103,6 +111,7 @@ def main():
         print(json.dumps({
             "ok": doc.get("ok"),
             "run_id": RUN_ID,
+            "read_only": True,
             "writes_performed": 0,
             "unique_id_count": doc.get("unique_id_count"),
             "page17_draft_count": doc.get("page17_draft_count"),
