@@ -1,30 +1,82 @@
 ﻿{
-    "generated_at":  "2026-09-12T09:56:43.4801406Z",
+    "generated_at":  "2026-09-12T09:57:52.0958436Z",
     "runner":  "keshavarz20-windows-runner",
     "probes":  [
                    {
                        "url":  "http://keshavarz20.com/",
-                       "status":  null,
-                       "location":  null,
-                       "error":  "Operation is not valid due to the current state of the object."
+                       "status":  301,
+                       "location":  "https://keshavarz20.com/",
+                       "error":  null,
+                       "raw_headers":  [
+                                           "HTTP/1.1 301 Moved Permanently",
+                                           "Connection: close",
+                                           "Date: Sat, 12 Sep 2026 10:02:48 GMT",
+                                           "Location: https://keshavarz20.com/",
+                                           "Server: LiteSpeed",
+                                           "Vary: User-Agent",
+                                           ""
+                                       ]
                    },
                    {
                        "url":  "http://www.keshavarz20.com/",
-                       "status":  null,
-                       "location":  null,
-                       "error":  "Operation is not valid due to the current state of the object."
+                       "status":  301,
+                       "location":  "https://www.keshavarz20.com/",
+                       "error":  null,
+                       "raw_headers":  [
+                                           "HTTP/1.1 301 Moved Permanently",
+                                           "Connection: close",
+                                           "Date: Sat, 12 Sep 2026 10:02:48 GMT",
+                                           "Location: https://www.keshavarz20.com/",
+                                           "Server: LiteSpeed",
+                                           "Vary: User-Agent",
+                                           ""
+                                       ]
                    },
                    {
                        "url":  "https://www.keshavarz20.com/",
-                       "status":  null,
-                       "location":  null,
-                       "error":  "Operation is not valid due to the current state of the object."
+                       "status":  301,
+                       "location":  "https://keshavarz20.com/",
+                       "error":  null,
+                       "raw_headers":  [
+                                           "HTTP/1.1 200 Connection established",
+                                           "",
+                                           "HTTP/1.1 301 Moved Permanently",
+                                           "Connection: Keep-Alive",
+                                           "Keep-Alive: timeout=5, max=100",
+                                           "content-type: text/html; charset=UTF-8",
+                                           "expires: Sat, 12 Sep 2026 11:02:53 GMT",
+                                           "cache-control: max-age=3600",
+                                           "x-redirect-by: WordPress",
+                                           "location: https://keshavarz20.com/",
+                                           "x-litespeed-cache-control: no-cache",
+                                           "x-litespeed-tag: 92c_front,92c_URL.6666cd76f96956469e7be39d750cc7d9,92c_F,92c_Po.644,92c_PGS,92c_",
+                                           "date: Sat, 12 Sep 2026 10:02:53 GMT",
+                                           "server: LiteSpeed",
+                                           "vary: User-Agent",
+                                           "alt-svc: h3=\":443\"; ma=2592000, h3-29=\":443\"; ma=2592000, h3-Q050=\":443\"; ma=2592000, h3-Q046=\":443\"; ma=2592000, h3-Q043=\":443\"; ma=2592000, quic=\":443\"; ma=2592000; v=\"43,46\"",
+                                           ""
+                                       ]
                    },
                    {
                        "url":  "https://keshavarz20.com/",
                        "status":  200,
                        "location":  null,
-                       "error":  null
+                       "error":  null,
+                       "raw_headers":  [
+                                           "HTTP/1.1 200 Connection established",
+                                           "",
+                                           "HTTP/1.1 200 OK",
+                                           "Connection: Keep-Alive",
+                                           "Keep-Alive: timeout=5, max=100",
+                                           "content-type: text/html; charset=UTF-8",
+                                           "x-litespeed-cache-control: no-cache",
+                                           "x-litespeed-tag: 92c_front,92c_URL.6666cd76f96956469e7be39d750cc7d9,92c_F,92c_Po.644,92c_PGS,92c_",
+                                           "date: Sat, 12 Sep 2026 10:02:57 GMT",
+                                           "server: LiteSpeed",
+                                           "vary: User-Agent",
+                                           "alt-svc: h3=\":443\"; ma=2592000, h3-29=\":443\"; ma=2592000, h3-Q050=\":443\"; ma=2592000, h3-Q046=\":443\"; ma=2592000, h3-Q043=\":443\"; ma=2592000, quic=\":443\"; ma=2592000; v=\"43,46\"",
+                                           ""
+                                       ]
                    }
                ]
 }
