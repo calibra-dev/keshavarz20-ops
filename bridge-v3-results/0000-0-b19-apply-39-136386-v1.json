@@ -1,0 +1,70 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-12T05:14:46.2782698Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/0000-0-b19-apply-39-136386-v1.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "apply",
+                     "resource":  "product",
+                     "before":  {
+                                    "id":  136386,
+                                    "post_type":  "product",
+                                    "title":  "سم ايپرديون+كاربندازيم (رورال) مشكفام 1كيلويي",
+                                    "slug":  "%d8%b3%d9%85-%d8%a7%d9%8a%d9%be%d8%b1%d8%af%d9%8a%d9%88%d9%86%d9%83%d8%a7%d8%b1%d8%a8%d9%86%d8%af%d8%a7%d8%b2%d9%8a%d9%85-%d8%b1%d9%88%d8%b1%d8%a7%d9%84-%d9%85%d8%b4%d9%83%d9%81%d8%a7%d9%85-1%d9%83",
+                                    "status":  "draft",
+                                    "date_gmt":  "2023-12-28 05:58:13",
+                                    "modified_gmt":  "2026-07-18 19:41:52",
+                                    "url":  "https://keshavarz20.com/?post_type=product\u0026p=136386",
+                                    "excerpt":  "",
+                                    "featured_media":  139652,
+                                    "yoast_title":  "",
+                                    "yoast_metadesc":  "سم ايپرديون كاربندازيم (رورال) مشكفام 1كيلويي کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+                                    "yoast_focuskw":  "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+                                    "content":  "برای سوختگی غلاف برنج، سمپاشی \u003ca href=\"https://keshavarz20.com/\"\u003eایپرودیون کاربندازیم\u003c/a\u003e را به نسبت 1 کیلوگرم در هکتار انجام دهید. برای خشکیدگی سرشاخه توت، به نسبت یک در هزار سمپاشی کنید. در لکه قهوه‌ای نواری جو و زردی نخود، بذر را با غلظت یک در هزار ضدعفونی کنید. همچنین برای بیماری‌های پس از برداشت مرکبات، اندود کردن میوه مرکبات با اسفنج آغشته به قارچ‌کش با غلظت یک در هزار توصیه می‌شود. قارچکش ایپرودیون کاربندازیم ترکیبی از \u003ca href=\"https://keshavarz20.com/\"\u003eایپرودیون\u003c/a\u003e (35%) و کاربندازیم (17.5%) است که هر دو قارچ‌کش‌هایی با طیف اثر گسترده می‌باشند. ایپرودیون بیشتر خاصیت حفاظتی دارد اما مختصری نیز اثر معالجه کننده از خود نشان می‌دهد. اختلاط این دو قارچ‌کش تاثیر آن‌ها را افزایش و خطر بروز مقاومت اکتسابی در برابر این ترکیبات را کاهش می‌دهد.\r\n\r\n\u003cstrong\u003eملاحظات زیست محیطی \u003c/strong\u003e\r\n\u003cul\u003e\r\n \t\u003cli\u003eاین ترکیب برای \u003ca href=\"https://keshavarz20.com/\"\u003eزنبورعسل\u003c/a\u003e غیر سمی است.\u003c/li\u003e\r\n \t\u003cli\u003eبرای ماهی‌ها و سایر آبزیان خطرناک است. لذا باید از آلوده کردن آب‌های سطحی و نهرها با این ماده شیمیایی یا ظرف سم اجتناب نمود.\u003c/li\u003e\r\n\u003c/ul\u003e\r\n\u003ca href=\"https://keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e با \u003ca href=\"https://keshavarz20.com/\"\u003eکشاورز20\u003c/a\u003e\u003cbr\u003eسم ايپرديون كاربندازيم (رورال) مشكفام 1كيلويي\u003cbr\u003e\r\n\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e با \u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورز2\u003c/a\u003e0\r\n\r\n\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eبرچسب ها\u003c/a\u003e : #\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eفروشگاه ایران کشت\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع بذر\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع سم\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع کود\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eلوازم ابیاری\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع نهاده های کشاورزی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود تقویتی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود ریشه زا\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود مخصوص گلدهی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسم قارچ کش\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسم حشره کش\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eگرین هاس\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eایکس گرین\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسمینیس\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسینجنتا\u003c/a\u003e\r\nسم های کشاورزی\r\n                 \r\n                 \u003cbr\u003eکشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+                                    "category_ids":  [
+                                                         801,
+                                                         798
+                                                     ],
+                                    "tag_ids":  [
+                                                    555
+                                                ],
+                                    "sku":  "010033",
+                                    "regular_price":  "",
+                                    "sale_price":  "",
+                                    "stock_status":  "instock",
+                                    "manage_stock":  false,
+                                    "stock_quantity":  null
+                                },
+                     "after":  {
+                                   "id":  136386,
+                                   "post_type":  "product",
+                                   "title":  "سم ايپرديون+كاربندازيم (رورال) مشكفام 1كيلويي",
+                                   "slug":  "%d8%b3%d9%85-%d8%a7%d9%8a%d9%be%d8%b1%d8%af%d9%8a%d9%88%d9%86%d9%83%d8%a7%d8%b1%d8%a8%d9%86%d8%af%d8%a7%d8%b2%d9%8a%d9%85-%d8%b1%d9%88%d8%b1%d8%a7%d9%84-%d9%85%d8%b4%d9%83%d9%81%d8%a7%d9%85-1%d9%83",
+                                   "status":  "draft",
+                                   "date_gmt":  "2023-12-28 05:58:13",
+                                   "modified_gmt":  "2026-09-12 05:19:51",
+                                   "url":  "https://keshavarz20.com/?post_type=product\u0026p=136386",
+                                   "excerpt":  "\u003cdiv dir=\"rtl\"\u003e\u003cp\u003e\u003cstrong\u003eسم ایپردیون + کاربندازیم (رورال) مشکفام ۱ کیلویی\u003c/strong\u003e را فقط براساس اطلاعات برچسب رسمی همان بسته بررسی و مصرف کنید. غلظت‌ها، فرمولاسیون، ثبت مصرف، دوز، کارنس و اختلاط باید پیش از استفاده کنترل شوند.\u003c/p\u003e\u003c/div\u003e",
+                                   "featured_media":  139652,
+                                   "yoast_title":  "سم ایپردیون + کاربندازیم مشکفام ۱ کیلویی | کشاورز بیست",
+                                   "yoast_metadesc":  "سم ایپردیون + کاربندازیم مشکفام ۱ کیلویی؛ راهنمای بررسی برچسب و مصرف ایمن. غلظت، دوز و کارنس فقط طبق برچسب رسمی همان بسته.",
+                                   "yoast_focuskw":  "سم ایپردیون کاربندازیم مشکفام ۱ کیلویی",
+                                   "content":  "\u003cdiv dir=\"rtl\"\u003e\u003ch2\u003eراهنمای بررسی سم ایپردیون + کاربندازیم (رورال) مشکفام ۱ کیلویی\u003c/h2\u003e\u003cp\u003eدر محصولات ترکیبی، تطبیق دقیق ترکیبات و غلظت‌های درج‌شده روی بسته اهمیت بیشتری دارد. از درج درصد، دوز یا کاربرد بدون تأیید رسمی همین بسته خودداری شده است.\u003c/p\u003e\u003ch3\u003eپیش از خرید\u003c/h3\u003e\u003cul\u003e\u003cli\u003eنام محصول و سازنده\u003c/li\u003e\u003cli\u003eمواد مؤثره، غلظت‌ها و نوع فرمولاسیون\u003c/li\u003e\u003cli\u003eشماره ثبت و تاریخ اعتبار\u003c/li\u003e\u003cli\u003eمحصول و عامل هدف ثبت‌شده\u003c/li\u003e\u003cli\u003eدوز، کارنس و محدودیت‌های اختلاط\u003c/li\u003e\u003c/ul\u003e\u003ch3\u003eمصرف و ایمنی\u003c/h3\u003e\u003cp\u003eدستور رسمی همین فرآورده را مبنا قرار دهید. مقدار، زمان، تکرار و اختلاط را از نسخه‌های مشابه حدس نزنید. محصول را در بسته اصلی و دور از مواد غذایی و منابع آب نگهداری و حفاظت فردی برچسب را رعایت کنید.\u003c/p\u003e\u003c/div\u003e",
+                                   "category_ids":  [
+                                                        801,
+                                                        798
+                                                    ],
+                                   "tag_ids":  [
+                                                   555
+                                               ],
+                                   "sku":  "010033",
+                                   "regular_price":  "",
+                                   "sale_price":  "",
+                                   "stock_status":  "instock",
+                                   "manage_stock":  false,
+                                   "stock_quantity":  null
+                               }
+                 }
+}
