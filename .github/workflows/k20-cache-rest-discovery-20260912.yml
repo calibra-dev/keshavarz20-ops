@@ -27,26 +27,23 @@ jobs:
           $headers=@{ Authorization="Basic $auth"; Accept='application/json' }
           $url="$($env:WP_BASE_URL.TrimEnd('/'))/wp-json/"
           $root=Invoke-RestMethod -Method Get -Uri $url -Headers $headers -TimeoutSec 60
-          $matches=@()
+          $matches=New-Object System.Collections.Generic.List[string]
           foreach ($prop in $root.routes.PSObject.Properties) {
-            $route=$prop.Name
-            if ($route -match '(?i)(litespeed|cache|purge)') {
-              $methods=@()
-              foreach ($ep in @($prop.Value.endpoints)) { $methods += @($ep.methods) }
-              $matches += [ordered]@{ route=$route; methods=@($methods | Sort-Object -Unique) }
-            }
+            $route=[string]$prop.Name
+            if ($route -match '(?i)(litespeed|cache|purge)') { [void]$matches.Add($route) }
           }
+          $routeArray=@($matches | Sort-Object -Unique)
           $out=[ordered]@{
             generated_at_utc=[DateTime]::UtcNow.ToString('o')
             runner=$env:RUNNER_NAME
-            route_match_count=$matches.Count
-            routes=$matches
+            route_match_count=$routeArray.Count
+            route_names=$routeArray
             credentials_exposed=$false
             read_only=$true
           }
           New-Item -ItemType Directory -Force -Path evidence | Out-Null
           $path='evidence/keshavarz20-cache-rest-discovery-20260912.json'
-          $out | ConvertTo-Json -Depth 10 | Out-File -LiteralPath $path -Encoding utf8
+          $out | ConvertTo-Json -Depth 5 | Out-File -LiteralPath $path -Encoding utf8
           Get-Content -LiteralPath $path
       - name: Persist discovery evidence safely
         shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
