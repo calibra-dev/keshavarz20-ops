@@ -1,0 +1,55 @@
+name: K20 P0 Host Proof 20260912
+on:
+  push:
+    paths:
+      - '.github/workflows/k20-p0-host-proof-20260912.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  host-proof:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe host matrix
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $urls = @(
+            'http://keshavarz20.com/',
+            'http://www.keshavarz20.com/',
+            'https://www.keshavarz20.com/',
+            'https://keshavarz20.com/'
+          )
+          $rows = @()
+          foreach ($u in $urls) {
+            try {
+              $r = Invoke-WebRequest -Uri $u -Method Head -MaximumRedirection 0 -UseBasicParsing -TimeoutSec 30
+              $rows += [ordered]@{ url=$u; status=[int]$r.StatusCode; location=$r.Headers.Location; error=$null }
+            } catch {
+              $resp = $_.Exception.Response
+              if ($resp) {
+                $rows += [ordered]@{ url=$u; status=[int]$resp.StatusCode; location=$resp.Headers['Location']; error=$null }
+              } else {
+                $rows += [ordered]@{ url=$u; status=$null; location=$null; error=$_.Exception.Message }
+              }
+            }
+          }
+          $out = [ordered]@{ generated_at=(Get-Date).ToUniversalTime().ToString('o'); runner=$env:RUNNER_NAME; probes=$rows }
+          New-Item -ItemType Directory -Force -Path evidence | Out-Null
+          $out | ConvertTo-Json -Depth 5 | Out-File -FilePath evidence/k20-p0-host-proof-20260912.json -Encoding utf8
+          Get-Content evidence/k20-p0-host-proof-20260912.json
+      - name: Persist evidence
+        shell: powershell
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add evidence/k20-p0-host-proof-20260912.json
+          if (-not (git diff --cached --quiet)) {
+            git commit -m 'evidence: record K20 P0 host proof 20260912'
+            git push origin HEAD:main
+          }
