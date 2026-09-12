@@ -4,6 +4,7 @@
   "date": "2026-09-12",
   "batch": "Batch01",
   "read_only": true,
+  "execution_requested_utc": "2026-09-12T21:26:00Z",
   "purpose": "Resolve stable WordPress product/category evidence for new Search Console cannibalization candidates without any site write.",
   "do_not_recheck": [
     "شیر توپی پلیمری",
