@@ -1,0 +1,24 @@
+{
+    "generated_at_utc":  "2026-09-12T11:13:38.6216553Z",
+    "runner":  "keshavarz20-windows-runner",
+    "route_match_count":  15,
+    "route_names":  [
+                        "/elementor/v1/cache",
+                        "/litespeed/v1",
+                        "/litespeed/v1/check_img",
+                        "/litespeed/v1/guest/sync",
+                        "/litespeed/v1/notify_img",
+                        "/litespeed/v1/toggle_crawler_state",
+                        "/litespeed/v1/tool/check_ip",
+                        "/litespeed/v3",
+                        "/litespeed/v3/cdn_status",
+                        "/litespeed/v3/err_domains",
+                        "/litespeed/v3/ip_validate",
+                        "/litespeed/v3/ping",
+                        "/litespeed/v3/wp_rest_echo",
+                        "/wp-site-health/v1/tests/page-cache",
+                        "/yoast/v1/ai_generator/bust_subscription_cache"
+                    ],
+    "credentials_exposed":  false,
+    "read_only":  true
+}
