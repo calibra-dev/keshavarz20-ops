@@ -9,15 +9,45 @@ on:
       - '.github/workflows/k21-batch03-runner-bridge-final.yml'
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: keshavarz20-batch03-runner-bridge-final
   cancel-in-progress: true
 
 jobs:
-  release-stale-run:
-    if: ${{ false }}
-    runs-on: ubuntu-latest
+  verify-and-repair:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 30
     steps:
-      - run: echo "This run exists only to preempt the stale Batch03 concurrency slot."
+      - name: Execute exact locked products 101-150 through Windows Runner and Bridge
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -File {0}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          COMMIT_SHA: ${{ github.sha }}
+          WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+          WP_USERNAME: ${{ secrets.WP_USERNAME }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          $ErrorActionPreference='Stop'
+          [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12
+          foreach ($k in @('GH_TOKEN','REPO','COMMIT_SHA','WP_BASE_URL','WP_USERNAME','WP_APP_PASSWORD')) {
+            if ([string]::IsNullOrWhiteSpace([Environment]::GetEnvironmentVariable($k))) { throw "Missing required execution context: $k" }
+          }
+          Write-Host "RUNNER_READY name=$env:RUNNER_NAME os=$env:RUNNER_OS arch=$env:RUNNER_ARCH"
+          $headers=@{Authorization="Bearer $env:GH_TOKEN";Accept='application/vnd.github+json';'X-GitHub-Api-Version'='2022-11-28';'User-Agent'='keshavarz20-b03-final-bootstrap'}
+          $path='scripts/k21-batch03-runner-bridge-final-v3.ps1'
+          $encoded=(($path -split '/')|ForEach-Object{[Uri]::EscapeDataString($_)}) -join '/'
+          $uri="https://api.github.com/repos/$env:REPO/contents/$encoded`?ref=$env:COMMIT_SHA"
+          $f=Invoke-RestMethod -Method Get -Uri $uri -Headers $headers -TimeoutSec 60
+          if ([string]::IsNullOrWhiteSpace([string]$f.content)) { throw 'Durable Batch03 script content missing' }
+          $script=[Text.Encoding]::UTF8.GetString([Convert]::FromBase64String(($f.content -replace '\s','')))
+          $scriptPath=Join-Path $env:RUNNER_TEMP 'k21-batch03-runner-bridge-final-v3.ps1'
+          # Windows PowerShell 5.1 interprets BOM-less UTF-8 scripts as the active ANSI codepage.
+          # The durable script intentionally contains Persian validation literals, so write UTF-8 with BOM.
+          [IO.File]::WriteAllText($scriptPath,$script,(New-Object Text.UTF8Encoding($true)))
+          & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $scriptPath
+          if ($LASTEXITCODE -ne 0) { throw "Batch03 durable script exit code $LASTEXITCODE" }
+
+# retrigger-marker: 2026-09-12-runner-online
