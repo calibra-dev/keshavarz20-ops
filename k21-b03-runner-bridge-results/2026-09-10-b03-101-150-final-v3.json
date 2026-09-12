@@ -1,0 +1,1112 @@
+{
+    "ok":  true,
+    "scope":  "locked original products 101-150 only",
+    "source_of_scope":  "exact 50 IDs locked from reference 1064-product snapshot; independent of current live ordering",
+    "product_count":  50,
+    "passed":  50,
+    "failed":  0,
+    "stats":  {
+                  "updated":  0,
+                  "no_op":  50,
+                  "focuskw_updated":  0,
+                  "tag_relations_updated":  0,
+                  "tags_removed":  0
+              },
+    "rules":  {
+                  "writes_allowed":  [
+                                         "yoast_focuskw",
+                                         "tag_ids"
+                                     ],
+                  "categories_preserved":  true,
+                  "commerce_preserved":  true,
+                  "url_slug_title_image_preserved":  true,
+                  "readback_after_every_write":  true,
+                  "known_141805_identity_guard":  true
+              },
+    "errors":  [
+
+               ],
+    "rows":  [
+                 {
+                     "id":  136218,
+                     "started_at_utc":  "2026-09-12T06:36:59.9921516Z",
+                     "title":  "بذر گوجه سیمینس بریویو هند",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "بذر گوجه سيمينس بريويو هند",
+                     "final_tag_ids":  [
+                                           551
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:37:06.1121384Z"
+                 },
+                 {
+                     "id":  136215,
+                     "started_at_utc":  "2026-09-12T06:37:06.1151366Z",
+                     "title":  "بذر گوجه سیمینس بدرو تایلند",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "بذر گوجه سيمينس بدرو تايلند",
+                     "final_tag_ids":  [
+                                           551
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:37:08.8445569Z"
+                 },
+                 {
+                     "id":  136212,
+                     "started_at_utc":  "2026-09-12T06:37:08.8445569Z",
+                     "title":  "بذر گوجه سیمینس بدرو هند",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "بذر گوجه سيمينس بدرو هند",
+                     "final_tag_ids":  [
+                                           551
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:37:11.6186467Z"
+                 },
+                 {
+                     "id":  136206,
+                     "started_at_utc":  "2026-09-12T06:37:11.6196417Z",
+                     "title":  "بذر گوجه سیمینس باسیمو هند",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "بذر گوجه باسیمو سمینیس هند",
+                     "final_tag_ids":  [
+                                           551
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:37:14.3103049Z"
+                 },
+                 {
+                     "id":  136209,
+                     "started_at_utc":  "2026-09-12T06:37:14.3103049Z",
+                     "title":  "بذر گوجه سیمینس باسیمو تایلند",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "بذر گوجه باسیمو سمینیس تایلند",
+                     "final_tag_ids":  [
+                                           551
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:37:16.9298338Z"
+                 },
+                 {
+                     "id":  136187,
+                     "started_at_utc":  "2026-09-12T06:37:16.9298338Z",
+                     "title":  "بذر گوجه سیمینس برنتا تایلند",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "بذر گوجه سيمينس برنتا تايلند",
+                     "final_tag_ids":  [
+                                           551
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:37:19.6249749Z"
+                 },
+                 {
+                     "id":  136185,
+                     "started_at_utc":  "2026-09-12T06:37:19.6249749Z",
+                     "title":  "بذر گوجه سانسید 6189",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "بذر گوجه سانسيد 6189",
+                     "final_tag_ids":  [
+                                           551
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:37:22.2690576Z"
+                 },
+                 {
+                     "id":  136182,
+                     "started_at_utc":  "2026-09-12T06:37:22.2690576Z",
+                     "title":  "بذر گوجه افرا پرو",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "بذر گوجه افرا پرو",
+                     "final_tag_ids":  [
+                                           551
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:37:24.9349632Z"
+                 },
+                 {
+                     "id":  136179,
+                     "started_at_utc":  "2026-09-12T06:37:24.9359624Z",
+                     "title":  "بذر گوجه افرا تایلند",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "بذر گوجه افرا تايلند",
+                     "final_tag_ids":  [
+                                           551
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:37:27.6257114Z"
+                 },
+                 {
+                     "id":  136176,
+                     "started_at_utc":  "2026-09-12T06:37:27.6267099Z",
+                     "title":  "بذر گوجه افرا هند",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "بذر گوجه افرا F1",
+                     "final_tag_ids":  [
+                                           551
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:37:30.1725763Z"
+                 },
+                 {
+                     "id":  136172,
+                     "started_at_utc":  "2026-09-12T06:37:30.1725763Z",
+                     "title":  "بذر گوجه تی دی",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "بذر گوجه تي دي",
+                     "final_tag_ids":  [
+                                           551
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:37:32.7705313Z"
+                 },
+                 {
+                     "id":  142056,
+                     "started_at_utc":  "2026-09-12T06:37:32.7716605Z",
+                     "title":  "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "بست و قلاب اهرمی سایز 1 اینچ (32 میلیمتر)",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:37:35.3155421Z"
+                 },
+                 {
+                     "id":  142055,
+                     "started_at_utc":  "2026-09-12T06:37:35.3155421Z",
+                     "title":  "بست و قلاب اهرمی آلمینیومی سایز 1.1/2 اینچ (50 میلیمتر)",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "بست و قلاب اهرمی آلمینیومی سایز 1.1/2 اینچ (50 میلیمتر)",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:37:37.8943083Z"
+                 },
+                 {
+                     "id":  142049,
+                     "started_at_utc":  "2026-09-12T06:37:37.8943083Z",
+                     "title":  "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "بست و قلاب اهرمی آلمینیومی سایز ۲ اینچ (63 میلیمتر)",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:37:40.5465854Z"
+                 },
+                 {
+                     "id":  142047,
+                     "started_at_utc":  "2026-09-12T06:37:40.5465854Z",
+                     "title":  "صابون محلول پاشی سازگان شیمی 5 لیتری",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "صابون محلول پاشی سازگان شیمی 5 لیتری",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:37:43.2169222Z"
+                 },
+                 {
+                     "id":  142045,
+                     "started_at_utc":  "2026-09-12T06:37:43.2169222Z",
+                     "title":  "سم علفکش پرتیلاکلر سازگان شیمی 500 سی سی",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "سم علفکش پرتیلاکلر سازگان شیمی 500 سی سی",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:37:45.8612721Z"
+                 },
+                 {
+                     "id":  142043,
+                     "started_at_utc":  "2026-09-12T06:37:45.8612721Z",
+                     "title":  "سم علف کش گلایفوزیت سازگان شیمی 1 لیتری",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "سم علف کش گلایفوزیت سازگان شیمی 1 لیتری",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:37:48.5559983Z"
+                 },
+                 {
+                     "id":  142041,
+                     "started_at_utc":  "2026-09-12T06:37:48.5569998Z",
+                     "title":  "سم کنه کش فن پیروکسی میت (ارتوس) سازگان شیمی 500 سی سی",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "سم کنه کش فن پیروکسی میت (ارتوس) سازگان شیمی 500 سی سی",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:37:51.1772237Z"
+                 },
+                 {
+                     "id":  142039,
+                     "started_at_utc":  "2026-09-12T06:37:51.1772237Z",
+                     "title":  "سم حشره کش دورسبان (کلروپیریفوس) سازگان شیمی 1 لیتری",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "سم حشره کش دورسبان (کلروپیریفوس) سازگان شیمی 1 لیتری",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:37:53.7685595Z"
+                 },
+                 {
+                     "id":  142037,
+                     "started_at_utc":  "2026-09-12T06:37:53.7685595Z",
+                     "title":  "سم علفکش کلودینافوپ پروپارژیل (تاپیک) سازگان شیمی 1 لیتری",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "سم علفکش کلودینافوپ پروپارژیل (تاپیک) سازگان شیمی 1 لیتری",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:37:56.5679406Z"
+                 },
+                 {
+                     "id":  142032,
+                     "started_at_utc":  "2026-09-12T06:37:56.5679406Z",
+                     "title":  "سم کنه کش بروموپروپیلات سازگان شیمی (نئورون) 1 لیتری",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "سم کنه کش بروموپروپیلات سازگان شیمی (نئورون) 1 لیتری",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:37:59.2176574Z"
+                 },
+                 {
+                     "id":  142031,
+                     "started_at_utc":  "2026-09-12T06:37:59.2176574Z",
+                     "title":  "سم حشره کش آبامکتین سازگان شیمی 500 سی سی",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "سم حشره کش آبامکتین سازگان شیمی 500 سی سی",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:38:01.8375341Z"
+                 },
+                 {
+                     "id":  142030,
+                     "started_at_utc":  "2026-09-12T06:38:01.8375341Z",
+                     "title":  "سم علفکش توفوردی + ام سی پی آ سازگان شیمی 1 لیتری",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "سم علفکش توفوردی + ام سی پی آ سازگان شیمی 1 لیتری",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:38:04.4531371Z"
+                 },
+                 {
+                     "id":  142029,
+                     "started_at_utc":  "2026-09-12T06:38:04.4531371Z",
+                     "title":  "کود ماهی مایع فیشر ایکس گرین ۲۰ لیتری (Fisher XGreen)",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود ماهی فیشر ایکس گرین",
+                     "final_tag_ids":  [
+                                           1931,
+                                           1934,
+                                           1935,
+                                           1933,
+                                           1930,
+                                           1932,
+                                           1901,
+                                           1903
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:38:27.6107760Z"
+                 },
+                 {
+                     "id":  142023,
+                     "started_at_utc":  "2026-09-12T06:38:27.6107760Z",
+                     "title":  "کود مرغی مایع چیکو ایکس گرین ۲۰ لیتری (Chicko XGreen)",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود مرغی مایع چیکو ایکس گرین ۲۰ لیتری (Chicko XGreen)",
+                     "final_tag_ids":  [
+                                           1917,
+                                           1920,
+                                           1918,
+                                           1919,
+                                           1921,
+                                           1915,
+                                           1916,
+                                           1901,
+                                           1903
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:38:48.2442315Z"
+                 },
+                 {
+                     "id":  142000,
+                     "started_at_utc":  "2026-09-12T06:38:48.2442315Z",
+                     "title":  "سم قارچ کش بردوفیکس باغبان تاک 5 لیتری",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "سم قارچ کش بردوفیکس باغبان تاک 5 لیتری",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:38:50.9003086Z"
+                 },
+                 {
+                     "id":  142001,
+                     "started_at_utc":  "2026-09-12T06:38:50.9003086Z",
+                     "title":  "سم قارچ کش بردوفیکس باغبان تاک 20 لیتری",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "بردوفیکس باغبان تاک ۲۰ لیتری",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:38:53.4431601Z"
+                 },
+                 {
+                     "id":  141994,
+                     "started_at_utc":  "2026-09-12T06:38:53.4431601Z",
+                     "title":  "کود مایع آلفرد ایکس گرین 1 لیتری (Alfered XGreen) مجموعه 12 عددی",
+                     "status":  "draft",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود مایع آلفرد ایکس گرین 1 لیتری (Alfered XGreen) مجموعه 12 عددی",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:38:56.0955501Z"
+                 },
+                 {
+                     "id":  141993,
+                     "started_at_utc":  "2026-09-12T06:38:56.0955501Z",
+                     "title":  "کود مایع انرژی ایکس گرین آمریکا 1 لیتری (Energy XGreen) مجموعه 12 عددی",
+                     "status":  "draft",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود مایع انرژی ایکس گرین آمریکا 1 لیتری (Energy XGreen) مجموعه 12 عددی",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:38:58.7104039Z"
+                 },
+                 {
+                     "id":  141945,
+                     "started_at_utc":  "2026-09-12T06:38:58.7104039Z",
+                     "title":  "کود مایع فوستر ایکس گرین آمریکا 5 لیتری (Foster Plants XGreen) مجموعه 4 عددی",
+                     "status":  "draft",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود مایع فوستر ایکس گرین آمریکا 5 لیتری (Foster Plants XGreen) مجموعه 4 عددی",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:39:01.2441584Z"
+                 },
+                 {
+                     "id":  141937,
+                     "started_at_utc":  "2026-09-12T06:39:01.2441584Z",
+                     "title":  "کود مایع فیت ایکس گرین آمریکا 250 سی سی (Fit XGreen) مجموعه 12 عددی",
+                     "status":  "draft",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود مایع فیت ایکس گرین",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:39:03.7966860Z"
+                 },
+                 {
+                     "id":  141879,
+                     "started_at_utc":  "2026-09-12T06:39:03.7966860Z",
+                     "title":  "کود مایع میکروتاپ ایکس گرین آمریکا 1 لیتری (Micro Top XGreen) مجموعه 12 عددی",
+                     "status":  "draft",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود مایع میکروتاپ ایکس گرین",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:39:06.3251770Z"
+                 },
+                 {
+                     "id":  141869,
+                     "started_at_utc":  "2026-09-12T06:39:06.3251770Z",
+                     "title":  "کود مایع آمینو روی ایکس گرین آمریکا 1 لیتری (Zinc Crop XGreen) مجموعه 12 عددی",
+                     "status":  "draft",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود مایع آمینو روی ایکس گرین آمریکا 1 لیتری (Zinc Crop XGreen) مجموعه 12 عددی",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:39:08.8534141Z"
+                 },
+                 {
+                     "id":  141868,
+                     "started_at_utc":  "2026-09-12T06:39:08.8534141Z",
+                     "title":  "سورفکتانت غیر یونی و خیس‌کننده فیت ایکس گرین ۲۵۰ سی‌سی (Fit XGreen)",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "سورفکتانت غیر یونی و خیس‌کننده فیت ایکس گرین ۲۵۰ سی‌سی (Fit XGreen)",
+                     "final_tag_ids":  [
+                                           1923,
+                                           1926,
+                                           1927,
+                                           1925,
+                                           1929,
+                                           1924,
+                                           1922,
+                                           1928,
+                                           1903
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:39:32.1622775Z"
+                 },
+                 {
+                     "id":  141867,
+                     "started_at_utc":  "2026-09-12T06:39:32.1622775Z",
+                     "title":  "کود مایع هاروست ایکس گرین آمریکا 1 لیتری (Harvest XGreen) مجموعه 12 عددی",
+                     "status":  "draft",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود مایع هاروست ایکس گرین",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:39:35.0260500Z"
+                 },
+                 {
+                     "id":  141866,
+                     "started_at_utc":  "2026-09-12T06:39:35.0260500Z",
+                     "title":  "کود مایع پُلی اِس (پلیس) ایکس گرین آمریکا 1 لیتری (Polys XGreen) مجموعه 12 عددی",
+                     "status":  "draft",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود مایع پُلی اِس (پلیس) ایکس گرین آمریکا 1 لیتری (Polys XGreen) مجموعه 12 عددی",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:39:37.6442370Z"
+                 },
+                 {
+                     "id":  141861,
+                     "started_at_utc":  "2026-09-12T06:39:37.6442370Z",
+                     "title":  "کود مایع جت ایکس گرین آمریکا 1 لیتری (Jet XGreen) مجموعه 12 عددی",
+                     "status":  "draft",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود مایع جت ایکس گرین آمریکا 1 لیتری (Jet XGreen) مجموعه 12 عددی",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:39:40.2967314Z"
+                 },
+                 {
+                     "id":  141858,
+                     "started_at_utc":  "2026-09-12T06:39:40.2967314Z",
+                     "title":  "کود مایع فروت ست (آمینو بورون زینک) ایکس گرین آمریکا 1 لیتری (Fruit Set XGreen) مجموعه 12 عددی",
+                     "status":  "draft",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود مایع فروت ست ایکس گرین سبزگل",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:39:43.0225183Z"
+                 },
+                 {
+                     "id":  141855,
+                     "started_at_utc":  "2026-09-12T06:39:43.0225183Z",
+                     "title":  "کود مایع آمینو کلبر ایکس گرین آمریکا 1 لیتری (Amino CaBoron XGreen) مجموعه 12 عددی",
+                     "status":  "draft",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود مایع آمینو کلبر ایکس گرین سبزگل آمریکا",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:39:45.6975044Z"
+                 },
+                 {
+                     "id":  141850,
+                     "started_at_utc":  "2026-09-12T06:39:45.6975044Z",
+                     "title":  "کود پودری کا ۶۰ ایکس گرین آمریکا 1 کیلویی (K60 XGreen) مجموعه 12 عددی",
+                     "status":  "draft",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود کا ۶۰ ایکس گرین سبزگل",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:39:48.3119503Z"
+                 },
+                 {
+                     "id":  141846,
+                     "started_at_utc":  "2026-09-12T06:39:48.3119503Z",
+                     "title":  "کود مایع کا ۴۰ ایکس گرین آمریکا 1 لیتری (K40 XGreen) مجموعه 12 عددی",
+                     "status":  "draft",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود مایع کا ۴۰ ایکس گرین سبزگل",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:39:50.8296785Z"
+                 },
+                 {
+                     "id":  141842,
+                     "started_at_utc":  "2026-09-12T06:39:50.8296785Z",
+                     "title":  "کود پودری هایپر ۱-۰-۴۰ ایکس گرین آمریکا (Hyper 40-0-1 XGreen) مجموعه 5 عددی",
+                     "status":  "draft",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود پودری هایپر ۱-۰-۴۰ ایکس گرین سبزگل",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:39:53.3249392Z"
+                 },
+                 {
+                     "id":  141838,
+                     "started_at_utc":  "2026-09-12T06:39:53.3249392Z",
+                     "title":  "کود پودری هایپر ۳۰-۵-۱۵ ایکس گرین آمریکا 10 کیلویی (Hyper 15-5-30 XGreen) مجموعه 5 عددی",
+                     "status":  "draft",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود پودری هایپر ۳۰-۵-۱۵ ایکس گرین سبزگل",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:39:56.1994312Z"
+                 },
+                 {
+                     "id":  141832,
+                     "started_at_utc":  "2026-09-12T06:39:56.1994312Z",
+                     "title":  "کود پودری هایپر ۴۰-۸-۸ ایکس گرین آمریکا 10 کیلویی (Hyper 8-8-40 XGreen) مجموعه 5 عددی",
+                     "status":  "draft",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود پودری هایپر ۴۰-۸-۸ ایکس گرین سبزگل آمریکا",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:39:59.0433618Z"
+                 },
+                 {
+                     "id":  141829,
+                     "started_at_utc":  "2026-09-12T06:39:59.0433618Z",
+                     "title":  "فیکس ۱۵ کاره ایکس گرین آمریکا 20 لیتری (Fix 15 XGreen) مجموعه 4 عددی",
+                     "status":  "draft",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود مایع فیکس ۱۵ کاره ایکس گرین سبزگل آمریکا 20 لیتری",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:40:02.0184672Z"
+                 },
+                 {
+                     "id":  141824,
+                     "started_at_utc":  "2026-09-12T06:40:02.0194654Z",
+                     "title":  "کود کینگ مایع 1 لیتری ایکس گرین آمریکا (King XGreen) بسته 12 عددی",
+                     "status":  "draft",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود کینگ مایع 1 لیتری ایکس گرین سبزگل آمریکا",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:40:04.7420789Z"
+                 },
+                 {
+                     "id":  141806,
+                     "started_at_utc":  "2026-09-12T06:40:04.7420789Z",
+                     "title":  "کود هکتور پودری 1 کیلویی ایکس گرین ایتالیا (Hector XGreen) بسته 12 عددی",
+                     "status":  "draft",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود هکتور پودری 1 کیلویی ایکس گرین",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:40:07.4471651Z"
+                 },
+                 {
+                     "id":  141805,
+                     "started_at_utc":  "2026-09-12T06:40:07.4471651Z",
+                     "title":  "کود هایپرهیوم مایع 1 لیتری ایکس گرین آمریکا (Hyper Hum XGreen) بسته 12 عددی",
+                     "status":  "draft",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود هیومیکی مایع ایکس گرین هایپرهیوم",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:40:10.1428974Z"
+                 },
+                 {
+                     "id":  141804,
+                     "started_at_utc":  "2026-09-12T06:40:10.1428974Z",
+                     "title":  "کود مایع فسفیت پتاسیم کینگ ایکس گرین ۱ لیتری (King XGreen)",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود مایع فسفیت پتاسیم کینگ ایکس گرین ۱ لیتری (King XGreen)",
+                     "final_tag_ids":  [
+                                           1937,
+                                           1941,
+                                           1938,
+                                           1942,
+                                           1940,
+                                           1939,
+                                           1936,
+                                           1903
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:40:30.8472597Z"
+                 },
+                 {
+                     "id":  141803,
+                     "started_at_utc":  "2026-09-12T06:40:30.8472597Z",
+                     "title":  "هایپر میکرو ایکس گرین سبزگل ۱۰ کیلویی (Hyper Micro XGreen)",
+                     "status":  "publish",
+                     "result":  "PASS_NO_OP",
+                     "changed_fields":  [
+
+                                        ],
+                     "reasons":  [
+
+                                 ],
+                     "removed_tags":  [
+
+                                      ],
+                     "final_focuskw":  "کود میکرو کامل هایپر میکرو ایکس گرین ۱۰ کیلویی",
+                     "final_tag_ids":  [
+
+                                       ],
+                     "finished_at_utc":  "2026-09-12T06:40:33.4003804Z"
+                 }
+             ],
+    "finished_at_utc":  "2026-09-12T06:40:33.4293997Z"
+}
