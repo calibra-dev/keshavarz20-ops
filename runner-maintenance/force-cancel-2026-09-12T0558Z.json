@@ -1,0 +1,5 @@
+{
+  "reason": "clear stale Final100 session and redundant IndexNow validator so the self-hosted Windows runner can continue queued repair work",
+  "run_ids": [34676322952, 34676489238],
+  "requested_utc": "2026-09-12T05:58:00Z"
+}
