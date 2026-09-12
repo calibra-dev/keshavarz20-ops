@@ -50,8 +50,8 @@ jobs:
           GITHUB_RUN_ID: ${{ github.run_id }}
         run: |
           $ErrorActionPreference = 'Stop'
-          & $env:K20_PYTHON tools/k20_exact_501_550_801_850_v4.py
-          if ($LASTEXITCODE -ne 0) { throw "Exact V4 script failed with exit code $LASTEXITCODE" }
+          & $env:K20_PYTHON tools/k20_exact_501_550_801_850_v5.py
+          if ($LASTEXITCODE -ne 0) { throw "Exact V5 wrapper failed with exit code $LASTEXITCODE" }
           $path = "bridge-v3-results/exact-501-550-801-850-v4/result-$env:GITHUB_RUN_ID.json"
           if (-not (Test-Path -LiteralPath $path)) { throw "Missing final evidence: $path" }
           $d = Get-Content -Raw -LiteralPath $path -Encoding UTF8 | ConvertFrom-Json
