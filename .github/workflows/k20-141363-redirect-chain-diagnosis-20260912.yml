@@ -1,0 +1,70 @@
+name: Keshavarz20 141363 Redirect Chain Diagnosis 20260912
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/k20-141363-redirect-chain-diagnosis-20260912.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  diagnose:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Capture redirect headers
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
+        run: |
+          $ErrorActionPreference='Stop'
+          $urls=[ordered]@{
+            old='https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%87%d8%a7%db%8c%d9%be%d8%b1%d9%87%db%8c%d9%88%d9%85-%d9%85%d8%a7%db%8c%d8%b9-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1/'
+            temp='https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%87%d8%a7%db%8c%d9%be%d8%b1%d9%87%db%8c%d9%88%d9%85-%d9%85%d8%a7%db%8c%d8%b9-5-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85-2/'
+            final='https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%87%d8%a7%db%8c%d9%be%d8%b1%d9%87%db%8c%d8%b9-5-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-hyper-hum/'
+          }
+          function Probe([string]$name,[string]$url,[bool]$noCache) {
+            $head=Join-Path $env:RUNNER_TEMP ("k20-141363-$name-$noCache.txt")
+            $args=@('--noproxy','*','-sS','-D',$head,'-o','NUL','--max-time','25')
+            if ($noCache) { $args += @('-H','Cache-Control: no-cache','-H','Pragma: no-cache') }
+            $args += $url
+            & curl.exe @args | Out-Null
+            $lines=Get-Content -LiteralPath $head -ErrorAction SilentlyContinue
+            $status=$null; $location=$null; $ls=$null; $redirectBy=$null; $cacheControl=$null; $age=$null
+            foreach($line in $lines) {
+              if ($line -match '^HTTP/\S+\s+(\d+)') { $status=[int]$Matches[1] }
+              elseif ($line -match '^(?i)location:\s*(.+)$') { $location=$Matches[1].Trim() }
+              elseif ($line -match '^(?i)x-litespeed-cache:\s*(.+)$') { $ls=$Matches[1].Trim() }
+              elseif ($line -match '^(?i)x-redirect-by:\s*(.+)$') { $redirectBy=$Matches[1].Trim() }
+              elseif ($line -match '^(?i)cache-control:\s*(.+)$') { $cacheControl=$Matches[1].Trim() }
+              elseif ($line -match '^(?i)age:\s*(.+)$') { $age=$Matches[1].Trim() }
+            }
+            return [ordered]@{name=$name;url=$url;no_cache=$noCache;status=$status;location=$location;x_litespeed_cache=$ls;x_redirect_by=$redirectBy;cache_control=$cacheControl;age=$age;raw_headers=$lines}
+          }
+          $probes=@()
+          $probes += Probe 'old' $urls.old $false
+          $probes += Probe 'old' $urls.old $true
+          $probes += Probe 'temp' $urls.temp $false
+          $probes += Probe 'temp' $urls.temp $true
+          $probes += Probe 'final' $urls.final $false
+          $out=[ordered]@{generated_at_utc=[DateTime]::UtcNow.ToString('o');runner=$env:RUNNER_NAME;probes=$probes}
+          New-Item -ItemType Directory -Force -Path evidence | Out-Null
+          $path='evidence/keshavarz20-141363-redirect-chain-diagnosis-20260912.json'
+          $out | ConvertTo-Json -Depth 8 | Out-File -LiteralPath $path -Encoding utf8
+          Get-Content -LiteralPath $path
+      - name: Persist diagnosis with contents API
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          $ErrorActionPreference='Stop'
+          $path='evidence/keshavarz20-141363-redirect-chain-diagnosis-20260912.json'
+          $json=Get-Content -Raw -LiteralPath $path -Encoding UTF8
+          $encoded=(($path -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+          $api="https://api.github.com/repos/$env:REPO/contents/$encoded"
+          $h=@{Authorization="Bearer $env:GH_TOKEN";Accept='application/vnd.github+json';'X-GitHub-Api-Version'='2022-11-28';'User-Agent'='keshavarz20-141363-diagnosis'}
+          $sha=$null
+          try {$e=Invoke-RestMethod -Method Get -Uri "$($api)?ref=main" -Headers $h -TimeoutSec 60;$sha=$e.sha} catch {if(-not($_.Exception.Response -and [int]$_.Exception.Response.StatusCode -eq 404)){throw}}
+          $payload=[ordered]@{message='evidence: record 141363 redirect chain diagnosis 20260912';content=[Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($json));branch='main'}
+          if($sha){$payload.sha=$sha}
+          Invoke-RestMethod -Method Put -Uri $api -Headers $h -ContentType 'application/json' -Body ($payload|ConvertTo-Json -Depth 8) -TimeoutSec 60 | Out-Null
