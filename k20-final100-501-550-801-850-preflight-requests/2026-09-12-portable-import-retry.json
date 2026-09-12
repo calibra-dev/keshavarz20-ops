@@ -1,0 +1,5 @@
+{
+  "scope": ["501-550", "801-850"],
+  "mode": "read-only-preflight",
+  "reason": "retry after isolated portable Python could not import repository-local tools helper; no product writes allowed"
+}
