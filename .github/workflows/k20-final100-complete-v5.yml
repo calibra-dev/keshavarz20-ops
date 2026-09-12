@@ -10,8 +10,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: k20-final100-501-550-801-850-preflight-v3
-  cancel-in-progress: true
+  group: k20-final100-complete-v5
+  cancel-in-progress: false
 
 jobs:
   preflight-and-apply:
