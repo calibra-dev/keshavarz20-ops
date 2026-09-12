@@ -1,5 +1,5 @@
 {
   "scope": ["501-550", "801-850"],
   "mode": "read-only-preflight",
-  "reason": "retry after provisioning Python 3.12 with actions/setup-python on Windows runner"
+  "reason": "diagnostic retry after setup-python failure; persist sanitized provisioning evidence if Python 3.12 provisioning fails"
 }
