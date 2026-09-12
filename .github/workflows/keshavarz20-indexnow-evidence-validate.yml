@@ -6,18 +6,16 @@ on:
     branches: [main]
     paths:
       - 'indexnow-results/*.json'
-      - '.github/workflows/keshavarz20-indexnow-evidence-validate.yml'
 
 permissions:
   contents: read
 
 concurrency:
   group: keshavarz20-indexnow-evidence-validate
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   validate:
-    if: ${{ false }}
     runs-on: [self-hosted, Windows, X64]
     timeout-minutes: 10
     steps:
@@ -28,4 +26,45 @@ jobs:
           REPO: ${{ github.repository }}
           COMMIT_SHA: ${{ github.sha }}
         run: |
-          Write-Host 'Temporary no-op used only to release stale validator session.'
+          $ErrorActionPreference = 'Stop'
+          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+
+          $headers = @{
+            Authorization = "Bearer $env:GH_TOKEN"
+            Accept = 'application/vnd.github+json'
+            'X-GitHub-Api-Version' = '2022-11-28'
+            'User-Agent' = 'keshavarz20-indexnow-evidence-validator'
+          }
+
+          function Get-RepoText([string]$Path) {
+            $encoded = (($Path -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+            $url = "https://api.github.com/repos/$env:REPO/contents/$encoded?ref=$env:COMMIT_SHA"
+            $file = Invoke-RestMethod -Method Get -Uri $url -Headers $headers -TimeoutSec 60
+            return [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String(($file.content -replace '\s','')))
+          }
+
+          $treeUrl = "https://api.github.com/repos/$env:REPO/git/trees/$env:COMMIT_SHA?recursive=1"
+          $tree = Invoke-RestMethod -Method Get -Uri $treeUrl -Headers $headers -TimeoutSec 60
+          $results = @($tree.tree | Where-Object {
+            $_.type -eq 'blob' -and $_.path -like 'indexnow-results/*.json'
+          } | Select-Object -ExpandProperty path | Sort-Object)
+
+          if ($results.Count -eq 0) {
+            Write-Host 'No IndexNow result JSON exists yet. Nothing to validate.'
+            exit 0
+          }
+
+          $validatorPath = Join-Path $env:RUNNER_TEMP 'verify_indexnow_result.ps1'
+          Get-RepoText 'scripts/verify_indexnow_result.ps1' | Set-Content -LiteralPath $validatorPath -Encoding UTF8
+
+          foreach ($path in $results) {
+            Write-Host "Validating $path"
+            $resultPath = Join-Path $env:RUNNER_TEMP ([IO.Path]::GetFileName($path))
+            Get-RepoText $path | Set-Content -LiteralPath $resultPath -Encoding UTF8
+            & powershell -NoProfile -ExecutionPolicy Bypass -File $validatorPath -Path $resultPath
+            if ($LASTEXITCODE -ne 0) {
+              throw "IndexNow evidence validation failed for $path"
+            }
+          }
+
+          Write-Host "Validated $($results.Count) IndexNow evidence file(s)."
