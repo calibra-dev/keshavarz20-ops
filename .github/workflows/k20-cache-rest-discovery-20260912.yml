@@ -1,0 +1,67 @@
+name: Keshavarz20 Cache REST Discovery 20260912
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/k20-cache-rest-discovery-20260912.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  discover:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 8
+    env:
+      WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+      WP_USERNAME: ${{ secrets.WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inspect REST routes related to cache purge
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
+        run: |
+          $ErrorActionPreference='Stop'
+          if ([string]::IsNullOrWhiteSpace($env:WP_BASE_URL) -or [string]::IsNullOrWhiteSpace($env:WP_USERNAME) -or [string]::IsNullOrWhiteSpace($env:WP_APP_PASSWORD)) { throw 'Existing WP Bridge secrets unavailable.' }
+          $authText="$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"
+          $auth=[Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($authText))
+          $headers=@{ Authorization="Basic $auth"; Accept='application/json' }
+          $url="$($env:WP_BASE_URL.TrimEnd('/'))/wp-json/"
+          $root=Invoke-RestMethod -Method Get -Uri $url -Headers $headers -TimeoutSec 60
+          $matches=@()
+          foreach ($prop in $root.routes.PSObject.Properties) {
+            $route=$prop.Name
+            if ($route -match '(?i)(litespeed|cache|purge)') {
+              $methods=@()
+              foreach ($ep in @($prop.Value.endpoints)) { $methods += @($ep.methods) }
+              $matches += [ordered]@{ route=$route; methods=@($methods | Sort-Object -Unique) }
+            }
+          }
+          $out=[ordered]@{
+            generated_at_utc=[DateTime]::UtcNow.ToString('o')
+            runner=$env:RUNNER_NAME
+            route_match_count=$matches.Count
+            routes=$matches
+            credentials_exposed=$false
+            read_only=$true
+          }
+          New-Item -ItemType Directory -Force -Path evidence | Out-Null
+          $path='evidence/keshavarz20-cache-rest-discovery-20260912.json'
+          $out | ConvertTo-Json -Depth 10 | Out-File -LiteralPath $path -Encoding utf8
+          Get-Content -LiteralPath $path
+      - name: Persist discovery evidence safely
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          $ErrorActionPreference='Stop'
+          $path='evidence/keshavarz20-cache-rest-discovery-20260912.json'
+          $json=Get-Content -Raw -LiteralPath $path -Encoding UTF8
+          $encoded=(($path -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+          $api="https://api.github.com/repos/$env:REPO/contents/$encoded"
+          $h=@{ Authorization="Bearer $env:GH_TOKEN"; Accept='application/vnd.github+json'; 'X-GitHub-Api-Version'='2022-11-28'; 'User-Agent'='keshavarz20-cache-rest-discovery' }
+          $existingSha=$null
+          try { $e=Invoke-RestMethod -Method Get -Uri "$($api)?ref=main" -Headers $h -TimeoutSec 60; $existingSha=$e.sha } catch { if (-not ($_.Exception.Response -and [int]$_.Exception.Response.StatusCode -eq 404)) { throw } }
+          $payload=[ordered]@{ message='evidence: record cache REST discovery 20260912'; content=[Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($json)); branch='main' }
+          if ($existingSha) { $payload.sha=$existingSha }
+          Invoke-RestMethod -Method Put -Uri $api -Headers $h -ContentType 'application/json' -Body ($payload | ConvertTo-Json -Depth 8) -TimeoutSec 60 | Out-Null
