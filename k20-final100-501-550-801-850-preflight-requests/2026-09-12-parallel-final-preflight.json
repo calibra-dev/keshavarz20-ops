@@ -1,0 +1,9 @@
+{
+  "scope": ["501-550", "801-850"],
+  "mode": "read-only-preflight",
+  "inspect_workers": 6,
+  "expected_products": 100,
+  "require_page17_all_draft": true,
+  "require_zero_blocked_prewrite": true,
+  "requested_utc": "2026-09-12T06:57:00Z"
+}
