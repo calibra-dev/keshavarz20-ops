@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "derived_from": "indexnow-results/2026-09-11-wpvibe-bootstrap.json",
+  "site": "https://keshavarz20.com/",
+  "official_plugin_active": true,
+  "auto_submission": true,
+  "api_key_present": true,
+  "api_key_marked_valid": true,
+  "key_file_verified": true,
+  "key_file_http": 200,
+  "robots_http": 200,
+  "sitemap_index_http": 200,
+  "discovered_urls": 1816,
+  "submitted_urls": 1816,
+  "batches": [
+    {
+      "ok": true,
+      "http_code": 200,
+      "url_count": 1816,
+      "error": ""
+    }
+  ],
+  "errors": [],
+  "completed_utc": "2026-09-11T18:37:05+00:00"
+}
