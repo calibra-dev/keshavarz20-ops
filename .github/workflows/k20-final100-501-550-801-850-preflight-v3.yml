@@ -90,17 +90,43 @@ jobs:
             $diag.helpers_downloaded = $true
 
             $diag.stage = 'resolve_python'
-            $python = Get-Command python -ErrorAction SilentlyContinue
-            if (-not $python) { $python = Get-Command py -ErrorAction SilentlyContinue }
-            if (-not $python) { throw 'Python is not available on self-hosted runner' }
-            $diag.python = $python.Source
+            $pythonPath = $null
+            $pythonMode = $null
+
+            $launcher = Get-Command py.exe -All -ErrorAction SilentlyContinue | Select-Object -First 1
+            if (-not $launcher) { $launcher = Get-Command py -All -ErrorAction SilentlyContinue | Select-Object -First 1 }
+            if ($launcher) {
+              & $launcher.Source -3 -c "import sys; print(sys.executable)" | Out-Null
+              if ($LASTEXITCODE -eq 0) {
+                $pythonPath = $launcher.Source
+                $pythonMode = 'py'
+              }
+            }
+
+            if (-not $pythonPath) {
+              $pythonCmd = Get-Command python.exe -All -ErrorAction SilentlyContinue | Where-Object { $_.Source -notmatch '\\WindowsApps\\' } | Select-Object -First 1
+              if (-not $pythonCmd) {
+                $pythonCmd = Get-Command python -All -ErrorAction SilentlyContinue | Where-Object { $_.Source -notmatch '\\WindowsApps\\' } | Select-Object -First 1
+              }
+              if ($pythonCmd) {
+                & $pythonCmd.Source -c "import sys; print(sys.executable)" | Out-Null
+                if ($LASTEXITCODE -eq 0) {
+                  $pythonPath = $pythonCmd.Source
+                  $pythonMode = 'python'
+                }
+              }
+            }
+
+            if (-not $pythonPath) { throw 'A working Python 3 interpreter is not available on self-hosted runner' }
+            $diag.python = $pythonPath
+            $diag.python_mode = $pythonMode
 
             $diag.stage = 'execute_preflight_python'
             Set-Location $root
-            if ($python.Name -eq 'py.exe' -or $python.Name -eq 'py') {
-              & $python.Source -3 (Join-Path $tools 'k20_final100_501_550_801_850_preflight_v3.py')
+            if ($pythonMode -eq 'py') {
+              & $pythonPath -3 (Join-Path $tools 'k20_final100_501_550_801_850_preflight_v3.py')
             } else {
-              & $python.Source (Join-Path $tools 'k20_final100_501_550_801_850_preflight_v3.py')
+              & $pythonPath (Join-Path $tools 'k20_final100_501_550_801_850_preflight_v3.py')
             }
             $diag.python_exit_code = $LASTEXITCODE
             if ($LASTEXITCODE -ne 0) { throw "Preflight Python exited with code $LASTEXITCODE" }
