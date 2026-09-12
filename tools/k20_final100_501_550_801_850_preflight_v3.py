@@ -3,6 +3,7 @@ import json
 import os
 import sys
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 # The Windows embeddable Python distribution runs in isolated path mode and
@@ -25,6 +26,7 @@ PAGE_B = 17
 OUT_DIR = Path("bridge-v3-results/final100-501-550-801-850")
 RUN_ID = os.environ.get("GITHUB_RUN_ID", "local")
 OUT_PATH = OUT_DIR / f"preflight-{RUN_ID}.json"
+MAX_INSPECT_WORKERS = 6
 
 
 def write_json(path, value):
@@ -46,6 +48,7 @@ def main():
         "run_id": RUN_ID,
         "generated_at_utc": utc_now(),
         "scope": {"501-550": {"page": PAGE_A}, "801-850": {"page": PAGE_B}},
+        "inspect_workers": MAX_INSPECT_WORKERS,
     }
     try:
         health = bridge.health()
@@ -68,12 +71,24 @@ def main():
         if len(ids_a) != 50 or len(ids_b) != 50 or len(locked_ids) != 100 or len(set(locked_ids)) != 100:
             raise RuntimeError("Scope lock failed: expected 50+50 and 100 unique IDs")
 
+        # Inspect calls are read-only and independent. Keep writes at zero while
+        # reducing the long sequential runner time through bounded concurrency.
         baseline = {}
-        for pid in locked_ids:
+
+        def inspect_one(pid):
             item = bridge.inspect("product", pid)
             if int(item.get("id", 0)) != pid:
                 raise RuntimeError(f"Baseline inspect ID mismatch for product {pid}")
-            baseline[pid] = item
+            return pid, item
+
+        with ThreadPoolExecutor(max_workers=MAX_INSPECT_WORKERS) as pool:
+            futures = {pool.submit(inspect_one, pid): pid for pid in locked_ids}
+            for future in as_completed(futures):
+                pid, item = future.result()
+                baseline[pid] = item
+
+        if set(baseline) != set(locked_ids):
+            raise RuntimeError("Baseline inspect did not return the full locked 100-product set")
 
         non_draft_b = [pid for pid in ids_b if normalize_text(baseline[pid].get("status")).lower() != "draft"]
         doc["page17_non_draft_ids"] = non_draft_b
@@ -84,9 +99,10 @@ def main():
         title_counts = Counter(norm_title_key(baseline[pid].get("title")) for pid in locked_ids)
         category_terms_ok, category_term_details = verify_category_terms(bridge)
         entries = []
+        ids_a_set = set(ids_a)
         for pid in locked_ids:
             entry = build_plan_entry(baseline[pid], title_counts, category_terms_ok)
-            entry["wave"] = "501-550" if pid in set(ids_a) else "801-850"
+            entry["wave"] = "501-550" if pid in ids_a_set else "801-850"
             entries.append(entry)
 
         blocked = [e for e in entries if e.get("blocked")]
