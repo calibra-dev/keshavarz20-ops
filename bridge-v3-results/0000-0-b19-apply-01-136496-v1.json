@@ -1,0 +1,70 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-12T05:11:28.5295188Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/0000-0-b19-apply-01-136496-v1.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "apply",
+                     "resource":  "product",
+                     "before":  {
+                                    "id":  136496,
+                                    "post_type":  "product",
+                                    "title":  "سم نئورون مشكفام 0/5 ليتري",
+                                    "slug":  "%d8%b3%d9%85-%d9%86%d8%a6%d9%88%d8%b1%d9%88%d9%86-%d9%85%d8%b4%d9%83%d9%81%d8%a7%d9%85-0-5-%d9%84%d9%8a%d8%aa%d8%b1%d9%8a",
+                                    "status":  "draft",
+                                    "date_gmt":  "2023-12-28 05:59:40",
+                                    "modified_gmt":  "2026-07-18 19:41:12",
+                                    "url":  "https://keshavarz20.com/?post_type=product\u0026p=136496",
+                                    "excerpt":  "",
+                                    "featured_media":  139620,
+                                    "yoast_title":  "",
+                                    "yoast_metadesc":  "سم نئورون مشكفام 0/5 ليتري کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+                                    "yoast_focuskw":  "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+                                    "content":  "\u003ca href=\"https://keshavarz20.com/\"\u003eنئورون\u003c/a\u003e (بروموپروپیلات) مشکفام, \u003ca href=\"https://keshavarz20.com/\"\u003eکنه‌­کش\u003c/a\u003e غیرسیستمیک, از گروه بنزیلات می‌باشد که با نحوه اثر تماسی و تدخینی طیف وسیعی از کنه ­های گیاهی را در بسیاری از محصولات زراعی و باغی کنترل می‌کند\u003ca href=\"https://keshavarz20.com/\"\u003e.\u003c/a\u003e\r\n\r\n\u003ca href=\"https://keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e با \u003ca href=\"https://keshavarz20.com/\"\u003eکشاورز20\u003c/a\u003e\u003cbr\u003eسم نئورون مشكفام 0/5 ليتري\u003cbr\u003e\r\n\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e با \u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورز2\u003c/a\u003e0\r\n\r\n\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eبرچسب ها\u003c/a\u003e : #\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eفروشگاه ایران کشت\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع بذر\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع سم\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع کود\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eلوازم ابیاری\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع نهاده های کشاورزی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود تقویتی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود ریشه زا\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود مخصوص گلدهی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسم قارچ کش\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسم حشره کش\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eگرین هاس\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eایکس گرین\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسمینیس\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسینجنتا\u003c/a\u003e\r\nسم های کشاورزی\r\n                 \r\n                 \u003cbr\u003eکشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+                                    "category_ids":  [
+                                                         801,
+                                                         798
+                                                     ],
+                                    "tag_ids":  [
+                                                    555
+                                                ],
+                                    "sku":  "010159",
+                                    "regular_price":  "",
+                                    "sale_price":  "",
+                                    "stock_status":  "instock",
+                                    "manage_stock":  false,
+                                    "stock_quantity":  null
+                                },
+                     "after":  {
+                                   "id":  136496,
+                                   "post_type":  "product",
+                                   "title":  "سم نئورون مشكفام 0/5 ليتري",
+                                   "slug":  "%d8%b3%d9%85-%d9%86%d8%a6%d9%88%d8%b1%d9%88%d9%86-%d9%85%d8%b4%d9%83%d9%81%d8%a7%d9%85-0-5-%d9%84%d9%8a%d8%aa%d8%b1%d9%8a",
+                                   "status":  "draft",
+                                   "date_gmt":  "2023-12-28 05:59:40",
+                                   "modified_gmt":  "2026-09-12 05:16:33",
+                                   "url":  "https://keshavarz20.com/?post_type=product\u0026p=136496",
+                                   "excerpt":  "\u003cdiv dir=\"rtl\"\u003e\u003cp\u003e\u003cstrong\u003eسم نئورون مشکفام ۰.۵ لیتری\u003c/strong\u003e از نهاده‌های حفاظت گیاه است. پیش از خرید و مصرف، نام تجاری، ماده مؤثره و غلظت، شماره ثبت، تاریخ مصرف و دستور درج‌شده روی برچسب همان بسته را بررسی کنید. دوز، محصول هدف، آفت یا بیماری هدف، فاصله آخرین مصرف تا برداشت و قابلیت اختلاط فقط باید براساس برچسب رسمی همان محصول تعیین شود.\u003c/p\u003e\u003c/div\u003e",
+                                   "featured_media":  139620,
+                                   "yoast_title":  "سم نئورون مشکفام ۰.۵ لیتری | کشاورز بیست",
+                                   "yoast_metadesc":  "سم نئورون مشکفام ۰.۵ لیتری؛ راهنمای بررسی برچسب، انتخاب و مصرف ایمن. دوز، کارنس و اختلاط را فقط مطابق برچسب رسمی همان بسته بررسی کنید.",
+                                   "yoast_focuskw":  "سم نئورون مشکفام ۰.۵ لیتری",
+                                   "content":  "\u003cdiv dir=\"rtl\"\u003e\u003ch2\u003eراهنمای بررسی و مصرف ایمن سم نئورون مشکفام ۰.۵ لیتری\u003c/h2\u003e\u003cp\u003eاین صفحه برای انتخاب آگاهانه محصول تنظیم شده است. چون فرمولاسیون، ثبت مصرف و توصیه‌های فنی ممکن است میان بسته‌ها و مجوزها متفاوت باشد، از درج دوز یا کاربرد حدسی خودداری شده است.\u003c/p\u003e\u003ch3\u003eپیش از خرید چه چیزهایی را بررسی کنیم؟\u003c/h3\u003e\u003cul\u003e\u003cli\u003eنام دقیق محصول و تولیدکننده روی برچسب\u003c/li\u003e\u003cli\u003eماده مؤثره، غلظت و نوع فرمولاسیون\u003c/li\u003e\u003cli\u003eشماره ثبت، تاریخ تولید و انقضا و سلامت پلمب\u003c/li\u003e\u003cli\u003eمحصول و آفت یا بیماری هدف و دوز مجاز\u003c/li\u003e\u003cli\u003eدوره کارنس، تجهیزات حفاظت فردی و محدودیت‌های اختلاط\u003c/li\u003e\u003c/ul\u003e\u003ch3\u003eپیش از مصرف\u003c/h3\u003e\u003cp\u003eدستور روی برچسب همان بسته را مبنا قرار دهید. مقدار مصرف، زمان سمپاشی، حجم آب، تکرار مصرف و فاصله تا برداشت را از روی نام محصول یا تجربه عمومی حدس نزنید. در صورت ابهام از کارشناس گیاه‌پزشکی کمک بگیرید.\u003c/p\u003e\u003ch3\u003eایمنی و نگهداری\u003c/h3\u003e\u003cp\u003eمحصول را در بسته‌بندی اصلی، دور از دسترس کودکان و حیوانات و جدا از مواد غذایی و خوراک دام نگهداری کنید. هنگام آماده‌سازی و مصرف، تجهیزات حفاظت فردی درج‌شده روی برچسب را رعایت کنید و از آلودگی آب‌های سطحی و منابع آشامیدنی جلوگیری کنید.\u003c/p\u003e\u003ch3\u003eپرسش‌های پرتکرار\u003c/h3\u003e\u003cdetails\u003e\u003csummary\u003eدوز مصرف این محصول چقدر است؟\u003c/summary\u003e\u003cp\u003eدوز معتبر فقط دوز درج‌شده روی برچسب رسمی همان بسته برای محصول و آفت هدف است.\u003c/p\u003e\u003c/details\u003e\u003cdetails\u003e\u003csummary\u003eآیا با کود یا سم دیگر قابل اختلاط است؟\u003c/summary\u003e\u003cp\u003eفقط در صورتی که برچسب یا منبع رسمی اجازه دهد؛ بدون تأیید سازگاری اختلاط انجام نشود.\u003c/p\u003e\u003c/details\u003e\u003cdetails\u003e\u003csummary\u003eاز کجا از اصالت مشخصات مطمئن شوم؟\u003c/summary\u003e\u003cp\u003eنام تجاری، تولیدکننده، شماره ثبت، تاریخ مصرف و اطلاعات برچسب بسته تحویلی را با سفارش تطبیق دهید.\u003c/p\u003e\u003c/details\u003e\u003c/div\u003e",
+                                   "category_ids":  [
+                                                        801,
+                                                        798
+                                                    ],
+                                   "tag_ids":  [
+                                                   555
+                                               ],
+                                   "sku":  "010159",
+                                   "regular_price":  "",
+                                   "sale_price":  "",
+                                   "stock_status":  "instock",
+                                   "manage_stock":  false,
+                                   "stock_quantity":  null
+                               }
+                 }
+}
