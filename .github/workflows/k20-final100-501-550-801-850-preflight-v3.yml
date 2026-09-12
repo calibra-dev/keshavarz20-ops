@@ -93,31 +93,64 @@ jobs:
             $pythonPath = $null
             $pythonMode = $null
 
-            $launcher = Get-Command py.exe -All -ErrorAction SilentlyContinue | Select-Object -First 1
-            if (-not $launcher) { $launcher = Get-Command py -All -ErrorAction SilentlyContinue | Select-Object -First 1 }
-            if ($launcher) {
+            $launcherCandidates = @(
+              (Get-Command py.exe -All -ErrorAction SilentlyContinue),
+              (Get-Command py -All -ErrorAction SilentlyContinue)
+            ) | Where-Object { $_ -and $_.Source -and $_.Source -notmatch '(?i)\\WindowsApps\\' }
+            foreach ($launcher in $launcherCandidates) {
               & $launcher.Source -3 -c "import sys; print(sys.executable)" | Out-Null
               if ($LASTEXITCODE -eq 0) {
                 $pythonPath = $launcher.Source
                 $pythonMode = 'py'
+                break
               }
             }
 
             if (-not $pythonPath) {
-              $pythonCmd = Get-Command python.exe -All -ErrorAction SilentlyContinue | Where-Object { $_.Source -notmatch '\\WindowsApps\\' } | Select-Object -First 1
-              if (-not $pythonCmd) {
-                $pythonCmd = Get-Command python -All -ErrorAction SilentlyContinue | Where-Object { $_.Source -notmatch '\\WindowsApps\\' } | Select-Object -First 1
-              }
-              if ($pythonCmd) {
-                & $pythonCmd.Source -c "import sys; print(sys.executable)" | Out-Null
+              $pythonCandidates = @(
+                (Get-Command python.exe -All -ErrorAction SilentlyContinue),
+                (Get-Command python -All -ErrorAction SilentlyContinue),
+                (Get-Command python3.exe -All -ErrorAction SilentlyContinue),
+                (Get-Command python3 -All -ErrorAction SilentlyContinue)
+              ) | Where-Object { $_ -and $_.Source -and $_.Source -notmatch '(?i)\\WindowsApps\\' }
+
+              foreach ($pythonCmd in $pythonCandidates) {
+                & $pythonCmd.Source -c "import sys; assert sys.version_info.major == 3; print(sys.executable)" | Out-Null
                 if ($LASTEXITCODE -eq 0) {
                   $pythonPath = $pythonCmd.Source
                   $pythonMode = 'python'
+                  break
                 }
               }
             }
 
-            if (-not $pythonPath) { throw 'A working Python 3 interpreter is not available on self-hosted runner' }
+            if (-not $pythonPath) {
+              $fallbackRoots = @(
+                "$env:LOCALAPPDATA\Programs\Python",
+                'C:\Python313',
+                'C:\Python312',
+                'C:\Python311',
+                'C:\Python310',
+                'C:\Program Files\Python313',
+                'C:\Program Files\Python312',
+                'C:\Program Files\Python311',
+                'C:\Program Files\Python310'
+              )
+              foreach ($fallbackRoot in $fallbackRoots) {
+                if (-not (Test-Path $fallbackRoot)) { continue }
+                $candidate = Get-ChildItem -Path $fallbackRoot -Filter python.exe -File -Recurse -ErrorAction SilentlyContinue | Where-Object { $_.FullName -notmatch '(?i)\\WindowsApps\\' } | Select-Object -First 1
+                if ($candidate) {
+                  & $candidate.FullName -c "import sys; assert sys.version_info.major == 3; print(sys.executable)" | Out-Null
+                  if ($LASTEXITCODE -eq 0) {
+                    $pythonPath = $candidate.FullName
+                    $pythonMode = 'python'
+                    break
+                  }
+                }
+              }
+            }
+
+            if (-not $pythonPath) { throw 'A working non-WindowsApps Python 3 interpreter is not available on self-hosted runner' }
             $diag.python = $pythonPath
             $diag.python_mode = $pythonMode
 
