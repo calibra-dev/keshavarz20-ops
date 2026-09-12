@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   execute:
-    runs-on: [self-hosted, Windows, X64]
+    runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
       - name: Checkout exact trigger commit
@@ -30,83 +30,23 @@ jobs:
           python-version: '3.12'
 
       - name: Execute exact-ID guarded completion
-        shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
         env:
           WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
           WP_USERNAME: ${{ secrets.WP_USERNAME }}
           WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
           GITHUB_RUN_ID: ${{ github.run_id }}
-        run: |
-          $ErrorActionPreference = 'Stop'
-          $pythonPath = $null
-          $pythonMode = $null
-
-          if (-not [string]::IsNullOrWhiteSpace($env:pythonLocation)) {
-            $setupPython = Join-Path $env:pythonLocation 'python.exe'
-            if (Test-Path $setupPython) {
-              & $setupPython -c "import sys; assert sys.version_info.major == 3; print(sys.executable)" | Out-Null
-              if ($LASTEXITCODE -eq 0) {
-                $pythonPath = $setupPython
-                $pythonMode = 'python'
-              }
-            }
-          }
-
-          if (-not $pythonPath) {
-            $launcherCandidates = @(
-              (Get-Command py.exe -All -ErrorAction SilentlyContinue),
-              (Get-Command py -All -ErrorAction SilentlyContinue)
-            ) | Where-Object { $_ -and $_.Source -and $_.Source -notmatch '(?i)\\WindowsApps\\' }
-            foreach ($launcher in $launcherCandidates) {
-              & $launcher.Source -3 -c "import sys; print(sys.executable)" | Out-Null
-              if ($LASTEXITCODE -eq 0) {
-                $pythonPath = $launcher.Source
-                $pythonMode = 'py'
-                break
-              }
-            }
-          }
-
-          if (-not $pythonPath) {
-            $pythonCandidates = @(
-              (Get-Command python.exe -All -ErrorAction SilentlyContinue),
-              (Get-Command python -All -ErrorAction SilentlyContinue),
-              (Get-Command python3.exe -All -ErrorAction SilentlyContinue),
-              (Get-Command python3 -All -ErrorAction SilentlyContinue)
-            ) | Where-Object { $_ -and $_.Source -and $_.Source -notmatch '(?i)\\WindowsApps\\' }
-            foreach ($pythonCmd in $pythonCandidates) {
-              & $pythonCmd.Source -c "import sys; assert sys.version_info.major == 3; print(sys.executable)" | Out-Null
-              if ($LASTEXITCODE -eq 0) {
-                $pythonPath = $pythonCmd.Source
-                $pythonMode = 'python'
-                break
-              }
-            }
-          }
-
-          if (-not $pythonPath) { throw 'A working Python 3 interpreter is not available on self-hosted runner' }
-          Write-Host "PYTHON_RESOLVED mode=$pythonMode path=$pythonPath"
-
-          if ($pythonMode -eq 'py') {
-            & $pythonPath -3 tools/k20_exact_501_550_801_850_v4.py
-          } else {
-            & $pythonPath tools/k20_exact_501_550_801_850_v4.py
-          }
-          if ($LASTEXITCODE -ne 0) { throw "Exact V4 script failed with exit code $LASTEXITCODE" }
+        run: python tools/k20_exact_501_550_801_850_v4.py
 
       - name: Commit evidence files
         if: always()
-        shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
         run: |
-          $ErrorActionPreference = 'Stop'
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add bridge-v3-results/exact-501-550-801-850-v4/
-          $cached = git diff --cached --name-only
-          if ([string]::IsNullOrWhiteSpace(($cached -join "`n"))) {
-            Write-Host 'No evidence files to commit'
-          } else {
+          if git diff --cached --quiet; then
+            echo "No evidence files to commit"
+          else
             git commit -m "seo: record exact 501-550 801-850 v4 evidence"
             git pull --rebase origin main
             git push origin HEAD:main
-          }
+          fi
