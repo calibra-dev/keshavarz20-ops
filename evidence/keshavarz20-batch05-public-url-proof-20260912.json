@@ -1,0 +1,44 @@
+{
+  "generated_at_utc": "2026-09-12T10:06:18.1890041Z",
+  "runner": "keshavarz20-windows-runner",
+  "source_workflow_run": 34687745044,
+  "persist_note": "Original workflow proof step succeeded; its git push raced with a newer main commit and was rejected. This file preserves the exact proof payload from the successful step log.",
+  "redirect_pairs": [
+    {
+      "id": 141482,
+      "old_url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%af%d9%88-%da%a9%d9%be%d9%87-5-%d8%a7%db%8c%d9%86%da%86-125-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "old_status": "301",
+      "old_location": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%af%d9%88-%da%a9%d9%be%d9%87-2-1-2-%d8%a7%db%8c%d9%86%da%86-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "new_url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%af%d9%88-%da%a9%d9%be%d9%87-2-1-2-%d8%a7%db%8c%d9%86%da%86-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "new_status": "200",
+      "new_effective": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d8%af%d9%88-%da%a9%d9%be%d9%87-2-1-2-%d8%a7%db%8c%d9%86%da%86-75-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/"
+    },
+    {
+      "id": 141471,
+      "old_url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-6-%d8%a7%db%8c%d9%86%da%86-160-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "old_status": "301",
+      "old_location": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-5-5-%d8%a7%db%8c%d9%86%da%86-150-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "new_url": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-5-5-%d8%a7%db%8c%d9%86%da%86-150-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/",
+      "new_status": "200",
+      "new_effective": "https://keshavarz20.com/product/%d8%a8%d8%b3%d8%aa-%d9%87%d9%86%d8%af%d9%84%db%8c-%d8%b3%d8%a7%db%8c%d8%b2-5-5-%d8%a7%db%8c%d9%86%da%86-150-%d9%85%db%8c%d9%84%db%8c%d9%85%d8%aa%d8%b1/"
+    },
+    {
+      "id": 141363,
+      "old_url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%87%d8%a7%db%8c%d9%be%d8%b1%d9%87%db%8c%d9%88%d9%85-%d9%85%d8%a7%db%8c%d8%b9-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1/",
+      "old_status": "301",
+      "old_location": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%87%d8%a7%db%8c%d9%be%d8%b1%d9%87%db%8c%d9%88%d9%85-%d9%85%d8%a7%db%8c%d8%b9-5-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85-2/",
+      "new_url": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%87%d8%a7%db%8c%d9%be%d8%b1%d9%87%db%8c%d9%88%d9%85-%d9%85%d8%a7%db%8c%d8%b9-5-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-hyper-hum/",
+      "new_status": "200",
+      "new_effective": "https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%87%d8%a7%db%8c%d9%be%d8%b1%d9%87%db%8c%d9%88%d9%85-%d9%85%d8%a7%db%8c%d8%b9-5-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-hyper-hum/",
+      "note": "Oldest 1L-identity URL currently points to the temporary 5L slug, so this pair needs a redirect-chain/cache follow-up."
+    }
+  ],
+  "coco_141367": {
+    "url": "https://keshavarz20.com/product/%da%a9%d9%88%da%a9%d9%88%d9%be%db%8c%d8%aa-%d8%a2%d8%aa%d9%84%d8%a7%d9%86%d8%aa%db%8c%d8%b3-%d8%a8%d8%b3%d8%aa%d9%87-3-%d8%b9%d8%af%d8%af%db%8c-15-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85/",
+    "status": "200",
+    "effective_url": "https://keshavarz20.com/product/%da%a9%d9%88%da%a9%d9%88%d9%be%db%8c%d8%aa-%d8%a2%d8%aa%d9%84%d8%a7%d9%86%d8%aa%db%8c%d8%b3-%d8%a8%d8%b3%d8%aa%d9%87-3-%d8%b9%d8%af%d8%af%db%8c-15-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85/",
+    "contains_bad_trailing_zero": false,
+    "contains_expected_identity": true,
+    "canonical": "https://keshavarz20.com/product/کوکوپیت-آتلانتیس-بسته-3-عددی-15-کیلوگرم/"
+  }
+}
