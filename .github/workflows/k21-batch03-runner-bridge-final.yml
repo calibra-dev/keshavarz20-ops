@@ -49,3 +49,5 @@ jobs:
           [IO.File]::WriteAllText($scriptPath,$script,(New-Object Text.UTF8Encoding($true)))
           & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $scriptPath
           if ($LASTEXITCODE -ne 0) { throw "Batch03 durable script exit code $LASTEXITCODE" }
+
+# retrigger-marker: 2026-09-12-runner-online
