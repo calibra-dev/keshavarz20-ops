@@ -1,0 +1,70 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-12T05:14:10.9862055Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/0000-0-b19-apply-32-136408-v1.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "apply",
+                     "resource":  "product",
+                     "before":  {
+                                    "id":  136408,
+                                    "post_type":  "product",
+                                    "title":  "سم بلتانول 1ليتري",
+                                    "slug":  "%d8%b3%d9%85-%d8%a8%d9%84%d8%aa%d8%a7%d9%86%d9%88%d9%84-1%d9%84%d9%8a%d8%aa%d8%b1%d9%8a",
+                                    "status":  "draft",
+                                    "date_gmt":  "2023-12-28 05:58:30",
+                                    "modified_gmt":  "2026-07-18 19:41:51",
+                                    "url":  "https://keshavarz20.com/?post_type=product\u0026p=136408",
+                                    "excerpt":  "",
+                                    "featured_media":  139924,
+                                    "yoast_title":  "",
+                                    "yoast_metadesc":  "سم بلتانول 1ليتري کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+                                    "yoast_focuskw":  "کشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+                                    "content":  "باکتری‌کش و قارچ‌کش \u003ca href=\"https://keshavarz20.com/\"\u003eبلتانول\u003c/a\u003e دارای خاصیت \u003ca href=\"https://keshavarz20.com/\"\u003e\u003cstrong\u003eسیستمیک\u003c/strong\u003e\u003c/a\u003e است که روی طیف وسیعی از گیاهان استفاده می‌شود. این سم جهت مقابله با بیماری‌ها و آفات آوندی و ریشه‌ای از جمله فیتوفتورا، پیتیوم و فوزاریوم مورد استفاده قرار می‌گیرد.\r\n\r\nاین سم در ایران برای \u003cstrong\u003eبوته میری در \u003ca href=\"https://keshavarz20.com/\"\u003eخیار\u003c/a\u003e\u003c/strong\u003e ثبت شده است. با این وجود، استفاده از این سم برای پیشگیری و کنترل بیماری‌های دیگری مانند سفیدک دروغی نیز در سراسر دنیا رواج دارد.\r\n\r\nبلتانول به صورت مایع تولید و عرضه شده است. در خصوص نحوه‌ مصرف قارچ‌کش بلتانول لازم به ذکر است که این سم به صورت آبیاری و محلول‌پاشی مورد استفاده قرار می‌گیرد، و به راحتی از طریق ریشه و برگ جذب و سپس توسط بافت آوندی به سراسر گیاه منتقل می‌شود.\r\n\r\n\u003cstrong\u003eقارچ‌کش و باکتری‌کش \u003ca href=\"https://keshavarz20.com/\"\u003eبلتانول\u003c/a\u003e\u003c/strong\u003e برای گیاهانی چون برنج، کاهو، گوجه‌فرنگی، فلفل، سیب‌زمینی، خربزه، خیار، کدو، توت‌فرنگی، موز، انگور و درختان میوه هسته‌دار و دانه‌دار توصیه می‌شود.\r\n\r\n\u0026nbsp;\r\n\r\n\u003cstrong\u003eموارد\u003c/strong\u003e\u003cstrong\u003e و میزان مصرف:\u003c/strong\u003e\r\n\r\nمقدار مصرف: ۰\u003ca href=\"https://keshavarz20.com/\"\u003e.\u003c/a\u003e۵ لیتر در هزار، در گلخانه ها و فضای باز به همراه آب آبیاری در \u003ca href=\"https://keshavarz20.com/\"\u003e۲\u003c/a\u003e نوبت\r\n-نوبت اول بلافاصله پس از کاشت\r\n-نوبت دوم بین مرحله دو تا سه برگی گیاه\r\n\r\n\u0026nbsp;\r\n\r\n\u003cstrong\u003eملاحظات:\u003c/strong\u003e\r\n\u003cul\u003e\r\n \t\u003cli\u003eدوره کارنس سم بلتانول صفر می باشد.\u003c/li\u003e\r\n \t\u003cli\u003eبرای محیط بسیار سمی است\u003c/li\u003e\r\n \t\u003cli\u003eاثر طولانی مدت برای آبزیان دارد\u003c/li\u003e\r\n \t\u003cli\u003eاز آلودگی آبهای آشامیدنی، جاری\u003ca href=\"https://keshavarz20.com/\"\u003e،\u003c/a\u003e راکد و زیر زمینی به سم و محلول اکیدا خودداری شود.\u003c/li\u003e\r\n\u003c/ul\u003e\r\n\u003cdiv class=\"wd-tab-wrapper\"\u003e\u003c/div\u003e\r\n\u003cdiv class=\"wd-tab-wrapper\"\u003e\u003c/div\u003e\r\n\u003cdiv id=\"reviews\" class=\"woocommerce-Reviews\"\u003e\r\n\u003cdiv id=\"comments\"\u003e\u003ca href=\"https://keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e با \u003ca href=\"https://keshavarz20.com/\"\u003eکشاورز20\u003c/a\u003e\u003c/div\u003e\r\n\u003c/div\u003e\u003cbr\u003eسم بلتانول 1ليتري\u003cbr\u003e\r\n\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e با \u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورز2\u003c/a\u003e0\r\n\r\n\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eبرچسب ها\u003c/a\u003e : #\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکشاورزی بیست\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eفروشگاه ایران کشت\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع بذر\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع سم\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع کود\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eلوازم ابیاری\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eانواع نهاده های کشاورزی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود تقویتی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود ریشه زا\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eکود مخصوص گلدهی\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسم قارچ کش\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسم حشره کش\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eگرین هاس\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eایکس گرین\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسمینیس\u003c/a\u003e،#\u003ca href=\"https://irankesht.keshavarz20.com/\"\u003eسینجنتا\u003c/a\u003e\r\nسم های کشاورزی\r\n                 \r\n                 \u003cbr\u003eکشاورزی بیست،فروشگاه ایران کشت،انواع بذر،انواع سم،انواع کود،لوازم ابیاری،انواع نهاده های کشاورزی،کود تقویتی،کود ریشه زا،کود مخصوص گلدهی،سم قارچ کش،سم حشره کش،گرین هاس،ایکس گرین،سم های کشاورزی",
+                                    "category_ids":  [
+                                                         801,
+                                                         798
+                                                     ],
+                                    "tag_ids":  [
+                                                    555
+                                                ],
+                                    "sku":  "010057",
+                                    "regular_price":  "",
+                                    "sale_price":  "",
+                                    "stock_status":  "instock",
+                                    "manage_stock":  false,
+                                    "stock_quantity":  null
+                                },
+                     "after":  {
+                                   "id":  136408,
+                                   "post_type":  "product",
+                                   "title":  "سم بلتانول 1ليتري",
+                                   "slug":  "%d8%b3%d9%85-%d8%a8%d9%84%d8%aa%d8%a7%d9%86%d9%88%d9%84-1%d9%84%d9%8a%d8%aa%d8%b1%d9%8a",
+                                   "status":  "draft",
+                                   "date_gmt":  "2023-12-28 05:58:30",
+                                   "modified_gmt":  "2026-09-12 05:19:16",
+                                   "url":  "https://keshavarz20.com/?post_type=product\u0026p=136408",
+                                   "excerpt":  "\u003cdiv dir=\"rtl\"\u003e\u003cp\u003e\u003cstrong\u003eسم بلتانول ۱ لیتری\u003c/strong\u003e باید براساس برچسب رسمی همان بسته بررسی و مصرف شود. ماده مؤثره، غلظت، شماره ثبت، کاربرد، دوز، کارنس و محدودیت‌های ایمنی را پیش از استفاده کنترل کنید.\u003c/p\u003e\u003c/div\u003e",
+                                   "featured_media":  139924,
+                                   "yoast_title":  "سم بلتانول ۱ لیتری | کشاورز بیست",
+                                   "yoast_metadesc":  "سم بلتانول ۱ لیتری؛ راهنمای بررسی مشخصات، برچسب و مصرف ایمن. دوز، کارنس و کاربرد را فقط مطابق برچسب رسمی همان بسته تعیین کنید.",
+                                   "yoast_focuskw":  "سم بلتانول ۱ لیتری",
+                                   "content":  "\u003cdiv dir=\"rtl\"\u003e\u003ch2\u003eراهنمای بررسی سم بلتانول ۱ لیتری\u003c/h2\u003e\u003cp\u003eنام تجاری برای تعیین دوز یا کاربرد کافی نیست. این صفحه از نسبت دادن مشخصات فنی تأییدنشده به محصول خودداری می‌کند.\u003c/p\u003e\u003ch3\u003eپیش از خرید\u003c/h3\u003e\u003cul\u003e\u003cli\u003eنام محصول و تولیدکننده\u003c/li\u003e\u003cli\u003eماده مؤثره، غلظت و فرمولاسیون\u003c/li\u003e\u003cli\u003eشماره ثبت و تاریخ اعتبار\u003c/li\u003e\u003cli\u003eمحصول و عامل هدف ثبت‌شده\u003c/li\u003e\u003cli\u003eمقدار مصرف، کارنس و هشدارهای ایمنی\u003c/li\u003e\u003c/ul\u003e\u003ch3\u003eپیش از مصرف\u003c/h3\u003e\u003cp\u003eمقدار، زمان، تکرار و اختلاط را فقط از برچسب رسمی همین بسته بردارید و در صورت ابهام از کارشناس معتبر کمک بگیرید.\u003c/p\u003e\u003ch3\u003eایمنی و نگهداری\u003c/h3\u003e\u003cp\u003eدر بسته اصلی و دور از مواد غذایی، کودکان، حیوانات و منابع آب نگهداری شود و تجهیزات حفاظت فردی و دفع بسته طبق برچسب انجام گیرد.\u003c/p\u003e\u003c/div\u003e",
+                                   "category_ids":  [
+                                                        801,
+                                                        798
+                                                    ],
+                                   "tag_ids":  [
+                                                   555
+                                               ],
+                                   "sku":  "010057",
+                                   "regular_price":  "",
+                                   "sale_price":  "",
+                                   "stock_status":  "instock",
+                                   "manage_stock":  false,
+                                   "stock_quantity":  null
+                               }
+                 }
+}
