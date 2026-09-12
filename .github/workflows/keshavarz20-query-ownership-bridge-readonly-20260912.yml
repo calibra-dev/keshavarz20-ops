@@ -8,6 +8,10 @@ on:
         required: true
         default: query-ownership-requests/2026-09-12-batch01.json
         type: string
+  push:
+    branches: [main]
+    paths:
+      - 'query-ownership-requests/*.json'
 
 permissions:
   contents: write
@@ -39,7 +43,6 @@ jobs:
               [string]::IsNullOrWhiteSpace($env:WP_APP_PASSWORD)) {
             throw 'WordPress Bridge secrets are missing.'
           }
-          if ([string]::IsNullOrWhiteSpace($env:REQUEST_PATH)) { throw 'request_path is required.' }
 
           $ghHeaders = @{
             Authorization = "Bearer $env:GH_TOKEN"
@@ -104,12 +107,18 @@ jobs:
             } catch { return '' }
           }
 
+          if ([string]::IsNullOrWhiteSpace($env:REQUEST_PATH)) {
+            $event = Get-Content -Raw -LiteralPath $env:GITHUB_EVENT_PATH | ConvertFrom-Json
+            $changed = @($event.commits | ForEach-Object { @($_.added) + @($_.modified) } | Where-Object { $_ -and $_.StartsWith('query-ownership-requests/') -and $_.EndsWith('.json') } | Sort-Object -Unique)
+            if ($changed.Count -eq 0) { throw 'No query ownership request JSON found in push.' }
+            $env:REQUEST_PATH = [string]$changed[-1]
+          }
+
           $cfg = (Gh-GetFile $env:REQUEST_PATH) | ConvertFrom-Json
           if (-not [bool]$cfg.read_only) { throw 'Safety guard: request must declare read_only=true.' }
           $candidates = @($cfg.candidates)
           if ($candidates.Count -lt 1 -or $candidates.Count -gt 10) { throw 'Candidate count must be between 1 and 10.' }
 
-          # Enumerate products with the already verified Bridge list contract. No site writes.
           $allItems = @()
           $first = Wp-Execute @{ mode='list'; resource='product'; query=@{ status='any'; per_page=50; page=1 }; changes=@{}; confirm=$false }
           if (-not $first.ok) { throw 'Initial product list failed.' }
