@@ -76,11 +76,11 @@ $protected=@('id','title','slug','status','url','excerpt','content','featured_me
 $termCache=@{}
 $rows=@(); $errors=@(); $updated=0; $noop=0; $focusUpdates=0; $tagUpdates=0; $tagsRemoved=0
 
-foreach($pid in $ids) {
-  $row=[ordered]@{id=$pid;started_at_utc=[DateTime]::UtcNow.ToString('o')}
+foreach($productId in $ids) {
+  $row=[ordered]@{id=$productId;started_at_utc=[DateTime]::UtcNow.ToString('o')}
   try {
-    $before=Inspect 'product' $pid
-    if([int]$before.id -ne $pid){throw 'Product ID readback mismatch'}
+    $before=Inspect 'product' $productId
+    if([int]$before.id -ne $productId){throw 'Product ID readback mismatch'}
     $row.title=Norm $before.title; $row.status=$before.status
     $changes=[ordered]@{}; $removed=@(); $reasons=@()
 
@@ -100,8 +100,8 @@ foreach($pid in $ids) {
 
     $after=$before
     if($changes.Count -gt 0) {
-      $null=Bridge ([ordered]@{mode='apply';resource='product';id=$pid;query=@{};changes=$changes;confirm=$true})
-      $after=Inspect 'product' $pid
+      $null=Bridge ([ordered]@{mode='apply';resource='product';id=$productId;query=@{};changes=$changes;confirm=$true})
+      $after=Inspect 'product' $productId
       foreach($f in $protected){ if((Canon $before.$f) -ne (Canon $after.$f)){throw "Protected field drift: $f"} }
       if(($changes.Keys -contains 'yoast_focuskw') -and (Norm $after.yoast_focuskw) -ne (Norm $changes['yoast_focuskw'])){throw 'Focus readback mismatch'}
       if($changes.Keys -contains 'tag_ids'){
@@ -120,7 +120,7 @@ foreach($pid in $ids) {
       if(-not $termCache.ContainsKey($key)){ $termCache[$key]=Inspect 'product_tag' $tid }
       if(BadTag ([string]$termCache[$key].name)){throw "Bad tag remains: $tid"}
     }
-    if($pid -eq 141805){
+    if($productId -eq 141805){
       $c=Norm $after.content
       if(-not ($c.Contains('هایپرهیوم') -or $c.Contains('Hyper Hum'))){throw '141805 Hyper Hum identity missing'}
       if($c.Contains('Fisher XGreen') -or $c.Contains('کود ماهی فیشر')){throw '141805 Fisher mismatch remains'}
@@ -128,7 +128,7 @@ foreach($pid in $ids) {
     $row.changed_fields=@($changes.Keys); $row.reasons=$reasons; $row.removed_tags=$removed
     $row.final_focuskw=$after.yoast_focuskw; $row.final_tag_ids=@($after.tag_ids); $row.finished_at_utc=[DateTime]::UtcNow.ToString('o')
   } catch {
-    $row.result='FAIL'; $row.error=$_.Exception.Message; $errors += [ordered]@{id=$pid;error=$_.Exception.Message}
+    $row.result='FAIL'; $row.error=$_.Exception.Message; $errors += [ordered]@{id=$productId;error=$_.Exception.Message}
   }
   $rows += [pscustomobject]$row
 }
