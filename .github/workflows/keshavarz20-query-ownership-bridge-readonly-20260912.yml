@@ -8,10 +8,6 @@ on:
         required: true
         default: query-ownership-requests/2026-09-12-batch01.json
         type: string
-  push:
-    branches: [main]
-    paths:
-      - 'query-ownership-requests/*.json'
 
 permissions:
   contents: write
@@ -43,6 +39,7 @@ jobs:
               [string]::IsNullOrWhiteSpace($env:WP_APP_PASSWORD)) {
             throw 'WordPress Bridge secrets are missing.'
           }
+          if ([string]::IsNullOrWhiteSpace($env:REQUEST_PATH)) { throw 'request_path is required.' }
 
           $ghHeaders = @{
             Authorization = "Bearer $env:GH_TOKEN"
@@ -105,13 +102,6 @@ jobs:
               if ($parts.Count -lt 2) { return '' }
               return Normalize-Text $parts[-1]
             } catch { return '' }
-          }
-
-          if ([string]::IsNullOrWhiteSpace($env:REQUEST_PATH)) {
-            $event = Get-Content -Raw -LiteralPath $env:GITHUB_EVENT_PATH | ConvertFrom-Json
-            $changed = @($event.commits | ForEach-Object { @($_.added) + @($_.modified) } | Where-Object { $_ -and $_.StartsWith('query-ownership-requests/') -and $_.EndsWith('.json') } | Sort-Object -Unique)
-            if ($changed.Count -eq 0) { throw 'No query ownership request JSON found in push.' }
-            $env:REQUEST_PATH = [string]$changed[-1]
           }
 
           $cfg = (Gh-GetFile $env:REQUEST_PATH) | ConvertFrom-Json
@@ -205,7 +195,7 @@ jobs:
 
           $tags = [ordered]@{}
           foreach ($id in @($globalTagIds) | Sort-Object) {
-            $r = Wp-Execute @{ mode='inspect'; resource='product_tag'; id=[int]$id; changes=@{}; query=@{}; confirm=$false }
+            $r = Wp-Execute @{ mode='inspect'; resource='product_tag'; id=[int]$id; changes=@{};query=@{};confirm=$false }
             if ($r.ok) { $tags[[string]$id] = $r.before }
           }
 
