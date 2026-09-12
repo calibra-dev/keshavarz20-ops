@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "site": "https://keshavarz20.com",
+  "date": "2026-09-13",
+  "batch": "Batch01",
+  "mode": "partial-evidence-no-site-write",
+  "sources": [
+    "Google Search Console connected property sc-domain:keshavarz20.com, last_28dT",
+    "current public page readback where available",
+    "GitHub request/workflow/run evidence",
+    "web research only for entity corroboration, not for technical product facts"
+  ],
+  "bridge_run": {
+    "run_id": 34720104297,
+    "job_id": 103624285144,
+    "status": "queued",
+    "runner_labels": ["self-hosted", "Windows", "X64"],
+    "runner_id": 0,
+    "runner_name": "",
+    "duplicate_run_created": false,
+    "site_write": false
+  },
+  "clusters": [
+    {
+      "id": "QO-01",
+      "query_cluster": ["قیمت کمربند پلی اتیلن 63", "کمربند پلی اتیلن 63"],
+      "fresh_gsc": [
+        {"page_role":"product_63x63","query":"قیمت کمربند پلی اتیلن 63","clicks":1,"impressions":46,"ctr":0.0217,"position":9.3261},
+        {"page_role":"product_20x63","query":"قیمت کمربند پلی اتیلن 63","clicks":0,"impressions":1,"ctr":0.0,"position":17.0},
+        {"page_role":"product_20x63","query":"کمربند پلی اتیلن 63","clicks":0,"impressions":5,"ctr":0.0,"position":6.6},
+        {"page_role":"product_63x63","query":"کمربند پلی اتیلن","clicks":0,"impressions":2,"ctr":0.0,"position":28.0},
+        {"page_role":"product_63x63","query":"کمربند پلی اتیلن 63","clicks":0,"impressions":2,"ctr":0.0,"position":12.5}
+      ],
+      "decision": "OWNER_UNRESOLVED_PENDING_FAMILY_CATEGORY_DISCOVERY",
+      "confidence": "MEDIUM",
+      "reason": "The generic/size-family query is split across products with different outlet configurations. No category/family URL surfaced in the current Search Console rows. Choosing either exact SKU as the generic owner would be premature.",
+      "minimal_next_action": "Use the existing queued Bridge read to resolve both stable product IDs and their current category memberships; identify an existing family category if present. If none exists, classify as FAMILY_LANDING_GAP rather than retargeting a mismatched SKU.",
+      "forbidden_now": ["retarget one exact product as the family owner", "strengthen the legacy noindex tag", "change product specifications"]
+    },
+    {
+      "id": "QO-02",
+      "query_cluster": ["قیمت محصولات سبز گل", "شرکت سبز گل ایکس گرین"],
+      "fresh_gsc": [
+        {"page_role":"xgreen_category","query":"قیمت محصولات سبز گل","clicks":3,"impressions":26,"ctr":0.1154,"position":6.8077},
+        {"page_role":"xgreen_category","query":"شرکت سبز گل ایکس گرین","clicks":0,"impressions":3,"ctr":0.0,"position":6.6667},
+        {"page_role":"xgreen_silicate_product","query":"قیمت محصولات سبز گل","clicks":0,"impressions":3,"ctr":0.0,"position":4.0}
+      ],
+      "decision": "CATEGORY_OWNER_PROVISIONAL_ENTITY_VERIFICATION_REQUIRED",
+      "confidence": "HIGH_FOR_QUERY_OWNER_MEDIUM_FOR_ENTITY_RELATION",
+      "reason": "The XGreen category already wins clicks for the brand/family-style query, while an individual product ranks but receives no clicks. Search behavior also directly connects the phrases 'سبز گل' and 'ایکس گرین'. Independent market sources corroborate a relationship, but no primary official source has yet been captured, so naming/entity rewrites remain blocked.",
+      "minimal_next_action": "Keep the XGreen category as provisional commercial owner. Use Bridge/WordPress taxonomy evidence or a primary manufacturer/importer source to verify the exact Sabz Gol/XGreen relationship before changing visible brand/entity wording.",
+      "forbidden_now": ["rename XGreen to Sabz Gol without primary evidence", "rewrite product brand fields", "redirect the product to the category"]
+    },
+    {
+      "id": "QO-03",
+      "query_cluster": ["شیر پروانه ای پلیمری", "قیمت شیر پروانه ای پلیمری"],
+      "fresh_gsc": [
+        {"page_role":"size_product_1","query":"شیر پروانه ای پلیمری","clicks":0,"impressions":35,"position":9.0286},
+        {"page_role":"size_product_1","query":"قیمت شیر پروانه ای پلیمری","clicks":0,"impressions":46,"position":8.3696},
+        {"page_role":"size_product_2","query":"شیر پروانه ای پلیمری","clicks":0,"impressions":6,"position":30.6667},
+        {"page_role":"size_product_2","query":"قیمت شیر پروانه ای پلیمری","clicks":0,"impressions":3,"position":14.0},
+        {"page_role":"family_category","query":"شیر پروانه ای پلیمری","clicks":0,"impressions":1,"position":50.0}
+      ],
+      "public_readback": {
+        "evidence": "A current published 4-inch butterfly-valve product publicly exposes the product categories شیر پلیمری and شیر پروانه‌ای پلیمری, confirming a live family taxonomy exists.",
+        "scope_limit": "This public readback proves the live family taxonomy exists but does not replace stable ID/category membership readback for the two Batch01 candidate products."
+      },
+      "decision": "CATEGORY_OWNER_CANDIDATE_CANNIBALIZATION_CONFIRMED",
+      "confidence": "HIGH",
+      "reason": "Generic commercial intent is being captured by size-specific products while the dedicated family category is almost invisible. The generic query should normally resolve to the family category, while products should own size/model-specific intent.",
+      "minimal_next_action": "Wait for the existing Bridge run to capture stable product/category IDs and current Yoast/meta state. Then strengthen only the family category and/or supporting internal anchors if live readback confirms weakness; keep product pages size-specific.",
+      "forbidden_now": ["change product URLs", "canonicalize distinct products to the category", "remove products from valid categories", "change commerce fields"]
+    }
+  ],
+  "overall_state": {
+    "q01": "PARTIAL",
+    "q02": "PARTIAL_WITH_PROVISIONAL_OWNER",
+    "q03": "CANNIBALIZATION_CONFIRMED_PENDING_STABLE_IDS",
+    "wordpress_write_performed": false,
+    "wpvibe_used": false,
+    "next_unfinished_action": "Complete the existing Bridge run 34720104297 when the self-hosted runner consumes it; join stable IDs/taxonomy/Yoast state to this matrix and prepare a dry-run change set only for evidence-backed owner strengthening."
+  }
+}
