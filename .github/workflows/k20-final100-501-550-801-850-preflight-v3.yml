@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   preflight:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Windows, X64]
     timeout-minutes: 30
     steps:
       - name: Checkout exact trigger commit
@@ -29,40 +29,47 @@ jobs:
           python-version: '3.12'
 
       - name: Execute read-only Final100 preflight
+        shell: powershell
         env:
           WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
           WP_USERNAME: ${{ secrets.WP_USERNAME }}
           WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
           GITHUB_RUN_ID: ${{ github.run_id }}
-        run: python tools/k20_final100_501_550_801_850_preflight_v3.py
+        run: |
+          $ErrorActionPreference = 'Stop'
+          python tools/k20_final100_501_550_801_850_preflight_v3.py
+          if ($LASTEXITCODE -ne 0) { throw "Preflight Python failed with exit code $LASTEXITCODE" }
 
       - name: Verify zero-write gates
+        shell: powershell
         env:
           GITHUB_RUN_ID: ${{ github.run_id }}
-        shell: python
         run: |
-          import json, os
-          path = f"bridge-v3-results/final100-501-550-801-850/preflight-{os.environ['GITHUB_RUN_ID']}.json"
-          with open(path, encoding="utf-8") as f:
-              d = json.load(f)
-          assert d.get("ok") is True, d.get("error")
-          assert d.get("preflight_only") is True
-          assert int(d.get("writes_performed", -1)) == 0
-          assert int(d.get("unique_id_count", -1)) == 100
-          assert int(d.get("page17_draft_count", -1)) == 50
-          assert int(d.get("blocked_prewrite_count", -1)) == 0
-          print(json.dumps({k:d.get(k) for k in ["ok","writes_performed","unique_id_count","page17_draft_count","blocked_prewrite_count","planned_change_count"]}, ensure_ascii=False))
+          $ErrorActionPreference = 'Stop'
+          $path = "bridge-v3-results/final100-501-550-801-850/preflight-$env:GITHUB_RUN_ID.json"
+          if (-not (Test-Path -LiteralPath $path)) { throw "Missing preflight evidence: $path" }
+          $d = Get-Content -Raw -LiteralPath $path -Encoding UTF8 | ConvertFrom-Json
+          if ($d.ok -ne $true) { throw "Preflight failed: $($d.error)" }
+          if ($d.preflight_only -ne $true) { throw 'preflight_only must be true' }
+          if ([int]$d.writes_performed -ne 0) { throw 'writes_performed must be zero' }
+          if ([int]$d.unique_id_count -ne 100) { throw 'unique_id_count must be 100' }
+          if ([int]$d.page17_draft_count -ne 50) { throw 'page17_draft_count must be 50' }
+          if ([int]$d.blocked_prewrite_count -ne 0) { throw 'blocked_prewrite_count must be zero' }
+          Write-Host "PREFLIGHT_OK planned_change_count=$($d.planned_change_count)"
 
       - name: Commit durable preflight evidence
         if: always()
+        shell: powershell
         run: |
+          $ErrorActionPreference = 'Stop'
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add bridge-v3-results/final100-501-550-801-850/
-          if git diff --cached --quiet; then
-            echo "No evidence files to commit"
-          else
-            git commit -m "ops: persist Final100 read-only preflight $GITHUB_RUN_ID"
+          $cached = git diff --cached --name-only
+          if ([string]::IsNullOrWhiteSpace(($cached -join "`n"))) {
+            Write-Host 'No evidence files to commit'
+          } else {
+            git commit -m "ops: persist Final100 read-only preflight $env:GITHUB_RUN_ID"
             git pull --rebase origin main
             git push origin HEAD:main
-          fi
+          }
