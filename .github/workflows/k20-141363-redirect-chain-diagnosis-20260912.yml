@@ -24,7 +24,7 @@ jobs:
           }
           function Probe([string]$name,[string]$url,[bool]$noCache) {
             $head=Join-Path $env:RUNNER_TEMP ("k20-141363-$name-$noCache.txt")
-            $curlArgs=@('--noproxy','*','-sS','-D',$head,'-o','NUL','--max-time','25')
+            $curlArgs=@('-sS','-D',$head,'-o','NUL','--max-time','25')
             if ($noCache) { $curlArgs += @('-H','Cache-Control: no-cache','-H','Pragma: no-cache') }
             $curlArgs += $url
             & curl.exe @curlArgs | Out-Null
