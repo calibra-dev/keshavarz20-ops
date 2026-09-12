@@ -25,20 +25,23 @@ jobs:
           $rows = @()
           foreach ($u in $urls) {
             try {
-              $r = Invoke-WebRequest -Uri $u -Method Head -MaximumRedirection 0 -UseBasicParsing -TimeoutSec 30
-              $rows += [ordered]@{ url=$u; status=[int]$r.StatusCode; location=$r.Headers.Location; error=$null }
+              $raw = @(& curl.exe -sS -I --max-redirs 0 --connect-timeout 15 --max-time 30 $u 2>&1)
+              $statusLine = $raw | Where-Object { $_ -match '^HTTP/' } | Select-Object -Last 1
+              $locationLine = $raw | Where-Object { $_ -match '^(?i)Location:' } | Select-Object -Last 1
+              $status = $null
+              if ($statusLine -and $statusLine -match '^HTTP/\S+\s+(\d{3})') { $status = [int]$Matches[1] }
+              $location = $null
+              if ($locationLine) { $location = ($locationLine -replace '^(?i)Location:\s*','').Trim() }
+              $err = $null
+              if (-not $status) { $err = ($raw -join "`n") }
+              $rows += [ordered]@{ url=$u; status=$status; location=$location; error=$err; raw_headers=$raw }
             } catch {
-              $resp = $_.Exception.Response
-              if ($resp) {
-                $rows += [ordered]@{ url=$u; status=[int]$resp.StatusCode; location=$resp.Headers['Location']; error=$null }
-              } else {
-                $rows += [ordered]@{ url=$u; status=$null; location=$null; error=$_.Exception.Message }
-              }
+              $rows += [ordered]@{ url=$u; status=$null; location=$null; error=$_.Exception.Message; raw_headers=@() }
             }
           }
           $out = [ordered]@{ generated_at=(Get-Date).ToUniversalTime().ToString('o'); runner=$env:RUNNER_NAME; probes=$rows }
           New-Item -ItemType Directory -Force -Path evidence | Out-Null
-          $out | ConvertTo-Json -Depth 5 | Out-File -FilePath evidence/k20-p0-host-proof-20260912.json -Encoding utf8
+          $out | ConvertTo-Json -Depth 6 | Out-File -FilePath evidence/k20-p0-host-proof-20260912.json -Encoding utf8
           Get-Content evidence/k20-p0-host-proof-20260912.json
       - name: Persist evidence
         shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
