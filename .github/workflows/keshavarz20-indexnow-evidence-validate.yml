@@ -12,7 +12,7 @@ permissions:
 
 concurrency:
   group: keshavarz20-indexnow-evidence-validate
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   validate:
