@@ -9,45 +9,67 @@ permissions:
   contents: write
 jobs:
   diagnose:
-    runs-on: ubuntu-latest
+    runs-on: self-hosted
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
       - name: Probe public redirect headers
-        shell: bash
+        shell: powershell
         run: |
-          set -euo pipefail
-          OLD='https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%87%d8%a7%db%8c%d9%be%d8%b1%d9%87%db%8c%d9%88%d9%85-%d9%85%d8%a7%db%8c%d8%b9-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1/'
-          TEMP='https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%87%d8%a7%db%8c%d9%be%d8%b1%d9%87%db%8c%d9%88%d9%85-%d9%85%d8%a7%db%8c%d8%b9-5-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85-2/'
-          FINAL='https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%87%d8%a7%db%8c%d9%be%d8%b1%d9%87%db%8c%d9%88%d9%85-%d9%85%d8%a7%db%8c%d8%b9-5-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-hyper-hum/'
-          mkdir -p evidence /tmp/k20-141363
-          probe() {
-            local name="$1" url="$2" nocache="$3" h="/tmp/k20-141363/${name}-${nocache}.headers"
-            local extra=()
-            if [ "$nocache" = "true" ]; then extra=(-H 'Cache-Control: no-cache' -H 'Pragma: no-cache'); fi
-            curl -sS --max-time 20 -D "$h" -o /dev/null "${extra[@]}" "$url" || true
-            local status location redirect_by ls_cache cache_control age
-            status="$(awk '/^HTTP\// {code=$2} END {print code}' "$h" 2>/dev/null || true)"
-            location="$(grep -i '^location:' "$h" | tail -1 | sed -E 's/^[^:]+:[[:space:]]*//; s/\r$//' || true)"
-            redirect_by="$(grep -i '^x-redirect-by:' "$h" | tail -1 | sed -E 's/^[^:]+:[[:space:]]*//; s/\r$//' || true)"
-            ls_cache="$(grep -i '^x-litespeed-cache:' "$h" | tail -1 | sed -E 's/^[^:]+:[[:space:]]*//; s/\r$//' || true)"
-            cache_control="$(grep -i '^cache-control:' "$h" | tail -1 | sed -E 's/^[^:]+:[[:space:]]*//; s/\r$//' || true)"
-            age="$(grep -i '^age:' "$h" | tail -1 | sed -E 's/^[^:]+:[[:space:]]*//; s/\r$//' || true)"
-            jq -n --arg name "$name" --arg url "$url" --argjson no_cache "$nocache" --arg status "$status" --arg location "$location" --arg redirect_by "$redirect_by" --arg ls_cache "$ls_cache" --arg cache_control "$cache_control" --arg age "$age" '{name:$name,url:$url,no_cache:$no_cache,status:($status|tonumber? // null),location:($location|select(length>0)),x_redirect_by:($redirect_by|select(length>0)),x_litespeed_cache:($ls_cache|select(length>0)),cache_control:($cache_control|select(length>0)),age:($age|select(length>0))}'
+          $ErrorActionPreference='Stop'
+          $urls=[ordered]@{
+            old='https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%87%d8%a7%db%8c%d9%be%d8%b1%d9%87%db%8c%d9%88%d9%85-%d9%85%d8%a7%db%8c%d8%b9-1-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85%d8%b1/'
+            temp='https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%87%d8%a7%db%8c%d9%be%d8%b1%d9%87%db%8c%d9%88%d9%85-%d9%85%d8%a7%db%8c%d8%b9-5-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-%d8%a2%d9%85-2/'
+            final='https://keshavarz20.com/product/%da%a9%d9%88%d8%af-%d9%87%d8%a7%db%8c%d9%be%d8%b1%d9%87%db%8c%d9%88%d9%85-%d9%85%d8%a7%db%8c%d8%b9-5-%d9%84%db%8c%d8%aa%d8%b1%db%8c-%d8%a7%db%8c%da%a9%d8%b3-%da%af%d8%b1%db%8c%d9%86-hyper-hum/'
           }
-          probe old "$OLD" false > /tmp/k20-141363/1.json
-          probe old "$OLD" true  > /tmp/k20-141363/2.json
-          probe temp "$TEMP" false > /tmp/k20-141363/3.json
-          probe temp "$TEMP" true  > /tmp/k20-141363/4.json
-          probe final "$FINAL" false > /tmp/k20-141363/5.json
-          jq -s --arg generated_at_utc "$(date -u +%FT%TZ)" '{generated_at_utc:$generated_at_utc,runner:"ubuntu-latest",read_only:true,probes:.}' /tmp/k20-141363/*.json > evidence/keshavarz20-141363-public-redirect-diagnosis-20260912.json
-          cat evidence/keshavarz20-141363-public-redirect-diagnosis-20260912.json
+          New-Item -ItemType Directory -Force -Path evidence | Out-Null
+          $probes=@()
+          foreach ($name in @('old','temp','final')) {
+            $modes=if ($name -eq 'final') {@($false)} else {@($false,$true)}
+            foreach ($noCache in $modes) {
+              $headerFile=Join-Path $env:RUNNER_TEMP ("k20-141363-{0}-{1}.headers" -f $name,$noCache)
+              $args=@('-sS','--max-time','20','-D',$headerFile,'-o','NUL')
+              if ($noCache) { $args += @('-H','Cache-Control: no-cache','-H','Pragma: no-cache') }
+              $args += $urls[$name]
+              & curl.exe @args
+              $lines=@(Get-Content -LiteralPath $headerFile -ErrorAction SilentlyContinue)
+              $status=$null
+              foreach ($line in $lines) { if ($line -match '^HTTP/\S+\s+(\d{3})') { $status=[int]$Matches[1] } }
+              $headers=@{}
+              foreach ($line in $lines) {
+                if ($line -match '^([^:]+):\s*(.*)$') { $headers[$Matches[1].ToLowerInvariant()]=$Matches[2].Trim() }
+              }
+              $probes += [ordered]@{
+                name=$name
+                url=$urls[$name]
+                no_cache=$noCache
+                status=$status
+                location=$headers['location']
+                x_redirect_by=$headers['x-redirect-by']
+                x_litespeed_cache=$headers['x-litespeed-cache']
+                cache_control=$headers['cache-control']
+                age=$headers['age']
+              }
+            }
+          }
+          $out=[ordered]@{
+            generated_at_utc=[DateTime]::UtcNow.ToString('o')
+            runner=$env:RUNNER_NAME
+            read_only=$true
+            probes=$probes
+          }
+          $path='evidence/keshavarz20-141363-public-redirect-diagnosis-20260912.json'
+          $out | ConvertTo-Json -Depth 8 | Out-File -LiteralPath $path -Encoding utf8
+          Get-Content -LiteralPath $path
       - name: Persist evidence
-        shell: bash
+        shell: powershell
         run: |
-          set -euo pipefail
+          $ErrorActionPreference='Stop'
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add evidence/keshavarz20-141363-public-redirect-diagnosis-20260912.json
-          git commit -m 'evidence: record public 141363 redirect diagnosis 20260912'
-          git push
+          $changes=git status --porcelain
+          if ($changes) {
+            git commit -m 'evidence: record public 141363 redirect diagnosis 20260912'
+            git push
+          }
