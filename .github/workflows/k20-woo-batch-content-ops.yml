@@ -54,8 +54,28 @@ jobs:
           $scriptText = $scriptText.Replace('$id:', '${id}:')
           Set-Content -LiteralPath $scriptPath -Value $scriptText -Encoding UTF8
 
+          $sourceConfigPath = Join-Path $tempDir 'woo-product-batch-content.json'
+          $source = Get-Content -Raw -LiteralPath $sourceConfigPath -Encoding UTF8 | ConvertFrom-Json
+          $configPath = $sourceConfigPath
+          if (([string]$source.mode).ToLowerInvariant() -eq 'payload') {
+            if (([string]$source.encoding).ToLowerInvariant() -ne 'gzip+base64') { throw 'Unsupported payload encoding' }
+            $compressed = [Convert]::FromBase64String([string]$source.payload)
+            $input = New-Object IO.MemoryStream(,$compressed)
+            $gzip = New-Object IO.Compression.GZipStream($input,[IO.Compression.CompressionMode]::Decompress)
+            $output = New-Object IO.MemoryStream
+            try {
+              $gzip.CopyTo($output)
+              $decoded = $output.ToArray()
+            } finally {
+              $gzip.Dispose(); $input.Dispose(); $output.Dispose()
+            }
+            $configPath = Join-Path $tempDir 'woo-product-batch-content-decoded.json'
+            [IO.File]::WriteAllBytes($configPath,$decoded)
+          }
+
           $reportPath = Join-Path $tempDir 'batch-content-report.json'
           "K20_BATCH_TEMP_DIR=$tempDir" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          "K20_BATCH_CONFIG=$configPath" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
           "K20_BATCH_REPORT=$reportPath" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
 
       - name: Run rollback-safe WooCommerce batch operation
@@ -63,8 +83,7 @@ jobs:
         run: |
           $ErrorActionPreference = 'Stop'
           $scriptPath = Join-Path $env:K20_BATCH_TEMP_DIR 'k20_woo_batch_content_ops.ps1'
-          $configPath = Join-Path $env:K20_BATCH_TEMP_DIR 'woo-product-batch-content.json'
-          & $scriptPath -ConfigPath $configPath -ReportPath $env:K20_BATCH_REPORT
+          & $scriptPath -ConfigPath $env:K20_BATCH_CONFIG -ReportPath $env:K20_BATCH_REPORT
 
       - name: Upload verification report
         if: always()
