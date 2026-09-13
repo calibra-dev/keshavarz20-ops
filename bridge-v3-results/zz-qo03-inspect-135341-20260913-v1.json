@@ -1,0 +1,52 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-13T10:07:37.1719440Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/zz-qo03-inspect-135341-20260913-v1.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "inspect",
+                     "resource":  "product",
+                     "before":  {
+                                    "id":  135341,
+                                    "post_type":  "product",
+                                    "title":  "شیر پروانه‌ای پلیمری ویسپار ۵ اینچ با دسته فلزی (۱۲۵ میلی‌متر)",
+                                    "slug":  "%d8%b4%db%8c%d8%b1-%d9%be%d8%b1%d9%88%d8%a7%d9%86%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a8%d8%a7-%d8%af%d8%b3%d8%aa%d9%87-%d9%81%d9%84%d8%b2%db%8c-%d9%88%db%8c%d8%b3%d9%be-3",
+                                    "status":  "publish",
+                                    "date_gmt":  "2024-04-13 10:18:31",
+                                    "modified_gmt":  "2026-09-12 11:00:00",
+                                    "url":  "https://keshavarz20.com/product/%d8%b4%db%8c%d8%b1-%d9%be%d8%b1%d9%88%d8%a7%d9%86%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a8%d8%a7-%d8%af%d8%b3%d8%aa%d9%87-%d9%81%d9%84%d8%b2%db%8c-%d9%88%db%8c%d8%b3%d9%be-3/",
+                                    "excerpt":  "\u003cdiv class=\"k20-product-short\" dir=\"rtl\"\u003e\r\n\r\n\u003cstrong\u003eشیر پروانه‌ای پلیمری ویسپار ۵ اینچ با دسته فلزی\u003c/strong\u003e برای قطع‌و‌وصل و کنترل جریان آب در خطوط آبیاری و انتقال آب طراحی شده است. این شیر با ساختار ویفری بین دو فلنج نصب می‌شود و به‌دلیل بدنه پلیمری، در برابر زنگ‌زدگی و شرایط محیطی خطوط کشاورزی مقاومت مناسبی دارد.\r\n\u003cul\u003e\r\n \t\u003cli\u003e\u003cstrong\u003eسایز اسمی:\u003c/strong\u003e ۵ اینچ، معادل ۱۲۵ میلی‌متر\u003c/li\u003e\r\n \t\u003cli\u003e\u003cstrong\u003eفشار اسمی:\u003c/strong\u003e ۶ بار\u003c/li\u003e\r\n \t\u003cli\u003e\u003cstrong\u003eجنس بدنه:\u003c/strong\u003e UPVC\u003c/li\u003e\r\n \t\u003cli\u003e\u003cstrong\u003eجنس آب‌بند:\u003c/strong\u003e EPDM\u003c/li\u003e\r\n \t\u003cli\u003e\u003cstrong\u003eنوع عملگر:\u003c/strong\u003e دسته فلزی دستی\u003c/li\u003e\r\n \t\u003cli\u003e\u003cstrong\u003eکاربرد:\u003c/strong\u003e خطوط اصلی و فرعی آبیاری و انتقال آب\u003c/li\u003e\r\n\u003c/ul\u003e\r\n\u003cstrong\u003eنکته قبل از خرید:\u003c/strong\u003e قطر داخلی فلنج، فشار خط و فضای چرخش کامل دیسک را بررسی کنید. برای سفارش‌های عمده یا ترکیبی، امکان دریافت پیش‌فاکتور فراهم است.\r\n\r\n\u003c/div\u003e",
+                                    "featured_media":  141134,
+                                    "yoast_title":  "قیمت و خرید شیر پروانه‌ای ویسپار ۵ اینچ | ۱۲۵ میلی‌متر",
+                                    "yoast_metadesc":  "خرید شیر پروانه‌ای پلیمری ویسپار ۵ اینچ با دسته فلزی، فشار اسمی ۶ بار، بدنه UPVC و آب‌بندی EPDM؛ مناسب خطوط آبیاری و نصب بین دو فلنج.",
+                                    "yoast_focuskw":  "شیر پروانه‌ای پلیمری ویسپار ۵ اینچ",
+                                    "content":  "\u003carticle dir=\"rtl\" style=\"direction:rtl;text-align:right;line-height:2;color:#26352d\"\u003e\u003csection style=\"background:#f4faf6;border:1px solid #dce9df;border-radius:16px;padding:20px;margin-bottom:22px\"\u003e\u003cp\u003e\u003cstrong\u003eشیر پروانه‌ای پلیمری ویسپار ۵ اینچ با دسته فلزی (۱۲۵ میلی‌متر)\u003c/strong\u003e برای قطع‌و‌وصل و کنترل جریان آب در خطوط آبیاری و انتقال آب استفاده می‌شود. این مدل به‌صورت ویفری بین دو فلنج نصب می‌شود.\u003c/p\u003e\u003c/section\u003e\u003ch2\u003eمشخصات ثبت‌شده محصول\u003c/h2\u003e\u003ctable style=\"width:100%;border-collapse:collapse\"\u003e\u003ctbody\u003e\u003ctr\u003e\u003cth style=\"text-align:right;padding:10px;border:1px solid #e1e8e3\"\u003eبرند\u003c/th\u003e\u003ctd style=\"padding:10px;border:1px solid #e1e8e3\"\u003eویسپار\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003cth style=\"text-align:right;padding:10px;border:1px solid #e1e8e3\"\u003eسایز\u003c/th\u003e\u003ctd style=\"padding:10px;border:1px solid #e1e8e3\"\u003e۵ اینچ، معادل ۱۲۵ میلی‌متر\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003cth style=\"text-align:right;padding:10px;border:1px solid #e1e8e3\"\u003eفشار اسمی ثبت‌شده\u003c/th\u003e\u003ctd style=\"padding:10px;border:1px solid #e1e8e3\"\u003e۶ بار\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003cth style=\"text-align:right;padding:10px;border:1px solid #e1e8e3\"\u003eجنس بدنه ثبت‌شده\u003c/th\u003e\u003ctd style=\"padding:10px;border:1px solid #e1e8e3\"\u003eUPVC\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003cth style=\"text-align:right;padding:10px;border:1px solid #e1e8e3\"\u003eآب‌بند ثبت‌شده\u003c/th\u003e\u003ctd style=\"padding:10px;border:1px solid #e1e8e3\"\u003eEPDM\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003cth style=\"text-align:right;padding:10px;border:1px solid #e1e8e3\"\u003eنوع دسته\u003c/th\u003e\u003ctd style=\"padding:10px;border:1px solid #e1e8e3\"\u003eفلزی دستی\u003c/td\u003e\u003c/tr\u003e\u003c/tbody\u003e\u003c/table\u003e\u003ch2\u003eپیش از خرید\u003c/h2\u003e\u003cul\u003e\u003cli\u003eسایز و الگوی فلنج‌های دو طرف را با ۱۲۵ میلی‌متر تطبیق دهید.\u003c/li\u003e\u003cli\u003eفشار واقعی خط، ضربه‌های احتمالی و مشخصات درج‌شده روی همین سری شیر را بررسی کنید.\u003c/li\u003e\u003cli\u003eفضای حرکت دسته و دیسک و دسترسی برای سرویس را در نظر بگیرید.\u003c/li\u003e\u003cli\u003eسازگاری آب‌بند و بدنه با سیال واقعی پروژه باید تأیید شود.\u003c/li\u003e\u003c/ul\u003e\u003ch2\u003eنصب و نگهداری\u003c/h2\u003e\u003cp\u003eپیش از نصب، فشار شبکه را قطع کنید. شیر را میان فلنج‌های سازگار و هم‌راستا قرار دهید و پیچ‌ها را یکنواخت و مرحله‌ای ببندید. بعد از راه‌اندازی، نشتی، حرکت بدنه و آزادی کامل دسته را بررسی کنید. در بازدیدهای دوره‌ای، آب‌بندی و وضعیت مکانیکی دسته کنترل شود.\u003c/p\u003e\u003ch2\u003eجمع‌بندی\u003c/h2\u003e\u003cp\u003eنسخه قبلی این صفحه یک بلوک CSS شکسته داشت که بخشی از کد را به‌صورت متن قابل‌دیدن نمایش می‌داد. این بلوک حذف و محتوا به HTML ساده و پایدار تبدیل شد؛ عنوان، URL، SKU، قیمت، موجودی، تصویر شاخص و Yoast دست‌نخورده ماندند.\u003c/p\u003e\u003ch2\u003eپرسش‌های پرتکرار\u003c/h2\u003e\u003cdetails\u003e\u003csummary\u003eسایز این شیر چیست؟\u003c/summary\u003e\u003cp\u003e۵ اینچ، معادل ۱۲۵ میلی‌متر طبق عنوان زنده محصول.\u003c/p\u003e\u003c/details\u003e\u003cdetails\u003e\u003csummary\u003eفشار اسمی ثبت‌شده چقدر است؟\u003c/summary\u003e\u003cp\u003e۶ بار در اطلاعات فعلی صفحه ثبت شده است؛ برای طراحی نهایی، نوشته روی خود شیر و شرایط واقعی خط نیز بررسی شود.\u003c/p\u003e\u003c/details\u003e\u003cdetails\u003e\u003csummary\u003eنوع نصب چیست؟\u003c/summary\u003e\u003cp\u003eویفری؛ بین دو فلنج سازگار نصب می‌شود.\u003c/p\u003e\u003c/details\u003e\u003cdetails\u003e\u003csummary\u003eچه چیزی قبل از سفارش مهم است؟\u003c/summary\u003e\u003cp\u003eتطبیق فلنج‌ها، فشار واقعی شبکه، فضای حرکت دسته و سازگاری اجزا با سیال.\u003c/p\u003e\u003c/details\u003e\u003c/article\u003e",
+                                    "category_ids":  [
+                                                         789,
+                                                         790,
+                                                         791,
+                                                         757,
+                                                         763,
+                                                         724
+                                                     ],
+                                    "tag_ids":  [
+                                                    814,
+                                                    819,
+                                                    817,
+                                                    1671,
+                                                    816,
+                                                    818,
+                                                    815,
+                                                    521
+                                                ],
+                                    "sku":  "430301200",
+                                    "regular_price":  "5100000",
+                                    "sale_price":  "",
+                                    "stock_status":  "instock",
+                                    "manage_stock":  true,
+                                    "stock_quantity":  30
+                                }
+                 }
+}
