@@ -1,0 +1,87 @@
+name: K20 QO Direct Woo Readonly 20260913
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/k20-qo-direct-woo-readonly-20260913.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 15
+    env:
+      WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+      WP_USERNAME: ${{ secrets.WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+    steps:
+      - name: Read exact live Woo entities for QO-02 and QO-03
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -File {0}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+          $base = $env:WP_BASE_URL.TrimEnd('/')
+          $auth = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes("$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"))
+          $headers = @{ Authorization = "Basic $auth"; Accept = 'application/json'; 'User-Agent' = 'k20-qo-direct-woo-readonly/1.0' }
+
+          function Get-Woo($path) {
+            Invoke-RestMethod -Uri ("$base/wp-json/wc/v3/" + $path) -Method Get -Headers $headers -TimeoutSec 120
+          }
+          function Slim-Product($p) {
+            [ordered]@{
+              id = [int]$p.id
+              name = [string]$p.name
+              slug = [string]$p.slug
+              status = [string]$p.status
+              permalink = [string]$p.permalink
+              sku = [string]$p.sku
+              price = [string]$p.price
+              regular_price = [string]$p.regular_price
+              sale_price = [string]$p.sale_price
+              stock_status = [string]$p.stock_status
+              categories = @($p.categories | ForEach-Object { [ordered]@{ id=[int]$_.id; name=[string]$_.name; slug=[string]$_.slug } })
+              tags = @($p.tags | ForEach-Object { [ordered]@{ id=[int]$_.id; name=[string]$_.name; slug=[string]$_.slug } })
+              short_description = [string]$p.short_description
+              description = [string]$p.description
+              meta_data = @($p.meta_data | Where-Object { $_.key -match 'yoast|focus|seo|rank' } | ForEach-Object { [ordered]@{ key=[string]$_.key; value=$_.value } })
+            }
+          }
+          function Slim-Category($c) {
+            [ordered]@{
+              id = [int]$c.id
+              name = [string]$c.name
+              slug = [string]$c.slug
+              parent = [int]$c.parent
+              count = [int]$c.count
+              description = [string]$c.description
+              display = [string]$c.display
+              menu_order = [int]$c.menu_order
+            }
+          }
+
+          $xgCats = @(Get-Woo ('products/categories?per_page=100&search=' + [uri]::EscapeDataString('ایکس گرین')))
+          $sgCats = @(Get-Woo ('products/categories?per_page=100&search=' + [uri]::EscapeDataString('سبز گل')))
+          $silicate = @(Get-Woo ('products?status=any&per_page=50&search=' + [uri]::EscapeDataString('سیلیکات 70')))
+
+          $butterCats = @(Get-Woo ('products/categories?per_page=100&search=' + [uri]::EscapeDataString('پروانه')))
+          $butterProducts = @(Get-Woo ('products?status=any&per_page=50&search=' + [uri]::EscapeDataString('شیر پروانه')))
+
+          $report = [ordered]@{
+            ok = $true
+            path = 'GitHub -> self-hosted Runner -> WooCommerce REST API'
+            qo02 = [ordered]@{
+              xgreen_categories = @($xgCats | ForEach-Object { Slim-Category $_ })
+              sabzgol_categories = @($sgCats | ForEach-Object { Slim-Category $_ })
+              silicate_products = @($silicate | ForEach-Object { Slim-Product $_ })
+            }
+            qo03 = [ordered]@{
+              butterfly_categories = @($butterCats | ForEach-Object { Slim-Category $_ })
+              butterfly_products = @($butterProducts | ForEach-Object { Slim-Product $_ })
+            }
+          }
+          Write-Host '===K20_QO_DIRECT_WOO_BEGIN==='
+          $report | ConvertTo-Json -Depth 20 -Compress
+          Write-Host '===K20_QO_DIRECT_WOO_END==='
