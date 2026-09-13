@@ -1,0 +1,7 @@
+{
+  "purpose": "Read-only pilot: verify exact WooCommerce product brand assignments before Product JSON-LD brand enrichment.",
+  "route": "GitHub -> self-hosted Windows Runner -> WooCommerce REST API /wp-json/wc/v3 -> keshavarz20.com",
+  "product_ids": [135323, 140856, 135383, 140559],
+  "write_allowed": false,
+  "created_utc": "2026-09-13T13:45:00Z"
+}
