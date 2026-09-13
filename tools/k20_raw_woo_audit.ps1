@@ -28,19 +28,35 @@ $pair = "{0}:{1}" -f $env:WP_USERNAME, $env:WP_APP_PASSWORD
 $token = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($pair))
 $headers = @{ Authorization = "Basic $token"; Accept = 'application/json' }
 
-function Invoke-K20WooGet([string]$relative) {
+function Invoke-K20WooRaw([string]$relative) {
   $uri = "$base/wp-json/wc/v3/$relative"
   $last = $null
   for ($attempt = 1; $attempt -le 2; $attempt++) {
     try {
       Write-Host "GET $relative (attempt $attempt/2)"
-      return Invoke-RestMethod -Uri $uri -Method Get -Headers $headers -TimeoutSec 60
+      $response = Invoke-WebRequest -UseBasicParsing -Uri $uri -Method Get -Headers $headers -TimeoutSec 60
+      return [pscustomobject]@{
+        Relative = $relative
+        StatusCode = [int]$response.StatusCode
+        Content = [string]$response.Content
+      }
     } catch {
       $last = $_
       if ($attempt -lt 2) { Start-Sleep -Seconds 2 }
     }
   }
   throw $last
+}
+
+function Convert-K20Json([string]$content) {
+  if ([string]::IsNullOrWhiteSpace($content)) { return $null }
+  return ($content | ConvertFrom-Json)
+}
+
+function Convert-K20Array($value) {
+  if ($null -eq $value) { return @() }
+  if ($value -is [System.Array]) { return @($value) }
+  return @($value)
 }
 
 function Get-RelevantMeta($p) {
@@ -94,145 +110,100 @@ function Get-ProductAudit($p) {
   }
 }
 
-function Get-ProductSearchText($p) {
-  $catText = (@($p.categories | ForEach-Object { $_.name }) -join ' ')
-  $attrText = (@($p.attributes | ForEach-Object { "$($_.name) $(@($_.options) -join ' ')" }) -join ' ')
-  $brandText = ''
-  if ($p.PSObject.Properties.Name -contains 'brands') {
-    $brandText = (@($p.brands | ForEach-Object { $_.name }) -join ' ')
-  }
-  $metaText = (@(Get-RelevantMeta $p | ForEach-Object { "$($_.key) $($_.value)" }) -join ' ')
-  return "$($p.name) $($p.slug) $catText $attrText $brandText $metaText $($p.short_description) $($p.description)"
-}
-
-$mowjRegex = '\u0645\u0648\u062C'
-$threadedRegex = '\u0646\u062E\u062F\u0627\u0631'
-$misterRegex = '\u0645\u0647[\s\u200C-]*\u067E\u0627\u0634'
-
-function Test-UnpricedMowj($p) {
-  $text = Get-ProductSearchText $p
-  $emptyPrice = [string]::IsNullOrWhiteSpace([string]$p.price) -and
-                [string]::IsNullOrWhiteSpace([string]$p.regular_price) -and
-                [string]::IsNullOrWhiteSpace([string]$p.sale_price)
-  $looksMowj = ($text -match $mowjRegex) -and (($text -match $threadedRegex) -or ($text -match $misterRegex))
-  return ($emptyPrice -and $looksMowj)
+function Save-K20RawProduct([int]$id, [string]$prefix) {
+  $response = Invoke-K20WooRaw "products/$id`?context=edit"
+  $rawPath = Join-Path $OutputDir "$prefix-$id-raw.json"
+  $response.Content | Set-Content -Encoding UTF8 $rawPath
+  $product = Convert-K20Json $response.Content
+  $audit = Get-ProductAudit $product
+  $audit | ConvertTo-Json -Depth 20 | Set-Content -Encoding UTF8 (Join-Path $OutputDir "$prefix-$id.json")
+  return [pscustomobject]@{ Product = $product; Audit = $audit; HttpStatus = $response.StatusCode }
 }
 
 $fixed = @()
 foreach ($id in @($request.fixed_product_ids)) {
-  $p = Invoke-K20WooGet "products/$id`?context=edit"
-  $audit = Get-ProductAudit $p
-  $fixed += $audit
-  $audit | ConvertTo-Json -Depth 20 | Set-Content -Encoding UTF8 (Join-Path $OutputDir "product-$id.json")
-  Write-Host "FIXED id=$($audit.id) price='$($audit.price)' regular='$($audit.regular_price)' sale='$($audit.sale_price)' sku='$($audit.sku)' stock='$($audit.stock_status)' rating_count='$($audit.rating_count)' avg='$($audit.average_rating)'"
+  $result = Save-K20RawProduct -id ([int]$id) -prefix 'product'
+  $fixed += $result.Audit
+  $a = $result.Audit
+  Write-Host "FIXED id=$($a.id) http=$($result.HttpStatus) price='$($a.price)' regular='$($a.regular_price)' sale='$($a.sale_price)' sku='$($a.sku)' stock='$($a.stock_status)' rating_count='$($a.rating_count)' avg='$($a.average_rating)'"
 }
 
-# Build Persian search terms from Unicode code points so Windows PowerShell 5.1 source encoding cannot corrupt them.
-$mowjTerm = -join @([char]0x0645,[char]0x0648,[char]0x062C)
-$threadedTerm = -join @([char]0x0646,[char]0x062E,[char]0x062F,[char]0x0627,[char]0x0631)
-$misterTerm = -join @([char]0x0645,[char]0x0647,[char]0x0020,[char]0x067E,[char]0x0627,[char]0x0634)
-
-$mowjPool = @{}
-foreach ($term in @($mowjTerm,$threadedTerm,$misterTerm)) {
-  $encoded = [Uri]::EscapeDataString($term)
-  try {
-    foreach ($p in @(Invoke-K20WooGet "products?search=$encoded&per_page=100&status=any&context=edit")) {
-      $mowjPool[[string]$p.id] = $p
-    }
-  } catch {
-    Write-Warning "Targeted product search failed; full catalog scan will be used. $($_.Exception.Message)"
-  }
-}
-
-$mowjCandidates = @($mowjPool.Values | Where-Object { Test-UnpricedMowj $_ })
-if ($mowjCandidates.Count -eq 0) {
-  Write-Host 'No proven Mowj candidate from targeted search; scanning Woo catalog.'
-  for ($page = 1; $page -le 20; $page++) {
-    $rows = @(Invoke-K20WooGet "products?per_page=100&page=$page&status=any&context=edit&orderby=id&order=desc")
-    if ($rows.Count -eq 0) { break }
-    foreach ($p in $rows) { $mowjPool[[string]$p.id] = $p }
-    if ($rows.Count -lt 100) { break }
-  }
-  $mowjCandidates = @($mowjPool.Values | Where-Object { Test-UnpricedMowj $_ })
-}
-
-$mowj = $null
+$mowjStatus = 'NOT_REQUESTED'
 $mowjAudit = $null
-$mowjStatus = 'NOT_FOUND'
-if ($mowjCandidates.Count -gt 0) {
-  $mowj = $mowjCandidates | Sort-Object id -Descending | Select-Object -First 1
-  $mowjAudit = Get-ProductAudit $mowj
-  $mowjStatus = 'CONFIRMED'
-  $mowjAudit | ConvertTo-Json -Depth 20 | Set-Content -Encoding UTF8 (Join-Path $OutputDir "mowj-unpriced-$($mowj.id).json")
-  Write-Host "MOWJ_OK id=$($mowj.id) price='$($mowj.price)' regular='$($mowj.regular_price)' sale='$($mowj.sale_price)' stock='$($mowj.stock_status)' purchasable='$($mowj.purchasable)'"
-} else {
-  Write-Warning 'No real unpriced Mowj threaded/mister product was proven after full Woo catalog scan.'
-}
-
-$approvedReviews = @()
-try {
-  $approvedReviews = @(Invoke-K20WooGet 'products/reviews?status=approved&per_page=100&order=desc')
-} catch {
-  Write-Warning "Review list query failed; falling back to rated-product discovery. $($_.Exception.Message)"
-}
-
-$reviewProduct = $null
-$productReviews = @()
-if ($approvedReviews.Count -gt 0) {
-  foreach ($r in $approvedReviews) {
-    if ([string]$r.status -ne 'approved') { continue }
-    try {
-      $candidate = Invoke-K20WooGet "products/$($r.product_id)`?context=edit"
-      $reviewsForProduct = @($approvedReviews | Where-Object { $_.product_id -eq $candidate.id -and $_.status -eq 'approved' })
-      if ($reviewsForProduct.Count -gt 0) {
-        $reviewProduct = $candidate
-        $productReviews = $reviewsForProduct
-        break
-      }
-    } catch { }
+$mowjHttpStatus = $null
+if ($request.PSObject.Properties.Name -contains 'selected_mowj_product_id' -and [int]$request.selected_mowj_product_id -gt 0) {
+  $mowjResult = Save-K20RawProduct -id ([int]$request.selected_mowj_product_id) -prefix 'mowj-unpriced'
+  $mowjAudit = $mowjResult.Audit
+  $mowjHttpStatus = $mowjResult.HttpStatus
+  $allEmptyPrice = [string]::IsNullOrWhiteSpace([string]$mowjAudit.price) -and
+                   [string]::IsNullOrWhiteSpace([string]$mowjAudit.regular_price) -and
+                   [string]::IsNullOrWhiteSpace([string]$mowjAudit.sale_price)
+  if ($allEmptyPrice -and -not [bool]$mowjAudit.purchasable) {
+    $mowjStatus = 'CONFIRMED_UNPRICED_NOT_PURCHASABLE'
+  } else {
+    $mowjStatus = 'MISMATCH'
   }
+  Write-Host "MOWJ id=$($mowjAudit.id) http=$mowjHttpStatus status=$mowjStatus price='$($mowjAudit.price)' regular='$($mowjAudit.regular_price)' sale='$($mowjAudit.sale_price)' stock='$($mowjAudit.stock_status)' purchasable='$($mowjAudit.purchasable)'"
 }
 
-if ($null -eq $reviewProduct) {
-  for ($page = 1; $page -le 20 -and $null -eq $reviewProduct; $page++) {
-    $rows = @(Invoke-K20WooGet "products?per_page=100&page=$page&status=any&context=edit&orderby=id&order=desc")
-    if ($rows.Count -eq 0) { break }
-    foreach ($p in $rows) {
-      if ([int]$p.rating_count -le 0) { continue }
-      try {
-        $rv = @(Invoke-K20WooGet "products/reviews?product=$($p.id)&status=approved&per_page=100")
-        if ($rv.Count -gt 0) {
-          $reviewProduct = $p
-          $productReviews = $rv
-          break
-        }
-      } catch { }
+$allReviewRows = @()
+for ($page = 1; $page -le 10; $page++) {
+  $response = Invoke-K20WooRaw "products/reviews?status=approved&per_page=100&page=$page&order=desc"
+  $response.Content | Set-Content -Encoding UTF8 (Join-Path $OutputDir "approved-reviews-page-$page-raw.json")
+  $parsed = Convert-K20Json $response.Content
+  $rows = Convert-K20Array $parsed
+  if ($rows.Count -eq 0) { break }
+  foreach ($r in $rows) {
+    if ($r -is [System.Array]) {
+      foreach ($inner in $r) { $allReviewRows += $inner }
+    } else {
+      $allReviewRows += $r
     }
-    if ($rows.Count -lt 100) { break }
   }
+  if ($rows.Count -lt 100) { break }
 }
 
+$reviewStatus = 'NOT_FOUND'
 $reviewProductAudit = $null
 $reviewEvidence = @()
-$reviewStatus = 'NOT_FOUND'
-if ($null -ne $reviewProduct) {
-  $reviewStatus = 'CONFIRMED'
-  $reviewProductAudit = Get-ProductAudit $reviewProduct
-  $reviewProductAudit | ConvertTo-Json -Depth 20 | Set-Content -Encoding UTF8 (Join-Path $OutputDir "review-product-$($reviewProduct.id).json")
-  $reviewEvidence = @($productReviews | ForEach-Object {
-    [ordered]@{
-      id = $_.id
-      product_id = $_.product_id
-      status = $_.status
-      rating = $_.rating
-      verified = $_.verified
-      date_created_gmt = $_.date_created_gmt
+$reviewProductHttpStatus = $null
+$approvedReviewsForProductHttpStatus = $null
+
+$firstReview = $null
+foreach ($r in $allReviewRows) {
+  if ($null -ne $r -and [string]$r.status -eq 'approved' -and [int]$r.product_id -gt 0) {
+    $firstReview = $r
+    break
+  }
+}
+
+if ($null -ne $firstReview) {
+  $reviewProductId = [int]$firstReview.product_id
+  $reviewProductResult = Save-K20RawProduct -id $reviewProductId -prefix 'review-product'
+  $reviewProductAudit = $reviewProductResult.Audit
+  $reviewProductHttpStatus = $reviewProductResult.HttpStatus
+
+  $reviewResponse = Invoke-K20WooRaw "products/reviews?product=$reviewProductId&status=approved&per_page=100&order=asc"
+  $approvedReviewsForProductHttpStatus = $reviewResponse.StatusCode
+  $reviewResponse.Content | Set-Content -Encoding UTF8 (Join-Path $OutputDir "approved-reviews-product-$reviewProductId-raw.json")
+  $parsedProductReviews = Convert-K20Json $reviewResponse.Content
+  $productReviewRows = Convert-K20Array $parsedProductReviews
+  foreach ($r in $productReviewRows) {
+    if ($r -is [System.Array]) {
+      foreach ($inner in $r) {
+        if ([string]$inner.status -eq 'approved') {
+          $reviewEvidence += [ordered]@{ id=$inner.id; product_id=$inner.product_id; status=$inner.status; rating=$inner.rating; verified=$inner.verified; date_created_gmt=$inner.date_created_gmt }
+        }
+      }
+    } elseif ([string]$r.status -eq 'approved') {
+      $reviewEvidence += [ordered]@{ id=$r.id; product_id=$r.product_id; status=$r.status; rating=$r.rating; verified=$r.verified; date_created_gmt=$r.date_created_gmt }
     }
-  })
-  $reviewEvidence | ConvertTo-Json -Depth 10 | Set-Content -Encoding UTF8 (Join-Path $OutputDir "approved-reviews-$($reviewProduct.id).json")
-  Write-Host "REVIEW_OK product_id=$($reviewProduct.id) woo_rating_count='$($reviewProduct.rating_count)' avg='$($reviewProduct.average_rating)' approved_reviews_in_sample=$($reviewEvidence.Count)"
+  }
+  $reviewEvidence | ConvertTo-Json -Depth 10 | Set-Content -Encoding UTF8 (Join-Path $OutputDir "approved-reviews-product-$reviewProductId-summary.json")
+  $reviewStatus = 'CONFIRMED'
+  Write-Host "REVIEW product_id=$reviewProductId http=$reviewProductHttpStatus approved_review_http=$approvedReviewsForProductHttpStatus woo_rating_count='$($reviewProductAudit.rating_count)' avg='$($reviewProductAudit.average_rating)' approved_reviews=$($reviewEvidence.Count)"
 } else {
-  Write-Warning 'No product with an approved WooCommerce review was proven.'
+  Write-Warning 'No approved WooCommerce product review was returned by the reviews endpoint.'
 }
 
 $summary = [ordered]@{
@@ -247,12 +218,17 @@ $summary = [ordered]@{
   route = 'GitHub Actions -> self-hosted Windows Runner -> WooCommerce REST API /wp-json/wc/v3'
   write_performed = $false
   fixed_products = @($fixed)
-  mowj_discovery_status = $mowjStatus
+  mowj_discovery_source = 'Previously discovered via live Woo targeted search in run 34752073579'
+  mowj_http_status = $mowjHttpStatus
+  mowj_status = $mowjStatus
   selected_mowj_unpriced = $mowjAudit
-  review_discovery_status = $reviewStatus
+  approved_reviews_scanned = $allReviewRows.Count
+  review_status = $reviewStatus
+  review_product_http_status = $reviewProductHttpStatus
+  approved_reviews_for_product_http_status = $approvedReviewsForProductHttpStatus
   selected_review_product = $reviewProductAudit
   approved_review_count_in_artifact = $reviewEvidence.Count
   approved_reviews = @($reviewEvidence)
 }
 $summary | ConvertTo-Json -Depth 30 | Set-Content -Encoding UTF8 (Join-Path $OutputDir 'summary.json')
-Write-Host "AUDIT_OK fixed=$($fixed.Count) mowj_status=$mowjStatus review_status=$reviewStatus"
+Write-Host "AUDIT_OK fixed=$($fixed.Count) mowj_status=$mowjStatus review_status=$reviewStatus scanned_reviews=$($allReviewRows.Count)"
