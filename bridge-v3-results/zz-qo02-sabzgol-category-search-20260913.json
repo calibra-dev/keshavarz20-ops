@@ -1,0 +1,15 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-13T09:35:42.7148303Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/zz-qo02-sabzgol-category-search-20260913.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "list",
+                     "resource":  "product_cat",
+                     "items":  [
+
+                               ]
+                 }
+}
