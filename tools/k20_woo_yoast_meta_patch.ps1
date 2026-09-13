@@ -6,7 +6,7 @@ $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
 function Normalize([AllowNull()]$v) { if ($null -eq $v) { return '' }; return [string]$v }
-function Find-Meta($Product,[string]$Key) { return @($Product.meta_data | Where-Object { [string]$_.key -eq $Key }) }
+function Find-Meta($Product,[string]$Key) { return ,@($Product.meta_data | Where-Object { [string]$_.key -eq $Key }) }
 
 if (-not (Test-Path -LiteralPath $ConfigPath)) { throw "Config not found: $ConfigPath" }
 $config = Get-Content -Raw -LiteralPath $ConfigPath -Encoding UTF8 | ConvertFrom-Json
@@ -28,7 +28,7 @@ foreach ($name in @('WP_BASE_URL','WP_USERNAME','WP_APP_PASSWORD')) {
 $base = $env:WP_BASE_URL.TrimEnd('/')
 $pass = $env:WP_APP_PASSWORD -replace '\s',''
 $auth = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes("$($env:WP_USERNAME):$pass"))
-$headers = @{ Authorization="Basic $auth"; Accept='application/json'; 'User-Agent'='k20-yoast-meta-patch/1.0' }
+$headers = @{ Authorization="Basic $auth"; Accept='application/json'; 'User-Agent'='k20-yoast-meta-patch/1.1' }
 $uri = "$base/wp-json/wc/v3/products/$productId"
 
 function Get-Product { return Invoke-RestMethod -Method Get -Uri $uri -Headers $headers -TimeoutSec 120 }
@@ -67,7 +67,6 @@ try {
     if ((Normalize $matches[0].value) -ne (Normalize $prop.Value)) { throw "Readback mismatch for '$($prop.Name)'" }
   }
 
-  # Verify that pre-existing Yoast keys outside the requested patch stayed unchanged.
   $patchedKeys = @($patchProps | ForEach-Object { $_.Name })
   foreach ($entry in $beforeByKey.GetEnumerator()) {
     if ($entry.Key -in $patchedKeys) { continue }
