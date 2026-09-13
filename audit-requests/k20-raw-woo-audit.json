@@ -1,0 +1,9 @@
+{
+  "purpose": "Complete Keshavarz20 Product/Offer raw Woo reconciliation through the proven direct route only.",
+  "route": "GitHub -> self-hosted Windows Runner -> WooCommerce REST API /wp-json/wc/v3 -> keshavarz20.com",
+  "fixed_product_ids": [140856, 140014, 135323],
+  "discover_real_unpriced_mowj_product": true,
+  "discover_real_product_with_approved_review": true,
+  "write_allowed": false,
+  "created_utc": "2026-09-13T00:00:00Z"
+}
