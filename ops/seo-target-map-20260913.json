@@ -1,0 +1,101 @@
+{
+  "generated_at": "2026-09-13",
+  "gsc_baseline": {
+    "date_from": "2026-06-13",
+    "date_to": "2026-09-11",
+    "note": "Earlier connector range returned no rows; no historical trend was fabricated."
+  },
+  "targets": [
+    {
+      "cluster": "قیمت لوله مه پاش دو اینچ | لوله مه پاش ۲ اینچ | مه پاش آسایش آذربایجان",
+      "target_type": "product",
+      "target_id": 140014,
+      "decision": "KEEP_AND_OPTIMIZE",
+      "evidence": {
+        "query": "قیمت لوله مه پاش دو اینچ",
+        "impressions": 184,
+        "clicks": 0,
+        "position": 3.3913
+      },
+      "execution": {
+        "body_content": "APPLIED_AND_READBACK_VERIFIED",
+        "yoast_title": "APPLIED_AND_INDEPENDENTLY_READBACK_VERIFIED",
+        "yoast_metadesc": "APPLIED_AND_INDEPENDENTLY_READBACK_VERIFIED"
+      }
+    },
+    {
+      "cluster": "قیمت شیر فلکه پلی اتیلن 110 | شیر ۴ اینچ پلی اتیلن",
+      "target_type": "product",
+      "target_id": 135339,
+      "decision": "KEEP_AND_OPTIMIZE",
+      "evidence": {
+        "query": "قیمت شیر فلکه پلی اتیلن 110",
+        "impressions": 229,
+        "clicks": 6,
+        "position": 7.5808
+      },
+      "execution": {
+        "body_content": "APPLIED_AND_READBACK_VERIFIED",
+        "yoast_title": "KEEP_EXISTING_ALREADY_STRONG",
+        "yoast_metadesc": "KEEP_EXISTING_ALREADY_RELEVANT"
+      }
+    },
+    {
+      "cluster": "زانو پلی اتیلن 2 اینچ",
+      "target_type": "product",
+      "target_id": 140503,
+      "decision": "KEEP_BODY_NO_REWRITE",
+      "evidence": {
+        "query": "زانو پلی اتیلن 2 اینچ",
+        "impressions": 43,
+        "clicks": 0,
+        "position": 3.1395
+      },
+      "reason": "Existing body is already comparatively complete; prioritize snippet/CTR rather than duplicate rewrite."
+    },
+    {
+      "cluster": "قیمت شیر پلی اتیلن 90",
+      "target_type": "product",
+      "target_id": 135255,
+      "decision": "DEFER_WHILE_OUT_OF_STOCK",
+      "evidence": {
+        "query": "قیمت شیر پلی اتیلن 90",
+        "impressions": 123,
+        "clicks": 7,
+        "position": 6.122
+      },
+      "reason": "Verified out of stock with quantity 0; do not spend current optimization effort on unavailable product."
+    },
+    {
+      "cluster": "نوار تیپ | نوار آبیاری | خرید نوار تیپ | قیمت نوار تیپ",
+      "target_type": "product_category",
+      "target_id": 755,
+      "decision": "KEEP_AS_PRIMARY_MONEY_PAGE",
+      "execution": "NO_REWRITE_EXISTING_CONTENT_ALREADY_SUBSTANTIAL",
+      "next": "Resolve tag/index fragmentation and strengthen internal authority from calculator."
+    },
+    {
+      "cluster": "لوله نخدار | لوله نخ دار | شیلنگ نخ دار | قیمت لوله نخدار",
+      "target_type": "product_category",
+      "target_id": 768,
+      "decision": "KEEP_AS_PRIMARY_MONEY_PAGE",
+      "execution": "NO_BLIND_REWRITE_BEFORE_URL_INDEXABILITY_PROBE",
+      "next": "Verify current vs historical hierarchical URLs and tag competitors, then consolidate signals."
+    },
+    {
+      "cluster": "اتصالات پلی اتیلن | اتصالات پلی اتیلن پیچی | خرید اتصالات پلی اتیلن",
+      "target_type": "product_category",
+      "target_id": 790,
+      "decision": "KEEP_AS_PRIMARY_HUB",
+      "execution": "NO_REWRITE_EXISTING_DESCRIPTION_ALREADY_SUBSTANTIAL",
+      "next": "Resolve child-category/crawl fragmentation and strengthen cluster linking."
+    }
+  ],
+  "safety": {
+    "redirects_applied": false,
+    "tags_deleted": false,
+    "categories_deleted": false,
+    "bulk_noindex_applied": false,
+    "rule": "No destructive consolidation until live redirect/canonical/robots probe is verified."
+  }
+}
