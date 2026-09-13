@@ -1,0 +1,70 @@
+name: Keshavarz20 Woo Batch Content Ops
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ops/woo-product-batch-content.json'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+  WP_USERNAME: ${{ secrets.WP_USERNAME }}
+  WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  batch-content:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 45
+    steps:
+      - name: Fetch exact batch operation files from GitHub API
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $headers = @{
+            Authorization = "Bearer $env:GH_TOKEN"
+            Accept = 'application/vnd.github+json'
+            'X-GitHub-Api-Version' = '2022-11-28'
+            'User-Agent' = 'keshavarz20-woo-batch-content/1.0'
+          }
+          $repo = '${{ github.repository }}'
+          $ref = '${{ github.sha }}'
+          $tempDir = Join-Path $env:RUNNER_TEMP 'keshavarz20-woo-batch-content'
+          New-Item -ItemType Directory -Force -Path $tempDir | Out-Null
+
+          $files = @(
+            @{ RepoPath = 'tools/k20_woo_batch_content_ops.ps1'; LocalName = 'k20_woo_batch_content_ops.ps1' },
+            @{ RepoPath = 'ops/woo-product-batch-content.json'; LocalName = 'woo-product-batch-content.json' }
+          )
+          foreach ($file in $files) {
+            $encodedPath = (($file.RepoPath -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+            $uri = "https://api.github.com/repos/$repo/contents/$encodedPath`?ref=$ref"
+            $response = Invoke-RestMethod -Method Get -Uri $uri -Headers $headers -TimeoutSec 120
+            if ([string]$response.encoding -ne 'base64') { throw "Unexpected GitHub encoding for $($file.RepoPath)" }
+            $raw = [Convert]::FromBase64String(([string]$response.content -replace '\s',''))
+            [IO.File]::WriteAllBytes((Join-Path $tempDir $file.LocalName), $raw)
+          }
+          "K20_BATCH_TEMP_DIR=$tempDir" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+
+      - name: Run rollback-safe WooCommerce batch operation
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $scriptPath = Join-Path $env:K20_BATCH_TEMP_DIR 'k20_woo_batch_content_ops.ps1'
+          $configPath = Join-Path $env:K20_BATCH_TEMP_DIR 'woo-product-batch-content.json'
+          $reportPath = Join-Path $env:K20_BATCH_TEMP_DIR 'batch-content-report.json'
+          & $scriptPath -ConfigPath $configPath -ReportPath $reportPath
+          "K20_BATCH_REPORT=$reportPath" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+
+      - name: Upload verification report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: keshavarz20-woo-batch-content-report-${{ github.run_id }}
+          path: ${{ env.K20_BATCH_REPORT }}
+          if-no-files-found: warn
+          retention-days: 30
