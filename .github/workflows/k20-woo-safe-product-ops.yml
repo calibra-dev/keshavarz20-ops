@@ -1,0 +1,34 @@
+name: K20 Woo Safe Product Ops
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ops/woo-product-op.json'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  product-op:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 10
+
+    env:
+      WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+      WP_USERNAME: ${{ secrets.WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run safe WooCommerce product operation
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $configPath = Join-Path $env:GITHUB_WORKSPACE 'ops/woo-product-op.json'
+          if (-not (Test-Path -LiteralPath $configPath)) {
+            throw "Missing operation config: $configPath"
+          }
+          & (Join-Path $env:GITHUB_WORKSPACE 'tools/k20_woo_safe_product_ops.ps1') -ConfigPath $configPath
