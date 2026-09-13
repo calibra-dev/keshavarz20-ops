@@ -1,0 +1,44 @@
+name: K20 Bing Webmaster Readonly
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  bing-readonly:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 15
+    env:
+      BING_WEBMASTER_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
+    steps:
+      - name: Read Bing Webmaster performance and crawl data
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -File {0}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+          $key = [string]$env:BING_WEBMASTER_API_KEY
+          if ([string]::IsNullOrWhiteSpace($key)) { throw 'Missing GitHub Actions secret BING_WEBMASTER_API_KEY.' }
+          $site = 'https://keshavarz20.com/'
+          $api = 'https://ssl.bing.com/webmaster/api.svc/json'
+          function BingGet([string]$method) {
+            $u = "$api/$method?siteUrl=$([uri]::EscapeDataString($site))&apikey=$([uri]::EscapeDataString($key))"
+            Invoke-RestMethod -Uri $u -Method Get -TimeoutSec 120 -Headers @{Accept='application/json';'User-Agent'='k20-bing-webmaster-readonly/1.0'}
+          }
+          $queries = BingGet 'GetQueryStats'
+          $pages = BingGet 'GetPageStats'
+          $crawl = BingGet 'GetCrawlStats'
+          $report = [ordered]@{
+            ok = $true
+            site = $site
+            query_rows = @($queries.d).Count
+            page_rows = @($pages.d).Count
+            crawl_rows = @($crawl.d).Count
+            top_queries = @($queries.d | Sort-Object {[int64]$_.Impressions} -Descending | Select-Object -First 50)
+            top_pages = @($pages.d | Sort-Object {[int64]$_.Impressions} -Descending | Select-Object -First 50)
+            crawl = @($crawl.d)
+          }
+          Write-Host '===K20_BING_WEBMASTER_BEGIN==='
+          $report | ConvertTo-Json -Depth 12
+          Write-Host '===K20_BING_WEBMASTER_END==='
