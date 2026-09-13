@@ -58,8 +58,17 @@ jobs:
 
           $event = Get-Content -Raw -LiteralPath $env:GITHUB_EVENT_PATH | ConvertFrom-Json
           $paths = @($event.commits | ForEach-Object { @($_.added)+@($_.modified) } | Where-Object { $_ -and $_.StartsWith('k20-b10-readonly-requests/') -and $_.EndsWith('.json') } | Sort-Object -Unique)
-          if ($paths.Count -eq 0) { throw 'No Batch10 request file in push.' }
+
+          if ($paths.Count -eq 0) {
+            Write-Host 'Push payload did not expose request paths; falling back to commit API.'
+            $commitApi = "https://api.github.com/repos/$env:REPO/commits/$env:COMMIT_SHA"
+            $commitObj = Invoke-RestMethod -Uri $commitApi -Method Get -Headers $ghHeaders -TimeoutSec 60
+            $paths = @($commitObj.files | ForEach-Object { $_.filename } | Where-Object { $_ -and $_.StartsWith('k20-b10-readonly-requests/') -and $_.EndsWith('.json') } | Sort-Object -Unique)
+          }
+
+          if ($paths.Count -eq 0) { throw "No Batch10 request file found for commit $env:COMMIT_SHA." }
           $requestPath = $paths[-1]
+          Write-Host "Request path: $requestPath"
           $cfg = (Gh-GetFile $requestPath $env:COMMIT_SHA) | ConvertFrom-Json
           if ([int]$cfg.page -ne 10 -or [int]$cfg.per_page -ne 50 -or [string]$cfg.status -ne 'any') { throw 'Batch10 guard failed: expected page=10 per_page=50 status=any.' }
 
