@@ -1,0 +1,108 @@
+name: K20 Fix Calcium Crop Polys Link 20260913
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/k20-fix-calcium-crop-polys-link-20260913.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  fix:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 15
+    env:
+      WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+      WP_USERNAME: ${{ secrets.WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+    steps:
+      - name: Remove only the unrelated Polys related-product item and verify
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -File {0}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+
+          $base = $env:WP_BASE_URL.TrimEnd('/')
+          $auth = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes("$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"))
+          $headers = @{ Authorization = "Basic $auth"; Accept = 'application/json'; 'User-Agent' = 'k20-calcium-crop-polys-fix/1.0' }
+          $uri = "$base/wp-json/wc/v3/products/140816"
+
+          $before = Invoke-RestMethod -Uri $uri -Method Get -Headers $headers -TimeoutSec 120
+          $beforeDesc = [string]$before.description
+          $pattern = '(?s)<li[^>]*>\s*<a[^>]*>[^<]*Polys XGreen[^<]*</a>\s*</li>'
+          $matches = [regex]::Matches($beforeDesc, $pattern)
+
+          if ($matches.Count -ne 1) {
+            throw "Safety stop: expected exactly 1 Polys XGreen related-product <li>, found $($matches.Count). No write performed."
+          }
+
+          $remove = $matches[0].Value
+          if ($remove -notmatch 'گوگرد') {
+            throw 'Safety stop: matched Polys item does not contain the expected sulfur wording. No write performed.'
+          }
+
+          $afterDesc = $beforeDesc.Replace($remove, '')
+          if ($afterDesc -eq $beforeDesc) { throw 'Safety stop: description did not change.' }
+          if ($afterDesc -match 'Polys XGreen') { throw 'Safety stop: Polys marker still exists before write.' }
+
+          $snapshot = [ordered]@{
+            id = [int]$before.id
+            name = [string]$before.name
+            slug = [string]$before.slug
+            status = [string]$before.status
+            sku = [string]$before.sku
+            price = [string]$before.price
+            regular_price = [string]$before.regular_price
+            sale_price = [string]$before.sale_price
+            stock_status = [string]$before.stock_status
+            category_ids = @($before.categories | ForEach-Object { [int]$_.id })
+            tag_ids = @($before.tags | ForEach-Object { [int]$_.id })
+            description_length = $beforeDesc.Length
+            polys_match_count = $matches.Count
+          }
+
+          $body = @{ description = $afterDesc } | ConvertTo-Json -Depth 6
+          $null = Invoke-RestMethod -Uri $uri -Method Put -Headers $headers -ContentType 'application/json; charset=utf-8' -Body $body -TimeoutSec 120
+
+          $verify = Invoke-RestMethod -Uri $uri -Method Get -Headers $headers -TimeoutSec 120
+          $verifyDesc = [string]$verify.description
+
+          if ($verifyDesc -match 'Polys XGreen') { throw 'Verification failed: Polys XGreen still present after write.' }
+          if ($verifyDesc -match 'گوگرد چندظرفیتی') { throw 'Verification failed: unrelated sulfur anchor still present after write.' }
+          if ([string]$verify.name -ne $snapshot.name) { throw 'Verification failed: product name changed.' }
+          if ([string]$verify.slug -ne $snapshot.slug) { throw 'Verification failed: slug changed.' }
+          if ([string]$verify.status -ne $snapshot.status) { throw 'Verification failed: status changed.' }
+          if ([string]$verify.sku -ne $snapshot.sku) { throw 'Verification failed: SKU changed.' }
+          if ([string]$verify.regular_price -ne $snapshot.regular_price) { throw 'Verification failed: regular price changed.' }
+          if ([string]$verify.sale_price -ne $snapshot.sale_price) { throw 'Verification failed: sale price changed.' }
+          if ([string]$verify.stock_status -ne $snapshot.stock_status) { throw 'Verification failed: stock status changed.' }
+
+          $afterCats = @($verify.categories | ForEach-Object { [int]$_.id })
+          $afterTags = @($verify.tags | ForEach-Object { [int]$_.id })
+          if (($afterCats -join ',') -ne ($snapshot.category_ids -join ',')) { throw 'Verification failed: categories changed.' }
+          if (($afterTags -join ',') -ne ($snapshot.tag_ids -join ',')) { throw 'Verification failed: tags changed.' }
+
+          $report = [ordered]@{
+            ok = $true
+            action = 'removed_unrelated_related_product_item'
+            product_id = 140816
+            removed_marker = 'Polys XGreen / گوگرد چندظرفیتی'
+            description_length_before = $snapshot.description_length
+            description_length_after = $verifyDesc.Length
+            preserved = [ordered]@{
+              name = [string]$verify.name
+              slug = [string]$verify.slug
+              status = [string]$verify.status
+              sku = [string]$verify.sku
+              regular_price = [string]$verify.regular_price
+              sale_price = [string]$verify.sale_price
+              stock_status = [string]$verify.stock_status
+              category_ids = $afterCats
+              tag_ids = $afterTags
+            }
+          }
+          Write-Host '===K20_FIX_REPORT_BEGIN==='
+          $report | ConvertTo-Json -Depth 10
+          Write-Host '===K20_FIX_REPORT_END==='
