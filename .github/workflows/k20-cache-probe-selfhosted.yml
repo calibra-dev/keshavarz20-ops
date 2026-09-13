@@ -1,0 +1,34 @@
+name: K20 Product Cache Probe SelfHosted
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - 'audit-requests/k20-cache-probe.json'
+
+permissions:
+  contents: read
+
+jobs:
+  cache-probe:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Probe normal and cache-busted product page
+        shell: powershell
+        run: |
+          & "$env:GITHUB_WORKSPACE\tools\k20_cache_probe.ps1" `
+            -RequestPath "$env:GITHUB_WORKSPACE\audit-requests\k20-cache-probe.json" `
+            -OutputDir "$env:RUNNER_TEMP\k20-cache-probe"
+      - name: Upload cache probe artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: k20-cache-probe-${{ github.run_id }}
+          path: ${{ runner.temp }}\k20-cache-probe
+          if-no-files-found: warn
+          retention-days: 30
