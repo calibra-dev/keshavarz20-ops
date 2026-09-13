@@ -1,0 +1,49 @@
+name: K20 Tag and Analytics Audit 20260913
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/k20-tag-analytics-audit-20260913.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 10
+    env:
+      WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+    steps:
+      - name: Inspect homepage analytics and tag markers
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -File {0}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+          $base = $env:WP_BASE_URL.TrimEnd('/')
+          if ([string]::IsNullOrWhiteSpace($base)) { throw 'WP_BASE_URL is missing.' }
+          $r = Invoke-WebRequest -Uri ($base + '/?k20_tag_audit=20260913') -UseBasicParsing -MaximumRedirection 10 -TimeoutSec 120 -Headers @{ 'User-Agent'='k20-tag-audit/1.0' }
+          $html = [string]$r.Content
+          $gtm = [regex]::Matches($html, 'GTM-[A-Z0-9]+') | ForEach-Object { $_.Value } | Sort-Object -Unique
+          $ga4 = [regex]::Matches($html, 'G-[A-Z0-9]+') | ForEach-Object { $_.Value } | Sort-Object -Unique
+          $ua = [regex]::Matches($html, 'UA-[0-9]+-[0-9]+') | ForEach-Object { $_.Value } | Sort-Object -Unique
+          $gtagJs = $html -match 'googletagmanager\.com/gtag/js'
+          $gtmJs = $html -match 'googletagmanager\.com/gtm\.js'
+          $dataLayer = $html -match 'dataLayer'
+          $report = [ordered]@{
+            ok = $true
+            final_url = [string]$r.BaseResponse.ResponseUri.AbsoluteUri
+            status = [int]$r.StatusCode
+            html_length = $html.Length
+            gtm_ids = @($gtm)
+            ga4_ids = @($ga4)
+            ua_ids = @($ua)
+            has_gtag_js = [bool]$gtagJs
+            has_gtm_js = [bool]$gtmJs
+            has_dataLayer = [bool]$dataLayer
+          }
+          Write-Host '===K20_TAG_ANALYTICS_AUDIT_BEGIN==='
+          $report | ConvertTo-Json -Depth 8
+          Write-Host '===K20_TAG_ANALYTICS_AUDIT_END==='
