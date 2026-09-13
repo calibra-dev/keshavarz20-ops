@@ -131,7 +131,7 @@ jobs:
             Write-Host "=== DELETE EXACT TEST PRODUCT ===" -ForegroundColor Cyan
 
             $del = Invoke-RestMethod `
-              -Uri "$products/$createdId?force=true" `
+              -Uri ("{0}/{1}?force=true" -f $products, $createdId) `
               -Method Delete `
               -Headers $headers `
               -TimeoutSec 120
@@ -182,7 +182,7 @@ jobs:
             if ($createdId -and -not $deleted) {
               try {
                 $null = Invoke-RestMethod `
-                  -Uri "$products/$createdId?force=true" `
+                  -Uri ("{0}/{1}?force=true" -f $products, $createdId) `
                   -Method Delete `
                   -Headers $headers `
                   -TimeoutSec 120
