@@ -1,0 +1,18 @@
+{
+  "purpose": "Read-only live frontend render audit for every product in the polyethylene saddle category.",
+  "site_url": "https://keshavarz20.com",
+  "category_name": "کمربند پلی اتیلن",
+  "include_descendants": true,
+  "write_allowed": false,
+  "viewports": {
+    "desktop": {"width": 1440, "height": 1200},
+    "mobile": {"width": 390, "height": 844}
+  },
+  "minimums": {
+    "full_description_visible_characters": 3000,
+    "faq_questions": 15,
+    "description_tables": 1,
+    "description_h2": 4
+  },
+  "completion_policy": "Only VERIFIED N/N when every discovered product passes every required check in both viewports and all evidence exists."
+}
