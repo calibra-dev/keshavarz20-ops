@@ -1,0 +1,83 @@
+name: K20 Fix XGreen Category Description 20260913
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/k20-fix-xgreen-category-description-20260913.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  fix:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 10
+    env:
+      WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+      WP_USERNAME: ${{ secrets.WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+    steps:
+      - name: Replace only category 846 description and verify
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -File {0}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+
+          $base = $env:WP_BASE_URL.TrimEnd('/')
+          $auth = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes("$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"))
+          $headers = @{ Authorization = "Basic $auth"; Accept = 'application/json'; 'User-Agent' = 'k20-xgreen-category-fix/1.0' }
+          $uri = "$base/wp-json/wc/v3/products/categories/846"
+
+          $before = Invoke-RestMethod -Uri $uri -Method Get -Headers $headers -TimeoutSec 120
+          if ([int]$before.id -ne 846) { throw 'Safety stop: unexpected category ID.' }
+          if (([string]$before.slug).ToLowerInvariant() -notmatch 'xgreen') { throw 'Safety stop: category 846 is not the expected XGreen category.' }
+          if ([string]$before.description -notmatch '%da%a9%d9%84%d8%b3%db%8c%d9%85-%da%a9%d8%b1%d8%a7%d9%be') { throw 'Safety stop: stale calcium-crop product link marker not found. No write performed.' }
+
+          $snapshot = [ordered]@{
+            id = [int]$before.id
+            name = [string]$before.name
+            slug = [string]$before.slug
+            parent = [int]$before.parent
+            count = [int]$before.count
+            display = [string]$before.display
+            menu_order = [int]$before.menu_order
+          }
+
+          $descB64 = 'PGRpdiBkaXI9InJ0bCI+CjxoMj7Zhdit2LXZiNmE2KfYqiDYp9uM2qnYsyDar9ix24zZhiAoWEdyZWVuKTwvaDI+CjxwPtin24zZhiDYr9iz2KrZhyDYqNix2KfbjCDYqNix2LHYs9uMINmF2K3YtdmI2YTYp9iqINin24zaqdizINqv2LHbjNmGIChYR3JlZW4pINmF2YjYrNmI2K8g2K/YsSDaqdi02KfZiNix2LIg2KjbjNiz2Kog2KfYs9iqLiDYqNix2KfbjCDYp9mG2KrYrtin2KjYjCDZhtin2YUg2K/ZgtuM2YIg2YXYrdi12YjZhNiMINmG2YjYuSDZiCDYp9mG2K/Yp9iy2Ycg2KjYs9iq2YfYjCDZh9iv2YEg2YXYtdix2YEg2Ygg2KfYt9mE2KfYudin2Kog2K/Ysdis4oCM2LTYr9mHINiv2LEg2LXZgdit2Ycg2Ygg2KjYsdqG2LPYqCDZh9mF2KfZhiDaqdin2YTYpyDYsdinINio2LHYsdiz24wg2qnZhtuM2K8uPC9wPgo8aDI+2YLYqNmEINin2LIg2K7YsduM2K8g2YXYrdi12YjZhNin2KogWEdyZWVuPC9oMj4KPHVsPgo8bGk+2YbYp9mFINiv2YLbjNmCINmF2K3YtdmI2YQg2Ygg2KfZhtiv2KfYstmHINio2LPYqtmHINix2Kcg2KjYpyDZhtuM2KfYsiDYrtmI2K8g2KrYt9io24zZgiDYr9mH24zYry48L2xpPgo8bGk+2YbZiNi5INqp2LTYqtiMINmF2LHYrdmE2Ycg2LHYtNivINmIINmH2K/ZgSDZhdi12LHZgSDYsdinINmF2LTYrti1INqp2YbbjNivLjwvbGk+CjxsaT7YsdmI2LQg2YXYtdix2YEg2Ygg2YXYrdiv2YjYr9uM2KrigIzZh9in24wg2KfYrtiq2YTYp9i3INix2Kcg2YHZgti3INin2LIg2KfYt9mE2KfYudin2Kog2YXYudiq2KjYsSDZh9mF2KfZhiDZhdit2LXZiNmEINio2LHYsdiz24wg2qnZhtuM2K8uPC9saT4KPGxpPtmF2YjYrNmI2K/bjCDZiCDZhdi02K7Ytdin2Kog2YfYsSDaqdin2YTYpyDYsdinINin2LIg2LXZgdit2Ycg2YfZhdin2YYg2YXYrdi12YjZhCDaqdmG2KrYsdmEINqp2YbbjNivLjwvbGk+CjwvdWw+CjxwPjxzdHJvbmc+2Ybaqdiq2Yc6PC9zdHJvbmc+INmG2KfZheKAjNmH2KfbjCDYqtis2KfYsduMINmF2LTYp9io2Ycg2KjZh+KAjNiq2YbZh9in24zbjCDYqNmHINmF2LnZhtuMINuM2qnYs9in2YbigIzYqNmI2K/ZhiDZhdit2LXZiNmEINuM2Kcg2YLYp9io2YTbjNiqINis2KfbjNqv2LLbjNmG24wg2YbbjNiz2KrZhtivLiDZhdmC2K/Yp9ixINmF2LXYsdmB2Iwg2KfYrtiq2YTYp9i3INmIINmF2LTYrti12KfYqiDZgdmG24wg2KjYp9uM2K8g2KjYsSDYp9iz2KfYsyDYqNix2obYs9ioINuM2Kcg2KfYt9mE2KfYudin2Kog2YXYudiq2KjYsSDZh9mF2KfZhiDaqdin2YTYpyDYqti524zbjNmGINi02YjZhtivLjwvcD4KPGEgaHJlZj0iaHR0cHM6Ly93YS5tZS85ODkxNzkxOTcwMDU/dGV4dD3Ys9mE2KfZhS4lMjDYqNix2KfbjCUyMNin2LPYqti52YTYp9mFJTIw2YXYrdi12YjZhNin2KolMjBYR3JlZW4lMjDZvtuM2KfZhSUyMNmF24zigIzYr9mH2YUuIiB0YXJnZXQ9Il9ibGFuayIgcmVsPSJub2ZvbGxvdyI+2KfYs9iq2LnZhNin2YUg2YXYrdi12YjZhNin2KogWEdyZWVuPC9hPgo8L2Rpdj4='
+          $newDescription = [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String($descB64))
+          if ($newDescription -notmatch 'XGreen') { throw 'Safety stop: decoded description failed validation.' }
+
+          $body = @{ description = $newDescription } | ConvertTo-Json -Depth 5
+          $null = Invoke-RestMethod -Uri $uri -Method Put -Headers $headers -ContentType 'application/json; charset=utf-8' -Body $body -TimeoutSec 120
+
+          $after = Invoke-RestMethod -Uri $uri -Method Get -Headers $headers -TimeoutSec 120
+          if ([int]$after.id -ne $snapshot.id) { throw 'Verification failed: ID changed.' }
+          if ([string]$after.name -ne $snapshot.name) { throw 'Verification failed: name changed.' }
+          if ([string]$after.slug -ne $snapshot.slug) { throw 'Verification failed: slug changed.' }
+          if ([int]$after.parent -ne $snapshot.parent) { throw 'Verification failed: parent changed.' }
+          if ([int]$after.count -ne $snapshot.count) { throw 'Verification failed: product count changed.' }
+          if ([string]$after.display -ne $snapshot.display) { throw 'Verification failed: display changed.' }
+          if ([int]$after.menu_order -ne $snapshot.menu_order) { throw 'Verification failed: menu order changed.' }
+          if ([string]$after.description -match '%da%a9%d9%84%d8%b3%db%8c%d9%85-%da%a9%d8%b1%d8%a7%d9%be') { throw 'Verification failed: stale calcium-crop marker still exists.' }
+          if ([string]$after.description -notmatch 'XGreen') { throw 'Verification failed: XGreen family marker missing.' }
+
+          $report = [ordered]@{
+            ok = $true
+            action = 'replace_xgreen_category_description_remove_stale_entity_link'
+            category_id = [int]$after.id
+            preserved = [ordered]@{
+              name = [string]$after.name
+              slug = [string]$after.slug
+              parent = [int]$after.parent
+              count = [int]$after.count
+              display = [string]$after.display
+              menu_order = [int]$after.menu_order
+            }
+            stale_calcium_crop_marker_present_after = $false
+            description_length_before = ([string]$before.description).Length
+            description_length_after = ([string]$after.description).Length
+          }
+          Write-Host '===K20_XGREEN_CATEGORY_FIX_BEGIN==='
+          $report | ConvertTo-Json -Depth 10
+          Write-Host '===K20_XGREEN_CATEGORY_FIX_END==='
