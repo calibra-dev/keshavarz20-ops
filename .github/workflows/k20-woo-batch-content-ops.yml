@@ -50,6 +50,38 @@ jobs:
           $scriptPath = Join-Path $tempDir 'k20_woo_batch_content_ops.ps1'
           $scriptText = Get-Content -Raw -LiteralPath $scriptPath -Encoding UTF8
           $scriptText = $scriptText.Replace('$id:', '${id}:')
+          $canonicalFn = @'
+function Get-CanonicalVisibleText {
+  param([AllowNull()][string]$Text)
+  $value = Normalize-Text $Text
+  $value = [regex]::Replace($value, '(?is)<script\b[^>]*>.*?</script>', ' ')
+  $value = [regex]::Replace($value, '(?is)<style\b[^>]*>.*?</style>', ' ')
+  $value = [regex]::Replace($value, '(?s)<[^>]+>', ' ')
+  $value = [System.Net.WebUtility]::HtmlDecode($value)
+  $value = [regex]::Replace($value, '\s+', ' ').Trim()
+  return $value
+}
+'@
+          $scriptText = $scriptText.Replace('function Write-JsonLine {', ($canonicalFn + "`r`nfunction Write-JsonLine {"))
+          $oldDesc = 'if ((Normalize-Text $after.description) -ne $patch.description) { throw "Description readback mismatch for product $id" }'
+          $newDesc = 'if ((Get-CanonicalVisibleText (Normalize-Text $after.description)) -ne (Get-CanonicalVisibleText $patch.description)) { throw "Description visible-content readback mismatch for product ${id}" }'
+          $oldShort = 'if ((Normalize-Text $after.short_description) -ne $patch.short_description) { throw "Short description readback mismatch for product $id" }'
+          $newShort = 'if ((Get-CanonicalVisibleText (Normalize-Text $after.short_description)) -ne (Get-CanonicalVisibleText $patch.short_description)) { throw "Short description visible-content readback mismatch for product ${id}" }'
+          $scriptText = $scriptText.Replace($oldDesc, $newDesc).Replace($oldShort, $newShort)
+          $needle = '$base = $baseline[[string]$id]'
+          $structureChecks = @'
+    $expectedFaq = ([regex]::Matches($patch.description, '(?i)<details\b')).Count
+    $actualFaq = ([regex]::Matches((Normalize-Text $after.description), '(?i)<details\b')).Count
+    $expectedH2 = ([regex]::Matches($patch.description, '(?i)<h2\b')).Count
+    $actualH2 = ([regex]::Matches((Normalize-Text $after.description), '(?i)<h2\b')).Count
+    $expectedTables = ([regex]::Matches($patch.description, '(?i)<table\b')).Count
+    $actualTables = ([regex]::Matches((Normalize-Text $after.description), '(?i)<table\b')).Count
+    if ($actualFaq -ne $expectedFaq -or $actualFaq -lt 15) { throw "FAQ structure readback mismatch for product ${id}" }
+    if ($actualH2 -ne $expectedH2) { throw "H2 structure readback mismatch for product ${id}" }
+    if ($actualTables -ne $expectedTables) { throw "Table structure readback mismatch for product ${id}" }
+
+'@
+          $scriptText = $scriptText.Replace($needle, ($structureChecks + '    ' + $needle))
           Set-Content -LiteralPath $scriptPath -Value $scriptText -Encoding UTF8
 
           $sourceConfigPath = Join-Path $tempDir 'woo-product-batch-content.json'
