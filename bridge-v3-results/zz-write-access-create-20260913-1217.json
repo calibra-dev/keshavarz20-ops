@@ -1,0 +1,14 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-13T09:03:10.1998095Z",
+    "http_code":  409,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/zz-write-access-create-20260913-1217.json",
+    "response":  {
+                     "code":  "k20_product_create_disabled",
+                     "message":  "Create WooCommerce products through the normal catalog workflow.",
+                     "data":  {
+                                  "status":  409
+                              }
+                 }
+}
