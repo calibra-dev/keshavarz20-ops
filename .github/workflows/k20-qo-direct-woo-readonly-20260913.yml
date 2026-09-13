@@ -12,23 +12,33 @@ permissions:
 jobs:
   inspect:
     runs-on: [self-hosted, Windows, X64]
-    timeout-minutes: 15
+    timeout-minutes: 20
     env:
       WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
       WP_USERNAME: ${{ secrets.WP_USERNAME }}
       WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
     steps:
-      - name: Read exact live Woo entities for QO-02 and QO-03
+      - name: Enumerate live Woo entities and resolve QO-02/QO-03 locally
         shell: powershell -NoProfile -ExecutionPolicy Bypass -File {0}
         run: |
           $ErrorActionPreference = 'Stop'
           [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
           $base = $env:WP_BASE_URL.TrimEnd('/')
           $auth = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes("$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"))
-          $headers = @{ Authorization = "Basic $auth"; Accept = 'application/json'; 'User-Agent' = 'k20-qo-direct-woo-readonly/1.1' }
+          $headers = @{ Authorization = "Basic $auth"; Accept = 'application/json'; 'User-Agent' = 'k20-qo-direct-woo-readonly/1.2' }
 
           function Get-Woo($path) {
             Invoke-RestMethod -Uri ("$base/wp-json/wc/v3/" + $path) -Method Get -Headers $headers -TimeoutSec 120
+          }
+          function Get-All($resource) {
+            $all = New-Object System.Collections.ArrayList
+            for ($page = 1; $page -le 30; $page++) {
+              $batch = @(Get-Woo ("$resource?per_page=100&page=$page"))
+              if ($batch.Count -eq 0) { break }
+              foreach ($item in $batch) { [void]$all.Add($item) }
+              if ($batch.Count -lt 100) { break }
+            }
+            return @($all)
           }
           function One($items, $label) {
             $arr = @($items | Where-Object { $null -ne $_ -and [int]$_.id -gt 0 })
@@ -67,28 +77,26 @@ jobs:
             }
           }
 
-          $xgSlug = [uri]::EscapeDataString('ایکس-گرین-xgreen')
-          $silicateSlug = [uri]::EscapeDataString('سیلیکات-۷۰-ایکس-گرین')
-          $butterCatSlug = [uri]::EscapeDataString('polymeric-butterfly-valve')
-          $butterSlug1 = [uri]::EscapeDataString('شیر-پروانه-ای-پلیمری-با-دسته-فلزی-ویسپ-2')
-          $butterSlug2 = [uri]::EscapeDataString('شیر-پروانه-ای-پلیمری-با-دسته-فلزی-ویسپ-3')
+          $cats = @(Get-All 'products/categories')
+          $products = @(Get-All 'products')
 
-          $xgCat = One (Get-Woo ("products/categories?slug=$xgSlug")) 'XGreen category'
-          $silicate = One (Get-Woo ("products?slug=$silicateSlug")) 'silicate product'
-          $butterCat = One (Get-Woo ("products/categories?slug=$butterCatSlug")) 'butterfly category'
-          $butter1 = One (Get-Woo ("products?slug=$butterSlug1")) 'butterfly product 1'
-          $butter2 = One (Get-Woo ("products?slug=$butterSlug2")) 'butterfly product 2'
+          $xgCat = One ($cats | Where-Object { $_.slug -eq 'ایکس-گرین-xgreen' -or $_.name -match 'XGreen|ایکس گرین' }) 'XGreen category'
+          $silicate = One ($products | Where-Object { $_.slug -eq 'سیلیکات-۷۰-ایکس-گرین' -or $_.name -match 'سیلیکات.*70|سیلیکات.*۷۰' }) 'silicate product'
+          $butterCat = One ($cats | Where-Object { $_.slug -eq 'polymeric-butterfly-valve' }) 'butterfly category'
+          $butterCandidates = @($products | Where-Object { $_.slug -match '^شیر-پروانه-ای-پلیمری-با-دسته-فلزی-ویسپ-' -or $_.name -match 'شیر.*پروانه.*پلیمری.*ویسپ' })
+          if ($butterCandidates.Count -lt 2) { throw "Safety stop: expected at least 2 butterfly products, found $($butterCandidates.Count)." }
 
           $report = [ordered]@{
             ok = $true
             path = 'GitHub -> self-hosted Runner -> WooCommerce REST API'
+            enumerated = [ordered]@{ categories=$cats.Count; products=$products.Count }
             qo02 = [ordered]@{
               xgreen_category = Slim-Category $xgCat
               silicate_product = Slim-Product $silicate
             }
             qo03 = [ordered]@{
               butterfly_category = Slim-Category $butterCat
-              butterfly_products = @((Slim-Product $butter1),(Slim-Product $butter2))
+              butterfly_products = @($butterCandidates | Sort-Object id | ForEach-Object { Slim-Product $_ })
             }
           }
           Write-Host '===K20_QO_DIRECT_WOO_BEGIN==='
