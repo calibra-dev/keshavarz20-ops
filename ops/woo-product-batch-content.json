@@ -9,6 +9,6 @@
   ],
   "scope": "exact 25 products from verified WooCommerce preflight",
   "write_fields": ["description", "short_description"],
-  "verification": "canonical visible content plus FAQ/H2/table structure plus protected fields",
-  "retry": 2
+  "verification": "semantic visible content plus FAQ/H2/table structure plus protected fields",
+  "retry": 3
 }
