@@ -1,0 +1,223 @@
+name: Keshavarz20 Product Lifecycle Write Test
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/k20-product-lifecycle-write-test.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  lifecycle:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 10
+
+    env:
+      WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+      WP_USERNAME: ${{ secrets.WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Create readback delete temporary WooCommerce product
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
+        run: |
+          $ErrorActionPreference = 'Stop'
+
+          $base = $env:WP_BASE_URL.TrimEnd('/')
+          $user = $env:WP_USERNAME
+          $pass = $env:WP_APP_PASSWORD
+
+          if (
+            [string]::IsNullOrWhiteSpace($user) -or
+            [string]::IsNullOrWhiteSpace($pass)
+          ) {
+            throw 'Missing WordPress credentials.'
+          }
+
+          $auth = [Convert]::ToBase64String(
+            [Text.Encoding]::UTF8.GetBytes("$user`:$pass")
+          )
+
+          $headers = @{
+            Authorization = "Basic $auth"
+            Accept        = 'application/json'
+            'Content-Type'= 'application/json; charset=utf-8'
+            'User-Agent'  = 'keshavarz20-write-access-test/1.0'
+          }
+
+          $products = "$base/wp-json/wc/v3/products"
+
+          $stamp = (Get-Date).ToUniversalTime().ToString('yyyyMMdd-HHmmss')
+          $name  = "Keshavarz20 Write Access Test $stamp"
+
+          $createdId = $null
+          $deleted = $false
+
+          $report = [ordered]@{
+            started_utc = (Get-Date).ToUniversalTime().ToString('o')
+            endpoint = $products
+            create = $null
+            readback = $null
+            delete = $null
+            cleanup = $null
+            complete_verified = $false
+          }
+
+          try {
+            Write-Host "=== CREATE DRAFT PRODUCT ===" -ForegroundColor Cyan
+
+            $payload = [ordered]@{
+              name = $name
+              type = 'simple'
+              status = 'draft'
+              catalog_visibility = 'hidden'
+              description = 'Temporary access verification product. Must be deleted automatically.'
+              short_description = 'Temporary Keshavarz20 write-access test.'
+            }
+
+            $created = Invoke-RestMethod `
+              -Uri $products `
+              -Method Post `
+              -Headers $headers `
+              -Body ($payload | ConvertTo-Json -Depth 10 -Compress) `
+              -TimeoutSec 120
+
+            $createdId = [int]$created.id
+
+            if ($createdId -le 0) {
+              throw 'Create returned no valid product ID.'
+            }
+
+            $report.create = [ordered]@{
+              ok = $true
+              id = $createdId
+              name = $created.name
+              status = $created.status
+            }
+
+            Write-Host "CREATED ID: $createdId" -ForegroundColor Green
+
+            Write-Host "=== READBACK ===" -ForegroundColor Cyan
+
+            $read = Invoke-RestMethod `
+              -Uri "$products/$createdId" `
+              -Method Get `
+              -Headers $headers `
+              -TimeoutSec 120
+
+            $readOk = (
+              [int]$read.id -eq $createdId -and
+              [string]$read.name -eq $name -and
+              [string]$read.status -eq 'draft'
+            )
+
+            $report.readback = [ordered]@{
+              ok = $readOk
+              id = [int]$read.id
+              name = [string]$read.name
+              status = [string]$read.status
+            }
+
+            if (-not $readOk) {
+              throw 'Product readback did not match created draft.'
+            }
+
+            Write-Host "READBACK VERIFIED" -ForegroundColor Green
+
+            Write-Host "=== DELETE EXACT TEST PRODUCT ===" -ForegroundColor Cyan
+
+            $del = Invoke-RestMethod `
+              -Uri "$products/$createdId?force=true" `
+              -Method Delete `
+              -Headers $headers `
+              -TimeoutSec 120
+
+            $deleted = $true
+
+            $report.delete = [ordered]@{
+              ok = $true
+              id = $createdId
+              deleted = $true
+            }
+
+            Write-Host "DELETE RETURNED SUCCESS" -ForegroundColor Green
+
+            Write-Host "=== VERIFY DELETION ===" -ForegroundColor Cyan
+
+            $gone = $false
+
+            try {
+              $null = Invoke-RestMethod `
+                -Uri "$products/$createdId" `
+                -Method Get `
+                -Headers $headers `
+                -TimeoutSec 60
+            }
+            catch {
+              if (
+                $_.Exception.Response -and
+                [int]$_.Exception.Response.StatusCode -eq 404
+              ) {
+                $gone = $true
+              }
+              else {
+                throw
+              }
+            }
+
+            if (-not $gone) {
+              throw 'Deleted product is still readable.'
+            }
+
+            $report.complete_verified = $true
+
+            Write-Host "PRODUCT LIFECYCLE VERIFIED: CREATE -> READBACK -> DELETE -> 404" `
+              -ForegroundColor Green
+          }
+          finally {
+            if ($createdId -and -not $deleted) {
+              try {
+                $null = Invoke-RestMethod `
+                  -Uri "$products/$createdId?force=true" `
+                  -Method Delete `
+                  -Headers $headers `
+                  -TimeoutSec 120
+
+                $report.cleanup = [ordered]@{
+                  attempted = $true
+                  success = $true
+                  id = $createdId
+                }
+
+                Write-Host "FAILSAFE CLEANUP COMPLETED FOR ID $createdId" `
+                  -ForegroundColor Yellow
+              }
+              catch {
+                $report.cleanup = [ordered]@{
+                  attempted = $true
+                  success = $false
+                  id = $createdId
+                  error = $_.Exception.Message
+                }
+              }
+            }
+
+            $report.finished_utc = (Get-Date).ToUniversalTime().ToString('o')
+
+            $reportPath = Join-Path $env:RUNNER_TEMP 'k20-product-lifecycle-write-test.json'
+
+            $report |
+              ConvertTo-Json -Depth 20 |
+              Set-Content -LiteralPath $reportPath -Encoding UTF8
+
+            Write-Host "=== FINAL REPORT ==="
+            $report | ConvertTo-Json -Depth 20
+          }
+
+          if (-not $report.complete_verified) {
+            exit 1
+          }
