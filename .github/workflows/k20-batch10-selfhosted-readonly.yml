@@ -69,7 +69,9 @@ jobs:
           if ($paths.Count -eq 0) { throw "No Batch10 request file found for commit $env:COMMIT_SHA." }
           $requestPath = $paths[-1]
           Write-Host "Request path: $requestPath"
-          $cfg = (Gh-GetFile $requestPath $env:COMMIT_SHA) | ConvertFrom-Json
+          $cfgRaw = Gh-GetFile $requestPath $env:COMMIT_SHA
+          if ($cfgRaw.Length -gt 0 -and [int][char]$cfgRaw[0] -eq 0xFEFF) { $cfgRaw = $cfgRaw.Substring(1) }
+          $cfg = $cfgRaw.Trim() | ConvertFrom-Json
           if ([int]$cfg.page -ne 10 -or [int]$cfg.per_page -ne 50 -or [string]$cfg.status -ne 'any') { throw 'Batch10 guard failed: expected page=10 per_page=50 status=any.' }
 
           $listing = Wp-Execute @{ mode='list'; resource='product'; query=@{ status='any'; per_page=50; page=10 }; changes=@{}; confirm=$false }
