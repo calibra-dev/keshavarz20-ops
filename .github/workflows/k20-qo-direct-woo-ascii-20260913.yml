@@ -25,7 +25,7 @@ jobs:
           [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
           $base = $env:WP_BASE_URL.TrimEnd('/')
           $auth = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes("$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"))
-          $headers = @{ Authorization = "Basic $auth"; Accept = 'application/json'; 'User-Agent' = 'k20-qo-direct-woo-ascii/1.2' }
+          $headers = @{ Authorization = "Basic $auth"; Accept = 'application/json'; 'User-Agent' = 'k20-qo-direct-woo-ascii/1.3' }
 
           function Get-Woo($path) { Invoke-RestMethod -Uri ("$base/wp-json/wc/v3/" + $path) -Method Get -Headers $headers -TimeoutSec 120 }
           function Get-All($resource) {
@@ -36,17 +36,18 @@ jobs:
               if ($batch.Count -lt 100) { break }
             }
           }
+          function Enc($s) { return [uri]::EscapeDataString([string]$s) }
           function Slim-Product($p) {
             [ordered]@{
-              id=[int]$p.id; name=[string]$p.name; slug=[string]$p.slug; encoded_slug=[uri]::EscapeDataString([string]$p.slug)
+              id=[int]$p.id; name=[string]$p.name; encoded_name=Enc $p.name; slug=[string]$p.slug; encoded_slug=Enc $p.slug
               status=[string]$p.status; permalink=[string]$p.permalink; sku=[string]$p.sku
               price=[string]$p.price; regular_price=[string]$p.regular_price; sale_price=[string]$p.sale_price; stock_status=[string]$p.stock_status
-              categories=@($p.categories | ForEach-Object { [ordered]@{id=[int]$_.id;name=[string]$_.name;slug=[string]$_.slug} })
+              categories=@($p.categories | ForEach-Object { [ordered]@{id=[int]$_.id;name=[string]$_.name;encoded_name=Enc $_.name;slug=[string]$_.slug} })
               tags=@($p.tags | ForEach-Object { [ordered]@{id=[int]$_.id;name=[string]$_.name;slug=[string]$_.slug} })
               short_description=[string]$p.short_description
             }
           }
-          function Slim-Category($c) { [ordered]@{ id=[int]$c.id; name=[string]$c.name; slug=[string]$c.slug; parent=[int]$c.parent; count=[int]$c.count; description=[string]$c.description } }
+          function Slim-Category($c) { [ordered]@{ id=[int]$c.id; name=[string]$c.name; encoded_name=Enc $c.name; slug=[string]$c.slug; parent=[int]$c.parent; count=[int]$c.count; description=[string]$c.description } }
 
           $cats = @(Get-All 'products/categories')
           $products = @(Get-All 'products')
@@ -56,22 +57,25 @@ jobs:
           $xgCat = $xgCats[0]
           $xgId = [int]$xgCat.id
           $xgProducts = @($products | Where-Object { @($_.categories | ForEach-Object { [int]$_.id }) -contains $xgId })
+          $silicatePattern = '(?i)%D8%B3%DB%8C%D9%84%DB%8C%DA%A9%D8%A7%D8%AA'
+          $silicateCandidates = @($products | Where-Object { (Enc $_.name) -match $silicatePattern })
 
           $butterCats = @($cats | Where-Object { ([string]$_.slug).ToLowerInvariant() -eq 'polymeric-butterfly-valve' })
           if ($butterCats.Count -ne 1) { throw "Safety stop: butterfly category count $($butterCats.Count)." }
           $butterCat = $butterCats[0]
           $butterId = [int]$butterCat.id
           $members = @($products | Where-Object { @($_.categories | ForEach-Object { [int]$_.id }) -contains $butterId })
-          $tailPattern = '(?i)%D9%88%DB%8C%D8%B3%D9%BE-(2|3)$'
-          $slugCandidates = @($products | Where-Object { ([uri]::EscapeDataString([string]$_.slug)) -match $tailPattern })
-          if ($slugCandidates.Count -ne 2) { throw "Safety stop: expected exactly 2 encoded-slug butterfly candidates, found $($slugCandidates.Count)." }
+          $butterNamePattern = '(?i)%D9%BE%D8%B1%D9%88%D8%A7%D9%86%D9%87'
+          $visparPattern = '(?i)%D9%88%DB%8C%D8%B3%D9%BE'
+          $butterCandidates = @($products | Where-Object { ((Enc $_.name) -match $butterNamePattern) -and ((Enc $_.name) -match $visparPattern) })
+          if ($butterCandidates.Count -lt 2) { throw "Safety stop: expected at least 2 encoded-name butterfly candidates, found $($butterCandidates.Count)." }
 
           $report = [ordered]@{
             ok=$true
             path='GitHub -> self-hosted Runner -> WooCommerce REST API'
             enumerated=[ordered]@{categories=$cats.Count;products=$products.Count}
-            qo02=[ordered]@{xgreen_category=Slim-Category $xgCat;xgreen_products=@($xgProducts|Sort-Object id|ForEach-Object{Slim-Product $_})}
-            qo03=[ordered]@{butterfly_category=Slim-Category $butterCat;category_member_count=$members.Count;category_members=@($members|Sort-Object id|ForEach-Object{Slim-Product $_});ranking_slug_candidates=@($slugCandidates|Sort-Object id|ForEach-Object{Slim-Product $_})}
+            qo02=[ordered]@{xgreen_category=Slim-Category $xgCat;xgreen_products=@($xgProducts|Sort-Object id|ForEach-Object{Slim-Product $_});silicate_candidates=@($silicateCandidates|Sort-Object id|ForEach-Object{Slim-Product $_})}
+            qo03=[ordered]@{butterfly_category=Slim-Category $butterCat;category_member_count=$members.Count;category_members=@($members|Sort-Object id|ForEach-Object{Slim-Product $_});ranking_candidates=@($butterCandidates|Sort-Object id|ForEach-Object{Slim-Product $_})}
           }
           Write-Host '===K20_QO_ASCII_BEGIN==='
           $report | ConvertTo-Json -Depth 16 -Compress
