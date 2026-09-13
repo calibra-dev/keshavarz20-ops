@@ -48,7 +48,15 @@ jobs:
             $raw = [Convert]::FromBase64String(([string]$response.content -replace '\s',''))
             [IO.File]::WriteAllBytes((Join-Path $tempDir $file.LocalName), $raw)
           }
+
+          $scriptPath = Join-Path $tempDir 'k20_woo_batch_content_ops.ps1'
+          $scriptText = Get-Content -Raw -LiteralPath $scriptPath -Encoding UTF8
+          $scriptText = $scriptText.Replace('$id:', '${id}:')
+          Set-Content -LiteralPath $scriptPath -Value $scriptText -Encoding UTF8
+
+          $reportPath = Join-Path $tempDir 'batch-content-report.json'
           "K20_BATCH_TEMP_DIR=$tempDir" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          "K20_BATCH_REPORT=$reportPath" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
 
       - name: Run rollback-safe WooCommerce batch operation
         shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
@@ -56,9 +64,7 @@ jobs:
           $ErrorActionPreference = 'Stop'
           $scriptPath = Join-Path $env:K20_BATCH_TEMP_DIR 'k20_woo_batch_content_ops.ps1'
           $configPath = Join-Path $env:K20_BATCH_TEMP_DIR 'woo-product-batch-content.json'
-          $reportPath = Join-Path $env:K20_BATCH_TEMP_DIR 'batch-content-report.json'
-          & $scriptPath -ConfigPath $configPath -ReportPath $reportPath
-          "K20_BATCH_REPORT=$reportPath" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          & $scriptPath -ConfigPath $configPath -ReportPath $env:K20_BATCH_REPORT
 
       - name: Upload verification report
         if: always()
