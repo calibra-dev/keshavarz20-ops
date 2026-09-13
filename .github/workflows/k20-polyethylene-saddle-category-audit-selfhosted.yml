@@ -1,0 +1,58 @@
+name: K20 Polyethylene Saddle Category Audit SelfHosted
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'audit-requests/k20-polyethylene-saddle-category-audit.json'
+      - 'tools/k20_polyethylene_saddle_category_audit.js'
+      - '.github/workflows/k20-polyethylene-saddle-category-audit-selfhosted.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  polyethylene-saddle-audit:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 180
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install browser automation dependency
+        shell: powershell
+        run: |
+          npm install --no-save --no-package-lock playwright-core@1.55.0
+
+      - name: Verify Microsoft Edge exists
+        shell: powershell
+        run: |
+          $paths = @(
+            "$env:ProgramFiles (x86)\Microsoft\Edge\Application\msedge.exe",
+            "$env:ProgramFiles\Microsoft\Edge\Application\msedge.exe",
+            "$env:LOCALAPPDATA\Microsoft\Edge\Application\msedge.exe"
+          )
+          $found = $paths | Where-Object { Test-Path $_ } | Select-Object -First 1
+          if (-not $found) { throw "Microsoft Edge not found on the Windows runner." }
+          Write-Host "Edge: $found"
+
+      - name: Audit every live product in category
+        shell: powershell
+        run: |
+          node .\tools\k20_polyethylene_saddle_category_audit.js `
+            .\audit-requests\k20-polyethylene-saddle-category-audit.json `
+            .\audit-output\k20-polyethylene-saddle
+
+      - name: Upload audit evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: k20-polyethylene-saddle-category-audit
+          path: audit-output/k20-polyethylene-saddle/**
+          if-no-files-found: warn
+          retention-days: 14
