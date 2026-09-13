@@ -1,5 +1,6 @@
 {
   "mode": "read",
+  "note": "retry exact 25 product preflight after workflow fix",
   "products": [
     {"id":140690},{"id":140689},{"id":140661},{"id":140660},{"id":140657},
     {"id":140656},{"id":140655},{"id":140654},{"id":140653},{"id":135249},
