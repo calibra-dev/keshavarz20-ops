@@ -1,0 +1,7 @@
+{
+  "mode": "list",
+  "resource": "product",
+  "query": {"status":"any","per_page":50,"page":1,"search":"کمربند"},
+  "changes": {},
+  "confirm": false
+}
