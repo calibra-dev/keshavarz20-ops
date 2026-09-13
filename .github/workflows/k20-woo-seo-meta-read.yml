@@ -1,0 +1,52 @@
+name: K20 Woo SEO Meta Read
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ops/woo-seo-meta-read.json'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  seo-meta-read:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 10
+    env:
+      WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+      WP_USERNAME: ${{ secrets.WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Fetch exact inspector files from GitHub API
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $headers = @{
+            Authorization = "Bearer $env:GH_TOKEN"
+            Accept = 'application/vnd.github+json'
+            'X-GitHub-Api-Version' = '2022-11-28'
+            'User-Agent' = 'keshavarz20-seo-meta-read/1.0'
+          }
+          $repo = '${{ github.repository }}'
+          $ref = '${{ github.sha }}'
+          $tempDir = Join-Path $env:RUNNER_TEMP 'k20-woo-seo-meta-read'
+          New-Item -ItemType Directory -Force -Path $tempDir | Out-Null
+          $files = @(
+            @{ RepoPath='tools/k20_woo_seo_meta_read.ps1'; LocalName='k20_woo_seo_meta_read.ps1' },
+            @{ RepoPath='ops/woo-seo-meta-read.json'; LocalName='woo-seo-meta-read.json' }
+          )
+          foreach ($file in $files) {
+            $encodedPath = (($file.RepoPath -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+            $uri = "https://api.github.com/repos/$repo/contents/$encodedPath`?ref=$ref"
+            $response = Invoke-RestMethod -Method Get -Uri $uri -Headers $headers -TimeoutSec 120
+            if ([string]$response.encoding -ne 'base64') { throw "Unexpected encoding for $($file.RepoPath)" }
+            [IO.File]::WriteAllBytes((Join-Path $tempDir $file.LocalName), [Convert]::FromBase64String(([string]$response.content -replace '\s','')))
+          }
+          "K20_SEO_META_DIR=$tempDir" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+      - name: Read SEO metadata
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
+        run: |
+          & (Join-Path $env:K20_SEO_META_DIR 'k20_woo_seo_meta_read.ps1') -ConfigPath (Join-Path $env:K20_SEO_META_DIR 'woo-seo-meta-read.json')
