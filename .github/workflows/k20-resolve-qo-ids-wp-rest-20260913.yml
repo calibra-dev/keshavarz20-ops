@@ -1,0 +1,62 @@
+name: K20 Resolve QO IDs WP REST 20260913
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/k20-resolve-qo-ids-wp-rest-20260913.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  resolve:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 10
+    env:
+      WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+      WP_USERNAME: ${{ secrets.WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+    steps:
+      - name: Resolve exact post and term IDs from encoded slugs
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -File {0}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+          $base = $env:WP_BASE_URL.TrimEnd('/')
+          $auth = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes("$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"))
+          $headers = @{ Authorization = "Basic $auth"; Accept = 'application/json'; 'User-Agent' = 'k20-resolve-qo-ids/1.0' }
+
+          function Get-Json($url) { Invoke-RestMethod -Uri $url -Method Get -Headers $headers -TimeoutSec 120 }
+          function ExactlyOne($arr, $label) {
+            $x = @($arr)
+            if ($x.Count -ne 1) { throw "Safety stop: $label expected 1 result, got $($x.Count)." }
+            return $x[0]
+          }
+
+          $p2 = ExactlyOne (Get-Json "$base/wp-json/wp/v2/product?slug=%D8%B4%DB%8C%D8%B1-%D9%BE%D8%B1%D9%88%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D9%BE%D9%84%DB%8C%D9%85%D8%B1%DB%8C-%D8%A8%D8%A7-%D8%AF%D8%B3%D8%AA%D9%87-%D9%81%D9%84%D8%B2%DB%8C-%D9%88%DB%8C%D8%B3%D9%BE-2") 'butterfly product slug -2'
+          $p3 = ExactlyOne (Get-Json "$base/wp-json/wp/v2/product?slug=%D8%B4%DB%8C%D8%B1-%D9%BE%D8%B1%D9%88%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D9%BE%D9%84%DB%8C%D9%85%D8%B1%DB%8C-%D8%A8%D8%A7-%D8%AF8%B3%D8%AA%D9%87-%D9%81%D9%84%D8%B2%DB%8C-%D9%88%DB%8C%D8%B3%D9%BE-3") 'butterfly product slug -3'
+          $sil = ExactlyOne (Get-Json "$base/wp-json/wp/v2/product?slug=%D8%B3%DB%8C%D9%84%DB%8C%DA%A9%D8%A7%D8%AA-%DB%B7%DB%B0-%D8%A7%DB%8C%DA%A9%D8%B3-%DA%AF%D8%B1%DB%8C%D9%86") 'silicate product'
+          $butterTerm = ExactlyOne (Get-Json "$base/wp-json/wp/v2/product_cat?slug=polymeric-butterfly-valve") 'butterfly category'
+
+          $xgTerms = @(Get-Json "$base/wp-json/wp/v2/product_cat?per_page=100&search=XGreen")
+          $xgAscii = @($xgTerms | Where-Object { ([string]$_.slug).ToLowerInvariant() -match 'xgreen' })
+          if ($xgAscii.Count -ne 1) { throw "Safety stop: XGreen term expected 1 ASCII slug result, got $($xgAscii.Count)." }
+          $xg = $xgAscii[0]
+
+          $report = [ordered]@{
+            ok = $true
+            butterfly_product_2_id = [int]$p2.id
+            butterfly_product_2_slug = [string]$p2.slug
+            butterfly_product_3_id = [int]$p3.id
+            butterfly_product_3_slug = [string]$p3.slug
+            butterfly_category_id = [int]$butterTerm.id
+            butterfly_category_slug = [string]$butterTerm.slug
+            silicate_product_id = [int]$sil.id
+            silicate_product_slug = [string]$sil.slug
+            xgreen_category_id = [int]$xg.id
+            xgreen_category_slug = [string]$xg.slug
+          }
+          Write-Host '===K20_RESOLVE_QO_IDS_BEGIN==='
+          $report | ConvertTo-Json -Depth 8 -Compress
+          Write-Host '===K20_RESOLVE_QO_IDS_END==='
