@@ -1,0 +1,41 @@
+name: K20 XGreen Category Readback 20260913
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/k20-xgreen-category-readback-20260913.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  readback:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 10
+    env:
+      WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+      WP_USERNAME: ${{ secrets.WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+    steps:
+      - name: Independently verify category 846 over Woo REST
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -File {0}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+          $base = $env:WP_BASE_URL.TrimEnd('/')
+          $auth = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes("$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"))
+          $headers = @{ Authorization = "Basic $auth"; Accept = 'application/json'; 'User-Agent' = 'k20-xgreen-readback/1.0' }
+          $uri = "$base/wp-json/wc/v3/products/categories/846"
+          $c = Invoke-RestMethod -Uri $uri -Method Get -Headers $headers -TimeoutSec 120
+          if ([int]$c.id -ne 846) { throw 'Readback failed: wrong category ID.' }
+          if (([string]$c.slug).ToLowerInvariant() -notmatch 'xgreen') { throw 'Readback failed: wrong slug.' }
+          if ([string]$c.description -match '%da%a9%d9%84%d8%b3%db%8c%d9%85-%da%a9%d8%b1%d8%a7%d9%be') { throw 'Readback failed: stale calcium-crop marker remains.' }
+          if ([string]$c.description -notmatch 'XGreen') { throw 'Readback failed: XGreen marker missing.' }
+          $report = [ordered]@{
+            ok=$true; id=[int]$c.id; name=[string]$c.name; slug=[string]$c.slug; parent=[int]$c.parent; count=[int]$c.count; display=[string]$c.display; menu_order=[int]$c.menu_order
+            stale_calcium_crop_marker_present=$false; description_length=([string]$c.description).Length
+          }
+          Write-Host '===K20_XGREEN_READBACK_BEGIN==='
+          $report | ConvertTo-Json -Depth 8
+          Write-Host '===K20_XGREEN_READBACK_END==='
