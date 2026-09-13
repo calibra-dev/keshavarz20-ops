@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "site": "https://keshavarz20.com",
+  "date": "2026-09-13",
+  "batch": "Batch01",
+  "status": "PREWRITE_EVIDENCE_COMPLETE",
+  "site_write": false,
+  "runner_run_id": 34720104297,
+  "runner_state_at_decision": "queued_no_runner_assignment",
+  "principle": "One dominant page per intent; generic commercial family queries belong to product categories, size/model queries belong to exact products.",
+  "decisions": [
+    {
+      "id": "QO-01",
+      "query_cluster": ["قیمت کمربند پلی اتیلن 63", "کمربند پلی اتیلن 63"],
+      "owner": {"type":"product_category","term_id":752,"name":"کمربند انشعاب پلی اتیلن","product_count":30},
+      "confidence": "HIGH",
+      "matched_products": [
+        {"id":140610,"name":"کمربند انشعاب پلی‌اتیلن 63 × 2 اینچ","status":"publish"},
+        {"id":140595,"name":"کمربند پلی‌اتیلن ۶۳ × ۱/۲ اینچ | انشعاب لوله ۲۰ میلی‌متر","status":"publish"}
+      ],
+      "legacy_tag": {"term_id":1777,"name":"قیمت کمربند پلی اتیلن 63","state":"global_product_tag_noindex"},
+      "gsc_last_28d": [
+        {"page":"product:140610","query":"قیمت کمربند پلی اتیلن 63","clicks":1,"impressions":46,"ctr":0.0217,"position":9.3261},
+        {"page":"product:140595","query":"قیمت کمربند پلی اتیلن 63","clicks":0,"impressions":1,"position":17},
+        {"page":"product:140595","query":"کمربند پلی اتیلن 63","clicks":0,"impressions":5,"position":6.6},
+        {"page":"product:140610","query":"کمربند پلی اتیلن 63","clicks":0,"impressions":2,"position":12.5}
+      ],
+      "category_current": {
+        "yoast_title":"خرید کمربند انشعاب پلی‌اتیلن | سایز ۶۳ و سایر سایزها | کشاورز بیست",
+        "yoast_metadesc":"خرید کمربند انشعاب پلی‌اتیلن ۶۳ و سایر سایزها؛ برای انتخاب درست، قطر لوله اصلی و سایز خروجی را جداگانه مشخص کنید.",
+        "robots":"index,follow",
+        "canonical":"self"
+      },
+      "proposed_minimal_change": {
+        "yoast_title":"قیمت و خرید کمربند انشعاب پلی‌اتیلن ۶۳ و سایر سایزها | کشاورز بیست",
+        "yoast_metadesc":"قیمت و خرید کمربند انشعاب پلی‌اتیلن ۶۳ و سایر سایزها؛ قطر لوله اصلی و سایز خروجی را جدا بررسی کنید و مدل مناسب را در کشاورز بیست انتخاب کنید."
+      },
+      "do_not_change":["slug","description","canonical","robots","product titles","category membership","tags","price","stock","sku"]
+    },
+    {
+      "id": "QO-02",
+      "query_cluster": ["قیمت محصولات سبز گل","شرکت سبز گل ایکس گرین"],
+      "owner": {"type":"product_category","term_id":846,"name":"ایکس گرین (XGreen)","product_count":76},
+      "confidence": "HIGH",
+      "matched_product": {"id":140718,"name":"کود مایع سیلیکات ۷۰ ایکس گرین آمریکا 1 لیتری (Silicate XGreen)","status":"publish"},
+      "entity_evidence":"The live product taxonomy contains سبز گل/sabzgol alongside XGreen, and official SabzGol sources expose XGreen products/catalog.",
+      "gsc_last_28d": [
+        {"page":"category:846","query":"قیمت محصولات سبز گل","clicks":3,"impressions":26,"ctr":0.1154,"position":6.8077},
+        {"page":"category:846","query":"شرکت سبز گل ایکس گرین","clicks":0,"impressions":3,"position":6.6667},
+        {"page":"product:140718","query":"قیمت محصولات سبز گل","clicks":0,"impressions":3,"position":4.0}
+      ],
+      "decision":"KEEP_OWNER_NO_WRITE_NOW",
+      "reason":"Category already dominates, earns clicks, and has healthy indexability/canonical. Heavy rewrite risks degrading a working owner.",
+      "do_not_change":["title for now","meta for now","slug","description","canonical","robots","product identity"]
+    },
+    {
+      "id": "QO-03",
+      "query_cluster": ["شیر پروانه ای پلیمری","قیمت شیر پروانه ای پلیمری"],
+      "owner": {"type":"product_category","term_id":763,"name":"شیر پروانه‌ای پلیمری","product_count":6},
+      "confidence": "HIGH",
+      "matched_products": [
+        {"id":135339,"name":"شیر پروانه‌ای پلیمری ویسپار ۴ اینچ با دسته فلزی (110 میلی‌متر)","status":"publish"},
+        {"id":135341,"name":"شیر پروانه‌ای پلیمری ویسپار ۵ اینچ با دسته فلزی (۱۲۵ میلی‌متر)","status":"publish"}
+      ],
+      "gsc_last_28d": [
+        {"page":"category:763","query":"شیر پروانه ای پلیمری","clicks":0,"impressions":1,"position":50},
+        {"page":"product:135339","query":"شیر پروانه ای پلیمری","clicks":0,"impressions":1,"position":34},
+        {"page":"product:135339","query":"قیمت شیر پروانه ای پلیمری","clicks":0,"impressions":1,"position":21},
+        {"page":"product:135341","query":"شیر پروانه ای پلیمری","clicks":0,"impressions":4,"position":13.5},
+        {"page":"product:135341","query":"قیمت شیر پروانه ای پلیمری","clicks":0,"impressions":15,"ctr":0,"position":7.2}
+      ],
+      "category_current": {
+        "yoast_title":"خرید شیر پروانه‌ای پلیمری | شیر کنترل جریان آبیاری | کشاورز بیست",
+        "yoast_metadesc":"خرید شیر پروانه‌ای پلیمری برای کنترل جریان آب در مسیرهای اصلی و سیستم‌های آبیاری کشاورزی، باغ، مزرعه و گلخانه.",
+        "yoast_focuskw":"خرید شیر پروانه‌ای پلیمری",
+        "robots":"index,follow",
+        "canonical":"self"
+      },
+      "proposed_canary_change": {
+        "yoast_title":"قیمت و خرید شیر پروانه‌ای پلیمری ویسپار | کشاورز بیست",
+        "yoast_metadesc":"قیمت و خرید شیر پروانه‌ای پلیمری ویسپار در سایزهای ثبت‌شده؛ مدل مناسب خط آبیاری را مقایسه کنید و مشخصات هر سایز را در کشاورز بیست ببینید."
+      },
+      "do_not_change":["yoast_focuskw unless evidence requires it","slug","description","canonical","robots","product titles","category membership","tags","price","stock","sku"]
+    }
+  ],
+  "execution_order":["QO-03 canary","verify live readback and public Yoast output","QO-01 only if canary verified","QO-02 monitor/no-write"],
+  "rollback_rule":"Restore exact captured prewrite title/meta if readback, canonical, robots, schema or public output deviates from expectation."
+}
