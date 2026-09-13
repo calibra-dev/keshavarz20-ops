@@ -1,0 +1,26 @@
+name: Keshavarz20 Product Schema ReadOnly 20260913
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/k20-product-schema-readonly-20260913.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 10
+    steps:
+      - name: Probe product HTML
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
+        run: |
+          $ErrorActionPreference='Stop'
+          foreach($id in @(135383,140856,140014,135323)){
+            $url="https://keshavarz20.com/?p=$id"
+            $f=Join-Path $env:RUNNER_TEMP "p$id.html"
+            $r=& curl.exe --noproxy '*' -sS -L -o $f -w '%{http_code}|%{url_effective}' --max-time 45 $url
+            $b=Get-Content -Raw -LiteralPath $f -Encoding UTF8
+            $j=(([regex]::Matches($b,'(?is)<script[^>]+type=["'']application/ld\+json["''][^>]*>(.*?)</script>') | ForEach-Object {$_.Groups[1].Value}) -join "`n")
+            $o=[ordered]@{id=$id;status=$r;product=([regex]::Matches($j,'(?i)"@type"\s*:\s*"Product"')).Count;offer=([regex]::Matches($j,'(?i)"@type"\s*:\s*"(?:Offer|AggregateOffer)"')).Count;currency=@([regex]::Matches($j,'(?i)"priceCurrency"\s*:\s*"([^"]+)"')|ForEach-Object{$_.Groups[1].Value}|Sort-Object -Unique);price=@([regex]::Matches($j,'(?i)"price"\s*:\s*"?([0-9.]+)')|ForEach-Object{$_.Groups[1].Value}|Sort-Object -Unique);availability=@([regex]::Matches($j,'(?i)"availability"\s*:\s*"([^"]+)"')|ForEach-Object{$_.Groups[1].Value}|Sort-Object -Unique);sku=@([regex]::Matches($j,'(?i)"sku"\s*:\s*"([^"]+)"')|ForEach-Object{$_.Groups[1].Value}|Sort-Object -Unique);visible_toman=[bool]($b -match 'تومان')}
+            $o|ConvertTo-Json -Compress -Depth 6
+          }
