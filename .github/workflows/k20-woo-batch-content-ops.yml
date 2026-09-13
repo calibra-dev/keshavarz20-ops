@@ -36,18 +36,16 @@ jobs:
           $tempDir = Join-Path $env:RUNNER_TEMP 'keshavarz20-woo-batch-content'
           New-Item -ItemType Directory -Force -Path $tempDir | Out-Null
 
-          $files = @(
-            @{ RepoPath = 'tools/k20_woo_batch_content_ops.ps1'; LocalName = 'k20_woo_batch_content_ops.ps1' },
-            @{ RepoPath = 'ops/woo-product-batch-content.json'; LocalName = 'woo-product-batch-content.json' }
-          )
-          foreach ($file in $files) {
-            $encodedPath = (($file.RepoPath -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
+          function Get-RepoFileBytes([string]$RepoPath) {
+            $encodedPath = (($RepoPath -split '/') | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/'
             $uri = "https://api.github.com/repos/$repo/contents/$encodedPath`?ref=$ref"
             $response = Invoke-RestMethod -Method Get -Uri $uri -Headers $headers -TimeoutSec 120
-            if ([string]$response.encoding -ne 'base64') { throw "Unexpected GitHub encoding for $($file.RepoPath)" }
-            $raw = [Convert]::FromBase64String(([string]$response.content -replace '\s',''))
-            [IO.File]::WriteAllBytes((Join-Path $tempDir $file.LocalName), $raw)
+            if ([string]$response.encoding -ne 'base64') { throw "Unexpected GitHub encoding for $RepoPath" }
+            return [Convert]::FromBase64String(([string]$response.content -replace '\s',''))
           }
+
+          [IO.File]::WriteAllBytes((Join-Path $tempDir 'k20_woo_batch_content_ops.ps1'), (Get-RepoFileBytes 'tools/k20_woo_batch_content_ops.ps1'))
+          [IO.File]::WriteAllBytes((Join-Path $tempDir 'woo-product-batch-content.json'), (Get-RepoFileBytes 'ops/woo-product-batch-content.json'))
 
           $scriptPath = Join-Path $tempDir 'k20_woo_batch_content_ops.ps1'
           $scriptText = Get-Content -Raw -LiteralPath $scriptPath -Encoding UTF8
@@ -57,9 +55,21 @@ jobs:
           $sourceConfigPath = Join-Path $tempDir 'woo-product-batch-content.json'
           $source = Get-Content -Raw -LiteralPath $sourceConfigPath -Encoding UTF8 | ConvertFrom-Json
           $configPath = $sourceConfigPath
-          if (([string]$source.mode).ToLowerInvariant() -eq 'payload') {
+          $sourceMode = ([string]$source.mode).ToLowerInvariant()
+
+          if ($sourceMode -eq 'payload' -or $sourceMode -eq 'payload_parts') {
             if (([string]$source.encoding).ToLowerInvariant() -ne 'gzip+base64') { throw 'Unsupported payload encoding' }
-            $compressed = [Convert]::FromBase64String([string]$source.payload)
+            if ($sourceMode -eq 'payload') {
+              $payloadText = [string]$source.payload
+            } else {
+              $builder = New-Object Text.StringBuilder
+              foreach ($partPath in @($source.parts)) {
+                $partBytes = Get-RepoFileBytes ([string]$partPath)
+                [void]$builder.Append([Text.Encoding]::ASCII.GetString($partBytes).Trim())
+              }
+              $payloadText = $builder.ToString()
+            }
+            $compressed = [Convert]::FromBase64String($payloadText)
             $input = New-Object IO.MemoryStream(,$compressed)
             $gzip = New-Object IO.Compression.GZipStream($input,[IO.Compression.CompressionMode]::Decompress)
             $output = New-Object IO.MemoryStream
