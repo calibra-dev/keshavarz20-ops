@@ -1,0 +1,108 @@
+name: Keshavarz20 QO02 QO03 Inspect 20260913
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/k20-qo02-qo03-inspect-20260913.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  inspect:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 15
+    env:
+      WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+      WP_USERNAME: ${{ secrets.WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+    steps:
+      - name: Inspect QO-02 and QO-03 through WooCommerce REST
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -File {0}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+
+          $base = $env:WP_BASE_URL.TrimEnd('/')
+          $auth = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes("$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"))
+          $headers = @{ Authorization = "Basic $auth"; Accept = 'application/json'; 'User-Agent' = 'keshavarz20-qo-inspect/1.0' }
+          $wc = "$base/wp-json/wc/v3"
+
+          function Get-Wc([string]$path) {
+            Invoke-RestMethod -Uri "$wc$path" -Method Get -Headers $headers -TimeoutSec 120
+          }
+
+          function Product-Snapshot($p) {
+            [ordered]@{
+              id = [int]$p.id
+              name = [string]$p.name
+              slug = [string]$p.slug
+              permalink = [string]$p.permalink
+              status = [string]$p.status
+              sku = [string]$p.sku
+              stock_status = [string]$p.stock_status
+              price = [string]$p.price
+              category_ids = @($p.categories | ForEach-Object { [int]$_.id })
+              category_names = @($p.categories | ForEach-Object { [string]$_.name })
+              tag_ids = @($p.tags | ForEach-Object { [int]$_.id })
+              tag_names = @($p.tags | ForEach-Object { [string]$_.name })
+              short_description = [string]$p.short_description
+            }
+          }
+
+          $report = [ordered]@{
+            generated_utc = [DateTime]::UtcNow.ToString('o')
+            runner = $env:RUNNER_NAME
+            machine = $env:COMPUTERNAME
+            qo02 = [ordered]@{}
+            qo03 = [ordered]@{}
+          }
+
+          # QO-02
+          $xgreenCat = Get-Wc '/products/categories/846'
+          $p142442 = Get-Wc '/products/142442'
+          $report.qo02.category_846 = [ordered]@{
+            id = [int]$xgreenCat.id
+            name = [string]$xgreenCat.name
+            slug = [string]$xgreenCat.slug
+            parent = [int]$xgreenCat.parent
+            count = [int]$xgreenCat.count
+            description = [string]$xgreenCat.description
+          }
+          $report.qo02.product_142442 = Product-Snapshot $p142442
+          $report.qo02.membership_846 = @($p142442.categories | ForEach-Object { [int]$_.id }) -contains 846
+
+          # QO-03 category exact slug
+          $cats = @(Get-Wc '/products/categories?slug=polymeric-butterfly-valve&per_page=100')
+          $report.qo03.category_match_count = $cats.Count
+          if ($cats.Count -eq 1) {
+            $c = $cats[0]
+            $report.qo03.category = [ordered]@{
+              id = [int]$c.id
+              name = [string]$c.name
+              slug = [string]$c.slug
+              parent = [int]$c.parent
+              count = [int]$c.count
+              description = [string]$c.description
+            }
+          }
+
+          $slug1 = [Uri]::EscapeDataString('شیر-پروانه-ای-پلیمری-با-دسته-فلزی-ویسپ-2')
+          $slug2 = [Uri]::EscapeDataString('شیر-پروانه-ای-پلیمری-با-دسته-فلزی-ویسپ-3')
+          $p1s = @(Get-Wc "/products?slug=$slug1&per_page=10")
+          $p2s = @(Get-Wc "/products?slug=$slug2&per_page=10")
+          $report.qo03.product1_match_count = $p1s.Count
+          $report.qo03.product2_match_count = $p2s.Count
+          if ($p1s.Count -eq 1) { $report.qo03.product1 = Product-Snapshot $p1s[0] }
+          if ($p2s.Count -eq 1) { $report.qo03.product2 = Product-Snapshot $p2s[0] }
+
+          if ($cats.Count -eq 1) {
+            $cid = [int]$cats[0].id
+            if ($p1s.Count -eq 1) { $report.qo03.product1_in_category = @($p1s[0].categories | ForEach-Object { [int]$_.id }) -contains $cid }
+            if ($p2s.Count -eq 1) { $report.qo03.product2_in_category = @($p2s[0].categories | ForEach-Object { [int]$_.id }) -contains $cid }
+          }
+
+          Write-Host '===QO_REPORT_BEGIN===' 
+          $report | ConvertTo-Json -Depth 20
+          Write-Host '===QO_REPORT_END===' 
