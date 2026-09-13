@@ -53,10 +53,10 @@ function Invoke-Woo {
   )
   $uri = "$baseUrl/wp-json/wc/v3/$Path"
   if ($Method -eq 'Get') {
-    return Invoke-RestMethod -Method Get -Uri $uri -Headers $headers
+    return Invoke-RestMethod -Method Get -Uri $uri -Headers $headers -TimeoutSec 120
   }
   $bodyJson = $Body | ConvertTo-Json -Depth 30
-  return Invoke-RestMethod -Method Put -Uri $uri -Headers $headers -ContentType 'application/json; charset=utf-8' -Body $bodyJson
+  return Invoke-RestMethod -Method Put -Uri $uri -Headers $headers -ContentType 'application/json; charset=utf-8' -Body $bodyJson -TimeoutSec 120
 }
 
 function Resolve-Product {
@@ -125,12 +125,41 @@ function Get-ProductSummary {
   }
 }
 
+function Test-PatchedField {
+  param(
+    [Parameter(Mandatory=$true)][string]$Field,
+    [AllowNull()]$Expected,
+    [AllowNull()]$Actual,
+    $VerifyContains
+  )
+
+  $expectedText = Normalize-Text $Expected
+  $actualText = Normalize-Text $Actual
+
+  if ($VerifyContains -and $VerifyContains.PSObject.Properties.Name -contains $Field) {
+    $markers = @($VerifyContains.$Field)
+    if ($markers.Count -eq 0) { throw "verify_contains.$Field is empty" }
+    foreach ($marker in $markers) {
+      $markerText = Normalize-Text $marker
+      if ([string]::IsNullOrWhiteSpace($markerText)) { throw "verify_contains.$Field contains an empty marker" }
+      if ($actualText.IndexOf($markerText, [StringComparison]::Ordinal) -lt 0) {
+        throw "Verification failed for '$Field': required marker not found: $markerText"
+      }
+    }
+    return $true
+  }
+
+  if ($actualText -ne $expectedText) {
+    throw "Verification failed for '$Field': readback differs from requested value and no verify_contains markers were supplied"
+  }
+  return $true
+}
+
 $product = Resolve-Product -Cfg $config
 $before = Invoke-Woo -Method Get -Path ("products/{0}" -f $product.id)
 Write-JsonLine -Label 'PRODUCT_BEFORE' -Value (Get-ProductSummary $before)
 
 if ($mode -eq 'read') {
-  # Emit full editorial fields only in read mode. Secrets are never included.
   Write-JsonLine -Label 'PRODUCT_EDITORIAL' -Value ([ordered]@{
     id = $before.id
     name = $before.name
@@ -161,17 +190,12 @@ if ($patch.Count -eq 0) { throw 'Patch is empty' }
 $rollback = [ordered]@{}
 foreach ($field in $patch.Keys) { $rollback[$field] = $before.$field }
 
-$updated = $null
 try {
-  $updated = Invoke-Woo -Method Put -Path ("products/{0}" -f $before.id) -Body $patch
+  $null = Invoke-Woo -Method Put -Path ("products/{0}" -f $before.id) -Body $patch
   $after = Invoke-Woo -Method Get -Path ("products/{0}" -f $before.id)
 
   foreach ($field in $patch.Keys) {
-    $expected = Normalize-Text $patch[$field]
-    $actual = Normalize-Text $after.$field
-    if ($actual -ne $expected) {
-      throw "Verification failed for '$field': readback differs from requested value"
-    }
+    $null = Test-PatchedField -Field $field -Expected $patch[$field] -Actual $after.$field -VerifyContains $config.verify_contains
   }
 
   Write-JsonLine -Label 'PRODUCT_AFTER' -Value (Get-ProductSummary $after)
