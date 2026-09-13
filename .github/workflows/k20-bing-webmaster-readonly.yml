@@ -2,6 +2,10 @@ name: K20 Bing Webmaster Readonly
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/k20-bing-webmaster-readonly.yml'
 
 permissions:
   contents: read
@@ -21,16 +25,26 @@ jobs:
           $key = [string]$env:BING_WEBMASTER_API_KEY
           if ([string]::IsNullOrWhiteSpace($key)) { throw 'Missing GitHub Actions secret BING_WEBMASTER_API_KEY.' }
           $site = 'https://keshavarz20.com/'
-          $api = 'https://ssl.bing.com/webmaster/api.svc/json'
+          $api = 'https://www.bing.com/webmaster/api.svc/json'
+
           function BingGet([string]$method) {
             $u = "$api/$method?siteUrl=$([uri]::EscapeDataString($site))&apikey=$([uri]::EscapeDataString($key))"
-            Invoke-RestMethod -Uri $u -Method Get -TimeoutSec 120 -Headers @{Accept='application/json';'User-Agent'='k20-bing-webmaster-readonly/1.0'}
+            try {
+              Invoke-RestMethod -Uri $u -Method Get -TimeoutSec 120 -Headers @{Accept='application/json';'User-Agent'='k20-bing-webmaster-readonly/2.0'}
+            }
+            catch {
+              $status = $null
+              if ($_.Exception.Response -and $_.Exception.Response.StatusCode) { $status = [int]$_.Exception.Response.StatusCode }
+              throw "Bing Webmaster REST call failed for $method with HTTP $status."
+            }
           }
+
           $queries = BingGet 'GetQueryStats'
           $pages = BingGet 'GetPageStats'
           $crawl = BingGet 'GetCrawlStats'
           $report = [ordered]@{
             ok = $true
+            endpoint = $api
             site = $site
             query_rows = @($queries.d).Count
             page_rows = @($pages.d).Count
