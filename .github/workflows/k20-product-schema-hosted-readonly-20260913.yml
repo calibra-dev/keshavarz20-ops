@@ -1,0 +1,29 @@
+name: Keshavarz20 Product Schema Hosted ReadOnly 20260913
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/k20-product-schema-hosted-readonly-20260913.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Probe product HTML
+        shell: pwsh
+        run: |
+          $ErrorActionPreference='Stop'
+          foreach($id in @(135383,140856,140014,135323)){
+            $url="https://keshavarz20.com/?p=$id"
+            $f=Join-Path $env:RUNNER_TEMP "p$id.html"
+            $r=& /usr/bin/curl -sS -L -o $f -w '%{http_code}|%{url_effective}' --max-time 45 $url
+            $b=Get-Content -Raw -LiteralPath $f -Encoding UTF8
+            $scripts=[regex]::Matches($b,'(?is)<script([^>]+)type=["'']application/ld\+json["'']([^>]*)>(.*?)</script>')
+            $j=(($scripts|ForEach-Object{$_.Groups[3].Value})-join "`n")
+            $productScript=@($scripts|Where-Object{$_.Groups[3].Value -match '(?i)"@type"\s*:\s*"Product"'}|ForEach-Object{($_.Groups[1].Value+$_.Groups[2].Value).Trim()})
+            $symbol=@([regex]::Matches($b,'(?is)woocommerce-Price-currencySymbol[^>]*>(.*?)</')|ForEach-Object{([regex]::Replace($_.Groups[1].Value,'<[^>]+>','')).Trim()}|Where-Object{$_}|Sort-Object -Unique)
+            $o=[ordered]@{id=$id;status=$r;jsonld_blocks=$scripts.Count;product=([regex]::Matches($j,'(?i)"@type"\s*:\s*"Product"')).Count;offer=([regex]::Matches($j,'(?i)"@type"\s*:\s*"(?:Offer|AggregateOffer)"')).Count;product_script_attrs=$productScript;currency=@([regex]::Matches($j,'(?i)"priceCurrency"\s*:\s*"([^"]+)"')|ForEach-Object{$_.Groups[1].Value}|Sort-Object -Unique);price=@([regex]::Matches($j,'(?i)"price"\s*:\s*"?([0-9.]+)')|ForEach-Object{$_.Groups[1].Value}|Sort-Object -Unique);availability=@([regex]::Matches($j,'(?i)"availability"\s*:\s*"([^"]+)"')|ForEach-Object{$_.Groups[1].Value}|Sort-Object -Unique);sku=@([regex]::Matches($j,'(?i)"sku"\s*:\s*"([^"]+)"')|ForEach-Object{$_.Groups[1].Value}|Sort-Object -Unique);brand_count=([regex]::Matches($j,'(?i)"brand"\s*:')).Count;aggregateRating=([regex]::Matches($j,'(?i)"@type"\s*:\s*"AggregateRating"')).Count;review=([regex]::Matches($j,'(?i)"@type"\s*:\s*"Review"')).Count;returnPolicy=([regex]::Matches($j,'(?i)"@type"\s*:\s*"MerchantReturnPolicy"')).Count;shippingService=([regex]::Matches($j,'(?i)"@type"\s*:\s*"ShippingService"')).Count;offerShipping=([regex]::Matches($j,'(?i)"@type"\s*:\s*"OfferShippingDetails"')).Count;visible_currency_symbol=$symbol}
+            $o|ConvertTo-Json -Compress -Depth 8
+          }
