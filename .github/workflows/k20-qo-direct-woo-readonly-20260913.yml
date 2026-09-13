@@ -25,10 +25,15 @@ jobs:
           [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
           $base = $env:WP_BASE_URL.TrimEnd('/')
           $auth = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes("$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"))
-          $headers = @{ Authorization = "Basic $auth"; Accept = 'application/json'; 'User-Agent' = 'k20-qo-direct-woo-readonly/1.0' }
+          $headers = @{ Authorization = "Basic $auth"; Accept = 'application/json'; 'User-Agent' = 'k20-qo-direct-woo-readonly/1.1' }
 
           function Get-Woo($path) {
             Invoke-RestMethod -Uri ("$base/wp-json/wc/v3/" + $path) -Method Get -Headers $headers -TimeoutSec 120
+          }
+          function One($items, $label) {
+            $arr = @($items | Where-Object { $null -ne $_ -and [int]$_.id -gt 0 })
+            if ($arr.Count -ne 1) { throw "Safety stop: expected exactly 1 live entity for $label, found $($arr.Count)." }
+            return $arr[0]
           }
           function Slim-Product($p) {
             [ordered]@{
@@ -62,24 +67,28 @@ jobs:
             }
           }
 
-          $xgCats = @(Get-Woo ('products/categories?per_page=100&search=' + [uri]::EscapeDataString('ایکس گرین')))
-          $sgCats = @(Get-Woo ('products/categories?per_page=100&search=' + [uri]::EscapeDataString('سبز گل')))
-          $silicate = @(Get-Woo ('products?status=any&per_page=50&search=' + [uri]::EscapeDataString('سیلیکات 70')))
+          $xgSlug = [uri]::EscapeDataString('ایکس-گرین-xgreen')
+          $silicateSlug = [uri]::EscapeDataString('سیلیکات-۷۰-ایکس-گرین')
+          $butterCatSlug = [uri]::EscapeDataString('polymeric-butterfly-valve')
+          $butterSlug1 = [uri]::EscapeDataString('شیر-پروانه-ای-پلیمری-با-دسته-فلزی-ویسپ-2')
+          $butterSlug2 = [uri]::EscapeDataString('شیر-پروانه-ای-پلیمری-با-دسته-فلزی-ویسپ-3')
 
-          $butterCats = @(Get-Woo ('products/categories?per_page=100&search=' + [uri]::EscapeDataString('پروانه')))
-          $butterProducts = @(Get-Woo ('products?status=any&per_page=50&search=' + [uri]::EscapeDataString('شیر پروانه')))
+          $xgCat = One (Get-Woo ("products/categories?slug=$xgSlug")) 'XGreen category'
+          $silicate = One (Get-Woo ("products?slug=$silicateSlug")) 'silicate product'
+          $butterCat = One (Get-Woo ("products/categories?slug=$butterCatSlug")) 'butterfly category'
+          $butter1 = One (Get-Woo ("products?slug=$butterSlug1")) 'butterfly product 1'
+          $butter2 = One (Get-Woo ("products?slug=$butterSlug2")) 'butterfly product 2'
 
           $report = [ordered]@{
             ok = $true
             path = 'GitHub -> self-hosted Runner -> WooCommerce REST API'
             qo02 = [ordered]@{
-              xgreen_categories = @($xgCats | ForEach-Object { Slim-Category $_ })
-              sabzgol_categories = @($sgCats | ForEach-Object { Slim-Category $_ })
-              silicate_products = @($silicate | ForEach-Object { Slim-Product $_ })
+              xgreen_category = Slim-Category $xgCat
+              silicate_product = Slim-Product $silicate
             }
             qo03 = [ordered]@{
-              butterfly_categories = @($butterCats | ForEach-Object { Slim-Category $_ })
-              butterfly_products = @($butterProducts | ForEach-Object { Slim-Product $_ })
+              butterfly_category = Slim-Category $butterCat
+              butterfly_products = @((Slim-Product $butter1),(Slim-Product $butter2))
             }
           }
           Write-Host '===K20_QO_DIRECT_WOO_BEGIN==='
