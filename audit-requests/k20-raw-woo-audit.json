@@ -1,11 +1,9 @@
 {
-  "purpose": "Complete Keshavarz20 Product/Offer raw Woo reconciliation through the proven direct route only.",
+  "purpose": "Confirm raw Woo state for all six Mowj products after frontend runtime mismatch was proven.",
   "route": "GitHub -> self-hosted Windows Runner -> WooCommerce REST API /wp-json/wc/v3 -> keshavarz20.com",
-  "fixed_product_ids": [140856, 140014, 135323],
-  "selected_mowj_product_id": 144249,
-  "selected_mowj_evidence_run_id": 34752073579,
-  "discover_real_product_with_approved_review": true,
+  "fixed_product_ids": [144244, 144245, 144246, 144247, 144248, 144249],
+  "discover_real_product_with_approved_review": false,
   "write_allowed": false,
-  "attempt": 4,
-  "triggered_utc": "2026-09-13T10:34:00Z"
+  "attempt": 5,
+  "triggered_utc": "2026-09-13T10:42:00Z"
 }
