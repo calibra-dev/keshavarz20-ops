@@ -25,20 +25,18 @@ jobs:
           [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
           $base = $env:WP_BASE_URL.TrimEnd('/')
           $auth = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes("$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"))
-          $headers = @{ Authorization = "Basic $auth"; Accept = 'application/json'; 'User-Agent' = 'k20-qo-direct-woo-ascii/1.0' }
+          $headers = @{ Authorization = "Basic $auth"; Accept = 'application/json'; 'User-Agent' = 'k20-qo-direct-woo-ascii/1.1' }
 
           function Get-Woo($path) {
             Invoke-RestMethod -Uri ("$base/wp-json/wc/v3/" + $path) -Method Get -Headers $headers -TimeoutSec 120
           }
           function Get-All($resource) {
-            $all = New-Object System.Collections.ArrayList
             for ($page = 1; $page -le 30; $page++) {
               $batch = @(Get-Woo ("${resource}?per_page=100&page=$page"))
               if ($batch.Count -eq 0) { break }
-              foreach ($item in $batch) { [void]$all.Add($item) }
+              foreach ($item in $batch) { Write-Output $item }
               if ($batch.Count -lt 100) { break }
             }
-            return @($all)
           }
           function Slim-Product($p) {
             [ordered]@{
