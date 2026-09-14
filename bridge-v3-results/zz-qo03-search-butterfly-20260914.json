@@ -1,0 +1,78 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-14T07:04:53.6774110Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/zz-qo03-search-butterfly-20260914.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "list",
+                     "resource":  "product",
+                     "page":  1,
+                     "per_page":  100,
+                     "total":  4,
+                     "total_pages":  1,
+                     "items":  [
+                                   {
+                                       "id":  135341,
+                                       "post_type":  "product",
+                                       "title":  "شیر پروانه‌ای پلیمری ویسپار ۵ اینچ با دسته فلزی (۱۲۵ میلی‌متر)",
+                                       "slug":  "%d8%b4%db%8c%d8%b1-%d9%be%d8%b1%d9%88%d8%a7%d9%86%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a8%d8%a7-%d8%af%d8%b3%d8%aa%d9%87-%d9%81%d9%84%d8%b2%db%8c-%d9%88%db%8c%d8%b3%d9%be-3",
+                                       "status":  "publish",
+                                       "date_gmt":  "2024-04-13 10:18:31",
+                                       "modified_gmt":  "2026-09-13 11:26:55",
+                                       "url":  "https://keshavarz20.com/product/%d8%b4%db%8c%d8%b1-%d9%be%d8%b1%d9%88%d8%a7%d9%86%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a8%d8%a7-%d8%af%d8%b3%d8%aa%d9%87-%d9%81%d9%84%d8%b2%db%8c-%d9%88%db%8c%d8%b3%d9%be-3/",
+                                       "excerpt":  "\u003cdiv class=\"k20-product-short\" dir=\"rtl\"\u003e\r\n\r\n\u003cstrong\u003eشیر پروانه‌ای پلیمری ویسپار ۵ اینچ با دسته فلزی\u003c/strong\u003e برای قطع‌و‌وصل و کنترل جریان آب در خطوط آبیاری و انتقال آب طراحی شده است. این شیر با ساختار ویفری بین دو فلنج نصب می‌شود و به‌دلیل بدنه پلیمری، در برابر زنگ‌زدگی و شرایط محیطی خطوط کشاورزی مقاومت مناسبی دارد.\r\n\u003cul\u003e\r\n \t\u003cli\u003e\u003cstrong\u003eسایز اسمی:\u003c/strong\u003e ۵ اینچ، معادل ۱۲۵ میلی‌متر\u003c/li\u003e\r\n \t\u003cli\u003e\u003cstrong\u003eفشار اسمی:\u003c/strong\u003e ۶ بار\u003c/li\u003e\r\n \t\u003cli\u003e\u003cstrong\u003eجنس بدنه:\u003c/strong\u003e UPVC\u003c/li\u003e\r\n \t\u003cli\u003e\u003cstrong\u003eجنس آب‌بند:\u003c/strong\u003e EPDM\u003c/li\u003e\r\n \t\u003cli\u003e\u003cstrong\u003eنوع عملگر:\u003c/strong\u003e دسته فلزی دستی\u003c/li\u003e\r\n \t\u003cli\u003e\u003cstrong\u003eکاربرد:\u003c/strong\u003e خطوط اصلی و فرعی آبیاری و انتقال آب\u003c/li\u003e\r\n\u003c/ul\u003e\r\n\u003cstrong\u003eنکته قبل از خرید:\u003c/strong\u003e قطر داخلی فلنج، فشار خط و فضای چرخش کامل دیسک را بررسی کنید. برای سفارش‌های عمده یا ترکیبی، امکان دریافت پیش‌فاکتور فراهم است.\r\n\r\n\u003c/div\u003e",
+                                       "featured_media":  141134,
+                                       "yoast_title":  "قیمت شیر پروانه‌ای پلیمری ویسپار ۵ اینچ | ۱۲۵ میلی‌متر",
+                                       "yoast_metadesc":  "خرید شیر پروانه‌ای پلیمری ویسپار ۵ اینچ با دسته فلزی، فشار اسمی ۶ بار، بدنه UPVC و آب‌بندی EPDM؛ مناسب خطوط آبیاری و نصب بین دو فلنج.",
+                                       "yoast_focuskw":  "شیر پروانه‌ای پلیمری ویسپار ۵ اینچ"
+                                   },
+                                   {
+                                       "id":  135343,
+                                       "post_type":  "product",
+                                       "title":  "شیر پروانه‌ای پلیمری ویسپار ۶ اینچ با دسته فلزی (160 میلی‌متر)",
+                                       "slug":  "%d8%b4%db%8c%d8%b1-%d9%be%d8%b1%d9%88%d8%a7%d9%86%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a8%d8%a7-%d8%af%d8%b3%d8%aa%d9%87-%d9%81%d9%84%d8%b2%db%8c-%d9%88%db%8c%d8%b3%d9%be-4",
+                                       "status":  "publish",
+                                       "date_gmt":  "2024-04-13 10:18:31",
+                                       "modified_gmt":  "2026-09-12 11:00:20",
+                                       "url":  "https://keshavarz20.com/product/%d8%b4%db%8c%d8%b1-%d9%be%d8%b1%d9%88%d8%a7%d9%86%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a8%d8%a7-%d8%af%d8%b3%d8%aa%d9%87-%d9%81%d9%84%d8%b2%db%8c-%d9%88%db%8c%d8%b3%d9%be-4/",
+                                       "excerpt":  "\u003cp\u003e\u003cstrong\u003eشیر پروانه‌ای پلیمری ویسپار ۶ اینچ با دسته فلزی\u003c/strong\u003e برای قطع و وصل و کنترل جریان آب در خطوط آبیاری و انتقال آب استفاده می‌شود. این مدل با ساختار ویفری، بدنه پلیمری، دسته فلزی و سایز 160 میلی‌متر، گزینه‌ای مناسب برای پروژه‌های آبیاری کشاورزی، باغی و گلخانه‌ای است.\u003c/p\u003e\r\n\r\n\u003cul\u003e\r\n  \u003cli\u003e\u003cstrong\u003eسایز:\u003c/strong\u003e ۶ اینچ (160 میلی‌متر)\u003c/li\u003e\r\n  \u003cli\u003e\u003cstrong\u003eنوع اتصال:\u003c/strong\u003e ویفری بین دو فلنج\u003c/li\u003e\r\n  \u003cli\u003e\u003cstrong\u003eجنس بدنه:\u003c/strong\u003e UPVC\u003c/li\u003e\r\n  \u003cli\u003e\u003cstrong\u003eجنس آب‌بند:\u003c/strong\u003e EPDM\u003c/li\u003e\r\n  \u003cli\u003e\u003cstrong\u003eنوع عملگر:\u003c/strong\u003e دسته فلزی دستی\u003c/li\u003e\r\n  \u003cli\u003e\u003cstrong\u003eکاربرد:\u003c/strong\u003e آبیاری و انتقال آب\u003c/li\u003e\r\n\u003c/ul\u003e\r\n\r\n\u003cp\u003eبرای سفارش عمده و بررسی اقلام مکمل، امکان دریافت پیش‌فاکتور از کشاورز بیست فراهم است.\u003c/p\u003e",
+                                       "featured_media":  141136,
+                                       "yoast_title":  "شیر پروانه‌ای پلیمری ویسپار ۶ اینچ | خرید و مشخصات | کشاورز بیست",
+                                       "yoast_metadesc":  "خرید شیر پروانه‌ای پلیمری ویسپار ۶ اینچ با دسته فلزی، مناسب خطوط آبیاری و انتقال آب، با بدنه UPVC و آب‌بند EPDM از فروشگاه کشاورز بیست.",
+                                       "yoast_focuskw":  "شیر پروانه‌ای پلیمری ویسپار ۶ اینچ"
+                                   },
+                                   {
+                                       "id":  135337,
+                                       "post_type":  "product",
+                                       "title":  "شیر پروانه‌ای پلیمری ویسپار ۳ اینچ با دسته فلزی (90 میلی‌متر)",
+                                       "slug":  "%d8%b4%db%8c%d8%b1-%d9%be%d8%b1%d9%88%d8%a7%d9%86%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a8%d8%a7-%d8%af%d8%b3%d8%aa%d9%87-%d9%81%d9%84%d8%b2%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7",
+                                       "status":  "publish",
+                                       "date_gmt":  "2024-04-13 10:17:54",
+                                       "modified_gmt":  "2026-09-12 11:01:11",
+                                       "url":  "https://keshavarz20.com/product/%d8%b4%db%8c%d8%b1-%d9%be%d8%b1%d9%88%d8%a7%d9%86%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a8%d8%a7-%d8%af%d8%b3%d8%aa%d9%87-%d9%81%d9%84%d8%b2%db%8c-%d9%88%db%8c%d8%b3%d9%be%d8%a7/",
+                                       "excerpt":  "\u003cp\u003e\u003cstrong\u003eشیر پروانه‌ای پلیمری ویسپار ۳ اینچ با دسته فلزی\u003c/strong\u003e مناسب کنترل و قطع‌و‌وصل جریان آب در خطوط آبیاری و انتقال آب است. این مدل با سایز 90 میلی‌متر، ساختار ویفری و بدنه پلیمری، برای استفاده در باغ، مزرعه، گلخانه و سیستم‌های آبیاری تحت فشار طراحی شده است.\u003c/p\u003e\r\n\r\n\u003cul\u003e\r\n  \u003cli\u003e\u003cstrong\u003eسایز:\u003c/strong\u003e ۳ اینچ (90 میلی‌متر)\u003c/li\u003e\r\n  \u003cli\u003e\u003cstrong\u003eنوع اتصال:\u003c/strong\u003e ویفری\u003c/li\u003e\r\n  \u003cli\u003e\u003cstrong\u003eجنس بدنه:\u003c/strong\u003e UPVC\u003c/li\u003e\r\n  \u003cli\u003e\u003cstrong\u003eجنس آب‌بند:\u003c/strong\u003e EPDM\u003c/li\u003e\r\n  \u003cli\u003e\u003cstrong\u003eنوع عملگر:\u003c/strong\u003e دسته فلزی دستی\u003c/li\u003e\r\n  \u003cli\u003e\u003cstrong\u003eکاربرد:\u003c/strong\u003e خطوط آبیاری و انتقال آب\u003c/li\u003e\r\n\u003c/ul\u003e\r\n\r\n\u003cp\u003eبرای ثبت سفارش و دریافت پیش‌فاکتور، از طریق کشاورز بیست اقدام کنید.\u003c/p\u003e",
+                                       "featured_media":  141140,
+                                       "yoast_title":  "شیر پروانه‌ای پلیمری ویسپار ۳ اینچ 90 میلی‌متر | کشاورز بیست",
+                                       "yoast_metadesc":  "خرید شیر پروانه‌ای پلیمری ویسپار ۳ اینچ با دسته فلزی، سایز 90 میلی‌متر، مناسب آبیاری و انتقال آب با بدنه UPVC از فروشگاه کشاورز بیست.",
+                                       "yoast_focuskw":  "شیر پروانه‌ای پلیمری ویسپار ۳ اینچ"
+                                   },
+                                   {
+                                       "id":  135339,
+                                       "post_type":  "product",
+                                       "title":  "شیر پروانه‌ای پلیمری ویسپار ۴ اینچ با دسته فلزی (110 میلی‌متر)",
+                                       "slug":  "%d8%b4%db%8c%d8%b1-%d9%be%d8%b1%d9%88%d8%a7%d9%86%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a8%d8%a7-%d8%af%d8%b3%d8%aa%d9%87-%d9%81%d9%84%d8%b2%db%8c-%d9%88%db%8c%d8%b3%d9%be-2",
+                                       "status":  "publish",
+                                       "date_gmt":  "2024-04-13 10:18:29",
+                                       "modified_gmt":  "2026-09-13 11:24:53",
+                                       "url":  "https://keshavarz20.com/product/%d8%b4%db%8c%d8%b1-%d9%be%d8%b1%d9%88%d8%a7%d9%86%d9%87-%d8%a7%db%8c-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a8%d8%a7-%d8%af%d8%b3%d8%aa%d9%87-%d9%81%d9%84%d8%b2%db%8c-%d9%88%db%8c%d8%b3%d9%be-2/",
+                                       "excerpt":  "\u003cdiv dir=\"rtl\" style=\"direction:rtl;text-align:right\"\u003e\u003cp\u003e\u003cstrong\u003eشیر پروانه‌ای پلیمری ویسپار ۴ اینچ با دسته فلزی (۱۱۰ میلی‌متر)\u003c/strong\u003e برای قطع‌و‌وصل و کنترل جریان آب در خطوط آبیاری و انتقال آب استفاده می‌شود. این مدل از نوع \u003cstrong\u003eویفری\u003c/strong\u003e است و بین دو فلنج نصب می‌شود. قیمت روز و موجودی قابل سفارش همین محصول در بخش خرید صفحه نمایش داده می‌شود.\u003c/p\u003e\u003cul\u003e\u003cli\u003e\u003cstrong\u003eسایز:\u003c/strong\u003e ۴ اینچ / ۱۱۰ میلی‌متر\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eبرند:\u003c/strong\u003e ویسپار\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eنوع:\u003c/strong\u003e شیر پروانه‌ای پلیمری ویفری\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eدسته:\u003c/strong\u003e فلزی دستی\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eفشار اسمی درج‌شده:\u003c/strong\u003e ۶ بار\u003c/li\u003e\u003c/ul\u003e\u003cp\u003eاگر با عبارت «قیمت شیر فلکه پلی اتیلن ۱۱۰» جست‌وجو کرده‌اید، توجه کنید این محصول از نظر ساختار \u003cstrong\u003eشیر پروانه‌ای ویفری\u003c/strong\u003e است؛ قبل از سفارش، نوع شیر، فاصله و سایز فلنج و فشار کاری شبکه را تطبیق دهید.\u003c/p\u003e\u003c/div\u003e",
+                                       "featured_media":  141138,
+                                       "yoast_title":  "قیمت شیر پروانه‌ای پلیمری ویسپار ۴ اینچ | ۱۱۰ میلی‌متر",
+                                       "yoast_metadesc":  "خرید شیر پروانه‌ای پلیمری ویسپار ۴ اینچ (۱۱۰ میلی‌متر) با دسته فلزی؛ بدنه UPVC، اتصال ویفری و موجودی روز را در کشاورز بیست بررسی کنید.",
+                                       "yoast_focuskw":  "شیر پروانه‌ای پلیمری ویسپار ۴ اینچ"
+                                   }
+                               ]
+                 }
+}
