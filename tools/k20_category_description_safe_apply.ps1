@@ -11,7 +11,7 @@ function ProtectedHash($c){$o=[ordered]@{id=[int]$c.id;name=[string]$c.name;slug
 if(-not(Test-Path -LiteralPath $RequestPath)){Fail "Request not found: $RequestPath"}
 $cfgRaw=[Text.Encoding]::UTF8.GetString([IO.File]::ReadAllBytes($RequestPath))
 if($cfgRaw.Length -gt 0 -and [int][char]$cfgRaw[0] -eq 0xFEFF){$cfgRaw=$cfgRaw.Substring(1)}
-$cfg=$cfgRaw|ConvertFrom-Json -Depth 50
+$cfg=$cfgRaw|ConvertFrom-Json
 $slug=[string]$cfg.category_slug;$expectedName=[string]$cfg.expected_name;$desired=[string]$cfg.description_html
 if([string]::IsNullOrWhiteSpace($slug)-or[string]::IsNullOrWhiteSpace($desired)){Fail 'category_slug and description_html are required.'}
 
