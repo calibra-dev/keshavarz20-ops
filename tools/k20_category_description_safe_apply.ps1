@@ -1,0 +1,45 @@
+param(
+  [Parameter(Mandatory=$true)][string]$RequestPath
+)
+
+$ErrorActionPreference='Stop'
+[Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12
+function Fail([string]$Message){throw $Message}
+function HashText([string]$Text){if($null-eq$Text){$Text=''};$sha=[Security.Cryptography.SHA256]::Create();try{return([BitConverter]::ToString($sha.ComputeHash([Text.Encoding]::UTF8.GetBytes($Text)))).Replace('-','').ToLowerInvariant()}finally{$sha.Dispose()}}
+function ProtectedHash($c){$o=[ordered]@{id=[int]$c.id;name=[string]$c.name;slug=[string]$c.slug;parent=[int]$c.parent;display=[string]$c.display;menu_order=[int]$c.menu_order;image_id=if($c.image){[int]$c.image.id}else{$null}};return HashText($o|ConvertTo-Json -Compress)}
+
+if(-not(Test-Path -LiteralPath $RequestPath)){Fail "Request not found: $RequestPath"}
+$cfg=Get-Content -Raw -LiteralPath $RequestPath|ConvertFrom-Json -Depth 50
+$slug=[string]$cfg.category_slug;$expectedName=[string]$cfg.expected_name;$desired=[string]$cfg.description_html
+if([string]::IsNullOrWhiteSpace($slug)-or[string]::IsNullOrWhiteSpace($desired)){Fail 'category_slug and description_html are required.'}
+
+$base=$env:WP_BASE_URL;$user=$env:WP_USERNAME;$pass=$env:WP_APP_PASSWORD
+if([string]::IsNullOrWhiteSpace($base)-or[string]::IsNullOrWhiteSpace($user)-or[string]::IsNullOrWhiteSpace($pass)){Fail 'WordPress secrets are missing.'}
+$base=$base.TrimEnd('/');$auth=[Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes("$user`:$pass"));$headers=@{Authorization="Basic $auth";Accept='application/json'}
+function Woo([string]$Method,[string]$Path,$Body=$null){$a=@{Uri=$base+'/'+$Path.TrimStart('/');Method=$Method;Headers=$headers;TimeoutSec=180};if($null-ne$Body){$a.ContentType='application/json; charset=utf-8';$a.Body=($Body|ConvertTo-Json -Depth 30 -Compress)};return Invoke-RestMethod @a}
+
+$cats=@(Woo 'GET' ("wp-json/wc/v3/products/categories?slug="+[Uri]::EscapeDataString($slug)+"&per_page=100"))
+if($cats.Count-ne1){Fail "Expected exactly one category for slug $slug; got $($cats.Count)."}
+$before=$cats[0];$id=[int]$before.id
+if(-not[string]::IsNullOrWhiteSpace($expectedName)-and[string]$before.name-ne$expectedName){Fail "Category name guard failed. Live='$([string]$before.name)' expected='$expectedName'."}
+$beforeProtected=ProtectedHash $before;$beforeDescription=[string]$before.description;$changed=$false;$rolledBack=$false
+try{
+  if((HashText($beforeDescription.Trim()))-ne(HashText($desired.Trim()))){
+    $null=Woo 'PUT' "wp-json/wc/v3/products/categories/$id" ([ordered]@{description=$desired});$changed=$true
+  }
+  $after=Woo 'GET' "wp-json/wc/v3/products/categories/$id"
+  if((HashText(([string]$after.description).Trim()))-ne(HashText($desired.Trim()))){Fail 'Category description readback mismatch.'}
+  if((ProtectedHash $after)-ne$beforeProtected){Fail 'Protected category fields changed.'}
+  $report=[ordered]@{ok=$true;changed=$changed;rolled_back=$false;verified_utc=[DateTime]::UtcNow.ToString('o');runner=[ordered]@{name=$env:RUNNER_NAME;os=$env:RUNNER_OS;arch=$env:RUNNER_ARCH};route='GitHub Actions -> self-hosted Windows runner -> WooCommerce REST API';category=[ordered]@{id=$id;name=[string]$after.name;slug=[string]$after.slug};before_description_sha256=HashText($beforeDescription.Trim());after_description_sha256=HashText(([string]$after.description).Trim());protected_integrity=$true;site_write=$changed}
+}catch{
+  $err=$_.Exception.Message
+  if($changed){
+    try{$null=Woo 'PUT' "wp-json/wc/v3/products/categories/$id" ([ordered]@{description=$beforeDescription});$rollback=Woo 'GET' "wp-json/wc/v3/products/categories/$id";if((HashText(([string]$rollback.description).Trim()))-eq(HashText($beforeDescription.Trim()))-and(ProtectedHash $rollback)-eq$beforeProtected){$rolledBack=$true}}catch{}
+  }
+  $outDir=Join-Path $env:RUNNER_TEMP 'k20-category-description-safe-apply';New-Item -ItemType Directory -Force -Path $outDir|Out-Null
+  [ordered]@{ok=$false;error=$err;changed=$changed;rolled_back=$rolledBack;category_id=$id;verified_utc=[DateTime]::UtcNow.ToString('o');runner_name=$env:RUNNER_NAME}|ConvertTo-Json -Depth 20|Set-Content -LiteralPath (Join-Path $outDir 'report.json') -Encoding utf8
+  throw
+}
+$outDir=Join-Path $env:RUNNER_TEMP 'k20-category-description-safe-apply';New-Item -ItemType Directory -Force -Path $outDir|Out-Null
+$report|ConvertTo-Json -Depth 30|Set-Content -LiteralPath (Join-Path $outDir 'report.json') -Encoding utf8
+Write-Host "CATEGORY_DESCRIPTION_OK id=$id changed=$changed protected=true runner=$env:RUNNER_NAME"
