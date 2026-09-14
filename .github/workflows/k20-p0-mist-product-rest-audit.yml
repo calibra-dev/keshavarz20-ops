@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   audit:
-    runs-on: [self-hosted, k20, wordpress-prod]
+    runs-on: [self-hosted, Windows, X64]
     timeout-minutes: 20
     env:
       WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
