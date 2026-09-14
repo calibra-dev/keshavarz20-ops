@@ -46,7 +46,7 @@ function Get-RecommendationBlock([string]$Html) {
 }
 
 if (-not (Test-Path -LiteralPath $RequestPath)) { Fail "Request not found: $RequestPath" }
-$cfg=Get-Content -Raw -LiteralPath $RequestPath | ConvertFrom-Json -Depth 50
+$cfg=Get-Content -Raw -LiteralPath $RequestPath | ConvertFrom-Json
 $targetSlug=[string]$cfg.category_slug
 $pipeSlug=[string]$cfg.pipe_category_slug
 $expectedCount=[int]$cfg.expected_target_count
