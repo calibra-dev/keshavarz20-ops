@@ -1,0 +1,154 @@
+name: K20 - P0 Guarded Product Audit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/k20-p0-guarded-product-audit.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: k20-p0-guarded-product-audit
+  cancel-in-progress: true
+
+jobs:
+  audit:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 30
+    env:
+      WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+      WP_USERNAME: ${{ secrets.WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+    steps:
+      - name: Guarded read-only product identification
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+          foreach ($name in @('WP_BASE_URL','WP_USERNAME','WP_APP_PASSWORD')) {
+            if ([string]::IsNullOrWhiteSpace((Get-Item "Env:$name").Value)) { throw "Missing required secret: $name" }
+          }
+
+          $base = $env:WP_BASE_URL.TrimEnd('/')
+          $auth = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes("$($env:WP_USERNAME):$($env:WP_APP_PASSWORD)"))
+          $headers = @{ Authorization = "Basic $auth"; Accept = 'application/json' }
+
+          function Wp-Execute([object]$payload) {
+            $json = $payload | ConvertTo-Json -Depth 30 -Compress
+            $last = $null
+            for ($attempt=1; $attempt -le 3; $attempt++) {
+              try {
+                return Invoke-RestMethod -Uri "$base/wp-json/keshavarz20-ops/v2/execute" -Method Post -Headers $headers -ContentType 'application/json; charset=utf-8' -Body ([Text.Encoding]::UTF8.GetBytes($json)) -TimeoutSec 180
+              } catch {
+                $last = $_
+                if ($attempt -lt 3) { Start-Sleep -Seconds (2*$attempt) }
+              }
+            }
+            throw $last
+          }
+
+          function Normalize([string]$s) {
+            if ($null -eq $s) { return '' }
+            return ($s -replace 'ي','ی' -replace 'ك','ک' -replace '\u200c',' ' -replace '[\s\-_]+',' ').Trim().ToLowerInvariant()
+          }
+
+          $searchAttempts = @()
+          foreach ($term in @('آسایش','مه پاش','مه‌پاش','بارانی','دو اینچ','2 اینچ','۲ اینچ')) {
+            $r = Wp-Execute @{ mode='list'; resource='product'; query=@{ status='any'; per_page=50; page=1; search=$term }; changes=@{}; confirm=$false }
+            $searchAttempts += [ordered]@{ term=$term; ok=[bool]$r.ok; count=@($r.items).Count; total=$r.total; items=@($r.items) }
+          }
+
+          $first = Wp-Execute @{ mode='list'; resource='product'; query=@{ status='any'; per_page=50; page=1 }; changes=@{}; confirm=$false }
+          if (-not $first.ok) { throw 'Guarded product list page 1 failed.' }
+          $totalPages = [int]$first.total_pages
+          if ($totalPages -lt 1 -or $totalPages -gt 100) { throw "Unexpected total_pages=$totalPages" }
+
+          $all = New-Object System.Collections.Generic.List[object]
+          foreach ($x in @($first.items)) { $all.Add($x) }
+          for ($page=2; $page -le $totalPages; $page++) {
+            $r = Wp-Execute @{ mode='list'; resource='product'; query=@{ status='any'; per_page=50; page=$page }; changes=@{}; confirm=$false }
+            if (-not $r.ok) { throw "Guarded list failed on page $page" }
+            foreach ($x in @($r.items)) { $all.Add($x) }
+          }
+
+          $candidateIds = New-Object 'System.Collections.Generic.HashSet[int]'
+          $candidateSummaries = @()
+          foreach ($item in $all) {
+            $label = ''
+            foreach ($prop in @('title','name','slug')) {
+              if ($item.PSObject.Properties.Name -contains $prop) { $label += ' ' + [string]$item.$prop }
+            }
+            $n = Normalize $label
+            $score = 0
+            if ($n -match 'آسایش') { $score += 6 }
+            if ($n -match 'مه ?پاش') { $score += 5 }
+            if ($n -match 'بارانی') { $score += 3 }
+            if ($n -match '2 ?اینچ|۲ ?اینچ|دو ?اینچ') { $score += 4 }
+            if ($n -match '100|۱۰۰') { $score += 2 }
+            if ($score -gt 0 -and $item.id) {
+              [void]$candidateIds.Add([int]$item.id)
+              $candidateSummaries += [ordered]@{ id=[int]$item.id; score=$score; list_label=$label.Trim(); list_item=$item }
+            }
+          }
+
+          foreach ($a in $searchAttempts) {
+            foreach ($item in @($a.items)) {
+              if ($item.id) { [void]$candidateIds.Add([int]$item.id) }
+            }
+          }
+
+          $inspected = @()
+          foreach ($id in @($candidateIds) | Sort-Object) {
+            $r = Wp-Execute @{ mode='inspect'; resource='product'; id=[int]$id; changes=@{}; query=@{}; confirm=$false }
+            if (-not $r.ok) { continue }
+            $p = $r.before
+            $text = Normalize (([string]$p.title)+' '+([string]$p.slug)+' '+([string]$p.excerpt))
+            $score = 0
+            if ($text -match 'آسایش') { $score += 6 }
+            if ($text -match 'مه ?پاش') { $score += 5 }
+            if ($text -match 'بارانی') { $score += 3 }
+            if ($text -match '2 ?اینچ|۲ ?اینچ|دو ?اینچ') { $score += 4 }
+            if ($text -match '100|۱۰۰') { $score += 2 }
+            $inspected += [ordered]@{
+              id=[int]$p.id; score=$score; title=[string]$p.title; slug=[string]$p.slug; status=[string]$p.status; url=[string]$p.url;
+              featured_media=$p.featured_media; yoast_title=[string]$p.yoast_title; yoast_metadesc=[string]$p.yoast_metadesc; yoast_focuskw=[string]$p.yoast_focuskw;
+              category_ids=@($p.category_ids); tag_ids=@($p.tag_ids); sku=[string]$p.sku;
+              regular_price=[string]$p.regular_price; sale_price=[string]$p.sale_price; stock_status=[string]$p.stock_status; manage_stock=$p.manage_stock; stock_quantity=$p.stock_quantity;
+              content=[string]$p.content; excerpt=[string]$p.excerpt
+            }
+          }
+
+          $ranked = @($inspected | Sort-Object @{Expression='score';Descending=$true}, @{Expression='id';Descending=$false})
+          $outDir = Join-Path $env:RUNNER_TEMP 'k20-p0-guarded-product-audit'
+          New-Item -ItemType Directory -Force -Path $outDir | Out-Null
+          $report = [ordered]@{
+            generated_at_utc=[DateTime]::UtcNow.ToString('o')
+            route='GitHub Actions -> self-hosted Windows runner -> Guarded Gateway -> WordPress/Bridge'
+            site_write=$false
+            forbidden_fields_written=@()
+            total_products=$first.total
+            total_pages=$totalPages
+            list_items_scanned=$all.Count
+            search_attempts=@($searchAttempts | ForEach-Object { [ordered]@{term=$_.term;ok=$_.ok;count=$_.count;total=$_.total} })
+            candidates=$ranked
+          }
+          $report | ConvertTo-Json -Depth 100 | Set-Content -Encoding UTF8 (Join-Path $outDir 'report.json')
+
+          Write-Host "GUARDED_ROUTE_OK=true"
+          Write-Host "SITE_WRITE=false"
+          Write-Host "TOTAL_PRODUCTS=$($first.total)"
+          Write-Host "TOTAL_PAGES=$totalPages"
+          Write-Host "CANDIDATES=$($ranked.Count)"
+          foreach ($p in @($ranked | Select-Object -First 20)) { Write-Host ("CANDIDATE id={0} score={1} title={2}" -f $p.id,$p.score,$p.title) }
+
+      - name: Upload guarded audit artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: k20-p0-guarded-product-audit
+          path: ${{ runner.temp }}/k20-p0-guarded-product-audit/report.json
+          if-no-files-found: warn
+          retention-days: 14
