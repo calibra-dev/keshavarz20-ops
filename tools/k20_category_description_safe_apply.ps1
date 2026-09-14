@@ -9,7 +9,9 @@ function HashText([string]$Text){if($null-eq$Text){$Text=''};$sha=[Security.Cryp
 function ProtectedHash($c){$o=[ordered]@{id=[int]$c.id;name=[string]$c.name;slug=[string]$c.slug;parent=[int]$c.parent;display=[string]$c.display;menu_order=[int]$c.menu_order;image_id=if($c.image){[int]$c.image.id}else{$null}};return HashText($o|ConvertTo-Json -Compress)}
 
 if(-not(Test-Path -LiteralPath $RequestPath)){Fail "Request not found: $RequestPath"}
-$cfg=Get-Content -Raw -LiteralPath $RequestPath|ConvertFrom-Json -Depth 50
+$cfgRaw=[Text.Encoding]::UTF8.GetString([IO.File]::ReadAllBytes($RequestPath))
+if($cfgRaw.Length -gt 0 -and [int][char]$cfgRaw[0] -eq 0xFEFF){$cfgRaw=$cfgRaw.Substring(1)}
+$cfg=$cfgRaw|ConvertFrom-Json -Depth 50
 $slug=[string]$cfg.category_slug;$expectedName=[string]$cfg.expected_name;$desired=[string]$cfg.description_html
 if([string]::IsNullOrWhiteSpace($slug)-or[string]::IsNullOrWhiteSpace($desired)){Fail 'category_slug and description_html are required.'}
 
