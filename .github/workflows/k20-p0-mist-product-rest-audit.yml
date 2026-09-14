@@ -11,7 +11,7 @@ permissions:
 
 concurrency:
   group: k20-p0-mist-product-rest-audit
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   audit:
