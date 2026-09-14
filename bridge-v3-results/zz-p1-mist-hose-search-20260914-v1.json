@@ -1,0 +1,48 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-14T08:28:46.0659338Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/zz-p1-mist-hose-search-20260914-v1.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "list",
+                     "resource":  "product",
+                     "page":  1,
+                     "per_page":  100,
+                     "total":  2,
+                     "total_pages":  1,
+                     "items":  [
+                                   {
+                                       "id":  144249,
+                                       "post_type":  "product",
+                                       "title":  "لوله مه پاش بارانی موج 2 اینچ 100 متری",
+                                       "slug":  "moj-rain-misting-hose-2-inch-100m",
+                                       "status":  "publish",
+                                       "date_gmt":  "2026-09-08 21:14:45",
+                                       "modified_gmt":  "2026-09-13 10:41:54",
+                                       "url":  "https://keshavarz20.com/product/moj-rain-misting-hose-2-inch-100m/",
+                                       "excerpt":  "\u003cp\u003e\u003cstrong\u003eلوله مه پاش بارانی موج 2 اینچ\u003c/strong\u003e، لوله‌ای منعطف و تاشو برای آبیاری بارانی مزارع است. این مدل در کلاف 100 متری عرضه می‌شود و برای جابه‌جایی سریع، پهن‌کردن آسان و توزیع پاششی آب در سطح مزرعه مناسب است.\u003c/p\u003e",
+                                       "featured_media":  144276,
+                                       "yoast_title":  "لوله مه پاش موج 2 اینچ 100 متری | آبیاری بارانی",
+                                       "yoast_metadesc":  "لوله مه پاش بارانی موج 2 اینچ 100 متری؛ سبک، منعطف و تاشو برای آبیاری بارانی مزارع، توزیع پاششی آب و جابه‌جایی سریع بین خطوط.",
+                                       "yoast_focuskw":  "لوله مه پاش موج 2 اینچ"
+                                   },
+                                   {
+                                       "id":  140014,
+                                       "post_type":  "product",
+                                       "title":  "لوله بارانی مه‌پاش ۲ اینچ آسایش آذربایجان ۱۰۰ متری",
+                                       "slug":  "%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c-%d9%85%d9%87-%d9%be%d8%a7%d8%b4-%d8%a2%d8%b3%d8%a7%db%8c%d8%b4-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%db%b1%db%b0%db%b0",
+                                       "status":  "publish",
+                                       "date_gmt":  "2024-05-04 11:56:02",
+                                       "modified_gmt":  "2026-09-13 11:00:06",
+                                       "url":  "https://keshavarz20.com/product/%d9%84%d9%88%d9%84%d9%87-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86%db%8c-%d9%85%d9%87-%d9%be%d8%a7%d8%b4-%d8%a2%d8%b3%d8%a7%db%8c%d8%b4-%d8%a2%d8%b0%d8%b1%d8%a8%d8%a7%db%8c%d8%ac%d8%a7%d9%86-%db%b1%db%b0%db%b0/",
+                                       "excerpt":  "\u003cdiv dir=\"rtl\" style=\"direction:rtl;text-align:right\"\u003e\u003cp\u003e\u003cstrong\u003eلوله بارانی مه‌پاش ۲ اینچ آسایش آذربایجان، رول ۱۰۰ متری\u003c/strong\u003e برای اجرای آبیاری بارانی و پخش آب در مزرعه، باغ و فضای سبز عرضه می‌شود. قیمت روز و وضعیت موجودی همین محصول در این صفحه نمایش داده می‌شود و امکان خرید مستقیم آنلاین وجود دارد.\u003c/p\u003e\u003cul\u003e\u003cli\u003e\u003cstrong\u003eسایز:\u003c/strong\u003e ۲ اینچ\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eطول رول:\u003c/strong\u003e ۱۰۰ متر\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eبرند:\u003c/strong\u003e آسایش آذربایجان\u003c/li\u003e\u003cli\u003e\u003cstrong\u003eکاربرد:\u003c/strong\u003e آبیاری بارانی، مه‌پاشی و توزیع آب در خطوط کشاورزی\u003c/li\u003e\u003c/ul\u003e\u003cp\u003eقبل از سفارش، طول مسیر، نوع کشت، شرایط آب و اتصالات موردنیاز را با پروژه خود تطبیق دهید. فشار کاری، ضخامت، جنس دقیق یا شعاع پاشش فقط در صورت درج در مشخصات معتبر همان رول قابل استناد است.\u003c/p\u003e\u003c/div\u003e",
+                                       "featured_media":  140688,
+                                       "yoast_title":  "قیمت لوله مه‌پاش ۲ اینچ آسایش ۱۰۰ متری | کشاورز بیست",
+                                       "yoast_metadesc":  "قیمت و خرید لوله بارانی مه‌پاش ۲ اینچ آسایش آذربایجان، رول ۱۰۰ متری؛ مشاهده موجودی روز، مشخصات، راهنمای انتخاب و سفارش آنلاین از کشاورز بیست.",
+                                       "yoast_focuskw":  "لوله بارانی مه پاش ۲ اینچ"
+                                   }
+                               ]
+                 }
+}
