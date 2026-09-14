@@ -1,0 +1,50 @@
+{
+    "agent_version":  "3.0.6",
+    "processed_at_utc":  "2026-09-14T06:59:34.0335367Z",
+    "http_code":  200,
+    "curl_exit_code":  0,
+    "request_file":  "bridge-v3-queue/zz-qo01-inspect-product-135058-20260914.json",
+    "response":  {
+                     "ok":  true,
+                     "mode":  "inspect",
+                     "resource":  "product",
+                     "before":  {
+                                    "id":  135058,
+                                    "post_type":  "product",
+                                    "title":  "کمربند پلی‌اتیلن ۶۳ × ۳/۴ اینچ | انشعاب لوله ۲۵ میلی‌متر",
+                                    "slug":  "%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-3-463mm",
+                                    "status":  "publish",
+                                    "date_gmt":  "2024-04-09 05:29:21",
+                                    "modified_gmt":  "2026-09-08 06:54:19",
+                                    "url":  "https://keshavarz20.com/product/%da%a9%d9%85%d8%b1%d8%a8%d9%86%d8%af-%d9%be%d9%84%db%8c%d9%85%d8%b1%db%8c-%d8%a2%d8%a8%d8%a7%d9%81%d8%b1%db%8c%d9%86-3-463mm/",
+                                    "excerpt":  "\u003cul\u003e\r\n\u003cli\u003eمناسب نصب روی لوله پلی‌اتیلن ۶۳ میلی‌متر\u003c/li\u003e\r\n\u003cli\u003eخروجی ۳/۴ اینچ، معادل اسمی ۲۵ میلی‌متر\u003c/li\u003e\r\n\u003cli\u003eمناسب نصب شیر یا رابط خط فرعی\u003c/li\u003e\r\n\u003cli\u003eساختار دو تکه با واشر آب‌بندی\u003c/li\u003e\r\n\u003c/ul\u003e",
+                                    "featured_media":  139374,
+                                    "yoast_title":  "خرید کمربند پلی‌اتیلن ۶۳ × ۳/۴ اینچ | کشاورز بیست",
+                                    "yoast_metadesc":  "کمربند پلی‌اتیلن ۶۳ × ۳/۴ اینچ برای انشعاب اسمی ۲۵ میلی‌متری؛ مشخصات، کاربرد، راهنمای نصب و امکان دریافت پیش‌فاکتور عمده.",
+                                    "yoast_focuskw":  "کمربند پلی‌اتیلن ۶۳ × ۳/۴ اینچ",
+                                    "content":  "\u003cstyle\u003e\r\n.k20-saddle-page{direction:rtl;text-align:right;font-family:inherit;color:#263229;line-height:2}.k20-saddle-page *{box-sizing:border-box}.k20-saddle-page h2{font-size:24px;color:#174c35;margin:30px 0 12px}.k20-saddle-page .lead{background:#f5faf7;border:1px solid #dcebe2;border-right:5px solid #2f7d55;padding:18px;border-radius:12px}.k20-saddle-page table{width:100%;border-collapse:collapse}.k20-saddle-page th,.k20-saddle-page td{border:1px solid #dfe7e1;padding:11px;text-align:right}.k20-saddle-page th{background:#edf6f0;color:#174c35}.k20-saddle-page ul,.k20-saddle-page ol{padding-right:22px}.k20-saddle-page details{border:1px solid #e0e7e2;border-radius:10px;padding:12px 15px;margin:9px 0}.k20-saddle-page summary{cursor:pointer;font-weight:700;color:#174c35}.k20-saddle-page .note{background:#fff8e8;border-right:4px solid #e7a52e;padding:14px;border-radius:10px}.k20-saddle-page .cta{background:#174c35;color:#fff;padding:22px;border-radius:14px;text-align:center;margin-top:25px}.k20-saddle-page .cta a{display:inline-block;background:#f39a24;color:#fff;text-decoration:none;padding:11px 23px;border-radius:9px;font-weight:700}.k20-saddle-page a{color:#176b48}\r\n\u003c/style\u003e\r\n\r\n\u003cdiv class=\"k20-saddle-page\"\u003e\r\n\r\n\u003cp class=\"lead\"\u003e\u003cstrong\u003eکمربند پلی‌اتیلن ۶۳ × ۳/۴ اینچ\u003c/strong\u003e برای گرفتن انشعاب سه‌چهارم اینچ از لوله پلی‌اتیلن ۶۳ میلی‌متری استفاده می‌شود. این خروجی از نظر سایزبندی اسمی با اتصالات و لوله‌های ۲۵ میلی‌متری مرتبط است.\u003c/p\u003e\r\n\r\n\u003ch2\u003eمشخصات اصلی\u003c/h2\u003e\r\n\r\n\u003ctable\u003e\r\n\u003ctr\u003e\u003cth\u003eمشخصه\u003c/th\u003e\u003cth\u003eتوضیح\u003c/th\u003e\u003c/tr\u003e\r\n\u003ctr\u003e\u003ctd\u003eلوله اصلی\u003c/td\u003e\u003ctd\u003e۶۳ میلی‌متر\u003c/td\u003e\u003c/tr\u003e\r\n\u003ctr\u003e\u003ctd\u003eخروجی\u003c/td\u003e\u003ctd\u003e۳/۴ اینچ\u003c/td\u003e\u003c/tr\u003e\r\n\u003ctr\u003e\u003ctd\u003eمعادل اسمی خروجی\u003c/td\u003e\u003ctd\u003e۲۵ میلی‌متر\u003c/td\u003e\u003c/tr\u003e\r\n\u003ctr\u003e\u003ctd\u003eنوع نصب\u003c/td\u003e\u003ctd\u003eکمربندی دو تکه با پیچ و واشر\u003c/td\u003e\u003c/tr\u003e\r\n\u003ctr\u003e\u003ctd\u003eکاربرد\u003c/td\u003e\u003ctd\u003eخط فرعی، شیرآلات، آبخوری و شبکه آبیاری\u003c/td\u003e\u003c/tr\u003e\r\n\u003c/table\u003e\r\n\r\n\u003ch2\u003eکاربردهای متداول\u003c/h2\u003e\r\n\r\n\u003cul\u003e\r\n\u003cli\u003eانشعاب‌گیری از خط اصلی ۶۳ میلی‌متری\u003c/li\u003e\r\n\u003cli\u003eاتصال شیر سه‌چهارم اینچ\u003c/li\u003e\r\n\u003cli\u003eادامه مسیر با لوله ۲۵ میلی‌متری و رابط مناسب\u003c/li\u003e\r\n\u003cli\u003eشبکه‌های آبیاری قطره‌ای، باغی و گلخانه‌ای\u003c/li\u003e\r\n\u003cli\u003eاتصال تجهیزات جانبی با ورودی سه‌چهارم اینچ\u003c/li\u003e\r\n\u003c/ul\u003e\r\n\r\n\u003cdiv class=\"note\"\u003e\u003cstrong\u003eراهنمای سایز:\u003c/strong\u003e خروجی ۳/۴ اینچ معمولاً معادل اسمی ۲۵ میلی‌متر است. برای اتصال مستقیم لوله ۲۵ به کمربند، باید رابط نر ۲۵ × ۳/۴ اینچ یا اتصال هم‌خوان استفاده شود.\u003c/div\u003e\r\n\r\n\u003ch2\u003eنکات نصب و آب‌بندی\u003c/h2\u003e\r\n\r\n\u003col\u003e\r\n\u003cli\u003eلوله اصلی حتماً ۶۳ میلی‌متر باشد.\u003c/li\u003e\r\n\u003cli\u003eمحل نصب از آلودگی و رطوبت پاک شود.\u003c/li\u003e\r\n\u003cli\u003eسوراخ متناسب با قطر مسیر خروجی ایجاد شود.\u003c/li\u003e\r\n\u003cli\u003eواشر کاملاً روی سوراخ قرار گیرد.\u003c/li\u003e\r\n\u003cli\u003eپیچ‌ها متقارن و بدون فشار بیش از حد بسته شوند.\u003c/li\u003e\r\n\u003cli\u003eرزوه خروجی با نوار آب‌بندی مناسب تکمیل شود.\u003c/li\u003e\r\n\u003c/ol\u003e\r\n\r\n\u003ch2\u003eپرسش‌های متداول\u003c/h2\u003e\r\n\r\n\u003cdetails\u003e\u003csummary\u003eسه‌چهارم اینچ معادل چند میلی‌متر است؟\u003c/summary\u003e\u003cp\u003eدر سایزبندی متداول اتصالات پلی‌اتیلن معادل اسمی ۲۵ میلی‌متر است.\u003c/p\u003e\u003c/details\u003e\r\n\u003cdetails\u003e\u003csummary\u003eآیا لوله ۲۵ مستقیم روی کمربند نصب می‌شود؟\u003c/summary\u003e\u003cp\u003eمعمولاً از رابط نر ۲۵ × ۳/۴ اینچ برای اتصال لوله ۲۵ استفاده می‌شود.\u003c/p\u003e\u003c/details\u003e\r\n\u003cdetails\u003e\u003csummary\u003eاین مدل برای لوله اصلی چه سایزی است؟\u003c/summary\u003e\u003cp\u003eبرای لوله پلی‌اتیلن با قطر خارجی ۶۳ میلی‌متر است.\u003c/p\u003e\u003c/details\u003e\r\n\u003cdetails\u003e\u003csummary\u003eبرای آبیاری قطره‌ای مناسب است؟\u003c/summary\u003e\u003cp\u003eبله، برای ایجاد خط فرعی یا نصب تجهیزات سازگار در شبکه آبیاری قابل استفاده است.\u003c/p\u003e\u003c/details\u003e\r\n\u003cdetails\u003e\u003csummary\u003eآیا واشر جداگانه لازم است؟\u003c/summary\u003e\u003cp\u003eکمربند باید دارای واشر متناسب باشد. پیش از نصب، وجود و سلامت واشر بررسی شود.\u003c/p\u003e\u003c/details\u003e\r\n\u003cdetails\u003e\u003csummary\u003eعلت چرخیدن کمربند روی لوله چیست؟\u003c/summary\u003e\u003cp\u003eشل‌بودن پیچ‌ها، نامتناسب‌بودن سایز یا نصب روی سطح آلوده می‌تواند باعث حرکت محصول شود.\u003c/p\u003e\u003c/details\u003e\r\n\r\n\u003cp\u003e\u003ca href=\"https://keshavarz20.com/?s=اتصالات+۲۵\u0026post_type=product\"\u003eمشاهده اتصالات ۲۵ میلی‌متر\u003c/a\u003e\u003c/p\u003e\r\n\u003cp\u003e\u003ca href=\"https://keshavarz20.com/?s=کمربند+۶۳\u0026post_type=product\"\u003eسایر کمربندهای ۶۳ میلی‌متر\u003c/a\u003e\u003c/p\u003e\r\n\r\n\u003cdiv class=\"cta\"\u003e\r\n\u003cstrong\u003eبرای انتخاب رابط و شیر مناسب سه‌چهارم اینچ مشاوره بگیرید.\u003c/strong\u003e\u003cbr\u003e\r\n\u003ca href=\"https://wa.me/989179197005\"\u003eدریافت پیش‌فاکتور\u003c/a\u003e\r\n\u003c/div\u003e\r\n\r\n\u003c/div\u003e",
+                                    "category_ids":  [
+                                                         789,
+                                                         790,
+                                                         791,
+                                                         752,
+                                                         724
+                                                     ],
+                                    "tag_ids":  [
+                                                    1334,
+                                                    1876,
+                                                    1773,
+                                                    1875,
+                                                    1874,
+                                                    1831,
+                                                    1877
+                                                ],
+                                    "sku":  "110010066",
+                                    "regular_price":  "382000",
+                                    "sale_price":  "",
+                                    "stock_status":  "instock",
+                                    "manage_stock":  true,
+                                    "stock_quantity":  58
+                                }
+                 }
+}
