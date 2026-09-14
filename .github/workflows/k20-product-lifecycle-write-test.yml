@@ -1,7 +1,8 @@
-# live-access-test 2026-09-13T23:20+03:30
+# hosted-access-test 2026-09-14
 name: Keshavarz20 Product Lifecycle Write Test
 
 on:
+  workflow_dispatch:
   push:
     branches: [main]
     paths:
@@ -12,7 +13,7 @@ permissions:
 
 jobs:
   lifecycle:
-    runs-on: [self-hosted, Windows, X64]
+    runs-on: ubuntu-latest
     timeout-minutes: 10
 
     env:
@@ -21,10 +22,8 @@ jobs:
       WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
 
     steps:
-      - uses: actions/checkout@v4
-
       - name: Create readback delete temporary WooCommerce product
-        shell: powershell -NoProfile -ExecutionPolicy Bypass -Command "& '{0}'"
+        shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
 
@@ -33,10 +32,11 @@ jobs:
           $pass = $env:WP_APP_PASSWORD
 
           if (
+            [string]::IsNullOrWhiteSpace($base) -or
             [string]::IsNullOrWhiteSpace($user) -or
             [string]::IsNullOrWhiteSpace($pass)
           ) {
-            throw 'Missing WordPress credentials.'
+            throw 'Missing WordPress/WooCommerce credentials.'
           }
 
           $auth = [Convert]::ToBase64String(
@@ -45,39 +45,40 @@ jobs:
 
           $headers = @{
             Authorization = "Basic $auth"
-            Accept        = 'application/json'
-            'Content-Type'= 'application/json; charset=utf-8'
-            'User-Agent'  = 'keshavarz20-write-access-test/1.0'
+            Accept = 'application/json'
+            'Content-Type' = 'application/json; charset=utf-8'
+            'User-Agent' = 'keshavarz20-github-hosted-write-test/1.0'
           }
 
           $products = "$base/wp-json/wc/v3/products"
-
           $stamp = (Get-Date).ToUniversalTime().ToString('yyyyMMdd-HHmmss')
-          $name  = "Keshavarz20 Write Access Test $stamp"
+          $name = "Keshavarz20 Hosted Write Test $stamp"
 
           $createdId = $null
           $deleted = $false
 
           $report = [ordered]@{
+            runner = 'github-hosted-ubuntu'
             started_utc = (Get-Date).ToUniversalTime().ToString('o')
             endpoint = $products
             create = $null
             readback = $null
             delete = $null
+            verify_404 = $false
             cleanup = $null
             complete_verified = $false
           }
 
           try {
-            Write-Host "=== CREATE DRAFT PRODUCT ===" -ForegroundColor Cyan
+            Write-Host '=== CREATE DRAFT PRODUCT ==='
 
             $payload = [ordered]@{
               name = $name
               type = 'simple'
               status = 'draft'
               catalog_visibility = 'hidden'
-              description = 'Temporary access verification product. Must be deleted automatically.'
-              short_description = 'Temporary Keshavarz20 write-access test.'
+              description = 'Temporary GitHub-hosted access verification product. Must be deleted automatically.'
+              short_description = 'Temporary Keshavarz20 hosted read/write test.'
             }
 
             $created = Invoke-RestMethod `
@@ -88,24 +89,20 @@ jobs:
               -TimeoutSec 120
 
             $createdId = [int]$created.id
-
-            if ($createdId -le 0) {
-              throw 'Create returned no valid product ID.'
-            }
+            if ($createdId -le 0) { throw 'Create returned no valid product ID.' }
 
             $report.create = [ordered]@{
               ok = $true
               id = $createdId
-              name = $created.name
-              status = $created.status
+              name = [string]$created.name
+              status = [string]$created.status
             }
 
-            Write-Host "CREATED ID: $createdId" -ForegroundColor Green
-
-            Write-Host "=== READBACK ===" -ForegroundColor Cyan
+            Write-Host "CREATED ID: $createdId"
+            Write-Host '=== READBACK ==='
 
             $read = Invoke-RestMethod `
-              -Uri "$products/$createdId" `
+              -Uri ("{0}/{1}" -f $products, $createdId) `
               -Method Get `
               -Headers $headers `
               -TimeoutSec 120
@@ -123,46 +120,37 @@ jobs:
               status = [string]$read.status
             }
 
-            if (-not $readOk) {
-              throw 'Product readback did not match created draft.'
-            }
+            if (-not $readOk) { throw 'Product readback did not match created draft.' }
 
-            Write-Host "READBACK VERIFIED" -ForegroundColor Green
+            Write-Host 'READBACK VERIFIED'
+            Write-Host '=== DELETE EXACT TEST PRODUCT ==='
 
-            Write-Host "=== DELETE EXACT TEST PRODUCT ===" -ForegroundColor Cyan
-
-            $del = Invoke-RestMethod `
+            $null = Invoke-RestMethod `
               -Uri ("{0}/{1}?force=true" -f $products, $createdId) `
               -Method Delete `
               -Headers $headers `
               -TimeoutSec 120
 
             $deleted = $true
-
             $report.delete = [ordered]@{
               ok = $true
               id = $createdId
               deleted = $true
             }
 
-            Write-Host "DELETE RETURNED SUCCESS" -ForegroundColor Green
-
-            Write-Host "=== VERIFY DELETION ===" -ForegroundColor Cyan
+            Write-Host 'DELETE RETURNED SUCCESS'
+            Write-Host '=== VERIFY DELETION ==='
 
             $gone = $false
-
             try {
               $null = Invoke-RestMethod `
-                -Uri "$products/$createdId" `
+                -Uri ("{0}/{1}" -f $products, $createdId) `
                 -Method Get `
                 -Headers $headers `
                 -TimeoutSec 60
             }
             catch {
-              if (
-                $_.Exception.Response -and
-                [int]$_.Exception.Response.StatusCode -eq 404
-              ) {
+              if ($_.Exception.Response -and [int]$_.Exception.Response.StatusCode -eq 404) {
                 $gone = $true
               }
               else {
@@ -170,14 +158,11 @@ jobs:
               }
             }
 
-            if (-not $gone) {
-              throw 'Deleted product is still readable.'
-            }
+            if (-not $gone) { throw 'Deleted product is still readable.' }
 
+            $report.verify_404 = $true
             $report.complete_verified = $true
-
-            Write-Host "PRODUCT LIFECYCLE VERIFIED: CREATE -> READBACK -> DELETE -> 404" `
-              -ForegroundColor Green
+            Write-Host 'PRODUCT LIFECYCLE VERIFIED: CREATE -> READBACK -> DELETE -> 404'
           }
           finally {
             if ($createdId -and -not $deleted) {
@@ -193,9 +178,6 @@ jobs:
                   success = $true
                   id = $createdId
                 }
-
-                Write-Host "FAILSAFE CLEANUP COMPLETED FOR ID $createdId" `
-                  -ForegroundColor Yellow
               }
               catch {
                 $report.cleanup = [ordered]@{
@@ -208,17 +190,8 @@ jobs:
             }
 
             $report.finished_utc = (Get-Date).ToUniversalTime().ToString('o')
-
-            $reportPath = Join-Path $env:RUNNER_TEMP 'k20-product-lifecycle-write-test.json'
-
-            $report |
-              ConvertTo-Json -Depth 20 |
-              Set-Content -LiteralPath $reportPath -Encoding UTF8
-
-            Write-Host "=== FINAL REPORT ==="
+            Write-Host '=== FINAL REPORT ==='
             $report | ConvertTo-Json -Depth 20
           }
 
-          if (-not $report.complete_verified) {
-            exit 1
-          }
+          if (-not $report.complete_verified) { exit 1 }
