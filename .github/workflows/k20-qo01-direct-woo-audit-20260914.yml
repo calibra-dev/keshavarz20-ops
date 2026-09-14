@@ -1,0 +1,66 @@
+name: K20 QO01 Direct Woo Audit 20260914
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/k20-qo01-direct-woo-audit-20260914.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 10
+    env:
+      WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+      WP_USERNAME: ${{ secrets.WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+    steps:
+      - name: Inspect QO-01 products and candidate categories
+        shell: powershell -NoProfile -ExecutionPolicy Bypass -File {0}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+          foreach ($name in @('WP_BASE_URL','WP_USERNAME','WP_APP_PASSWORD')) {
+            if ([string]::IsNullOrWhiteSpace([Environment]::GetEnvironmentVariable($name))) { throw "Missing $name" }
+          }
+          $base = $env:WP_BASE_URL.TrimEnd('/')
+          $pass = $env:WP_APP_PASSWORD -replace '\s',''
+          $auth = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes("$($env:WP_USERNAME):$pass"))
+          $headers = @{ Authorization="Basic $auth"; Accept='application/json'; 'User-Agent'='k20-qo01-direct-audit/1.0' }
+          function Get-Json([string]$Uri) { Invoke-RestMethod -Method Get -Uri $Uri -Headers $headers -TimeoutSec 120 }
+
+          $ids = @(140610,140595,135060,135058)
+          $products = @()
+          $categoryIds = New-Object System.Collections.Generic.HashSet[int]
+          foreach ($id in $ids) {
+            $p = Get-Json "$base/wp-json/wc/v3/products/$id"
+            foreach ($c in @($p.categories)) { if ($c.id) { [void]$categoryIds.Add([int]$c.id) } }
+            $yoast = @($p.meta_data | Where-Object { [string]$_.key -match '^_yoast_wpseo_(title|metadesc|focuskw)$' } | ForEach-Object { [ordered]@{ id=$_.id; key=$_.key; value=$_.value } })
+            $products += [ordered]@{
+              id=[int]$p.id; name=[string]$p.name; slug=[string]$p.slug; status=[string]$p.status; sku=[string]$p.sku;
+              permalink=[string]$p.permalink; price=[string]$p.price; stock_status=[string]$p.stock_status;
+              categories=@($p.categories | ForEach-Object { [ordered]@{ id=[int]$_.id; name=[string]$_.name; slug=[string]$_.slug } });
+              tags=@($p.tags | ForEach-Object { [ordered]@{ id=[int]$_.id; name=[string]$_.name; slug=[string]$_.slug } });
+              yoast=$yoast
+            }
+          }
+
+          $categories = @()
+          foreach ($cid in $categoryIds) {
+            try {
+              $c = Get-Json "$base/wp-json/wc/v3/products/categories/$cid"
+              $categories += [ordered]@{ id=[int]$c.id; name=[string]$c.name; slug=[string]$c.slug; parent=[int]$c.parent; count=[int]$c.count; description=[string]$c.description }
+            } catch {
+              $categories += [ordered]@{ id=[int]$cid; error=$_.Exception.Message }
+            }
+          }
+
+          $search = Get-Json "$base/wp-json/wc/v3/products/categories?per_page=100&search=%DA%A9%D9%85%D8%B1%D8%A8%D9%86%D8%AF"
+          $categorySearch = @($search | ForEach-Object { [ordered]@{ id=[int]$_.id; name=[string]$_.name; slug=[string]$_.slug; parent=[int]$_.parent; count=[int]$_.count } })
+
+          Write-Host '===K20_QO01_DIRECT_AUDIT_BEGIN==='
+          ([ordered]@{ products=$products; product_category_objects=$categories; category_search=$categorySearch }) | ConvertTo-Json -Depth 20
+          Write-Host '===K20_QO01_DIRECT_AUDIT_END==='
