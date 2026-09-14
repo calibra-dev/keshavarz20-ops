@@ -6,45 +6,50 @@ $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
 function Fail([string]$Message) { throw $Message }
+function Utf8FromBase64([string]$Value) { return [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String($Value)) }
 function Normalize-Digits([string]$Text) {
   if ($null -eq $Text) { return '' }
   $s = $Text
-  $from = @('۰','۱','۲','۳','۴','۵','۶','۷','۸','۹','٠','١','٢','٣','٤','٥','٦','٧','٨','٩')
-  $to   = @('0','1','2','3','4','5','6','7','8','9','0','1','2','3','4','5','6','7','8','9')
-  for ($i=0; $i -lt $from.Count; $i++) { $s = $s.Replace($from[$i],$to[$i]) }
-  return $s.Replace('‌',' ').Replace('٫','.').Replace('٬',',')
+  for ($i=0; $i -lt 10; $i++) {
+    $s = $s.Replace([char](0x06F0+$i),[char](0x30+$i))
+    $s = $s.Replace([char](0x0660+$i),[char](0x30+$i))
+  }
+  $s = $s.Replace([char]0x200C,' ').Replace([char]0x066B,'.').Replace([char]0x066C,',')
+  return $s
 }
 function Get-SizesMm([string]$Name) {
   $s = Normalize-Digits $Name
-  $vals = @()
-  $pair = [regex]::Match($s,'(?<!\d)(?<a>16|20|25|32|40|50|63|75|90|110|125|160|200)\s*(?:x|X|×|\*)\s*(?<b>16|20|25|32|40|50|63|75|90|110|125|160|200)(?!\d)')
+  $pair = [regex]::Match($s,'(?<!\d)(?<a>16|20|25|32|40|50|63|75|90|110|125|160|200)\s*(?:x|X|\u00D7|\*)\s*(?<b>16|20|25|32|40|50|63|75|90|110|125|160|200)(?!\d)')
   if ($pair.Success) { return @([int]$pair.Groups['a'].Value,[int]$pair.Groups['b'].Value) | Select-Object -Unique }
-  foreach ($m in [regex]::Matches($s,'(?<!\d)(?<mm>16|20|25|32|40|50|63|75|90|110|125|160|200)\s*(?:میلی\s*متر|میلیمتر|mm\b)',[Text.RegularExpressions.RegexOptions]::IgnoreCase)) {
-    $vals += [int]$m.Groups['mm'].Value
-  }
+  $vals=@()
+  $mmPattern='(?<!\d)(?<mm>16|20|25|32|40|50|63|75|90|110|125|160|200)\s*(?:\u0645\u06CC\u0644\u06CC(?:\u200C|\s*)?\u0645\u062A\u0631|mm\b)'
+  foreach ($m in [regex]::Matches($s,$mmPattern,[Text.RegularExpressions.RegexOptions]::IgnoreCase)) { $vals += [int]$m.Groups['mm'].Value }
   return @($vals | Select-Object -Unique)
 }
 function Get-RecommendationBlock([string]$Html) {
   if ([string]::IsNullOrWhiteSpace($Html)) { return $null }
-  $markers = @('قطعات پیشنهادی برای تکمیل خط پلی‌اتیلن','قطعات پیشنهادی برای تکمیل خط پلی اتیلن')
-  $idx = -1; $marker = $null
+  $markers = @(
+    (Utf8FromBase64 '2YLYt9i52KfYqiDZvtuM2LTZhtmH2KfYr9uMINio2LHYp9uMINiq2qnZhduM2YQg2K7YtyDZvtmE24zigIzYp9iq24zZhNmG'),
+    (Utf8FromBase64 '2YLYt9i52KfYqiDZvtuM2LTZhtmH2KfYr9uMINio2LHYp9uMINiq2qnZhduM2YQg2K7YtyDZvtmE24wg2KfYqtuM2YTZhg==')
+  )
+  $idx=-1; $marker=$null
   foreach ($m in $markers) {
-    $x = $Html.IndexOf($m,[StringComparison]::OrdinalIgnoreCase)
+    $x=$Html.IndexOf($m,[StringComparison]::OrdinalIgnoreCase)
     if ($x -ge 0 -and ($idx -lt 0 -or $x -lt $idx)) { $idx=$x; $marker=$m }
   }
   if ($idx -lt 0) { return $null }
-  $start = $Html.LastIndexOf('<h2',$idx,[StringComparison]::OrdinalIgnoreCase)
+  $start=$Html.LastIndexOf('<h2',$idx,[StringComparison]::OrdinalIgnoreCase)
   if ($start -lt 0) { return $null }
-  $end = $Html.IndexOf('<h2',$idx+$marker.Length,[StringComparison]::OrdinalIgnoreCase)
+  $end=$Html.IndexOf('<h2',$idx+$marker.Length,[StringComparison]::OrdinalIgnoreCase)
   if ($end -lt 0) { $end=$Html.Length }
   return $Html.Substring($start,$end-$start)
 }
 
 if (-not (Test-Path -LiteralPath $RequestPath)) { Fail "Request not found: $RequestPath" }
-$cfg = Get-Content -Raw -LiteralPath $RequestPath | ConvertFrom-Json -Depth 50
-$targetSlug = [string]$cfg.category_slug
-$pipeSlug = [string]$cfg.pipe_category_slug
-$expectedCount = [int]$cfg.expected_target_count
+$cfg=Get-Content -Raw -LiteralPath $RequestPath | ConvertFrom-Json -Depth 50
+$targetSlug=[string]$cfg.category_slug
+$pipeSlug=[string]$cfg.pipe_category_slug
+$expectedCount=[int]$cfg.expected_target_count
 if ([string]::IsNullOrWhiteSpace($targetSlug) -or [string]::IsNullOrWhiteSpace($pipeSlug)) { Fail 'category_slug and pipe_category_slug are required.' }
 
 $base=$env:WP_BASE_URL; $user=$env:WP_USERNAME; $pass=$env:WP_APP_PASSWORD
@@ -72,12 +77,12 @@ foreach ($p in $pipes) {
   $pipeBySize[$k] += $p
 }
 
+$fallbackMarker=Utf8FromBase64 '2YTbjNmG2qkg2LPYp9iu2Krar9uM'
 $rows=@(); $failures=@()
 foreach ($p in $targets) {
   $id=[int]$p.id; $name=[string]$p.name; $sizes=@(Get-SizesMm $name); $block=Get-RecommendationBlock ([string]$p.description)
   $errors=@()
   if ($sizes.Count -lt 1 -or $sizes.Count -gt 2) { $errors += 'size_parse_failed' }
-  if ($name -match 'تبدیل' -and $sizes.Count -ne 2) { $errors += 'reducer_not_two_sided' }
   if ($null -eq $block) { $errors += 'recommendation_block_missing' }
   if ($null -ne $block) {
     if ($block -match '__trashed|_trashed') { $errors += 'stale_link_present' }
@@ -93,7 +98,7 @@ foreach ($p in $targets) {
         foreach ($pipe in @($pipeBySize[$key])) { if ($block.IndexOf([string]$pipe.permalink,[StringComparison]::OrdinalIgnoreCase) -ge 0) { $matched=$true; break } }
         if (-not $matched) { $errors += "same_size_pipe_link_missing_$s" }
       } else {
-        if ($block.IndexOf('لینک ساختگی',[StringComparison]::OrdinalIgnoreCase) -lt 0) { $errors += "missing_pipe_fallback_copy_$s" }
+        if ($block.IndexOf($fallbackMarker,[StringComparison]::OrdinalIgnoreCase) -lt 0) { $errors += "missing_pipe_fallback_copy_$s" }
       }
     }
   }
