@@ -1,0 +1,36 @@
+name: Keshavarz20 P0 Cache TTFB Diagnosis
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'k20-p0-cache-ttfb-requests/*.json'
+      - 'tools/k20_p0_cache_ttfb_diagnosis.ps1'
+      - '.github/workflows/k20-p0-cache-ttfb-diagnosis.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: k20-p0-cache-ttfb-diagnosis
+  cancel-in-progress: false
+
+jobs:
+  diagnose:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run proxy-isolated cache and TTFB diagnosis
+        shell: powershell
+        run: |
+          & powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tools\k20_p0_cache_ttfb_diagnosis.ps1
+          if ($LASTEXITCODE -ne 0) { throw "P0 cache/TTFB diagnosis failed with exit code $LASTEXITCODE" }
+      - name: Upload P0 diagnostic evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: keshavarz20-p0-cache-ttfb-diagnosis
+          path: ${{ runner.temp }}/k20-p0-cache-ttfb/
+          if-no-files-found: warn
+          retention-days: 30
