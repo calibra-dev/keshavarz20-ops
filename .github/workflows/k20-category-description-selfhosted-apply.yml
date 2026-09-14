@@ -24,15 +24,17 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
 
       - name: Resolve request and apply guarded category description
         shell: powershell
         run: |
           $ErrorActionPreference='Stop'
-          $event=Get-Content -Raw -LiteralPath $env:GITHUB_EVENT_PATH|ConvertFrom-Json
-          $paths=@($event.commits|ForEach-Object{@($_.added)+@($_.modified)}|Where-Object{$_ -and $_.StartsWith('k20-category-description-requests/') -and $_.EndsWith('.json')}|Sort-Object -Unique)
-          if($paths.Count -eq 0){throw 'No category-description request found in push payload.'}
+          $paths=@(git show --pretty='' --name-only $env:GITHUB_SHA -- 'k20-category-description-requests/*.json' | Where-Object { $_ -and $_.StartsWith('k20-category-description-requests/') -and $_.EndsWith('.json') } | Sort-Object -Unique)
+          if($paths.Count -eq 0){throw "No category-description request found in commit $env:GITHUB_SHA."}
           $requestPath=$paths[-1]
+          Write-Host "Category request: $requestPath"
           & powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tools\k20_category_description_safe_apply.ps1 -RequestPath $requestPath
           if($LASTEXITCODE -ne 0){throw "Category description apply failed with exit code $LASTEXITCODE"}
 
