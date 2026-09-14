@@ -23,7 +23,7 @@ jobs:
       WP_USERNAME: ${{ secrets.WP_USERNAME }}
       WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
     steps:
-      - name: Guarded read-only ranked catalog scan
+      - name: Guarded encoding-safe ranked catalog scan
         shell: powershell
         run: |
           $ErrorActionPreference = 'Stop'
@@ -50,20 +50,23 @@ jobs:
             throw $last
           }
 
-          function Normalize([string]$s) {
-            if ($null -eq $s) { return '' }
-            return ($s -replace 'ي','ی' -replace 'ك','ک' -replace '\u200c',' ' -replace '[\s\-_]+',' ').Trim().ToLowerInvariant()
-          }
+          # ASCII-only regex strings. .NET Regex decodes \uXXXX itself, avoiding Windows PowerShell source-encoding issues.
+          $rxAsayesh = '\u0622\u0633\u0627\u06CC\u0634'
+          $rxAzarbaijan = '\u0622\u0630\u0631\u0628\u0627\u06CC\u062C\u0627\u0646'
+          $rxMist = '\u0645\u0647[\s\u200C-]*\u067E\u0627\u0634'
+          $rxRain = '\u0628\u0627\u0631\u0627\u0646\u06CC'
+          $rxInch = '(?:2|\u06F2)\s*\u0627\u06CC\u0646\u0686|\u062F\u0648\s*\u0627\u06CC\u0646\u0686'
+          $rx100 = '(?:100|\u06F1\u06F0\u06F0)'
 
           function Score-Text([string]$text) {
-            $n = Normalize $text
+            if ($null -eq $text) { return 0 }
             $score = 0
-            if ($n -match 'آسایش') { $score += 8 }
-            if ($n -match 'آذربایجان') { $score += 5 }
-            if ($n -match 'مه ?پاش') { $score += 7 }
-            if ($n -match 'بارانی') { $score += 3 }
-            if ($n -match '2 ?اینچ|۲ ?اینچ|دو ?اینچ') { $score += 5 }
-            if ($n -match '100|۱۰۰') { $score += 2 }
+            if ($text -match $rxAsayesh) { $score += 8 }
+            if ($text -match $rxAzarbaijan) { $score += 5 }
+            if ($text -match $rxMist) { $score += 7 }
+            if ($text -match $rxRain) { $score += 3 }
+            if ($text -match $rxInch) { $score += 5 }
+            if ($text -match $rx100) { $score += 2 }
             return $score
           }
 
@@ -78,7 +81,6 @@ jobs:
             $r = Wp-Execute @{ mode='list'; resource='product'; query=@{ status='any'; per_page=50; page=$page }; changes=@{}; confirm=$false }
             if (-not $r.ok) { throw "Guarded list failed on page $page" }
             foreach ($x in @($r.items)) { $all.Add($x) }
-            Write-Host "LIST_PAGE_OK=$page ITEMS=$(@($r.items).Count)"
           }
 
           $rankedList = @()
@@ -90,12 +92,12 @@ jobs:
             }
             $score = Score-Text $label
             if ($score -gt 0) {
-              $rankedList += [pscustomobject]@{ id=[int]$item.id; score=$score; label=$label.Trim(); item=$item }
+              $rankedList += [pscustomobject]@{ id=[int]$item.id; score=$score; label=$label.Trim() }
             }
           }
           $rankedList = @($rankedList | Sort-Object @{Expression='score';Descending=$true}, @{Expression='id';Descending=$false})
-          $inspectTargets = @($rankedList | Select-Object -First 25)
-          if ($inspectTargets.Count -eq 0) { throw 'No catalog candidates matched target terms.' }
+          $inspectTargets = @($rankedList | Select-Object -First 20)
+          if ($inspectTargets.Count -eq 0) { throw 'No catalog candidates matched encoding-safe target patterns.' }
 
           $inspected = @()
           foreach ($target in $inspectTargets) {
@@ -126,7 +128,7 @@ jobs:
             total_products=$first.total
             total_pages=$totalPages
             list_items_scanned=$all.Count
-            ranked_list_matches=@($rankedList | Select-Object -First 50 | ForEach-Object { [ordered]@{id=$_.id;score=$_.score;label=$_.label} })
+            ranked_list_matches=@($rankedList | Select-Object -First 50)
             candidates=$ranked
           } | ConvertTo-Json -Depth 100 | Set-Content -Encoding UTF8 (Join-Path $outDir 'report.json')
 
