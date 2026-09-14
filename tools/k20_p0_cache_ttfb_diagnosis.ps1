@@ -37,7 +37,7 @@ New-Item -ItemType Directory -Path $outDir | Out-Null
 
 $desktopUA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/152.0.0.0 Safari/537.36'
 $mobileUA = 'Mozilla/5.0 (Linux; Android 15; Pixel 9) AppleWebKit/537.36 Chrome/152.0.0.0 Mobile Safari/537.36'
-$timingFmt = '{"http_code":%{http_code},"http_version":"%{http_version}","remote_ip":"%{remote_ip}","dns":%{time_namelookup},"connect":%{time_connect},"tls":%{time_appconnect},"ttfb":%{time_starttransfer},"total":%{time_total},"bytes":%{size_download},"redirects":%{num_redirects}}'
+$timingFmt = '%{http_code}|%{http_version}|%{remote_ip}|%{time_namelookup}|%{time_connect}|%{time_appconnect}|%{time_starttransfer}|%{time_total}|%{size_download}|%{num_redirects}'
 
 $all = @()
 foreach ($target in $request.targets) {
@@ -60,20 +60,21 @@ foreach ($target in $request.targets) {
       $hfile = Join-Path $outDir ($safe + '.headers.txt')
       $args = @($baseArgs) + @('-A',$v.ua,'-D',$hfile,'-o','NUL','-w',$timingFmt) + @($v.extra) + @($v.url)
       try {
-        $rawTiming = & $curl @args
+        $rawTiming = (& $curl @args | Out-String).Trim()
         if ($LASTEXITCODE -ne 0) { throw "curl exit $LASTEXITCODE" }
-        $t = $rawTiming | ConvertFrom-Json
+        $parts = @($rawTiming -split '\|', 10)
+        if ($parts.Count -ne 10) { throw "Unexpected curl timing output: $rawTiming" }
         $rawHeaders = Get-Content -LiteralPath $hfile -Raw -Encoding UTF8
         $headers = Parse-FinalHeaders $rawHeaders
         $row = [ordered]@{
           target=$target.name; kind=$target.kind; route=$route; variant=$v.name; seq=$v.seq
-          status=[int]$t.http_code; http_version=$t.http_version; remote_ip=$t.remote_ip
-          dns_ms=[math]::Round(([double]$t.dns*1000),1)
-          connect_ms=[math]::Round(([double]$t.connect*1000),1)
-          tls_ms=[math]::Round(([double]$t.tls*1000),1)
-          ttfb_ms=[math]::Round(([double]$t.ttfb*1000),1)
-          total_ms=[math]::Round(([double]$t.total*1000),1)
-          bytes=[int64]$t.bytes; redirects=[int]$t.redirects; headers=$headers
+          status=[int]$parts[0]; http_version=$parts[1]; remote_ip=$parts[2]
+          dns_ms=[math]::Round(([double]$parts[3]*1000),1)
+          connect_ms=[math]::Round(([double]$parts[4]*1000),1)
+          tls_ms=[math]::Round(([double]$parts[5]*1000),1)
+          ttfb_ms=[math]::Round(([double]$parts[6]*1000),1)
+          total_ms=[math]::Round(([double]$parts[7]*1000),1)
+          bytes=[int64]([double]$parts[8]); redirects=[int]$parts[9]; headers=$headers
         }
       } catch {
         $row = [ordered]@{target=$target.name;kind=$target.kind;route=$route;variant=$v.name;seq=$v.seq;error=$_.Exception.Message}
@@ -82,7 +83,7 @@ foreach ($target in $request.targets) {
       if ($row.error) {
         Write-Host ("P0PROBE {0} {1} {2}#{3} ERROR={4}" -f $target.name,$route,$v.name,$v.seq,$row.error)
       } else {
-        Write-Host ("P0PROBE {0} {1} {2}#{3} status={4} http={5} ip={6} ttfb={7}ms total={8}ms cache={9} cachectl={10} setcookie={11}" -f $target.name,$route,$v.name,$v.seq,$row.status,$row.http_version,$row.remote_ip,$row.ttfb_ms,$row.total_ms,$row.headers['x-litespeed-cache'],$row.headers['cache-control'],[bool]$row.headers['set-cookie'])
+        Write-Host ("P0PROBE {0} {1} {2}#{3} status={4} http={5} ip={6} dns={7}ms tls={8}ms ttfb={9}ms total={10}ms cache={11} cachectl={12} setcookie={13}" -f $target.name,$route,$v.name,$v.seq,$row.status,$row.http_version,$row.remote_ip,$row.dns_ms,$row.tls_ms,$row.ttfb_ms,$row.total_ms,$row.headers['x-litespeed-cache'],$row.headers['cache-control'],[bool]$row.headers['set-cookie'])
       }
     }
   }
