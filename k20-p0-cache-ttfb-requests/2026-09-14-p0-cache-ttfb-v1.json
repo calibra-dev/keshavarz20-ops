@@ -1,0 +1,25 @@
+{
+  "stage": "P0_CACHE_TTFB_ROOT_CAUSE_DIAGNOSIS",
+  "targets": [
+    {
+      "name": "home",
+      "kind": "html",
+      "url": "https://keshavarz20.com/"
+    },
+    {
+      "name": "product-k60-xgreen",
+      "kind": "html",
+      "url": "https://keshavarz20.com/product/%DA%A9%D8%A7-%DB%B6%DB%B0-%D8%A7%DB%8C%DA%A9%D8%B3-%DA%AF%D8%B1%DB%8C%D9%86/"
+    },
+    {
+      "name": "category-xgreen",
+      "kind": "html",
+      "url": "https://keshavarz20.com/product-category/%D9%86%D9%87%D8%A7%D8%AF%D9%87-%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/%D9%83%D9%88%D8%AF%D9%87%D8%A7%DB%8C-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C/%D8%A7%DB%8C%DA%A9%D8%B3-%DA%AF%D8%B1%DB%8C%D9%86-xgreen/"
+    },
+    {
+      "name": "static-logo",
+      "kind": "static",
+      "url": "https://keshavarz20.com/wp-content/uploads/2024/05/logo-deks2-keshavarz20.png"
+    }
+  ]
+}
