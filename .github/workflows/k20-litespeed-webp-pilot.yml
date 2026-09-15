@@ -1,0 +1,50 @@
+name: Keshavarz20 LiteSpeed WebP Pilot
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'k20-image-ops-requests/*-pilot100.json'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: k20-litespeed-webp-pilot
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 30
+    env:
+      WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+      WP_USERNAME: ${{ secrets.WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Resolve request file
+        id: request
+        shell: powershell
+        run: |
+          $paths = git diff-tree --no-commit-id --name-only -r HEAD
+          $requestPath = $paths | Where-Object { $_ -like 'k20-image-ops-requests/*-pilot100.json' } | Select-Object -First 1
+          if (-not $requestPath) { throw 'No pilot request JSON found in triggering commit.' }
+          "request_path=$requestPath" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
+
+      - name: Validate 100-image WebP pilot
+        shell: powershell
+        run: |
+          $out = Join-Path $env:RUNNER_TEMP 'k20-webp-pilot\report.json'
+          & powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tools\k20_litespeed_webp_pilot.ps1 -RequestPath '${{ steps.request.outputs.request_path }}' -OutputPath $out
+          if ($LASTEXITCODE -ne 0) { throw "Pilot validator failed with exit code $LASTEXITCODE" }
+
+      - name: Upload pilot evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: k20-litespeed-webp-pilot
+          path: ${{ runner.temp }}/k20-webp-pilot/report.json
+          if-no-files-found: error
+          retention-days: 14
