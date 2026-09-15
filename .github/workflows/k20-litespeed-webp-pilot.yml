@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   validate:
-    runs-on: [self-hosted, Windows, X64]
+    runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
       WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
@@ -26,7 +26,7 @@ jobs:
 
       - name: Resolve request file
         id: request
-        shell: powershell
+        shell: pwsh
         run: |
           $paths = git diff-tree --no-commit-id --name-only -r HEAD
           $requestPath = $paths | Where-Object { $_ -like 'k20-image-ops-requests/*-pilot100.json' } | Select-Object -First 1
@@ -34,10 +34,10 @@ jobs:
           "request_path=$requestPath" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
 
       - name: Validate 100-image WebP pilot
-        shell: powershell
+        shell: pwsh
         run: |
-          $out = Join-Path $env:RUNNER_TEMP 'k20-webp-pilot\report.json'
-          & powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tools\k20_litespeed_webp_pilot.ps1 -RequestPath '${{ steps.request.outputs.request_path }}' -OutputPath $out
+          $out = Join-Path $env:RUNNER_TEMP 'k20-webp-pilot/report.json'
+          & pwsh -NoProfile -File ./tools/k20_litespeed_webp_pilot.ps1 -RequestPath '${{ steps.request.outputs.request_path }}' -OutputPath $out
           if ($LASTEXITCODE -ne 0) { throw "Pilot validator failed with exit code $LASTEXITCODE" }
 
       - name: Upload pilot evidence
