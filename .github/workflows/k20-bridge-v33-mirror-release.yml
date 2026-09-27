@@ -16,54 +16,90 @@ concurrency:
 
 jobs:
   mirror-release:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
+    runs-on: [self-hosted, Windows, X64]
+    timeout-minutes: 15
     steps:
-      - name: Wait for canonical public release
-        shell: bash
+      - name: Download canonical v3.3.0 assets
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $dist = Join-Path $env:RUNNER_TEMP 'k20-bridge-v330'
+          if (Test-Path $dist) { Remove-Item -Recurse -Force $dist }
+          New-Item -ItemType Directory -Path $dist | Out-Null
+
+          $base = 'https://github.com/calibra-dev/keshavarz20-actions/releases/download/v3.3.0'
+          Invoke-WebRequest -UseBasicParsing -Uri "$base/k20-bridge-v3.3.0.zip" -OutFile (Join-Path $dist 'k20-bridge-v3.3.0.zip')
+          Invoke-WebRequest -UseBasicParsing -Uri "$base/k20-bridge-v3.3.0.sha256" -OutFile (Join-Path $dist 'k20-bridge-v3.3.0.sha256')
+
+          "K20_RELEASE_DIST=$dist" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+
+      - name: Verify SHA256
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $zip = Join-Path $env:K20_RELEASE_DIST 'k20-bridge-v3.3.0.zip'
+          $shaFile = Join-Path $env:K20_RELEASE_DIST 'k20-bridge-v3.3.0.sha256'
+          $expected = ((Get-Content -Raw $shaFile).Trim() -split '\s+')[0].ToLowerInvariant()
+          $actual = (Get-FileHash -Algorithm SHA256 -Path $zip).Hash.ToLowerInvariant()
+          if ($expected -ne $actual) {
+            throw "SHA256 mismatch. expected=$expected actual=$actual"
+          }
+          Write-Host "SHA256 verified: $actual"
+
+      - name: Create or refresh private v3.3.0 release
+        shell: powershell
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPOSITORY: ${{ github.repository }}
         run: |
-          set -euo pipefail
-          mkdir -p dist
-          for i in $(seq 1 30); do
-            if gh release view v3.3.0 --repo calibra-dev/keshavarz20-actions >/dev/null 2>&1; then
-              break
-            fi
-            if [ "$i" -eq 30 ]; then
-              echo "Canonical v3.3.0 release was not available in time."
-              exit 1
-            fi
-            sleep 10
-          done
-          gh release download v3.3.0 \
-            --repo calibra-dev/keshavarz20-actions \
-            --pattern 'k20-bridge-v3.3.0.zip' \
-            --pattern 'k20-bridge-v3.3.0.sha256' \
-            --dir dist
+          $ErrorActionPreference = 'Stop'
+          $headers = @{
+            Authorization = "Bearer $env:GH_TOKEN"
+            Accept = 'application/vnd.github+json'
+            'X-GitHub-Api-Version' = '2022-11-28'
+            'User-Agent' = 'k20-bridge-v33-mirror'
+          }
 
-      - name: Verify checksum
-        shell: bash
-        run: |
-          set -euo pipefail
-          cd dist
-          sha256sum -c k20-bridge-v3.3.0.sha256
+          $api = "https://api.github.com/repos/$env:GH_REPOSITORY"
+          $release = $null
+          try {
+            $release = Invoke-RestMethod -Method Get -Uri "$api/releases/tags/v3.3.0" -Headers $headers
+          } catch {
+            if ($_.Exception.Response.StatusCode.value__ -ne 404) { throw }
+          }
 
-      - name: Publish or refresh private ops release
-        shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          if gh release view v3.3.0 >/dev/null 2>&1; then
-            gh release upload v3.3.0 \
-              dist/k20-bridge-v3.3.0.zip \
-              dist/k20-bridge-v3.3.0.sha256 \
-              --clobber
-          else
-            gh release create v3.3.0 \
-              dist/k20-bridge-v3.3.0.zip \
-              dist/k20-bridge-v3.3.0.sha256 \
-              --title 'Keshavarz20 Bridge v3.3.0' \
-              --notes 'Private operations mirror of the canonical Keshavarz20 Bridge v3.3.0 release from calibra-dev/keshavarz20-actions. Checksum verified before publication.'
-          fi
+          if (-not $release) {
+            $body = @{
+              tag_name = 'v3.3.0'
+              target_commitish = 'main'
+              name = 'Keshavarz20 Bridge v3.3.0'
+              body = 'Private operations mirror of the canonical Keshavarz20 Bridge v3.3.0 release from calibra-dev/keshavarz20-actions. SHA256 verified before publication.'
+              draft = $false
+              prerelease = $false
+            } | ConvertTo-Json
+            $release = Invoke-RestMethod -Method Post -Uri "$api/releases" -Headers $headers -ContentType 'application/json' -Body $body
+          }
+
+          $assets = @(
+            @{ Name='k20-bridge-v3.3.0.zip'; Type='application/zip' },
+            @{ Name='k20-bridge-v3.3.0.sha256'; Type='application/octet-stream' }
+          )
+
+          $existing = Invoke-RestMethod -Method Get -Uri "$api/releases/$($release.id)/assets?per_page=100" -Headers $headers
+
+          foreach ($asset in $assets) {
+            $old = @($existing) | Where-Object { $_.name -eq $asset.Name }
+            foreach ($item in $old) {
+              Invoke-RestMethod -Method Delete -Uri "$api/releases/assets/$($item.id)" -Headers $headers | Out-Null
+            }
+
+            $path = Join-Path $env:K20_RELEASE_DIST $asset.Name
+            $upload = "https://uploads.github.com/repos/$env:GH_REPOSITORY/releases/$($release.id)/assets?name=$([Uri]::EscapeDataString($asset.Name))"
+            Invoke-RestMethod -Method Post -Uri $upload -Headers $headers -ContentType $asset.Type -InFile $path | Out-Null
+          }
+
+          $final = Invoke-RestMethod -Method Get -Uri "$api/releases/tags/v3.3.0" -Headers $headers
+          if (-not $final -or $final.name -ne 'Keshavarz20 Bridge v3.3.0') {
+            throw 'Release readback failed.'
+          }
+          Write-Host "K20_BRIDGE_V33_MIRROR_RELEASE_OK id=$($final.id) url=$($final.html_url)"
