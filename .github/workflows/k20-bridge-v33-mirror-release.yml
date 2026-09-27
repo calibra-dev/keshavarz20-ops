@@ -1,0 +1,69 @@
+name: Keshavarz20 Bridge v3.3.0 Mirror Release
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/k20-bridge-v33-mirror-release.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: k20-bridge-v33-mirror-release
+  cancel-in-progress: false
+
+jobs:
+  mirror-release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Wait for canonical public release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          for i in $(seq 1 30); do
+            if gh release view v3.3.0 --repo calibra-dev/keshavarz20-actions >/dev/null 2>&1; then
+              break
+            fi
+            if [ "$i" -eq 30 ]; then
+              echo "Canonical v3.3.0 release was not available in time."
+              exit 1
+            fi
+            sleep 10
+          done
+          gh release download v3.3.0 \
+            --repo calibra-dev/keshavarz20-actions \
+            --pattern 'k20-bridge-v3.3.0.zip' \
+            --pattern 'k20-bridge-v3.3.0.sha256' \
+            --dir dist
+
+      - name: Verify checksum
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd dist
+          sha256sum -c k20-bridge-v3.3.0.sha256
+
+      - name: Publish or refresh private ops release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if gh release view v3.3.0 >/dev/null 2>&1; then
+            gh release upload v3.3.0 \
+              dist/k20-bridge-v3.3.0.zip \
+              dist/k20-bridge-v3.3.0.sha256 \
+              --clobber
+          else
+            gh release create v3.3.0 \
+              dist/k20-bridge-v3.3.0.zip \
+              dist/k20-bridge-v3.3.0.sha256 \
+              --title 'Keshavarz20 Bridge v3.3.0' \
+              --notes 'Private operations mirror of the canonical Keshavarz20 Bridge v3.3.0 release from calibra-dev/keshavarz20-actions. Checksum verified before publication.'
+          fi
