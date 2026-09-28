@@ -1,0 +1,21 @@
+{
+  "purpose": "Post-repair cache and TTFB diagnosis for drip-tape calculator. Read-only HTTP probes only.",
+  "write_allowed": false,
+  "targets": [
+    {
+      "name": "calculator-main",
+      "kind": "html",
+      "url": "https://keshavarz20.com/drip-tape-length-fittings-calculator/"
+    },
+    {
+      "name": "home-control",
+      "kind": "html",
+      "url": "https://keshavarz20.com/"
+    },
+    {
+      "name": "static-lcp-image",
+      "kind": "static",
+      "url": "https://keshavarz20.com/wp-content/uploads/2026/09/k20-calculator-featured-optimized-1200.webp"
+    }
+  ]
+}
