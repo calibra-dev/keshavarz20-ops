@@ -1,0 +1,205 @@
+name: K20 Calculator Finalize Safe Repair
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/k20-calculator-finalize-safe.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  finalize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      WP_BASE_URL: ${{ secrets.WP_BASE_URL }}
+      WP_USERNAME: ${{ secrets.WP_USERNAME }}
+      WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+      TARGET_URL: https://keshavarz20.com/drip-tape-length-fittings-calculator/
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Converge snippets to last-known-safe calculator runtime
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import os, json, base64, re, urllib.request, urllib.error, time
+
+          base=os.environ["WP_BASE_URL"].rstrip("/")
+          user=os.environ["WP_USERNAME"]
+          pwd=os.environ["WP_APP_PASSWORD"]
+          target=os.environ["TARGET_URL"]
+          auth="Basic "+base64.b64encode(f"{user}:{pwd}".encode()).decode()
+
+          def req(method, path, body=None):
+              url=base+path
+              data=None if body is None else json.dumps(body, ensure_ascii=False).encode("utf-8")
+              r=urllib.request.Request(url, data=data, method=method)
+              r.add_header("Authorization",auth)
+              r.add_header("Accept","application/json")
+              if data is not None:
+                  r.add_header("Content-Type","application/json; charset=utf-8")
+              with urllib.request.urlopen(r, timeout=90) as resp:
+                  raw=resp.read().decode("utf-8","replace")
+                  return json.loads(raw) if raw.strip() else {}
+
+          def get_snip(i):
+              return req("GET",f"/wp-json/code-snippets/v1/snippets/{i}")
+
+          originals={i:get_snip(i) for i in (22,39,45)}
+          s22=originals[22]
+          s39=originals[39]
+          s45=originals[45]
+
+          # Extract the exact calculator runtime from snippet 45, which is the verified copy
+          m=re.search(r"\$js\s*=\s*<<<'JS'\n(.*?)\nJS;",s45["code"],re.S)
+          if not m:
+              raise RuntimeError("Could not extract calculator runtime from snippet 45")
+          js=m.group(1)
+
+          # Desired safe state: calculator runtime lives in snippet 22 and deliberately keeps jQuery.
+          block = (
+              "\n    if ( 143698 === k20_irrigation_tool_page_id() ) {\n"
+              "        wp_enqueue_script( 'jquery' );\n"
+              "        $js = <<<'JS'\n"+js+"\nJS;\n"
+              "        wp_add_inline_script( 'jquery', $js, 'after' );\n"
+              "    }\n"
+          )
+
+          code22=s22["code"]
+          # Remove any existing calculator block first to make this idempotent.
+          code22=re.sub(
+              r"\n\s*if \( 143698 === k20_irrigation_tool_page_id\(\) \) \{\n\s*wp_enqueue_script\( 'jquery' \);\n\s*\$js = <<<'JS'\n.*?\nJS;\n\s*wp_add_inline_script\( 'jquery', \$js, 'after' \);\n\s*\}\n",
+              "\n", code22, flags=re.S
+          )
+          marker="\n}, 20 );"
+          p=code22.rfind(marker)
+          if p < 0:
+              raise RuntimeError("Snippet 22 enqueue hook marker not found")
+          code22=code22[:p]+block+code22[p:]
+
+          # Desired safe state: trim only WooCommerce front-end runtimes.
+          code39=s39["code"]
+          code39=re.sub(r"\n\s*'jquery(?:-core|-migrate)?',","",code39)
+          desc39=("Page-specific runtime trim for post 143698. Removes only unused WooCommerce "
+                  "runtimes; preserves jQuery for calculator/theme behavior, plus header/search/"
+                  "login/cart links and SEO.")
+
+          def put_snip(s, code, desc=None):
+              payload={
+                  "name":s.get("name",""),
+                  "desc": s.get("desc","") if desc is None else desc,
+                  "code":code,
+                  "tags":s.get("tags",[]),
+                  "scope":s.get("scope","global"),
+                  "active":False,
+                  "priority":s.get("priority",10),
+              }
+              return req("PUT",f"/wp-json/code-snippets/v1/snippets/{s['id']}",payload)
+
+          def activate(i):
+              return req("POST",f"/wp-json/code-snippets/v1/snippets/{i}/activate",{})
+          def deactivate(i):
+              return req("POST",f"/wp-json/code-snippets/v1/snippets/{i}/deactivate",{})
+
+          try:
+              put_snip(s22,code22)
+              activate(22)
+              put_snip(s39,code39,desc39)
+              activate(39)
+              deactivate(45)
+
+              # Read back snippets before frontend validation.
+              rb22=get_snip(22); rb39=get_snip(39); rb45=get_snip(45)
+              assert rb22.get("active") is True and not rb22.get("code_error")
+              assert rb39.get("active") is True and not rb39.get("code_error")
+              assert rb45.get("active") is False
+              assert "wp_enqueue_script( 'jquery' );" in rb22["code"]
+              assert "'jquery'," not in rb39["code"]
+              assert "'jquery-core'," not in rb39["code"]
+              assert "'jquery-migrate'," not in rb39["code"]
+
+              # Cache-busted frontend validation.
+              url=target+("?k20perfverify="+str(int(time.time())))
+              fr=urllib.request.Request(url,headers={"User-Agent":"K20-Finalize/1.0","Cache-Control":"no-cache"})
+              with urllib.request.urlopen(fr,timeout=90) as resp:
+                  html=resp.read().decode("utf-8","replace")
+                  status=resp.status
+
+              checks={
+                  "http_200": status==200,
+                  "calculator_button": 'id="tc-calculate"' in html or "id='tc-calculate'" in html,
+                  "calculator_runtime_once": html.count("tcTapeResultText") >= 1,
+                  "jquery_core": "jquery-core-js" in html,
+                  "standalone_runtime_absent": 'id="k20-irrigation-calculator-runtime-js"' not in html,
+                  "title_ok": "ماشین حساب نوار تیپ | محاسبه متراژ، رول و اتصالات" in html,
+                  "canonical_ok": 'rel="canonical"' in html and "drip-tape-length-fittings-calculator/" in html,
+                  "lcp_priority": "k20-calculator-lcp" in html and 'fetchpriority="high"' in html,
+                  "preloader_bypass": "k20-calculator-preloader-bypass" in html,
+                  "viewport_zoom_ok": "user-scalable=yes" in html,
+              }
+              print(json.dumps(checks,ensure_ascii=False,indent=2))
+              if not all(checks.values()):
+                  raise RuntimeError("Frontend validation failed: "+json.dumps(checks,ensure_ascii=False))
+
+          except Exception:
+              # Roll back exact pre-run snippet state.
+              for i,s in originals.items():
+                  put_snip(s,s["code"],s.get("desc",""))
+                  if s.get("active"):
+                      activate(i)
+                  else:
+                      deactivate(i)
+              raise
+          PY
+
+      - name: Run fresh mobile Lighthouse
+        shell: bash
+        run: |
+          set -euo pipefail
+          google-chrome --version || true
+          npx --yes lighthouse "$TARGET_URL" \
+            --only-categories=performance,accessibility,best-practices,seo \
+            --form-factor=mobile \
+            --screenEmulation.mobile=true \
+            --throttling-method=simulate \
+            --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" \
+            --output=json \
+            --output-path="$RUNNER_TEMP/k20-calculator-lighthouse.json" \
+            --quiet
+          node - <<'NODE'
+          const fs=require('fs');
+          const p=process.env.RUNNER_TEMP+'/k20-calculator-lighthouse.json';
+          const j=JSON.parse(fs.readFileSync(p,'utf8'));
+          const c=j.categories,a=j.audits;
+          const out={
+            performance:Math.round(c.performance.score*100),
+            accessibility:Math.round(c.accessibility.score*100),
+            best_practices:Math.round(c['best-practices'].score*100),
+            seo:Math.round(c.seo.score*100),
+            FCP:a['first-contentful-paint'].displayValue,
+            LCP:a['largest-contentful-paint'].displayValue,
+            CLS:a['cumulative-layout-shift'].displayValue,
+            TBT:a['total-blocking-time'].displayValue,
+            speed_index:a['speed-index'].displayValue,
+            unused_js:a['unused-javascript']?.displayValue || null,
+            unused_css:a['unused-css-rules']?.displayValue || null
+          };
+          console.log(JSON.stringify(out,null,2));
+          fs.writeFileSync(process.env.RUNNER_TEMP+'/k20-calculator-summary.json',JSON.stringify(out,null,2));
+          NODE
+
+      - name: Upload final evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: k20-calculator-final-performance-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/k20-calculator-lighthouse.json
+            ${{ runner.temp }}/k20-calculator-summary.json
+          if-no-files-found: warn
+          retention-days: 30
