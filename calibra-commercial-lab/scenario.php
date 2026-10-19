@@ -125,7 +125,7 @@ try {
         ['GET', '/k20-dashboard/v1/snapshot', ['section' => 'kpis']],
         ['GET', '/k20-dashboard/v1/analytics', ['start' => '2026-01-01', 'end' => '2026-01-30']],
         ['GET', '/k20-dashboard/v1/detail/order/' . $o1->get_id(), []],
-        ['GET', '/k20-dashboard/v1/drilldown', []],
+        ['GET', '/k20-dashboard/v1/drilldown', ['metric' => 'revenue_today', 'range' => 0]],
         ['GET', '/k20-dashboard/v1/report', []],
         ['GET', '/k20-dashboard/v1/server', []],
         ['GET', '/k20-dashboard/v1/diagnostics', []],
