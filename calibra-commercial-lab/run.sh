@@ -22,10 +22,10 @@ if [ "$scenario" = "hpos" ]; then wpcli option update woocommerce_custom_orders_
 if [ "${PACKAGE_READY:-false}" = "true" ]; then
   if [ "$scenario" = "upgrade" ]; then
     wpcli plugin install /lab/inputs/Calibra-Dashboard-1.8.9.zip --activate
-    wpcli plugin install /lab/inputs/Calibra-Dashboard-1.8.12.zip --force
+    wpcli plugin install /lab/inputs/Calibra-Dashboard-1.8.13-Pagination-Fix.zip --force
     wpcli plugin activate k20-dashboard
   else
-    wpcli plugin install /lab/inputs/Calibra-Dashboard-1.8.12.zip --activate
+    wpcli plugin install /lab/inputs/Calibra-Dashboard-1.8.13-Pagination-Fix.zip --activate
   fi
   set +e
   wpcli eval-file /lab/scenario.php > "results/$scenario.json"
