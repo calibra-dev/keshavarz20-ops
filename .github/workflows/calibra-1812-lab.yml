@@ -1,4 +1,4 @@
-name: Calibra 1.8.12 isolated commercial lab
+name: Calibra 1.8.13 isolated commercial lab
 on:
   push:
     branches: [qa/calibra-1812-ci-20261020]
@@ -29,9 +29,9 @@ jobs:
         run: |
           set -euo pipefail
           cd calibra-commercial-lab
-          expected=70c73cb589de10fd77bc47fed49bcc24338960a5f35df682a369b5b99f1b847e
-          if [ -f inputs/Calibra-Dashboard-1.8.12.zip ]; then
-            actual=$(sha256sum inputs/Calibra-Dashboard-1.8.12.zip | cut -d " " -f 1)
+          expected=faf56c71abfd8b668f5d839425280b996847f211bd5bff989780342714c66bb2
+          if [ -f inputs/Calibra-Dashboard-1.8.13-Pagination-Fix.zip ]; then
+            actual=$(sha256sum inputs/Calibra-Dashboard-1.8.13-Pagination-Fix.zip | cut -d " " -f 1)
             if [ "$actual" != "$expected" ]; then
               echo "SHA256 mismatch! Refusing to execute unverified package." >&2
               exit 1
