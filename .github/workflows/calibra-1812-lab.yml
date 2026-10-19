@@ -1,0 +1,60 @@
+name: Calibra 1.8.12 isolated commercial lab
+on:
+  push:
+    branches: [qa/calibra-1812-ci-20261020]
+    paths:
+      - "calibra-commercial-lab/**"
+      - ".github/workflows/calibra-1812-lab.yml"
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths:
+      - "calibra-commercial-lab/**"
+      - ".github/workflows/calibra-1812-lab.yml"
+permissions:
+  contents: read
+jobs:
+  wordpress-matrix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        scenario: [hpos, legacy, upgrade]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify known exact plugin package
+        id: package
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd calibra-commercial-lab
+          expected=70c73cb589de10fd77bc47fed49bcc24338960a5f35df682a369b5b99f1b847e
+          if [ -f inputs/Calibra-Dashboard-1.8.12.zip ]; then
+            actual=$(sha256sum inputs/Calibra-Dashboard-1.8.12.zip | cut -d " " -f 1)
+            if [ "$actual" != "$expected" ]; then
+              echo "SHA256 mismatch! Refusing to execute unverified package." >&2
+              exit 1
+            fi
+            if [ "${{ matrix.scenario }}" = "upgrade" ] && [ ! -f inputs/Calibra-Dashboard-1.8.9.zip ]; then
+              echo "package_ready=false" >> "$GITHUB_OUTPUT"
+            else
+              echo "package_ready=true" >> "$GITHUB_OUTPUT"
+            fi
+          else
+            echo "package_ready=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Boot real WordPress + WooCommerce + MariaDB and run test
+        shell: bash
+        env:
+          LAB_SCENARIO: ${{ matrix.scenario }}
+          PACKAGE_READY: ${{ steps.package.outputs.package_ready }}
+        run: |
+          bash calibra-commercial-lab/run.sh
+      - name: Upload runtime results (including blockers)
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: calibra-${{ matrix.scenario }}-results
+          path: calibra-commercial-lab/results/**
+          if-no-files-found: warn
