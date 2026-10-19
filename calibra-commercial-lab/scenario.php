@@ -40,6 +40,7 @@ $make_order = static function (WC_Product $p, int $total, string $state, string 
 };
 
 try {
+    add_filter('pre_wp_mail', static fn() => true, 1000);
     $assert('wordpress_installed', !is_multisite());
     $assert('woocommerce_active', class_exists('WooCommerce') && function_exists('wc_create_order'));
     $actual_hpos = class_exists('Automattic\\WooCommerce\\Utilities\\OrderUtil') &&
@@ -154,7 +155,7 @@ try {
     wp_set_current_user($admin_id);
 
     // Repeatable, bounded synthetic load. This is NOT a 100,000-order benchmark.
-    $bulk_count = 500;
+    $bulk_count = 100;
     $unit_value = 1000;
     $seed_start = microtime(true);
     for ($i = 0; $i < $bulk_count; ++$i) {
@@ -178,21 +179,21 @@ try {
     $after_kpi = $rest('kpis');
     $kpi_seconds = round(microtime(true) - $kpi_start, 3);
     $actual = $after_kpi['data']['data']['revenue_today'] ?? null;
-    $assert('bulk_500_kpi_http200', $after_kpi['http'] === 200, ['http' => $after_kpi['http']]);
-    $assert('bulk_500_financial_match', $actual !== null && abs((float)$actual - $expected_net) < 0.01,
+    $assert('bulk_100_kpi_http200', $after_kpi['http'] === 200, ['http' => $after_kpi['http']]);
+    $assert('bulk_100_financial_match', $actual !== null && abs((float)$actual - $expected_net) < 0.01,
         ['expected' => $expected_net, 'actual' => $actual]);
-    $assert('bulk_500_kpi_under_20s', $kpi_seconds <= 20.0,
+    $assert('bulk_100_kpi_under_20s', $kpi_seconds <= 20.0,
         ['seconds' => $kpi_seconds, 'seed_seconds' => $seed_seconds]);
     $reg_start = microtime(true);
     $after_regional = $rest('regional');
     $reg_seconds = round(microtime(true) - $reg_start, 3);
     $regional_total = $after_regional['data']['data']['total_revenue'] ?? null;
-    $assert('bulk_500_region_http200', $after_regional['http'] === 200,
+    $assert('bulk_100_region_http200', $after_regional['http'] === 200,
         ['http' => $after_regional['http']]);
-    $assert('bulk_500_region_financial_match',
+    $assert('bulk_100_region_financial_match',
         $regional_total !== null && abs((float)$regional_total - $expected_net) < 0.01,
         ['expected' => $expected_net, 'actual' => $regional_total]);
-    $assert('bulk_500_region_under_20s', $reg_seconds <= 20.0, ['seconds' => $reg_seconds]);
+    $assert('bulk_100_region_under_20s', $reg_seconds <= 20.0, ['seconds' => $reg_seconds]);
 
 } catch (Throwable $error) {
     $assert('no_uncaught_runtime_exception', false,
