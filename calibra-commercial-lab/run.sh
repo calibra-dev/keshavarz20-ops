@@ -27,8 +27,12 @@ if [ "${PACKAGE_READY:-false}" = "true" ]; then
   else
     wpcli plugin install /lab/inputs/Calibra-Dashboard-1.8.12.zip --activate
   fi
+  set +e
   wpcli eval-file /lab/scenario.php > "results/$scenario.json"
+  status=$?
+  set -e
   cat "results/$scenario.json"
+  exit "$status"
 else
   wpcli eval-file /lab/scenario.php > "results/$scenario-infrastructure.json" || true
   cat "results/$scenario-infrastructure.json"
