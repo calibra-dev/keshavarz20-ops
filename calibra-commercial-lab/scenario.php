@@ -99,6 +99,101 @@ try {
     $assert('regional_has_31_provinces', isset($g['provinces']) && count($g['provinces']) === 31);
     $assert('api_excludes_raw_customer_order_data',
         !isset($kpi['data']['orders']) && !isset($region['data']['orders']));
+
+    // Isolated security/permission regression: only synthetic users and orders.
+    $request_as = static function (int $user_id, string $method, string $path, array $params = []): int {
+        wp_set_current_user($user_id);
+        $request = new WP_REST_Request($method, $path);
+        foreach ($params as $key => $value) {
+            $request->set_param($key, $value);
+        }
+        return (int) rest_do_request($request)->get_status();
+    };
+    $subscriber_id = wp_create_user('calibra_lab_subscriber', 'lab-only-password', 'subscriber@example.test');
+    if (is_wp_error($subscriber_id)) {
+        throw new RuntimeException('Could not create synthetic subscriber: ' . $subscriber_id->get_error_message());
+    }
+    (new WP_User($subscriber_id))->set_role('subscriber');
+    $manager_id = wp_create_user('calibra_lab_manager', 'lab-only-password', 'manager@example.test');
+    if (is_wp_error($manager_id)) {
+        throw new RuntimeException('Could not create synthetic shop manager: ' . $manager_id->get_error_message());
+    }
+    (new WP_User($manager_id))->set_role('shop_manager');
+
+    $protected = [
+        ['GET', '/k20-dashboard/v1/snapshot', ['section' => 'kpis']],
+        ['GET', '/k20-dashboard/v1/analytics', ['start' => '2026-01-01', 'end' => '2026-01-30']],
+        ['GET', '/k20-dashboard/v1/detail/order/' . $o1->get_id(), []],
+        ['GET', '/k20-dashboard/v1/drilldown', []],
+        ['GET', '/k20-dashboard/v1/report', []],
+        ['GET', '/k20-dashboard/v1/server', []],
+        ['GET', '/k20-dashboard/v1/diagnostics', []],
+        ['GET', '/k20-dashboard/v1/order-notifier/poll', []],
+        ['POST', '/k20-dashboard/v1/order-notifier/ack', ['token' => 'not-a-real-token']],
+        ['POST', '/k20-dashboard/v1/order-notifier/preview', []],
+        ['POST', '/k20-dashboard/v1/server-renewal', ['date' => '2026-01-01']],
+    ];
+    foreach ($protected as $case) {
+        [$method, $path, $params] = $case;
+        $guest_code = $request_as(0, $method, $path, $params);
+        $subscriber_code = $request_as((int)$subscriber_id, $method, $path, $params);
+        $assert('rest_guest_denied_' . $method . '_' . basename($path),
+            in_array($guest_code, [401, 403], true), ['http' => $guest_code, 'route' => $path]);
+        $assert('rest_subscriber_denied_' . $method . '_' . basename($path),
+            in_array($subscriber_code, [401, 403], true), ['http' => $subscriber_code, 'route' => $path]);
+    }
+    $manager_kpi = $request_as((int)$manager_id, 'GET', '/k20-dashboard/v1/snapshot', ['section' => 'kpis']);
+    $assert('shop_manager_can_read_kpis', $manager_kpi === 200, ['http' => $manager_kpi]);
+    $manager_diagnostics = $request_as((int)$manager_id, 'GET', '/k20-dashboard/v1/diagnostics');
+    $assert('shop_manager_cannot_read_admin_diagnostics', $manager_diagnostics === 403,
+        ['http' => $manager_diagnostics]);
+    $admin_id = (int)$admin->ID;
+    $missing_cursor = $request_as($admin_id, 'GET', '/k20-dashboard/v1/snapshot',
+        ['section' => 'recent_orders', 'range' => 0, 'page' => 2]);
+    $assert('pagination_without_cursor_rejected', $missing_cursor === 400, ['http' => $missing_cursor]);
+    wp_set_current_user($admin_id);
+
+    // Repeatable, bounded synthetic load. This is NOT a 100,000-order benchmark.
+    $bulk_count = 500;
+    $unit_value = 1000;
+    $seed_start = microtime(true);
+    for ($i = 0; $i < $bulk_count; ++$i) {
+        $order = wc_create_order();
+        if (is_wp_error($order)) {
+            throw new RuntimeException('Could not create synthetic bulk order');
+        }
+        $order->add_product($p1, 1, ['subtotal' => $unit_value, 'total' => $unit_value]);
+        $order->set_currency('IRT');
+        $order->set_billing_country('IR');
+        $order->set_billing_state(($i % 2) === 0 ? 'THR' : 'ESF');
+        $order->set_billing_city(($i % 2) === 0 ? 'Tehran' : 'Isfahan');
+        $order->set_date_created(time() - 3600);
+        $order->set_status('completed');
+        $order->calculate_totals();
+        $order->save();
+    }
+    $seed_seconds = round(microtime(true) - $seed_start, 3);
+    $expected_net = $source_net + $bulk_count * $unit_value;
+    $kpi_start = microtime(true);
+    $after_kpi = $rest('kpis');
+    $kpi_seconds = round(microtime(true) - $kpi_start, 3);
+    $actual = $after_kpi['data']['data']['revenue_today'] ?? null;
+    $assert('bulk_500_kpi_http200', $after_kpi['http'] === 200, ['http' => $after_kpi['http']]);
+    $assert('bulk_500_financial_match', $actual !== null && abs((float)$actual - $expected_net) < 0.01,
+        ['expected' => $expected_net, 'actual' => $actual]);
+    $assert('bulk_500_kpi_under_20s', $kpi_seconds <= 20.0,
+        ['seconds' => $kpi_seconds, 'seed_seconds' => $seed_seconds]);
+    $reg_start = microtime(true);
+    $after_regional = $rest('regional');
+    $reg_seconds = round(microtime(true) - $reg_start, 3);
+    $regional_total = $after_regional['data']['data']['total_revenue'] ?? null;
+    $assert('bulk_500_region_http200', $after_regional['http'] === 200,
+        ['http' => $after_regional['http']]);
+    $assert('bulk_500_region_financial_match',
+        $regional_total !== null && abs((float)$regional_total - $expected_net) < 0.01,
+        ['expected' => $expected_net, 'actual' => $regional_total]);
+    $assert('bulk_500_region_under_20s', $reg_seconds <= 20.0, ['seconds' => $reg_seconds]);
+
 } catch (Throwable $error) {
     $assert('no_uncaught_runtime_exception', false,
         ['exception_type' => get_class($error), 'exception_message' => $error->getMessage()]);
