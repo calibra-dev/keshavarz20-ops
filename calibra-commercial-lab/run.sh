@@ -1,0 +1,37 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+mkdir -p results
+scenario="${LAB_SCENARIO:-hpos}"
+case "$scenario" in hpos|legacy|upgrade) ;; *) exit 2;; esac
+dc(){ docker compose -p "calibra1812_${scenario}" "$@"; }
+finalize(){ dc down -v --remove-orphans >/dev/null 2>&1 || true; }
+trap finalize EXIT
+echo "START real $scenario WordPress/WooCommerce/MariaDB"
+dc up -d db wp
+for i in $(seq 1 90); do
+  if curl -fsS -o /dev/null http://127.0.0.1:18087/wp-login.php; then break; fi
+  sleep 3
+done
+wpcli(){ dc --profile qa run --rm -T cli "$@"; }
+wpcli core install --url=http://127.0.0.1:18087 --title=Calibra-Lab --admin_user=labadmin --admin_password=lab_only_secret --admin_email=lab@example.test --skip-email
+wpcli plugin install woocommerce --activate
+wpcli option update woocommerce_currency IRT
+wpcli option update timezone_string Asia/Tehran
+if [ "$scenario" = "hpos" ]; then wpcli option update woocommerce_custom_orders_table_enabled yes; else wpcli option update woocommerce_custom_orders_table_enabled no; fi
+if [ "${PACKAGE_READY:-false}" = "true" ]; then
+  if [ "$scenario" = "upgrade" ]; then
+    wpcli plugin install /lab/inputs/Calibra-Dashboard-1.8.9.zip --activate
+    wpcli plugin install /lab/inputs/Calibra-Dashboard-1.8.12.zip --force
+    wpcli plugin activate k20-dashboard
+  else
+    wpcli plugin install /lab/inputs/Calibra-Dashboard-1.8.12.zip --activate
+  fi
+  wpcli eval-file /lab/scenario.php > "results/$scenario.json"
+  cat "results/$scenario.json"
+else
+  wpcli eval-file /lab/scenario.php > "results/$scenario-infrastructure.json" || true
+  cat "results/$scenario-infrastructure.json"
+  echo "BLOCKED: Calibra ZIP not present; infrastructure validation only." >&2
+  exit 3
+fi
