@@ -180,6 +180,61 @@ try {
     $kpi_seconds = round(microtime(true) - $kpi_start, 3);
     $actual = $after_kpi['data']['data']['revenue_today'] ?? null;
     $assert('bulk_100_kpi_http200', $after_kpi['http'] === 200, ['http' => $after_kpi['http']]);
+
+    // Differential diagnosis: cached response vs forced calculation vs invalidated generation.
+    $before_bulk_key = $kpi['cache_hit'] ?? 'unknown';
+    $generation_before = get_option('k20d_cache_generation', 'unset');
+    $calibra = new K20_Dashboard_Data();
+    $forced_before = $calibra->get_section('kpis', 0, true);
+    $force_actual = $forced_before['data']['revenue_today'] ?? null;
+    $region_forced = $calibra->get_section('regional', 0, true);
+    $force_region_net = $region_forced['data']['total_revenue'] ?? null;
+    $lookup_key = 'k20d_lookup_health_' . K20D_VERSION;
+    $lookup_before = get_transient($lookup_key);
+    $calibra->invalidate_cache();
+    $generation_after = get_option('k20d_cache_generation', 'unset');
+    $after_recheck = $rest('kpis');
+    $after_invalidation = $after_recheck['data']['data']['revenue_today'] ?? null;
+    $region_recheck = $rest('regional');
+    $region_after_invalidation = $region_recheck['data']['data']['total_revenue'] ?? null;
+    global $wpdb;
+    $lookups = $wpdb->get_row("SELECT COUNT(*) AS order_rows,
+      COALESCE(SUM(CASE WHEN status IN ('wc-processing','wc-completed') THEN total_sales ELSE 0 END),0) AS source_sum,
+      COALESCE(SUM(CASE WHEN parent_id > 0 THEN total_sales ELSE 0 END),0) AS refund_rows_sum,
+      MIN(date_created) AS earliest, MAX(date_created) AS latest
+      FROM {$wpdb->prefix}wc_order_stats", ARRAY_A);
+    $orders_raw = wc_get_orders(['limit' => -1, 'type' => 'shop_order','status'=>['processing','completed','cancelled'], 'return'=>'objects']);
+    $crud_revenue_sum = 0.0;
+    $crud_statuses = [];
+    foreach ($orders_raw as $one) {
+      $st = $one->get_status();
+      $crud_statuses[$st] = ($crud_statuses[$st] ?? 0) + 1;
+      if (in_array($st, ['processing', 'completed'], true)) {
+        $crud_revenue_sum += $one->get_total() - $one->get_total_refunded();
+      }
+    }
+    $diagnostics = [
+      'requested_scenario' => getenv('LAB_SCENARIO') ?: '',
+      'previous_initial_cache_hit' => $before_bulk_key,
+      'cache_hit_before' => $after_kpi['data']['cache_hit'] ?? null,
+      'source_before' => $after_kpi['data']['source'] ?? null,
+      'cache_generation_before' => $generation_before,
+      'cache_generation_after' => $generation_after,
+      'lookup_health_before' => $lookup_before,
+      'forced_kpi' => $force_actual,
+      'forced_region' => $force_region_net,
+      'after_invalidation_kpi' => $after_invalidation,
+      'after_invalidation_region' => $region_after_invalidation,
+      'after_invalidation_cache_hit' => $after_recheck['data']['cache_hit'] ?? null,
+      'after_invalidation_source' => $after_recheck['data']['source'] ?? null,
+      'order_count' => count($orders_raw),
+      'status_counts' => $crud_statuses,
+      'crud_order_net_total' => $crud_revenue_sum,
+      'stats_lookup_table' => $lookups,
+      'wc_currency' => get_woocommerce_currency(),
+    ];
+    $assert('diagnostic_witness_recorded', true, ['diagnostics' => $diagnostics]);
+
     $assert('bulk_100_financial_match', $actual !== null && abs((float)$actual - $expected_net) < 0.01,
         ['expected' => $expected_net, 'actual' => $actual]);
     $assert('bulk_100_kpi_under_20s', $kpi_seconds <= 20.0,
