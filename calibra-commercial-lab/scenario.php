@@ -4,7 +4,7 @@ $checks = [];
 $check = static function ($name,$ok,$details=[]) use (&$checks) { $checks[]=['name'=>$name,'pass'=>(bool)$ok,'details'=>$details]; };
 $check('wordpress_installed',is_multisite()===false);
 $check('woocommerce_active',class_exists('WooCommerce') && function_exists('wc_create_order'));
-$hpos = class_exists('Automattic\\WooCommerce\\Utilities\\OrderUtil') && \\Automattic\\WooCommerce\\Utilities\\OrderUtil::custom_orders_table_usage_is_enabled();
+$hpos = class_exists('Automattic\WooCommerce\Utilities\OrderUtil') && \Automattic\WooCommerce\Utilities\OrderUtil::custom_orders_table_usage_is_enabled();
 $check('hpos_setting', $hpos === (get_option('woocommerce_custom_orders_table_enabled') === 'yes'), ['hpos'=>$hpos]);
 $plugin = defined('K20D_VERSION') && K20D_VERSION === '1.8.12';
 $check('calibra_exact_version', $plugin);
