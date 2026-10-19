@@ -47,7 +47,7 @@ try {
         \Automattic\WooCommerce\Utilities\OrderUtil::custom_orders_table_usage_is_enabled();
     $declared_hpos = get_option('woocommerce_custom_orders_table_enabled') === 'yes';
     $assert('order_storage_mode_matches', $actual_hpos === $declared_hpos, ['hpos' => $actual_hpos]);
-    $assert('calibra_exact_version', defined('K20D_VERSION') && K20D_VERSION === '1.8.12');
+    $assert('calibra_exact_version', defined('K20D_VERSION') && K20D_VERSION === '1.8.13');
 
     wp_set_current_user(0);
     $guest = $rest('kpis');
@@ -155,7 +155,7 @@ try {
     wp_set_current_user($admin_id);
 
     // Repeatable, bounded synthetic load. This is NOT a 100,000-order benchmark.
-    $bulk_count = 100;
+    $bulk_count = 201;
     $unit_value = 1000;
     $seed_start = microtime(true);
     for ($i = 0; $i < $bulk_count; ++$i) {
@@ -179,7 +179,7 @@ try {
     $after_kpi = $rest('kpis');
     $kpi_seconds = round(microtime(true) - $kpi_start, 3);
     $actual = $after_kpi['data']['data']['revenue_today'] ?? null;
-    $assert('bulk_100_kpi_http200', $after_kpi['http'] === 200, ['http' => $after_kpi['http']]);
+    $assert('bulk_201_kpi_http200', $after_kpi['http'] === 200, ['http' => $after_kpi['http']]);
 
     // Differential diagnosis: cached response vs forced calculation vs invalidated generation.
     $before_bulk_key = $kpi['cache_hit'] ?? 'unknown';
@@ -252,7 +252,7 @@ try {
         'limit' => 100, 'page' => $page_no, 'paginate' => true,
         'type' => 'shop_order', 'parent' => 0, 'status' => ['completed'],
         'date_created' => $calibra_start . '...' . $calibra_end,
-        'orderby' => 'date', 'order' => 'DESC', 'return' => 'objects'
+        'orderby' => 'ID', 'order' => 'DESC', 'return' => 'objects'
       ]);
       $ids = is_object($batch) && isset($batch->orders)
         ? array_map(static fn($o) => $o->get_id(), $batch->orders) : [];
@@ -262,7 +262,7 @@ try {
     }
     $dups = array_values(array_unique(array_diff_assoc($paged_ids, array_unique($paged_ids))));
     $missing = array_values(array_diff(array_map('intval',$all_completed), $paged_ids));
-    $assert('pagination_diagnostics_present', true, ['pagination' => [
+    $assert('pagination_order_ids_unique_and_complete', count($dups) === 0 && count($missing) === 0 && count($all_completed) === count($paged_ids) && count(array_unique($paged_ids)) === count($paged_ids), ['pagination' => [
         'full_count' => count($all_completed), 'paged_count' => count($paged_ids),
         'unique_paged_count' => count(array_unique($paged_ids)),
         'duplicates' => $dups, 'missing_count' => count($missing),
@@ -272,20 +272,20 @@ try {
 
     $assert('diagnostic_witness_recorded', true, ['diagnostics' => $diagnostics]);
 
-    $assert('bulk_100_financial_match', $actual !== null && abs((float)$actual - $expected_net) < 0.01,
+    $assert('bulk_201_financial_match', $actual !== null && abs((float)$actual - $expected_net) < 0.01,
         ['expected' => $expected_net, 'actual' => $actual]);
-    $assert('bulk_100_kpi_under_20s', $kpi_seconds <= 20.0,
+    $assert('bulk_201_kpi_under_20s', $kpi_seconds <= 20.0,
         ['seconds' => $kpi_seconds, 'seed_seconds' => $seed_seconds]);
     $reg_start = microtime(true);
     $after_regional = $rest('regional');
     $reg_seconds = round(microtime(true) - $reg_start, 3);
     $regional_total = $after_regional['data']['data']['total_revenue'] ?? null;
-    $assert('bulk_100_region_http200', $after_regional['http'] === 200,
+    $assert('bulk_201_region_http200', $after_regional['http'] === 200,
         ['http' => $after_regional['http']]);
-    $assert('bulk_100_region_financial_match',
+    $assert('bulk_201_region_financial_match',
         $regional_total !== null && abs((float)$regional_total - $expected_net) < 0.01,
         ['expected' => $expected_net, 'actual' => $regional_total]);
-    $assert('bulk_100_region_under_20s', $reg_seconds <= 20.0, ['seconds' => $reg_seconds]);
+    $assert('bulk_201_region_under_20s', $reg_seconds <= 20.0, ['seconds' => $reg_seconds]);
 
 } catch (Throwable $error) {
     $assert('no_uncaught_runtime_exception', false,
