@@ -233,6 +233,43 @@ try {
       'stats_lookup_table' => $lookups,
       'wc_currency' => get_woocommerce_currency(),
     ];
+    [$calibra_start, $calibra_end] = (static function () {
+      $tz = wp_timezone();
+      $oldest = wc_get_orders(['limit'=>1,'type'=>'shop_order','parent'=>0,'orderby'=>'date','order'=>'ASC','return'=>'objects']);
+      $first = isset($oldest[0]) ? $oldest[0]->get_date_created()->date('Y-m-d 00:00:00') : current_datetime()->format('Y-m-d 00:00:00');
+      return [(new DateTimeImmutable($first,$tz))->getTimestamp(), current_datetime()->getTimestamp()];
+    })();
+
+    // Investigate unstable page boundaries where 100+ orders have close/same timestamps.
+    $all_completed = wc_get_orders([
+      'limit' => -1, 'status' => ['completed'], 'type' => 'shop_order', 'orderby' => 'date',
+      'order' => 'DESC', 'return' => 'ids'
+    ]);
+    $paged_ids = [];
+    $page_sizes = [];
+    for ($page_no = 1; $page_no <= 4; ++$page_no) {
+      $batch = wc_get_orders([
+        'limit' => 100, 'page' => $page_no, 'paginate' => true,
+        'type' => 'shop_order', 'parent' => 0, 'status' => ['completed'],
+        'date_created' => $calibra_start . '...' . $calibra_end,
+        'orderby' => 'date', 'order' => 'DESC', 'return' => 'objects'
+      ]);
+      $ids = is_object($batch) && isset($batch->orders)
+        ? array_map(static fn($o) => $o->get_id(), $batch->orders) : [];
+      $page_sizes[] = count($ids);
+      foreach($ids as $id) { $paged_ids[] = $id; }
+      if (count($ids) < 100) break;
+    }
+    $dups = array_values(array_unique(array_diff_assoc($paged_ids, array_unique($paged_ids))));
+    $missing = array_values(array_diff(array_map('intval',$all_completed), $paged_ids));
+    $assert('pagination_diagnostics_present', true, ['pagination' => [
+        'full_count' => count($all_completed), 'paged_count' => count($paged_ids),
+        'unique_paged_count' => count(array_unique($paged_ids)),
+        'duplicates' => $dups, 'missing_count' => count($missing),
+        'missing_examples' => array_slice($missing,0,10),
+        'page_sizes' => $page_sizes
+    ]]);
+
     $assert('diagnostic_witness_recorded', true, ['diagnostics' => $diagnostics]);
 
     $assert('bulk_100_financial_match', $actual !== null && abs((float)$actual - $expected_net) < 0.01,
