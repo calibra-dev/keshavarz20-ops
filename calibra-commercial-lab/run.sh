@@ -13,7 +13,7 @@ for i in $(seq 1 90); do
   if curl -fsS -o /dev/null http://127.0.0.1:18087/wp-login.php; then break; fi
   sleep 3
 done
-wpcli(){ dc --profile qa run --rm -T cli "$@"; }
+wpcli(){ dc --profile qa run --rm -T cli wp "$@"; }
 wpcli core install --url=http://127.0.0.1:18087 --title=Calibra-Lab --admin_user=labadmin --admin_password=lab_only_secret --admin_email=lab@example.test --skip-email
 wpcli plugin install woocommerce --activate
 wpcli option update woocommerce_currency IRT
