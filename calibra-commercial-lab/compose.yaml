@@ -1,0 +1,43 @@
+services:
+  db:
+    image: mariadb:10.11
+    environment:
+      MARIADB_DATABASE: wordpress
+      MARIADB_USER: wordpress
+      MARIADB_PASSWORD: lab_only_password
+      MARIADB_ROOT_PASSWORD: lab_only_root
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      retries: 24
+  wp:
+    image: wordpress:php8.3-apache
+    ports: ["127.0.0.1:18087:80"]
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_NAME: wordpress
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: lab_only_password
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - wpdata:/var/www/html
+  cli:
+    image: wordpress:cli-php8.3
+    user: "33:33"
+    profiles: [qa]
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_NAME: wordpress
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: lab_only_password
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - wpdata:/var/www/html
+      - ./inputs:/lab/inputs:ro
+      - ./scenario.php:/lab/scenario.php:ro
+volumes:
+  wpdata:
