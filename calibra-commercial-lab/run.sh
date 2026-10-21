@@ -20,12 +20,14 @@ wpcli option update woocommerce_currency IRT
 wpcli option update timezone_string Asia/Tehran
 if [ "$scenario" = "hpos" ]; then wpcli option update woocommerce_custom_orders_table_enabled yes; else wpcli option update woocommerce_custom_orders_table_enabled no; fi
 if [ "${PACKAGE_READY:-false}" = "true" ]; then
+  bash qa1814/build.sh
+  test "$(sha256sum qa1814/package/k20-dashboard/assets/js/admin.js | cut -d" " -f1)" = b38d415ef6a6e9389fff3d6b26a3d3e7621f0be10e67cf21d9b3eb8f82dd4615
   if [ "$scenario" = "upgrade" ]; then
     wpcli plugin install /lab/inputs/Calibra-Dashboard-1.8.9.zip --activate
-    wpcli plugin install /lab/inputs/Calibra-Dashboard-1.8.13-Pagination-Fix.zip --force
+    wpcli plugin install /lab/qa1814/Calibra-Dashboard-1.8.14.zip --force
     wpcli plugin activate k20-dashboard
   else
-    wpcli plugin install /lab/inputs/Calibra-Dashboard-1.8.13-Pagination-Fix.zip --activate
+    wpcli plugin install /lab/qa1814/Calibra-Dashboard-1.8.14.zip --activate
   fi
   set +e
   wpcli eval-file /lab/scenario.php > "results/$scenario.json"
