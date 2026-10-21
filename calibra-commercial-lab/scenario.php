@@ -47,7 +47,7 @@ try {
         \Automattic\WooCommerce\Utilities\OrderUtil::custom_orders_table_usage_is_enabled();
     $declared_hpos = get_option('woocommerce_custom_orders_table_enabled') === 'yes';
     $assert('order_storage_mode_matches', $actual_hpos === $declared_hpos, ['hpos' => $actual_hpos]);
-    $assert('calibra_exact_version', defined('K20D_VERSION') && K20D_VERSION === '1.8.13');
+    $assert('calibra_exact_version', defined('K20D_VERSION') && K20D_VERSION === '1.8.14');
 
     wp_set_current_user(0);
     $guest = $rest('kpis');
