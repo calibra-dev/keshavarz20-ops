@@ -42,7 +42,7 @@ if result['failed']:sys.exit(1)
         fname='k20-dashboard/'+path
         if fname not in z.namelist() or hashlib.sha256(z.read(fname)).hexdigest()!=digest: badhash.append(path)
     check('manifest_well_formed',not malformed,malformed)
-    check('manifest_all_52_files_match',len(manifest)==52 and not badhash,dict(entries=len(manifest),mismatches=badhash))
+    check('manifest_all_51_payload_files_match',len(manifest)==51 and not badhash,dict(entries=len(manifest),mismatches=badhash))
     main=z.read('k20-dashboard/k20-dashboard.php').decode()
     check('version_1815',"Version: 1.8.15" in main and "define('K20D_VERSION', '1.8.15')" in main)
     check('no_mixed_root',all(n.startswith('k20-dashboard/') for n in z.namelist()))
