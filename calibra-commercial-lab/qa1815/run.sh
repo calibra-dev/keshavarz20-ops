@@ -28,10 +28,10 @@ else
 fi
 if [ "$scenario" = upgrade ]; then
   wpcli plugin install /lab/inputs/Calibra-Dashboard-1.8.13-Pagination-Fix.zip --activate
-  wpcli plugin install /lab/inputs/Calibra-Dashboard-1.8.15-City-Catalog.zip --force
+  wpcli plugin install /lab/inputs/Calibra-Dashboard-1.8.15-City-Catalog-QA-Fixed.zip --force
   wpcli plugin activate k20-dashboard
 else
-  wpcli plugin install /lab/inputs/Calibra-Dashboard-1.8.15-City-Catalog.zip --activate
+  wpcli plugin install /lab/inputs/Calibra-Dashboard-1.8.15-City-Catalog-QA-Fixed.zip --activate
 fi
 wpcli plugin status k20-dashboard
 set +e

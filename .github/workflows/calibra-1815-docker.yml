@@ -20,12 +20,14 @@ jobs:
         run: bash calibra-commercial-lab/qa1815/restore.sh
       - name: Verify release package integrity and unchanged map assets
         run: python3 calibra-commercial-lab/qa1815/verify_package.py
+      - name: Exercise sales ranking DOM with and without new-city orders
+        run: node calibra-commercial-lab/qa1815/verify_city_ui.js
       - name: Upload package QA report
         uses: actions/upload-artifact@v4
         if: always()
         with:
           name: calibra-1815-package-integrity
-          path: calibra-commercial-lab/results/package.json
+          path: calibra-commercial-lab/results/**
           if-no-files-found: warn
   wordpress-matrix:
     needs: package-integrity
