@@ -39,6 +39,7 @@ services:
       - wpdata:/var/www/html
       - ./inputs:/lab/inputs:ro
       - ./qa1814:/lab/qa1814:ro
+      - ./qa1815:/lab/qa1815:ro
       - ./scenario.php:/lab/scenario.php:ro
 volumes:
   wpdata:

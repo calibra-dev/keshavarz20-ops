@@ -1,0 +1,50 @@
+name: Calibra 1.8.15 exact archive Docker QA
+on:
+  push:
+    branches: [qa/calibra-1815-docker-20261025]
+    paths:
+      - 'calibra-commercial-lab/qa1815/**'
+      - 'calibra-commercial-lab/compose.yaml'
+      - 'calibra-commercial-lab/scenario.php'
+      - '.github/workflows/calibra-1815-docker.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package-integrity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore exact ZIP with SHA256 readback
+        run: bash calibra-commercial-lab/qa1815/restore.sh
+      - name: Verify release package integrity and unchanged map assets
+        run: python3 calibra-commercial-lab/qa1815/verify_package.py
+      - name: Upload package QA report
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: calibra-1815-package-integrity
+          path: calibra-commercial-lab/results/package.json
+          if-no-files-found: warn
+  wordpress-matrix:
+    needs: package-integrity
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        scenario: [hpos, legacy, upgrade]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run live Docker WordPress WooCommerce MariaDB smoke and new city orders
+        env:
+          LAB_SCENARIO: ${{ matrix.scenario }}
+        run: bash calibra-commercial-lab/qa1815/run.sh
+      - name: Upload Docker order attribution and regression reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: calibra-1815-${{ matrix.scenario }}
+          path: calibra-commercial-lab/results/**
+          if-no-files-found: warn
