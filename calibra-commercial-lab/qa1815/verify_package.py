@@ -10,7 +10,7 @@ with zipfile.ZipFile(zip_path) as z:
         'k20-dashboard/assets/js/admin.js':'b38d415ef6a6e9389fff3d6b26a3d3e7621f0be10e67cf21d9b3eb8f82dd4615',
         'k20-dashboard/assets/js/iran-map.js':'f228918868f6b40b436c2f12ff7c573b8229562b4b65879dbf95d7e718e8dbbd',
         'k20-dashboard/assets/js/province-geometry.js':'1e8f8c4ed321467316ddf818cc7d06b80e880aff7025282a0c21adeea0eee1c1',
-        'k20-dashboard/assets/css/admin.css':'3a14e8a1ce124d5167351f30def9ea130f2240e606973810d76d88eb6198941f1',
+        'k20-dashboard/assets/css/admin.css':'3a14e8a1ce124d5167351f30de9ea130f2240e606973810d76d88eb6198941f1',
         'k20-dashboard/assets/js/iran-cities.js':'f3a0785722c858f28e6f0d3789cbf53fedb634ff786d1782a116e6f31d3841bf',
     }
     for name,digest in expected.items():
