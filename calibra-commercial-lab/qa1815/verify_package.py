@@ -26,21 +26,12 @@ with zipfile.ZipFile(zip_path) as z:
     manifest=z.read('k20-dashboard/MANIFEST.sha256').decode().splitlines()
     malformed=[]; badhash=[]
     for line in manifest:
-        match=re.match(r'^([0-9a-f]{64})  (.+)
-    check('version_1815',"Version: 1.8.15" in main and "define('K20D_VERSION', '1.8.15')" in main)
-    check('no_mixed_root',all(n.startswith('k20-dashboard/') for n in z.namelist()))
-check('exact_archive_sha256',hashlib.sha256(zip_path.read_bytes()).hexdigest()==expected_sha)
-p=pathlib.Path(__file__).parent.parent/'results'
-p.mkdir(exist_ok=True)
-result={'source':'exact uploaded archive QA in GitHub-hosted runner','checks':checks,'passed':sum(x['pass_'] for x in checks),'failed':sum(not x['pass_'] for x in checks)}
-(p/'package.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
-print(json.dumps(result,ensure_ascii=False,indent=2))
-if result['failed']:sys.exit(1)
-,line)
-        if not match: malformed.append(line);continue
-        digest,path=match.groups()
-        fname='k20-dashboard/'+path
-        if fname not in z.namelist() or hashlib.sha256(z.read(fname)).hexdigest()!=digest: badhash.append(path)
+        if len(line)<66 or line[64:66]!='  ' or len(line[:64])!=64:
+            malformed.append(line);continue
+        digest,relpath=line[:64],line[66:]
+        filename='k20-dashboard/'+relpath
+        if filename not in z.namelist() or hashlib.sha256(z.read(filename)).hexdigest()!=digest:
+            badhash.append(relpath)
     check('manifest_well_formed',not malformed,malformed)
     check('manifest_all_51_payload_files_match',len(manifest)==51 and not badhash,dict(entries=len(manifest),mismatches=badhash))
     main=z.read('k20-dashboard/k20-dashboard.php').decode()
