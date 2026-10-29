@@ -2,7 +2,7 @@ name: Calibra Factor 1.1.5 real Docker security regression QA
 on:
   push:
     branches: ['feat/factor115-install-qa-20261029']
-    paths: ['.github/workflows/factor115-real-docker-qa.yml']
+    paths: ['.github/workflows/factor115-real-docker-qa.yml', 'qa/security/**']
 permissions:
   contents: read
 jobs:
