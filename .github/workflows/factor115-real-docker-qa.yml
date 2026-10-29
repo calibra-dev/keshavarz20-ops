@@ -1,0 +1,53 @@
+name: Calibra Factor 1.1.5 real Docker install QA
+on:
+  push:
+    branches: ['feat/factor115-install-qa-20261029']
+    paths: ['.github/workflows/factor115-real-docker-qa.yml']
+permissions:
+  contents: read
+jobs:
+  factor-real-install:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout QA repository (no production site writes)
+        uses: actions/checkout@v4
+      - name: Checkout reusable Docker QA lab
+        uses: actions/checkout@v4
+        with:
+          repository: calibra-dev/keshavarz20-actions
+          path: lab
+      - name: Verify and stage actual 1.1.5 and genuine 1.1.4 ZIP files
+        env:
+          NEW_URL: https://d2ol7oe51mr4n9.cloudfront.net/user_3IWy4mWz5CaRR0x2GZZOkpK02Re/29724490-d4ed-4052-831c-4c5016d13dbf.zip
+          OLD_URL: https://d2ol7oe51mr4n9.cloudfront.net/user_3IWy4mWz5CaRR0x2GZZOkpK02Re/321e3f50-faf8-4557-9564-fa60a4bcce82.zip
+        run: |
+          set -euo pipefail
+          mkdir -p lab/qa/docker/fixtures
+          curl -fsSL --retry 3 --max-time 90 "$NEW_URL" -o lab/qa/docker/fixtures/plugin-under-test.zip
+          curl -fsSL --retry 3 --max-time 90 "$OLD_URL" -o lab/qa/docker/fixtures/previous-plugin.zip
+          echo '23b1959f8dca22dabf476f307bfa6dcd81eaeaa90a0c6d02b0a5c42971345ad4  lab/qa/docker/fixtures/plugin-under-test.zip' | sha256sum -c -
+          echo '5318a699467e33944aeda3fd17a13b3baa7a1434ef93f9be54de685ef7bc54a4  lab/qa/docker/fixtures/previous-plugin.zip' | sha256sum -c -
+          unzip -t lab/qa/docker/fixtures/plugin-under-test.zip | tail -1
+          unzip -p lab/qa/docker/fixtures/plugin-under-test.zip calibra-factor/calibra-factor.php | grep 'Version: 1.1.5'
+          echo QA_EXACT_PLUGIN_ZIPS_VERIFIED
+      - name: Docker QA lab build and install in Legacy and HPOS
+        working-directory: lab
+        env:
+          QA_PHP_VERSION: '8.3'
+          QA_ENABLE_BROWSER: '1'
+          QA_KEEP_VOLUMES: '0'
+        run: |
+          set -euo pipefail
+          docker compose -f qa/docker/compose.yml config --quiet
+          docker build -t ghcr.io/calibra-dev/k20-qa-toolbox:stable -f qa/docker/Dockerfile.toolbox qa/docker
+          bash qa/docker/scripts/run.sh legacy
+          bash qa/docker/scripts/run.sh hpos
+          echo QA_FACTOR115_DOCKER_LEGACY_HPOS_COMPLETE
+      - name: Upload screenshots and QA evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: factor115-evidence
+          path: lab/qa/docker/artifacts/**/*.png
+          if-no-files-found: ignore
