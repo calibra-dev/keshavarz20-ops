@@ -1,0 +1,91 @@
+name: Calibra Factor 1.1.6 exact ZIP Docker security QA
+on:
+  push:
+    branches: ['feat/factor115-install-qa-20261029']
+    paths: ['.github/workflows/factor116-real-docker-qa.yml']
+permissions:
+  contents: read
+jobs:
+  factor116:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: calibra-dev/keshavarz20-actions
+          path: lab
+      - name: Build exact ZIP 1.1.6 from verified 1.1.5 + private QA patch
+        env:
+          OLD_URL: https://d2ol7oe51mr4n9.cloudfront.net/user_3IWy4mWz5CaRR0x2GZZOkpK02Re/29724490-d4ed-4052-831c-4c5016d13dbf.zip
+        run: |
+          set -euo pipefail
+          mkdir -p lab/qa/docker/fixtures/work
+          curl -fLsS --retry 3 --max-time 100 "$OLD_URL" -o lab/qa/docker/fixtures/previous-plugin.zip
+          echo '23b1959f8dca22dabf476f307bfa6dcd81eaeaa90a0c6d02b0a5c42971345ad4  lab/qa/docker/fixtures/previous-plugin.zip' | sha256sum -c -
+          unzip -q lab/qa/docker/fixtures/previous-plugin.zip -d lab/qa/docker/fixtures/work
+          node -e "const fs=require('fs'),zlib=require('zlib');fs.writeFileSync('/tmp/factor116.patch',zlib.brotliDecompressSync(Buffer.from(fs.readFileSync('qa/security/factor116-security.patch.br64','utf8').trim(),'base64')))"
+          patch -p1 -d lab/qa/docker/fixtures/work < /tmp/factor116.patch
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile,ZIP_DEFLATED,ZipInfo
+          import hashlib
+          work=Path('lab/qa/docker/fixtures/work')
+          p=work/'calibra-factor'
+          f=p/'calibra-factor.php'
+          f.write_text(f.read_text().replace('1.1.5','1.1.6').replace('WC tested up to: 11.1','WC tested up to: 11.2'))
+          f=p/'languages/calibra-factor.pot'
+          f.write_text(f.read_text().replace('1.1.5','1.1.6'))
+          f=p/'readme.txt'
+          s=f.read_text().replace('1.1.5','1.1.6')
+          s=s.replace('Renewing a payment link rotates its token and sets a new expiry.','Renewing a payment link rotates both the Calibra Factor public token and the WooCommerce native order-pay key, revoking previously issued payment URLs. Editing a document also invalidates earlier links.')
+          s=s.replace('stored in Calibra Factor private storage rather than as a public Media Library attachment.','stored outside the web document root, rather than as a public Media Library attachment. Configure a writable non-public path when the hosting environment does not allow the default location; PDF storage fails closed if private storage cannot be verified.')
+          f.write_text(s)
+          f=p/'changelog.txt'
+          header='1.1.6 (2026-10-29)\n- Revoke WooCommerce native order-pay keys when renewing or editing documents.\n- Reject hex-escaped active PDF constructs and compressed PDF object dictionaries.\n- Store documents outside the web document root; migrate legacy public fallback PDF files on access.\n- Fail closed when private storage cannot be verified.\n\n'
+          f.write_text(header+f.read_text())
+          out=Path('lab/qa/docker/fixtures/plugin-under-test.zip')
+          with ZipFile(out,'w',compression=ZIP_DEFLATED,compresslevel=9) as z:
+            for src in sorted(p.rglob('*')):
+              if src.is_file():
+                zi=ZipInfo(str(src.relative_to(p.parent)),date_time=(2026,10,29,0,0,0))
+                zi.compress_type=ZIP_DEFLATED
+                zi.create_system=3
+                zi.external_attr=(0o100644<<16)
+                z.writestr(zi,src.read_bytes(),compress_type=ZIP_DEFLATED,compresslevel=9)
+          digest=hashlib.sha256(out.read_bytes()).hexdigest()
+          assert digest=='bd9dad6cc4bb667a5792f64bd3c75c9be51f8846ec390c820cd535ee392d0df8',f'Exact ZIP mismatch: {digest}'
+          print('QA_FACTOR116_EXACT_ZIP_SHA256_CONFIRMED '+digest)
+          PY
+      - name: Docker Legacy and HPOS with exact ZIP and negative security tests
+        working-directory: lab
+        env:
+          QA_PHP_VERSION: '8.3'
+          QA_ENABLE_BROWSER: '1'
+          QA_KEEP_VOLUMES: '0'
+        run: |
+          set -euo pipefail
+          cp ../qa/security/factor116-security.php qa/docker/scripts/factor-security.php
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path('qa/docker/scripts/run.sh')
+          s=p.read_text()
+          marker='echo "QA_PLUGIN_FRESH_INSTALL_OK mode=$mode"'
+          assert s.count(marker)==1
+          p.write_text(s.replace(marker,marker+'\n  wp eval-file /qa/scripts/factor-security.php'))
+          PY
+          docker build -t ghcr.io/calibra-dev/k20-qa-toolbox:stable -f qa/docker/Dockerfile.toolbox qa/docker
+          bash qa/docker/scripts/run.sh legacy 2>&1 | tee qa/docker/factor116-legacy.log
+          bash qa/docker/scripts/run.sh hpos 2>&1 | tee qa/docker/factor116-hpos.log
+          grep -E 'SEC_PASS|SEC_FAIL|SEC_QA_SUMMARY|SEC_QA_RELEASE_BLOCKED' qa/docker/factor116-*.log || true
+          if grep -q 'SEC_QA_RELEASE_BLOCKED' qa/docker/factor116-*.log; then exit 1; fi
+          echo QA_FACTOR116_RELEASE_GATE_PASS
+      - name: Save evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: factor116-docker-evidence
+          path: |
+            lab/qa/docker/factor116-*.log
+            lab/qa/docker/artifacts/**/*.png
+          if-no-files-found: ignore
