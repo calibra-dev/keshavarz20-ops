@@ -1,4 +1,4 @@
-name: Calibra Factor 1.1.5 real Docker install QA
+name: Calibra Factor 1.1.5 real Docker security regression QA
 on:
   push:
     branches: ['feat/factor115-install-qa-20261029']
@@ -41,13 +41,38 @@ jobs:
           set -euo pipefail
           docker compose -f qa/docker/compose.yml config --quiet
           docker build -t ghcr.io/calibra-dev/k20-qa-toolbox:stable -f qa/docker/Dockerfile.toolbox qa/docker
-          bash qa/docker/scripts/run.sh legacy
-          bash qa/docker/scripts/run.sh hpos
-          echo QA_FACTOR115_DOCKER_LEGACY_HPOS_COMPLETE
+          cp ../qa/security/factor115-security.php qa/docker/scripts/factor-security.php
+          php -l qa/docker/scripts/factor-security.php
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path('qa/docker/scripts/run.sh')
+          s=p.read_text()
+          marker='echo "QA_PLUGIN_FRESH_INSTALL_OK mode=$mode"'
+          assert s.count(marker)==1
+          p.write_text(s.replace(marker,marker+'\n  wp eval-file /qa/scripts/factor-security.php'))
+          PY
+          set +e
+          bash qa/docker/scripts/run.sh legacy 2>&1 | tee qa/docker/factor-security-legacy.log
+          legacy_code=${PIPESTATUS[0]}
+          bash qa/docker/scripts/run.sh hpos 2>&1 | tee qa/docker/factor-security-hpos.log
+          hpos_code=${PIPESTATUS[0]}
+          set -e
+          grep -E 'SEC_PASS|SEC_FAIL|SEC_QA_SUMMARY|SEC_QA_RELEASE_BLOCKED' qa/docker/factor-security-*.log || true
+          if [ "$legacy_code" -ne 0 ] || [ "$hpos_code" -ne 0 ]; then
+            echo 'QA_FACTOR115_SECURITY_LAB_FAILURE'
+            exit 1
+          fi
+          if grep -q 'SEC_QA_RELEASE_BLOCKED' qa/docker/factor-security-*.log; then
+            echo 'QA_FACTOR115_SECURITY_FINDINGS_CONFIRMED'
+            exit 1
+          fi
+          echo QA_FACTOR115_DOCKER_SECURITY_LEGACY_HPOS_PASS
       - name: Upload screenshots and QA evidence
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: factor115-evidence
-          path: lab/qa/docker/artifacts/**/*.png
+          name: factor115-security-evidence
+          path: |
+            lab/qa/docker/artifacts/**/*.png
+            lab/qa/docker/factor-security-*.log
           if-no-files-found: ignore
