@@ -1,0 +1,20 @@
+name: Maryam Finance Docker QA
+on:
+  push:
+    branches:
+      - qa/maryam-finance-1.1.0-20261202
+    paths:
+      - qa/maryam-finance/**
+      - .github/workflows/maryam-finance-docker-qa.yml
+permissions:
+  contents: read
+jobs:
+  browser-docker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify Docker and run browser tests inside container
+        run: |
+          docker version
+          docker run --rm --ipc=host -v "$PWD/qa/maryam-finance:/qa:ro" mcr.microsoft.com/playwright/python:v1.51.0-noble bash -ec 'pip install --no-cache-dir playwright==1.51.0 openpyxl==3.1.5 && python /qa/test.py'
