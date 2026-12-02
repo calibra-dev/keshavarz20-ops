@@ -1,0 +1,1613 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سامانه مالی مریم | 1.1.0</title>
+
+<!-- فونت‌های جذاب فارسی از Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;300;400;500;600;700;800;900&family=Lalezar&display=swap" rel="stylesheet">
+
+<!-- آیکون‌ها -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/css/all.min.css">
+
+<style>
+/* ==================== متغیرهای پایه و پوسته‌ها ==================== */
+:root{
+  color-scheme: light;
+  --radius: 18px;
+  --radius-sm: 12px;
+  --speed: .22s;
+  --font-body: 'Vazirmatn', Tahoma, 'Segoe UI', sans-serif;
+  --font-display: 'Lalezar', 'Vazirmatn', Tahoma, sans-serif;
+}
+
+/* پوستهٔ ۱: بنفش سلطنتی (پیش‌فرض) */
+[data-theme="royal"]{
+  --bg1:#fdf6ec; --bg2:#eef6ff; --bg3:#f3efff;
+  --blob1:#6a11cb; --blob2:#2575fc; --blob3:#11998e;
+  --grad-header: linear-gradient(100deg,#6a11cb 0%,#2575fc 52%,#11998e 100%);
+  --grad-primary: linear-gradient(100deg,#6a11cb,#2575fc);
+  --grad-active: linear-gradient(100deg,#6a11cb,#2575fc);
+  --c-primary:#6a11cb; --c-primary-2:#2575fc; --c-accent:#11998e;
+  --c-amber:#f7971e; --c-rose:#f43f5e;
+  --card-bg: rgba(255,255,255,.86);
+  --card-solid:#fff;
+  --text:#1d2733; --muted:#5b6b7b; --border:#e7e0f5;
+  --head-text:#3b2a7a; --head-grad: linear-gradient(90deg,#efe7ff,#e3f1ff);
+  --shadow: 0 10px 30px rgba(106,17,203,.14);
+  --nav-active-shadow: 0 6px 18px rgba(106,17,203,.35);
+  --chart-palette: ['#6a11cb','#2575fc','#11998e','#f7971e','#e44d26','#9b59b6','#00b4d8'];
+}
+/* پوستهٔ ۲: اقیانوس */
+[data-theme="ocean"]{
+  --bg1:#e7f6ff; --bg2:#eaf6fb; --bg3:#eef7ff;
+  --blob1:#0072ff; --blob2:#00c6ff; --blob3:#00b4d8;
+  --grad-header: linear-gradient(100deg,#0072ff 0%,#00c6ff 55%,#00b4d8 100%);
+  --grad-primary: linear-gradient(100deg,#0072ff,#00c6ff);
+  --grad-active: linear-gradient(100deg,#0072ff,#00c6ff);
+  --c-primary:#0072ff; --c-primary-2:#00c6ff; --c-accent:#00b4d8;
+  --c-amber:#ff9a3c; --c-rose:#ff5e7e;
+  --card-bg: rgba(255,255,255,.86);
+  --card-solid:#fff;
+  --text:#0c2440; --muted:#51697f; --border:#d3e8f5;
+  --head-text:#0353a4; --head-grad: linear-gradient(90deg,#dbeeff,#e4f7ff);
+  --shadow: 0 10px 30px rgba(0,114,255,.16);
+  --nav-active-shadow: 0 6px 18px rgba(0,114,255,.35);
+  --chart-palette: ['#0072ff','#00c6ff','#00b4d8','#48cae4','#0096c7','#023e8a','#90e0ef'];
+}
+/* پوستهٔ ۳: غروب */
+[data-theme="sunset"]{
+  --bg1:#fff4ea; --bg2:#fff0ec; --bg3:#ffeee8;
+  --blob1:#ff7e5f; --blob2:#feb47b; --blob3:#ff6a6a;
+  --grad-header: linear-gradient(100deg,#ff5e62 0%,#ff9966 50%,#ff9a8b 100%);
+  --grad-primary: linear-gradient(100deg,#ff5e62,#ff9966);
+  --grad-active: linear-gradient(100deg,#ff5e62,#ff9966);
+  --c-primary:#ff5e62; --c-primary-2:#ff9966; --c-accent:#ff7e5f;
+  --c-amber:#ffb33a; --c-rose:#e44d56;
+  --card-bg: rgba(255,255,255,.86);
+  --card-solid:#fff;
+  --text:#3a1f17; --muted:#7a574a; --border:#f6dccd;
+  --head-text:#c2392c; --head-grad: linear-gradient(90deg,#ffe3d6,#fff0e8);
+  --shadow: 0 10px 30px rgba(255,94,98,.18);
+  --nav-active-shadow: 0 6px 18px rgba(255,94,98,.35);
+  --chart-palette: ['#ff5e62','#ff9966','#ff7e5f','#ffb33a','#ff6a6a','#e44d26','#f9a825'];
+}
+/* پوستهٔ ۴: زمرد */
+[data-theme="emerald"]{
+  --bg1:#eafff4; --bg2:#ecfbf7; --bg3:#eefbf3;
+  --blob1:#11998e; --blob2:#38ef7d; --blob3:#00b09b;
+  --grad-header: linear-gradient(100deg,#0f9b8e 0%,#1bc7a3 50%,#38ef7d 100%);
+  --grad-primary: linear-gradient(100deg,#0f9b8e,#38ef7d);
+  --grad-active: linear-gradient(100deg,#0f9b8e,#38ef7d);
+  --c-primary:#0f9b8e; --c-primary-2:#1bc7a3; --c-accent:#38ef7d;
+  --c-amber:#f6a609; --c-rose:#ef5350;
+  --card-bg: rgba(255,255,255,.86);
+  --card-solid:#fff;
+  --text:#0e2f25; --muted:#4d6a5f; --border:#cdeee2;
+  --head-text:#0b6e57; --head-grad: linear-gradient(90deg,#d6f7e8,#e6fff3);
+  --shadow: 0 10px 30px rgba(15,155,142,.18);
+  --nav-active-shadow: 0 6px 18px rgba(15,155,142,.35);
+  --chart-palette: ['#0f9b8e','#38ef7d','#00b09b','#a8e063','#56ab2f','#0f9b0f','#26d0ce'];
+}
+/* پوستهٔ ۵: کهکشان (تاریک) */
+[data-theme="galaxy"]{
+  color-scheme: dark;
+  --bg1:#0b1026; --bg2:#131a3a; --bg3:#1b1140;
+  --blob1:#a855f7; --blob2:#ec4899; --blob3:#22d3ee;
+  --grad-header: linear-gradient(100deg,#7c3aed 0%,#db2777 50%,#06b6d4 100%);
+  --grad-primary: linear-gradient(100deg,#a855f7,#ec4899);
+  --grad-active: linear-gradient(100deg,#a855f7,#22d3ee);
+  --c-primary:#a855f7; --c-primary-2:#ec4899; --c-accent:#22d3ee;
+  --c-amber:#fbbf24; --c-rose:#fb7185;
+  --card-bg: rgba(255,255,255,.06);
+  --card-solid: rgba(28,32,66,.72);
+  --text:#e8ecff; --muted:#9aa3c7; --border:rgba(255,255,255,.12);
+  --head-text:#c7c9ff; --head-grad: linear-gradient(90deg,rgba(168,85,247,.22),rgba(34,211,238,.22));
+  --shadow: 0 10px 30px rgba(0,0,0,.45);
+  --nav-active-shadow: 0 6px 18px rgba(168,85,247,.45);
+  --chart-palette: ['#a855f7','#ec4899','#22d3ee','#8b5cf6','#f472b6','#06b6d4','#3b82f6'];
+}
+/* پوستهٔ ۶: رز طلایی */
+[data-theme="rose"]{
+  --bg1:#fff0f6; --bg2:#fff5e9; --bg3:#ffeef2;
+  --blob1:#ec4899; --blob2:#f472b6; --blob3:#fbbf24;
+  --grad-header: linear-gradient(100deg,#db2777 0%,#ec4899 50%,#fbbf24 100%);
+  --grad-primary: linear-gradient(100deg,#db2777,#ec4899);
+  --grad-active: linear-gradient(100deg,#db2777,#fbbf24);
+  --c-primary:#db2777; --c-primary-2:#ec4899; --c-accent:#fbbf24;
+  --c-amber:#f59e0b; --c-rose:#e11d48;
+  --card-bg: rgba(255,255,255,.86);
+  --card-solid:#fff;
+  --text:#3a1525; --muted:#7a5466; --border:#f6d8e4;
+  --head-text:#be185d; --head-grad: linear-gradient(90deg,#ffe3ee,#fff2da);
+  --shadow: 0 10px 30px rgba(219,39,119,.18);
+  --nav-active-shadow: 0 6px 18px rgba(219,39,119,.35);
+  --chart-palette: ['#db2777','#ec4899','#fbbf24','#fb7185','#f59e0b','#be185d','#f472b6'];
+}
+
+/* ==================== بدنه ==================== */
+*{ box-sizing: border-box; }
+body{
+  font-family: var(--font-body);
+  margin:0; min-height:100vh; color: var(--text); font-size:14px; line-height:1.75;
+  background: linear-gradient(135deg, var(--bg1) 0%, var(--bg2) 50%, var(--bg3) 100%);
+  background-attachment: fixed;
+  position: relative; overflow-x: hidden;
+  transition: background .4s ease, color .4s ease;
+}
+/* گلوله‌های رنگی شناور در پس‌زمینه */
+body::before, body::after{
+  content:""; position: fixed; z-index:-1; border-radius:50%;
+  filter: blur(70px); opacity:.45; pointer-events:none;
+  animation: floatBlob 18s ease-in-out infinite alternate;
+}
+body::before{
+  width:420px; height:420px; top:-120px; right:-80px;
+  background: var(--blob1);
+}
+body::after{
+  width:520px; height:520px; bottom:-180px; left:-120px;
+  background: var(--blob3); animation-delay:-6s;
+}
+@keyframes floatBlob{
+  0%{ transform: translate(0,0) scale(1); }
+  50%{ transform: translate(30px,40px) scale(1.08); }
+  100%{ transform: translate(-20px,-20px) scale(.96); }
+}
+button, input, select, textarea{ font-family: var(--font-body); }
+.num{ font-family: var(--font-body); font-variant-numeric: tabular-nums; letter-spacing:.2px; }
+
+/* ==================== هدر ==================== */
+header{
+  background: var(--grad-header);
+  color:#fff; padding:14px 22px; display:flex; align-items:center; gap:14px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.18); position:relative; overflow:hidden;
+}
+header::after{
+  content:""; position:absolute; inset:0;
+  background: radial-gradient(circle at 80% 120%, rgba(255,255,255,.22), transparent 60%);
+  pointer-events:none;
+}
+header .brand{ display:flex; align-items:center; gap:12px; flex:1; min-width:0; }
+header .logo{
+  width:46px; height:46px; border-radius:14px; flex-shrink:0;
+  background: rgba(255,255,255,.18); backdrop-filter: blur(8px);
+  display:grid; place-items:center; font-size:22px;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.35);
+}
+header h1{
+  font-family: var(--font-display);
+  margin:0; font-size: clamp(20px, 4vw, 28px); letter-spacing:.5px; line-height:1;
+  text-shadow: 0 2px 10px rgba(0,0,0,.18);
+}
+header .sub{ font-size:12px; opacity:.9; margin-top:2px; font-weight:300; }
+header .theme-bar{ display:flex; align-items:center; gap:8px; flex-wrap:wrap; justify-content:flex-end; }
+header .theme-bar .label{ font-size:11px; opacity:.85; font-weight:300; }
+.swatches{ display:flex; gap:6px; padding:6px 8px; border-radius:999px; background: rgba(255,255,255,.16); backdrop-filter: blur(8px); }
+.swatch{
+  width:22px; height:22px; border-radius:50%; cursor:pointer; border:2px solid transparent;
+  transition: transform var(--speed), border-color var(--speed);
+  box-shadow: 0 2px 6px rgba(0,0,0,.25);
+}
+.swatch:hover{ transform: scale(1.18); }
+.swatch.active{ border-color:#fff; transform: scale(1.18); }
+.sw-royal { background: linear-gradient(135deg,#6a11cb,#2575fc,#11998e); }
+.sw-ocean { background: linear-gradient(135deg,#0072ff,#00c6ff); }
+.sw-sunset{ background: linear-gradient(135deg,#ff5e62,#ff9966); }
+.sw-emerald{ background: linear-gradient(135deg,#0f9b8e,#38ef7d); }
+.sw-galaxy{ background: linear-gradient(135deg,#0b1026,#a855f7,#06b6d4); }
+.sw-rose  { background: linear-gradient(135deg,#db2777,#fbbf24); }
+
+/* ==================== ناوبری ==================== */
+nav{
+  display:flex; flex-wrap:wrap; gap:7px; padding:10px 14px; position:sticky; top:0; z-index:20;
+  background: var(--card-bg); backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+}
+nav button{
+  border:1px solid var(--border); background: var(--card-solid); color: var(--muted);
+  padding:8px 15px 8px 13px; border-radius:999px; cursor:pointer; font-size:13px; font-weight:500;
+  display:inline-flex; align-items:center; gap:7px; transition: all var(--speed);
+}
+nav button i{ font-size:13px; opacity:.8; }
+nav button:hover{ background: var(--head-grad); color: var(--c-primary); transform: translateY(-2px); box-shadow: 0 5px 14px rgba(0,0,0,.08); }
+nav button.active{
+  background: var(--grad-active); color:#fff; border-color: transparent;
+  box-shadow: var(--nav-active-shadow);
+}
+nav button.active i{ opacity:1; }
+
+/* ==================== محتوای اصلی ==================== */
+main{ padding:18px 20px 40px; animation: fadeUp .35s ease; }
+@keyframes fadeUp{ from{ opacity:0; transform: translateY(8px); } to{ opacity:1; transform:none; } }
+h3{
+  font-family: var(--font-display); font-weight:400; color: var(--c-primary);
+  font-size: 22px; margin: 18px 0 10px; display:flex; align-items:center; gap:8px;
+}
+h3 i{ color: var(--c-accent); font-size:18px; }
+h4{ margin:0; font-weight:600; color: var(--muted); font-size:13px; }
+p{ margin: 8px 0; }
+
+/* ==================== کارت‌ها ==================== */
+.cards{ display:flex; flex-wrap:wrap; gap:14px; margin-bottom:14px; }
+.card{
+  background: var(--card-bg); backdrop-filter: blur(10px);
+  border-radius: var(--radius); padding:16px 18px; min-width:210px; flex:1 1 210px;
+  border:1px solid var(--border); border-top: 4px solid var(--c-primary-2);
+  box-shadow: var(--shadow); position:relative; overflow:hidden;
+  transition: transform var(--speed), box-shadow var(--speed);
+}
+.card::before{
+  content:""; position:absolute; top:0; left:0; right:0; height:90px;
+  background: var(--grad-primary); opacity:.06; pointer-events:none;
+}
+.card:hover{ transform: translateY(-4px); box-shadow: 0 16px 36px rgba(0,0,0,.16); }
+.card:nth-child(3n+2){ border-top-color: var(--c-accent); }
+.card:nth-child(3n+2)::before{ background: linear-gradient(100deg,var(--c-accent),var(--c-primary)); }
+.card:nth-child(3n+3){ border-top-color: var(--c-amber); }
+.card:nth-child(3n+3)::before{ background: linear-gradient(100deg,var(--c-amber),var(--c-rose)); }
+.card h4{ margin:0 0 8px; font-weight:500; color: var(--muted); font-size:13px; display:flex; align-items:center; gap:7px; }
+.card h4 i{ color: var(--c-primary); }
+.card .num{ font-size:20px; font-weight:700; direction:ltr; color: var(--text); }
+.card .lbl{ font-size:12px; color: var(--muted); margin-top:3px; }
+
+/* ==================== جعبهٔ نمودار ==================== */
+.chart-box{
+  background: var(--card-bg); backdrop-filter: blur(10px);
+  border-radius: var(--radius); padding:14px; margin-bottom:16px;
+  border:1px solid var(--border); box-shadow: var(--shadow);
+}
+.chart-title{
+  font-weight:700; margin:4px 4px 10px; color: var(--head-text);
+  font-size:15px; display:flex; align-items:center; gap:8px;
+}
+.chart-title i{ color: var(--c-accent); }
+
+/* ==================== جداول ==================== */
+table{
+  border-collapse: separate; border-spacing:0; width:100%;
+  background: var(--card-solid); margin-top:10px; border-radius: var(--radius-sm);
+  overflow:hidden; box-shadow: 0 6px 18px rgba(0,0,0,.08); border:1px solid var(--border);
+}
+th, td{ border-bottom:1px solid var(--border); padding:9px 10px; text-align:right; font-size:13px; }
+th{
+  background: var(--head-grad); color: var(--head-text); font-weight:700;
+  position: sticky; top: 0;
+}
+tbody tr{ transition: background var(--speed); }
+tbody tr:hover{ background: var(--head-grad); }
+tbody tr:last-child td{ border-bottom:none; }
+
+/* ==================== پیام‌ها و رنگ‌های معنایی ==================== */
+.warn{
+  background: linear-gradient(100deg, rgba(247,151,30,.16), rgba(247,151,30,.08));
+  border:1px solid var(--c-amber); border-right:4px solid var(--c-amber);
+  padding:10px 14px; border-radius: var(--radius-sm); margin:10px 0;
+  color: var(--text); display:flex; align-items:flex-start; gap:10px;
+}
+.warn i{ color: var(--c-amber); margin-top:2px; }
+.ok{ color:#16a34a; font-weight:700; }
+.bad{ color:#dc2626; font-weight:700; }
+.muted{ color: var(--muted); font-size:13px; }
+
+/* ==================== دکمه‌ها ==================== */
+button{ font-family: inherit; cursor:pointer; }
+button.primary{
+  background: var(--grad-primary); color:#fff; border:none;
+  box-shadow: 0 6px 16px var(--nav-active-shadow); padding:9px 18px; border-radius:10px;
+  font-weight:600; transition: transform var(--speed), box-shadow var(--speed);
+  display:inline-flex; align-items:center; gap:7px;
+}
+button.primary:hover{ transform: translateY(-2px); box-shadow: 0 9px 22px var(--nav-active-shadow); }
+button.secondary{
+  background: var(--card-solid); border:1px solid var(--c-primary); color: var(--c-primary);
+  padding:7px 13px; border-radius:8px; font-weight:500; transition: all var(--speed);
+  display:inline-flex; align-items:center; gap:6px;
+}
+button.secondary:hover{ background: var(--head-grad); transform: translateY(-1px); }
+button.danger{
+  background: var(--card-solid); border:1px solid #dc2626; color:#dc2626;
+  padding:7px 13px; border-radius:8px; font-weight:500; transition: all var(--speed);
+  display:inline-flex; align-items:center; gap:6px;
+}
+button.danger:hover{ background:#fee2e2; }
+
+/* ==================== فرم‌ها ==================== */
+input, select{
+  padding:8px 11px; border:1px solid var(--border); border-radius:8px;
+  font-family: inherit; font-size:13px; background: var(--card-solid); color: var(--text);
+  transition: border-color var(--speed), box-shadow var(--speed);
+}
+input:focus, select:focus{
+  outline:none; border-color: var(--c-primary);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--c-primary) 22%, transparent);
+}
+textarea{ width:100%; height:120px; direction:ltr; font-size:12px; padding:8px 11px; border:1px solid var(--border); border-radius:8px; background: var(--card-solid); color: var(--text); font-family:inherit; }
+.form{
+  background: var(--card-bg); backdrop-filter: blur(10px);
+  padding:16px; border-radius: var(--radius); margin-bottom:14px;
+  border:1px solid var(--border); box-shadow: var(--shadow);
+}
+.form label{ display:inline-block; margin:6px 8px; vertical-align:top; font-size:13px; color: var(--muted); }
+.form h3{ margin-top:4px; }
+
+/* ==================== تقویم ==================== */
+.cal{ display:grid; grid-template-columns: repeat(7, 1fr); gap:6px; }
+.cal div{
+  background: var(--card-solid); min-height:74px; padding:6px; border-radius:10px; font-size:12px;
+  border:1px solid var(--border); transition: transform var(--speed), box-shadow var(--speed);
+}
+.cal div:not(.head):hover{ transform: translateY(-2px); box-shadow: 0 6px 14px rgba(0,0,0,.08); }
+.cal .hol{ background: linear-gradient(160deg, rgba(220,38,38,.10), rgba(220,38,38,.04)); border-color: rgba(220,38,38,.25); }
+.cal .head{ background: var(--head-grad); min-height:auto; text-align:center; font-weight:700; color: var(--head-text); }
+.dot{ display:inline-block; padding:2px 7px; border-radius:6px; color:#fff; margin:2px 1px 0; font-size:11px; font-weight:600; }
+.s-run{ background:#f59e0b; } .s-pass{ background:#16a34a; } .s-bounce{ background:#dc2626; }
+
+/* ==================== آیکون به‌علاوهٔ کمکی ==================== */
+.icon-pill{
+  display:inline-flex; align-items:center; justify-content:center; gap:6px;
+  padding:3px 10px; border-radius:999px; font-size:12px; font-weight:600;
+  background: var(--head-grad); color: var(--head-text);
+}
+
+/* اسکرول‌بار شیک */
+::-webkit-scrollbar{ width:10px; height:10px; }
+::-webkit-scrollbar-thumb{ background: var(--c-primary); border-radius:10px; }
+::-webkit-scrollbar-track{ background: transparent; }
+
+@media print { nav, header, button, .noprint, .theme-bar { display:none !important; } body{ background:#fff; } body::before,body::after{ display:none; } }
+
+/* موبایل */
+@media (max-width: 640px){
+  header{ flex-direction:column; align-items:stretch; gap:10px; padding:12px 14px; }
+  header .theme-bar{ justify-content:flex-start; }
+  main{ padding:14px 12px 30px; }
+  .card{ min-width:100%; }
+  nav button{ padding:7px 12px; font-size:12px; }
+  h3{ font-size:18px; }
+}
+
+.table-scroll{max-width:100%;overflow-x:auto;margin-block:8px;}.table-scroll table{min-width:max-content;margin-top:0;}.import-messages{max-height:240px;overflow:auto;overflow-wrap:anywhere;}.form input[type=file]{max-width:100%;width:min(360px,100%);}.form button:disabled{opacity:.5;cursor:not-allowed;}.form button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--c-primary);outline-offset:2px;}.cal>div{min-width:0;overflow-wrap:anywhere;}@media(max-width:640px){.cal{gap:3px;}.cal div{padding:3px;font-size:10px;}.cal .muted{font-size:10px;}#all-excel-panel button,#excel-preview button{margin-block:4px;}}
+</style>
+</head>
+<body data-theme="royal">
+
+<header>
+  <div class="brand">
+    <div class="logo"><i class="fa-solid fa-chart-line"></i></div>
+    <div>
+      <h1>سامانه مالی مریم</h1>
+      <div class="sub">داشبورد یکپارچهٔ بانک‌ها، چک‌ها و سود و زیان</div>
+    </div>
+  </div>
+  <div class="theme-bar">
+    <span class="label"><i class="fa-solid fa-palette"></i> پوسته</span>
+    <div class="swatches" id="swatches">
+      <div class="swatch sw-royal"  data-theme="royal"   title="بنفش سلطنتی"></div>
+      <div class="swatch sw-ocean"  data-theme="ocean"   title="اقیانوس"></div>
+      <div class="swatch sw-sunset" data-theme="sunset"  title="غروب"></div>
+      <div class="swatch sw-emerald" data-theme="emerald" title="زمرد"></div>
+      <div class="swatch sw-galaxy" data-theme="galaxy"  title="کهکشان (تاریک)"></div>
+      <div class="swatch sw-rose"   data-theme="rose"    title="رز طلایی"></div>
+    </div>
+  </div>
+</header>
+<nav id="tabs"></nav>
+<main id="view"></main>
+
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
+<script>
+/* ==================== ثابت‌ها و ذخیره‌سازی ==================== */
+const KEY = 'maryam_fin_v1';
+const AUTO_KEY = 'maryam_fin_v1_auto_before_restore';
+const THEME_KEY = 'maryam_fin_theme';
+const TABS = ['داشبورد','چک‌ها','تقویم','سود و زیان','ورودی','خروجی','تبادل','موجودی اولیه','بیمه','تنظیمات و خروجی‌ها'];
+const TAB_ICONS = ['fa-gauge-high','fa-money-check','fa-calendar-days','fa-chart-pie','fa-arrow-down','fa-arrow-up','fa-right-left','fa-vault','fa-shield-halved','fa-sliders'];
+const STATUSES = ['در جریان','پاس‌شده','برگشتی'];
+const DEFAULT_BANKS = ['ملی','رفاه','صادرات','سامان','اقتصاد نوین','آرمان','ملت'];
+
+/* شرکت‌های دارویی پیش‌فرض (طرف حساب چک‌ها) — قابل کم و زیاد از تنظیمات */
+const DEFAULT_PHARMA = [
+  'پارس دارو','آرین‌دارو','سیناژن','سپید رشد','عبیدی','البرز','رازک',
+  'نیرو دارو','های پر البد','سینا دارو','فاران','هکیم','پخش رازی','دکتر عبیدی'
+];
+/* انواع ورودی پیش‌فرض — قابل کم و زیاد از تنظیمات */
+const DEFAULT_INCOME_TYPES = ['پوز','نقدی','بیمه','ورود نقدینگی'];
+/* انواع بیمه پیش‌فرض — قابل کم و زیاد از تنظیمات */
+const DEFAULT_INS_TYPES = ['تامین اجتماعی','خدمات','ارتش','دی','صادرات','ملی','البرز'];
+
+/* رنگ‌های معنایی چک (ثابت در همهٔ پوسته‌ها) */
+const STATUS_COLORS = { 'در جریان':'#f59e0b', 'پاس‌شده':'#16a34a', 'برگشتی':'#dc2626' };
+/* پالت رنگی پوسته (در initChart خوانده می‌شود) */
+const THEME_PALETTES = {
+  royal:  ['#6a11cb','#2575fc','#11998e','#f7971e','#e44d26','#9b59b6','#00b4d8'],
+  ocean:  ['#0072ff','#00c6ff','#00b4d8','#48cae4','#0096c7','#023e8a','#90e0ef'],
+  sunset: ['#ff5e62','#ff9966','#ff7e5f','#ffb33a','#ff6a6a','#e44d26','#f9a825'],
+  emerald:['#0f9b8e','#38ef7d','#00b09b','#a8e063','#56ab2f','#0f9b0f','#26d0ce'],
+  galaxy: ['#a855f7','#ec4899','#22d3ee','#8b5cf6','#f472b6','#06b6d4','#3b82f6'],
+  rose:   ['#db2777','#ec4899','#fbbf24','#fb7185','#f59e0b','#be185d','#f472b6'],
+};
+let CURRENT_THEME = localStorage.getItem(THEME_KEY) || 'royal';
+
+function applyTheme(name){
+  CURRENT_THEME = name;
+  document.body.setAttribute('data-theme', name);
+  localStorage.setItem(THEME_KEY, name);
+  document.querySelectorAll('.swatch').forEach(s => s.classList.toggle('active', s.dataset.theme === name));
+  // نمودارهای باز را با پالت جدید رفرش کن
+  Object.values(CHARTS).forEach(c => { try{ c.setOption({ color: THEME_PALETTES[name] }); }catch(e){} });
+}
+document.addEventListener('click', e => {
+  const s = e.target.closest('.swatch');
+  if (s) applyTheme(s.dataset.theme);
+});
+
+function newId(){ return Date.now().toString(36) + Math.random().toString(36).slice(2,8); }
+function defaultData(){
+  return {
+    version: 1, unit: 'rial',
+    settings: { holidays: {}, pharmacies: DEFAULT_PHARMA.slice(), incomeTypes: DEFAULT_INCOME_TYPES.slice(), insTypes: DEFAULT_INS_TYPES.slice() },
+    banks: DEFAULT_BANKS.map(n => ({ id: 'b_' + n.replace(/\s/g,''), name: n, opening: 0, isSavings: false })),
+    incomes: [], outflows: [], transfers: [], checks: [], insurance: [], misc: []
+  };
+}
+// مهاجرت آرام: اگر دادهٔ قدیمی فیلدهای جدید را ندارد، با پیش‌فرض پر کن
+function migrate(d){
+  if (!d.settings) d.settings = { holidays: {} };
+  if (!Array.isArray(d.settings.pharmacies)) d.settings.pharmacies = DEFAULT_PHARMA.slice();
+  if (!Array.isArray(d.settings.incomeTypes)) d.settings.incomeTypes = DEFAULT_INCOME_TYPES.slice();
+  if (!Array.isArray(d.settings.insTypes)) d.settings.insTypes = DEFAULT_INS_TYPES.slice();
+  // اگر ورودی قدیمی نوع ندارد، از شرح استفاده کن (مهاجرت فایل فشرده)
+  if (Array.isArray(d.incomes)) d.incomes.forEach(x => { if (!x.type) x.type = x.desc || 'نقدی'; });
+  // بیمه‌های قدیمی فیلد «مبلغ واریز» را ندارند؛ با null پر کن (یعنی نامشخص)
+  if (Array.isArray(d.insurance)) d.insurance.forEach(x => { if (x.depAmount == null) x.depAmount = null; });
+  return d;
+}
+function load(){
+  try { const raw = localStorage.getItem(KEY); if (raw) return migrate(JSON.parse(raw)); } catch(e){ console.error(e); }
+  const d = defaultData(); localStorage.setItem(KEY, JSON.stringify(d)); return d;
+}
+let DATA = load();
+function save(){ localStorage.setItem(KEY, JSON.stringify(DATA)); }
+
+/* ==================== تاریخ شمسی ==================== */
+const toLatin = s => String(s ?? '').replace(/[۰-۹]/g, c => c.charCodeAt(0) - 0x06F0).replace(/[٠-٩]/g, c => c.charCodeAt(0) - 0x0660);
+const pad2 = n => String(n).padStart(2, '0');
+const fmtJ = (y, m, d) => `${y}/${pad2(m)}/${pad2(d)}`;
+const jalaliLeap = y => ((25 * y + 11) % 33) < 8;
+const jalaliMonthLen = (y, m) => m <= 6 ? 31 : m <= 11 ? 30 : (jalaliLeap(y) ? 30 : 29);
+
+// «۱۴۰۵/۰۶/۳۱» یا «1405-6-31» → {y,m,d,key,str} یا null. هرگز اصلاح خودکار نمی‌کند.
+function parseJalali(text){
+  const t = toLatin(text).trim().replace(/[-.]/g, '/');
+  const mm = t.match(/^(\d{2,4})\/(\d{1,2})\/(\d{1,2})$/);
+  if (!mm) return null;
+  let y = +mm[1], m = +mm[2], d = +mm[3];
+  if (mm[1].length === 2) y = 1400 + y;
+  if (y < 1300 || y > 1500 || m < 1 || m > 12) return null;
+  if (d < 1 || d > jalaliMonthLen(y, m)) return null;
+  return { y, m, d, key: y * 10000 + m * 100 + d, str: fmtJ(y, m, d) };
+}
+function gregToJalali(date){
+  const parts = new Intl.DateTimeFormat('fa-IR-u-ca-persian', { year:'numeric', month:'numeric', day:'numeric', timeZone:'UTC' })
+                 .formatToParts(date);
+  const get = t => +toLatin(parts.find(p => p.type === t).value);
+  const y = get('year'), m = get('month'), d = get('day');
+  return { y, m, d, key: y*10000 + m*100 + d, str: fmtJ(y, m, d) };
+}
+function jalaliToGreg(key){
+  const y = Math.floor(key/10000), m = Math.floor(key/100)%100, d = key%100;
+  const doy = (m <= 6 ? (m - 1) * 31 : 186 + (m - 7) * 30) + d - 1;
+  let g = new Date(Date.UTC(y + 621, 2, 21) + doy * 864e5);
+  for (let i = 0; i < 10; i++){
+    const j = gregToJalali(g), diff = key - j.key;
+    if (diff === 0) break;
+    g = new Date(g.getTime() + Math.sign(diff) * 864e5);
+  }
+  return g;
+}
+const todayJ = () => { const t=new Date(); return gregToJalali(new Date(Date.UTC(t.getFullYear(),t.getMonth(),t.getDate()))); };
+const dayDiff = (keyA, keyB) => Math.round((jalaliToGreg(keyB) - jalaliToGreg(keyA)) / 864e5);
+const weekdayOf = key => jalaliToGreg(key).getUTCDay(); // 5 = جمعه
+const monthKey = key => Math.floor(key / 100);          // 140509
+
+/* ==================== قالب و کمکی ==================== */
+const nf = new Intl.NumberFormat('fa-IR');
+const money = n => nf.format(Math.round(n || 0));
+const sumBy = (arr, f) => arr.reduce((s, x) => s + (f ? f(x) : x), 0);
+const bankName = id => (DATA.banks.find(b => b.id === id) || { name: id }).name;
+const esc = s => String(s ?? '').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const parseAmount = s => { const v=toLatin(s).trim().replace(/٬/g,','); if(!/^(?:\d+|\d{1,3}(?:,\d{3})+)$/.test(v))return NaN; const n=Number(v.replace(/,/g,'')); return Number.isSafeInteger(n)?n:NaN; };
+const monthLabel = k => `${Math.floor(k/100)}/${pad2(k%100)}`;
+function monthOptions(keys, selected){
+  return keys.map(k => `<option value="${k}" ${String(selected) === String(k) ? 'selected' : ''}>${monthLabel(k)}</option>`).join('');
+}
+
+/* ==================== موتور محاسبه (بخش ۲) ==================== */
+// موجودی دفتری = اولیه + ورودی‌ها (همه، از جمله «بیمه») − خروجی‌ها − متفرقه‌ها + تبادل ورودی − تبادل خروجی − چک‌های پاس‌شده
+function bankBook(bank){
+  const id = bank.id;
+  const inc  = sumBy(DATA.incomes.filter(x => x.bankId === id), x => x.amount);
+  const out  = sumBy(DATA.outflows.filter(x => x.bankId === id), x => x.amount);
+  const misc = sumBy(DATA.misc.filter(x => x.bankId === id), x => x.amount);
+  const trIn = sumBy(DATA.transfers.filter(x => x.to === id), x => x.amount);
+  const trOut= sumBy(DATA.transfers.filter(x => x.from === id), x => x.amount);
+  const chk  = sumBy(DATA.checks.filter(c => c.status === 'پاس‌شده' && c.bankId === id), c => c.amount);
+  return bank.opening + inc - out - misc + trIn - trOut - chk;
+}
+const commitment = bankId => sumBy(DATA.checks.filter(c => c.status === 'در جریان' && c.bankId === bankId), c => c.amount);
+const totalBook = () => sumBy(DATA.banks, bankBook);            // دفتری + پس‌انداز (بخش ۲.۳)
+const totalCommit = () => sumBy(DATA.banks, b => commitment(b.id));
+
+/* ==================== بازگردانی و مهاجرت فایل فشرده ==================== */
+function summarize(d){
+  return `بانک‌ها: ${d.banks.length} · ورودی: ${d.incomes.length} · خروجی: ${d.outflows.length} · تبادل: ${d.transfers.length} · چک: ${d.checks.length} · بیمه: ${d.insurance.length} · متفرقه: ${d.misc.length}`;
+}
+// فرمت فشرده فایل نمونه: in/out/misc = [نوع, بانک, تاریخ, مبلغ]؛ init = [بانک, موجودی]؛ tr = [از, به, تاریخ, مبلغ]؛ ins = [نام, ثبت, واریز, مبلغ]
+function fromLegacy(raw){
+  const d = defaultData();
+  const bid = n => { const b = d.banks.find(x => x.name === n); if (!b) throw new Error('بانک ناشناخته: ' + n); return b.id; };
+  const dt = s => { const p = parseJalali(s); if (!p) throw new Error('تاریخ نامعتبر: ' + s); return p; };
+  (raw.init || []).forEach(([n, a]) => { const b = d.banks.find(x => x.name === n); if (b) b.opening = Math.round(+a); });
+  (raw.in || []).forEach(([t, bk, date, a]) => { const p = dt(date);
+    d.incomes.push({ id: newId(), bankId: bid(bk), dateKey: p.key, date: p.str, amount: Math.round(+a), type: t, desc: t }); });
+  (raw.out || []).forEach(([t, bk, date, a]) => { const p = dt(date), amount = Math.round(+a);
+    if (t === 'چک') d.checks.push({ id: newId(), bankId: bid(bk), chqNo: '', sayadi: '', issueDate: p.str, issueKey: p.key,
+      dueDate: p.str, dueKey: p.key, amount, party: '', desc: '', status: 'پاس‌شده', passDate: p.str, passKey: p.key, migrated: true });
+    else d.outflows.push({ id: newId(), bankId: bid(bk), dateKey: p.key, date: p.str, amount, type: t, desc: t }); });
+  (raw.misc || []).forEach(([t, bk, date, a]) => { const p = dt(date);
+    d.misc.push({ id: newId(), bankId: bid(bk), dateKey: p.key, date: p.str, amount: Math.round(+a), desc: t }); });
+  (raw.tr || []).forEach(([f, to, date, a]) => { const p = dt(date);
+    d.transfers.push({ id: newId(), from: bid(f), to: bid(to), dateKey: p.key, date: p.str, amount: Math.round(+a) }); });
+  (raw.ins || []).forEach(([name, reg, dep, a, depAmt]) => { const r = dt(reg), w = dep ? dt(dep) : null;
+    d.insurance.push({ id: newId(), name, regDate: r.str, regKey: r.key, amount: Math.round(+a), depDate: w ? w.str : null, depKey: w ? w.key : null, depAmount: depAmt != null && !isNaN(+depAmt) ? Math.round(+depAmt) : null }); });
+  return d;
+}
+async function restoreFile(file){
+  const token=++IMPORT_TOKEN; IMPORT_PLAN=null; IMPORT_SOURCE=null;
+  try {
+    if(file.size>20*1024*1024) throw new Error('حداکثر حجم پشتیبان ۲۰ مگابایت است');
+    const raw=JSON.parse(await file.text());
+    if(token!==IMPORT_TOKEN)return;
+    const next=validateData(migrate(Array.isArray(raw?.in)&&Array.isArray(raw?.init)?fromLegacy(raw):raw));
+    if(!confirm('خلاصهٔ فایل:\n'+summarize(next)+'\nپیش از جایگزینی، پشتیبان خودکار ذخیره می‌شود. ادامه می‌دهید؟'))return;
+    persistReplacement(next);render();alert('بازگردانی انجام شد.');
+  }catch(e){render();alert('بازگردانی انجام نشد: '+e.message);}
+}
+function downloadBackup(){
+  const blob = new Blob([JSON.stringify(DATA, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+  a.download = 'maryam_backup_' + todayJ().str.replace(/\//g, '-') + '.json'; a.click();
+}
+
+/* ==================== مسیریابی تب‌ها ==================== */
+const VIEWS = {};            // هر بخش تابع خودش را در VIEWS ثبت می‌کند: VIEWS[index] = () => html
+let currentTab = 0;
+function renderTabs(){
+  document.getElementById('tabs').innerHTML = TABS.map((t, i) =>
+    `<button class="${i === currentTab ? 'active' : ''}" onclick="currentTab=${i};render()"><i class="fa-solid ${TAB_ICONS[i]}"></i> ${t}</button>`).join('');
+}
+function render(){
+  renderTabs();
+  const f = VIEWS[currentTab];
+  document.getElementById('view').innerHTML = f ? f() : '<p class="warn">این بخش هنوز ساخته نشده.</p>';
+  document.querySelectorAll('#view table').forEach(t=>{if(!t.parentElement.classList.contains('table-scroll')){const w=document.createElement('div');w.className='table-scroll';w.tabIndex=0;w.setAttribute('aria-label','جدول قابل پیمایش');t.before(w);w.appendChild(t);}});
+  afterRender();
+}
+
+/* ==================== بانک‌ها و داشبورد (مرحلهٔ ۲) ==================== */
+function bankUsed(id){
+  return DATA.incomes.some(x => x.bankId === id) || DATA.outflows.some(x => x.bankId === id) ||
+         DATA.misc.some(x => x.bankId === id) || DATA.checks.some(x => x.bankId === id) ||
+         DATA.transfers.some(x => x.from === id || x.to === id);
+}
+function addBank(){
+  const name = document.getElementById('nbName').value.trim();
+  if (!name) { alert('نام بانک را وارد کنید'); return; }
+  if (DATA.banks.some(b => b.name === name)) { alert('این بانک قبلاً در فهرست است'); return; }
+  const op = parseAmount(document.getElementById('nbOpen').value || '0');
+  if (isNaN(op) || op < 0) { alert('موجودی اولیه نامعتبر است'); return; }
+  DATA.banks.push({ id: 'b_' + newId(), name, opening: op, isSavings: document.getElementById('nbSav').checked });
+  save(); render();
+}
+function toggleSavings(id){
+  const b = DATA.banks.find(x => x.id === id); if (!b) return;
+  b.isSavings = !b.isSavings; save(); render();
+}
+function editOpening(id){
+  const b = DATA.banks.find(x => x.id === id); if (!b) return;
+  const v = prompt('موجودی اولیه (ریال) برای ' + b.name + ':', b.opening); if (v === null) return;
+  const op = parseAmount(v);
+  if (isNaN(op) || op < 0) { alert('مبلغ نامعتبر'); return; }
+  b.opening = op; save(); render();
+}
+function deleteBank(id){
+  if (bankUsed(id)) { alert('این بانک تراکنش دارد و قابل حذف نیست.'); return; }
+  if (!confirm('این بانک حذف شود؟')) return;
+  DATA.banks = DATA.banks.filter(x => x.id !== id); save(); render();
+}
+
+VIEWS[0] = function(){
+  const normal = DATA.banks.filter(b => !b.isSavings);
+  const savings = DATA.banks.filter(b => b.isSavings);
+  const bankCards = normal.map(b => {
+    const book = bankBook(b), com = commitment(b.id), av = book - com;
+    return `<div class="card"><h4><i class="fa-solid fa-building-columns"></i> ${esc(b.name)}</h4>
+      <div class="lbl">دفتری: <span class="num">${money(book)}</span></div>
+      <div class="lbl">تعهد: <span class="num">${money(com)}</span></div>
+      <div class="lbl">قابل استفاده: <span class="num ${av < 0 ? 'bad' : ''}">${money(av)}</span></div>
+      ${av < 0 ? '<div class="bad" style="margin-top:6px;font-size:12px"><i class="fa-solid fa-triangle-exclamation"></i> تعهد بیشتر از موجودی دفتری است</div>' : ''}</div>`;
+  }).join('') || '<p class="muted">بانکی (غیر از پس‌انداز) ثبت نشده.</p>';
+  const savCards = savings.map(b => `<div class="card"><h4><i class="fa-solid fa-piggy-bank"></i> ${esc(b.name)} (پس‌انداز)</h4>
+      <div class="lbl">موجودی: <span class="num">${money(bankBook(b))}</span></div></div>`).join('');
+  const tb = totalBook(), tc = totalCommit();
+  const bankRows = DATA.banks.map(b => `<tr>
+      <td><i class="fa-solid fa-building-columns" style="color:var(--c-primary)"></i> ${esc(b.name)}</td>
+      <td>${money(b.opening)} <button class="secondary" onclick="editOpening('${b.id}')"><i class="fa-solid fa-pen"></i> ویرایش</button></td>
+      <td><label><input type="checkbox" ${b.isSavings ? 'checked' : ''} onchange="toggleSavings('${b.id}')"> پس‌انداز</label></td>
+      <td><button class="danger" onclick="deleteBank('${b.id}')"><i class="fa-solid fa-trash"></i> حذف</button></td></tr>`).join('');
+  return `
+  <div class="cards">
+    <div class="card"><h4><i class="fa-solid fa-wallet"></i> موجودی کل (دفتری + پس‌انداز)</h4><div class="num">${money(tb)} ریال</div>
+</div>
+    <div class="card"><h4><i class="fa-solid fa-file-contract"></i> تعهد کل (چک‌های در جریان)</h4><div class="num">${money(tc)} ریال</div></div>
+    <div class="card"><h4><i class="fa-solid fa-coins"></i> قابل استفاده کل</h4><div class="num">${money(tb - tc)} ریال</div></div>
+  </div>
+  <p class="muted"><i class="fa-solid fa-calendar-day"></i> امروز: ${todayJ().str} · تب بیمه صرفاً اطلاعاتی است · تبادل در سود و زیان نمی‌آید</p>
+  <h3><i class="fa-solid fa-building-columns"></i> بانک‌ها</h3><div class="cards">${bankCards}</div>
+  <div class="chart-box"><div class="chart-title"><i class="fa-solid fa-chart-column"></i> چک‌های سال (بر مبنای سررسید، ریال)</div>
+    <div id="chkYearChart" style="height:320px"></div></div>
+  <div class="chart-box"><div class="chart-title"><i class="fa-solid fa-chart-pie"></i> سهم بانک‌ها از چک‌های ماه جاری</div>
+    <div id="bankShareChart" style="height:320px"></div></div>
+  ${savCards ? '<h3><i class="fa-solid fa-piggy-bank"></i> حساب پس‌انداز</h3><div class="cards">' + savCards + '</div>' : ''}
+  <h3><i class="fa-solid fa-gear"></i> مدیریت بانک‌ها</h3>
+  <table><tr><th>نام</th><th>موجودی اولیه</th><th>نوع</th><th></th></tr>${bankRows}</table>
+  <p>
+    <input type="text" id="nbName" placeholder="نام بانک جدید">
+    <input type="text" id="nbOpen" placeholder="موجودی اولیه (ریال)">
+    <label><input type="checkbox" id="nbSav"> پس‌انداز</label>
+    <button class="primary" onclick="addBank()"><i class="fa-solid fa-plus"></i> افزودن بانک</button>
+  </p>`;
+};
+
+/* ==================== دفتر چک (مرحلهٔ ۳) ==================== */
+let CHECK_FORM = null;                                  // null | { id: null (افزودن) | id (ویرایش) }
+let CHK_FILTER = { month: '', bank: '', status: '' };
+
+function setCheckStatus(id, status){
+  const c = DATA.checks.find(x => x.id === id); if (!c) return;
+  c.status = status;
+  // تاریخ پاس‌شدن فقط یک‌بار گرفته می‌شود؛ وصول مجدد با همان رکورد است
+  if (status === 'پاس‌شده' && !c.passKey) { const t = todayJ(); c.passDate = t.str; c.passKey = t.key; }
+  save(); render();
+}
+function deleteCheck(id){
+  if (!confirm('این چک حذف شود؟ (از موجودی یا تعهد کم می‌شود)')) return;
+  DATA.checks = DATA.checks.filter(x => x.id !== id); save(); render();
+}
+function openCheckForm(id){ CHECK_FORM = { id: id || null }; currentTab=1; render(); }
+function closeCheckForm(){ CHECK_FORM = null; render(); }
+function setFilter(k, v){ CHK_FILTER[k] = v; render(); }
+
+function saveCheckForm(){
+  const val = id => document.getElementById(id).value;
+  const editing = CHECK_FORM.id ? DATA.checks.find(x => x.id === CHECK_FORM.id) : null;
+  const bankId = val('f_bank');
+  if (!DATA.banks.some(b => b.id === bankId && !b.isSavings)) { alert('بانک معتبر انتخاب کنید'); return; }
+  const chq = toLatin(val('f_chq')).trim();
+  const sy = toLatin(val('f_sayadi')).replace(/\s/g, '');
+  if (sy && !/^\d{16}$/.test(sy)) { alert('شمارهٔ صیادی باید ۱۶ رقم باشد (یا خالی)'); return; }
+  if (!chq) { alert('شمارهٔ چک الزامی است'); return; }
+  const iss = parseJalali(val('f_issue')); if (!iss) { alert('تاریخ ثبت نامعتبر است (مثال: ۱۴۰۵/۰۹/۰۱)'); return; }
+  const due = parseJalali(val('f_due')); if (!due) { alert('تاریخ سررسید نامعتبر است'); return; }
+  const amt = parseAmount(val('f_amt'));
+  if (!amt || amt <= 0) { alert('مبلغ باید عدد مثبت باشد'); return; }
+  const status = val('f_status');
+  // طرف حساب: اگر «سایر» انتخاب شده، مقدار دستی فیلد f_party_other، وگرنه مقدار کمبوباکس f_party
+  let party = val('f_party');
+  if (party === '__other__') party = (val('f_party_other') || '').trim();
+  else party = (party || '').trim();
+  let pass = parseJalali(val('f_pass'));
+  if (val('f_pass').trim() && !pass) { alert('تاریخ پاس‌شدن نامعتبر است'); return; }
+  if (status === 'پاس‌شده' && !pass) pass = todayJ();
+  if (!editing && DATA.checks.some(c => c.bankId === bankId && c.chqNo === chq && c.amount === amt)) {
+    if (!confirm('چک تکراری (بانک + شمارهٔ چک + مبلغ) است. با این حال ثبت شود؟')) return;
+  }
+  const obj = {
+    bankId, chqNo: chq, sayadi: sy,
+    issueDate: iss.str, issueKey: iss.key, dueDate: due.str, dueKey: due.key,
+    amount: amt, party, desc: val('f_desc').trim(), status,
+    passDate: pass ? pass.str : '', passKey: pass ? pass.key : 0
+  };
+  if (editing) Object.assign(editing, obj);
+  else DATA.checks.push({ id: newId(), migrated: false, ...obj });
+  CHECK_FORM = null; save(); render();
+}
+
+// نمایش/پنهان کردن فیلد ورود دستی طرف حساب بر اساس انتخاب کمبوباکس
+function togglePartyOther(){
+  const sel = document.getElementById('f_party');
+  const other = document.getElementById('f_party_other_wrap');
+  if (!sel || !other) return;
+  other.style.display = (sel.value === '__other__') ? 'inline-block' : 'none';
+}
+
+function checkFormHTML(){
+  const c = CHECK_FORM.id ? DATA.checks.find(x => x.id === CHECK_FORM.id) : null;
+  const v = c || {};
+  const banks = DATA.banks.filter(b => !b.isSavings)
+    .map(b => `<option value="${b.id}" ${v.bankId === b.id ? 'selected' : ''}>${esc(b.name)}</option>`).join('');
+  const sts = STATUSES.map(s => `<option ${(v.status || 'در جریان') === s ? 'selected' : ''}>${s}</option>`).join('');
+  const f = (id, label, val, ph='') => `<label>${label}<br><input type="text" id="${id}" value="${esc(val)}" placeholder="${ph}"></label>`;
+  const isOtherParty = v.party && !(DATA.settings.pharmacies || []).includes(v.party);
+  const partySel = `<select id="f_party" onchange="togglePartyOther()">${partyOptions(v.party || '')}</select>`;
+  const partyOther = `<label id="f_party_other_wrap" style="display:${isOtherParty ? 'inline-block' : 'none'}">نام طرف حساب (دستی)<br><input type="text" id="f_party_other" value="${isOtherParty ? esc(v.party) : ''}" placeholder="نام شرکت/شخص"></label>`;
+  return `<div class="form">
+    <h3><i class="fa-solid fa-money-check-pen"></i> ${c ? 'ویرایش چک' : 'افزودن چک صادره'}</h3>
+    <label>بانک<br><select id="f_bank">${banks}</select></label>
+    ${f('f_chq', 'شمارهٔ چک', v.chqNo || '')}
+    ${f('f_sayadi', 'شمارهٔ صیادی (۱۶ رقم، اختیاری)', v.sayadi || '')}
+    ${f('f_issue', 'تاریخ ثبت', v.issueDate || '', '۱۴۰۵/۰۹/۰۱')}
+    ${f('f_due', 'تاریخ سررسید', v.dueDate || '', '۱۴۰۵/۰۹/۰۱')}
+    ${f('f_amt', 'مبلغ (ریال)', v.amount || '')}
+    <label>طرف حساب (شرکت دارویی)<br>${partySel}</label>
+    ${partyOther}
+    ${f('f_desc', 'شرح', v.desc || '')}
+    <label>وضعیت<br><select id="f_status">${sts}</select></label>
+    ${f('f_pass', 'تاریخ پاس‌شدن (خالی = امروز برای «پاس‌شده»)', v.passDate || '', '۱۴۰۵/۰۹/۱۰')}
+    <p><button class="primary" onclick="saveCheckForm()"><i class="fa-solid fa-floppy-disk"></i> ذخیره</button>
+       <button class="secondary" onclick="closeCheckForm()">انصراف</button></p>
+  </div>`;
+}
+
+VIEWS[1] = function(){
+  const today = todayJ();
+  const all = DATA.checks;
+  const overdue = all.filter(c => c.status === 'در جریان' && c.dueKey < today.key);
+  const overdueHTML = overdue.length
+    ? `<div class="warn"><i class="fa-solid fa-triangle-exclamation"></i><div><strong>هشدار:</strong> ${nf.format(overdue.length)} چک با سررسید گذشته هنوز «در جریان» است
+       (جمع ${money(sumBy(overdue, c => c.amount))} ریال): ${overdue.map(c => esc(c.dueDate) + ' — ' + esc(bankName(c.bankId))).join('، ')}</div></div>` : '';
+
+  const months = [...new Set(all.map(c => monthKey(c.dueKey)))].sort((a, b) => a - b);
+  const bankOpts = DATA.banks.map(b => `<option value="${b.id}" ${CHK_FILTER.bank === b.id ? 'selected' : ''}>${esc(b.name)}</option>`).join('');
+  const stOpts = STATUSES.map(s => `<option ${CHK_FILTER.status === s ? 'selected' : ''}>${s}</option>`).join('');
+
+  let list = all.slice();
+  if (CHK_FILTER.month) list = list.filter(c => String(monthKey(c.dueKey)) === CHK_FILTER.month);
+  if (CHK_FILTER.bank) list = list.filter(c => c.bankId === CHK_FILTER.bank);
+  if (CHK_FILTER.status) list = list.filter(c => c.status === CHK_FILTER.status);
+  // مرتب‌سازی بر اساس تاریخ ثبت به‌صورت نزولی (آخرین ثبت در بالاترین سطر)؛ برای رکوردهای قدیمی از سررسید استفاده می‌شود
+  const regKeyOf = c => c.issueKey || c.dueKey || 0;
+  list.sort((a, b) => regKeyOf(b) - regKeyOf(a));
+
+  const rows = list.map(c => {
+    const sel = STATUSES.map(s => `<option ${s === c.status ? 'selected' : ''}>${s}</option>`).join('');
+    const gap = c.passKey ? dayDiff(c.dueKey, c.passKey) : '—';
+    return `<tr>
+      <td>${c.issueDate || c.dueDate || '—'}</td>
+      <td>${c.dueDate}</td><td>${esc(bankName(c.bankId))}</td><td>${money(c.amount)}</td><td>${esc(c.party) || '—'}</td>
+      <td><select onchange="setCheckStatus('${c.id}', this.value)">${sel}</select></td>
+      <td>${c.passDate || '—'}</td><td>${gap}</td><td>${esc(c.chqNo) || '—'}</td>
+      <td><button class="secondary" onclick="openCheckForm('${c.id}')"><i class="fa-solid fa-pen"></i></button>
+          <button class="danger" onclick="deleteCheck('${c.id}')"><i class="fa-solid fa-trash"></i></button></td></tr>`;
+  }).join('');
+
+  return `
+  ${CHECK_FORM ? checkFormHTML() : `<p><button class="primary" onclick="openCheckForm()"><i class="fa-solid fa-plus"></i> افزودن چک</button></p>`}
+  ${overdueHTML}
+  <p>
+    ماه سررسید: <select onchange="setFilter('month', this.value)"><option value="">همه</option>${monthOptions(months, CHK_FILTER.month)}</select>
+    بانک: <select onchange="setFilter('bank', this.value)"><option value="">همه</option>${bankOpts}</select>
+    وضعیت: <select onchange="setFilter('status', this.value)"><option value="">همه</option>${stOpts}</select>
+    <span class="muted"><i class="fa-solid fa-list"></i> ${nf.format(list.length)} چک · جمع ${money(sumBy(list, c => c.amount))} ریال</span>
+  </p>
+  <table><tr><th>تاریخ ثبت</th><th>سررسید</th><th>بانک</th><th>مبلغ (ریال)</th><th>طرف حساب</th><th>وضعیت</th><th>تاریخ پاس‌شدن</th><th>فاصلهٔ روز</th><th>شمارهٔ چک</th><th></th></tr>${rows}</table>
+  <p class="muted"><i class="fa-solid fa-circle-info"></i> چک‌ها بر اساس «تاریخ ثبت» به‌صورت نزولی مرتب شده‌اند (آخرین ثبت در بالاترین سطر). فاصلهٔ روز = تاریخ پاس‌شدن − سررسید. چک‌های مهاجرت‌شده تاریخ پاس‌شدنشان برابر سررسید است.</p>`;
+};
+
+/* ==================== تقویم (مرحلهٔ ۴) ==================== */
+let CAL = null;          // { y, m }
+let CAL_DAY = null;      // کلید روز انتخاب‌شده (مثلاً 14050910)
+const WEEK_HEAD = ['ش','ی','د','س','چ','پ','ج'];   // شنبه تا جمعه
+
+function calShift(delta){
+  let { y, m } = CAL; m += delta;
+  while (m < 1) { m += 12; y--; } while (m > 12) { m -= 12; y++; }
+  CAL = { y, m }; CAL_DAY = null; render();
+}
+function calToday(){ const t = todayJ(); CAL = { y: t.y, m: t.m }; CAL_DAY = t.key; render(); }
+function calNext30(){ const t = todayJ(); CAL = { y: t.y, m: t.m }; CAL_DAY = null; render(); }
+function calSelect(key){ CAL_DAY = key; render(); }
+
+function isHoliday(key){
+  const str = fmtJ(Math.floor(key/10000), Math.floor(key/100)%100, key%100);
+  return !!DATA.settings.holidays[str] || weekdayOf(key) === 5;   // جمعه همیشه تعطیل
+}
+function holidayName(key){
+  const str = fmtJ(Math.floor(key/10000), Math.floor(key/100)%100, key%100);
+  if (DATA.settings.holidays[str]) return DATA.settings.holidays[str];
+  return weekdayOf(key) === 5 ? 'جمعه' : '';
+}
+function checksOnDay(key){ return DATA.checks.filter(c => c.dueKey === key); }
+
+function dayStatusDots(list){
+  const cnt = s => list.filter(c => c.status === s).length;
+  const map = { 'در جریان': 's-run', 'پاس‌شده': 's-pass', 'برگشتی': 's-bounce' };
+  return STATUSES.filter(s => cnt(s)).map(s => `<span class="dot ${map[s]}">${cnt(s)}</span>`).join(' ');
+}
+
+function calendarGrid(){
+  const { y, m } = CAL;
+  const len = jalaliMonthLen(y, m);
+  const first = { y, m, d: 1, key: y*10000 + m*100 + 1 };
+  const startOffset = (weekdayOf(first.key) + 1) % 7;   // شنبه = ۰
+  let cells = '';
+  for (let i = 0; i < startOffset; i++) cells += '<div></div>';
+  for (let d = 1; d <= len; d++){
+    const key = y*10000 + m*100 + d;
+    const list = checksOnDay(key);
+    const hol = isHoliday(key);
+    const sum = sumBy(list, c => c.amount);
+    const sel = CAL_DAY === key ? 'border:2px solid var(--c-primary);' : '';
+    cells += `<div class="${hol ? 'hol' : ''}" style="cursor:pointer;${sel}" onclick="calSelect(${key})">
+      <div><strong>${nf.format(d)}</strong>${hol ? ' <span class="muted">' + esc(holidayName(key)) + '</span>' : ''}</div>
+      ${list.length ? `<div style="margin-top:2px">${dayStatusDots(list)}</div><div class="muted" style="margin-top:2px">${money(sum)}</div>` : ''}
+      ${hol && list.length ? '<div class="bad" style="font-size:11px;margin-top:2px"><i class="fa-solid fa-bank"></i> بانک تعطیل است</div>' : ''}
+    </div>`;
+  }
+  return `<div class="cal">${WEEK_HEAD.map(h => `<div class="head">${h}</div>`).join('')}${cells}</div>`;
+}
+
+function calDayPanel(){
+  if (!CAL_DAY) return '<p class="muted">روزی را انتخاب کنید تا چک‌های آن روز نمایش داده شود.</p>';
+  const list = checksOnDay(CAL_DAY);
+  const str = fmtJ(Math.floor(CAL_DAY/10000), Math.floor(CAL_DAY/100)%100, CAL_DAY%100);
+  const warn = isHoliday(CAL_DAY) ? `<div class="warn"><i class="fa-solid fa-bank"></i><div>بانک تعطیل است (${esc(holidayName(CAL_DAY))}). تاریخ تغییر نمی‌کند.</div></div>` : '';
+  if (!list.length) return `<h3><i class="fa-solid fa-calendar-day"></i> ${str}</h3>${warn}<p class="muted">چکی در این روز نیست.</p>`;
+  const rows = list.map(c => `<tr><td>${esc(bankName(c.bankId))}</td><td>${money(c.amount)}</td><td>${esc(c.party) || '—'}</td>
+    <td><select onchange="setCheckStatus('${c.id}', this.value)">${STATUSES.map(s => `<option ${s === c.status ? 'selected' : ''}>${s}</option>`).join('')}</select></td>
+    <td><button class="secondary" onclick="openCheckForm('${c.id}')"><i class="fa-solid fa-pen"></i></button></td></tr>`).join('');
+  return `<h3><i class="fa-solid fa-calendar-day"></i> ${str}</h3>${warn}
+    <table><tr><th>بانک</th><th>مبلغ</th><th>طرف حساب</th><th>وضعیت</th><th></th></tr>${rows}</table>`;
+}
+
+VIEWS[2] = function(){
+  if (!CAL) { const t = todayJ(); CAL = { y: t.y, m: t.m }; }
+  const { y, m } = CAL;
+  const today = todayJ();
+  // کارت هشدار: سررسیدهای گذشته که هنوز در جریان‌اند (همان هشدار دفتر چک)
+  const overdue = DATA.checks.filter(c => c.status === 'در جریان' && c.dueKey < today.key);
+  const nonWorkingDue = DATA.checks.filter(c => c.status !== 'برگشتی' && isHoliday(c.dueKey) && c.dueKey >= today.key);
+  const next30 = DATA.checks.filter(c => c.dueKey >= today.key && dayDiff(today.key, c.dueKey) <= 30);
+  return `
+  <div class="cards">
+    <div class="card"><h4><i class="fa-solid fa-clock-rotate-left"></i> سررسیدهای گذشته (در جریان)</h4><div class="num bad">${nf.format(overdue.length)}</div>
+      <div class="lbl">${money(sumBy(overdue, c => c.amount))} ریال</div></div>
+    <div class="card"><h4><i class="fa-solid fa-forward"></i> ۳۰ روز آینده</h4><div class="num">${nf.format(next30.length)} چک</div>
+      <div class="lbl">${money(sumBy(next30, c => c.amount))} ریال</div></div>
+    <div class="card"><h4><i class="fa-solid fa-bank"></i> سررسید در روز غیرکاری (آینده)</h4><div class="num">${nf.format(nonWorkingDue.length)}</div></div>
+  </div>
+  <p>
+    <button class="secondary" onclick="calShift(-1)"><i class="fa-solid fa-angle-right"></i> ماه قبل</button>
+    <button class="secondary" onclick="calToday()"><i class="fa-solid fa-calendar-check"></i> امروز</button>
+    <button class="secondary" onclick="calNext30()"><i class="fa-solid fa-forward"></i> ۳۰ روز آینده</button>
+    <button class="secondary" onclick="calShift(1)">ماه بعد <i class="fa-solid fa-angle-left"></i></button>
+    <strong class="icon-pill">${fmtJ(y, m, 1).slice(0, 7)}</strong>
+  </p>
+  ${calendarGrid()}
+  <div style="margin-top:14px">${calDayPanel()}</div>
+  <p class="muted"><i class="fa-solid fa-circle-info"></i> فقط چک‌ها نمایش داده می‌شوند. جمعه و تعطیلات ثبت‌شده رنگی‌اند. سررسید هرگز جابه‌جا نمی‌شود.</p>`;
+};
+
+/* ==================== سود و زیان (مرحلهٔ ۶) ==================== */
+let PL_YEAR = null;
+// درآمد = ورودی‌ها به تاریخ تراکنش (شامل ردیف‌های «بیمه» که ورودی‌اند)
+// هزینه = خروجی‌ها + متفرقه‌ها + چک‌های پاس‌شده با سررسید در همان ماه
+// تبادل و بیمهٔ واریزی/واریزنشده در سود و زیان نمی‌آیند
+function plMonth(k){
+  const inc  = sumBy(DATA.incomes.filter(x => monthKey(x.dateKey) === k), x => x.amount);
+  const outs = sumBy(DATA.outflows.filter(x => monthKey(x.dateKey) === k), x => x.amount);
+  const misc = sumBy(DATA.misc.filter(x => monthKey(x.dateKey) === k), x => x.amount);
+  const chks = sumBy(DATA.checks.filter(c => c.status === 'پاس‌شده' && monthKey(c.dueKey) === k), c => c.amount);
+  const exp = outs + misc + chks;
+  return { inc, outs, misc, chks, exp, profit: inc - exp };
+}
+VIEWS[3] = function(){
+  if (!PL_YEAR) PL_YEAR = todayJ().y;
+  let yi = 0, ye = 0;
+  const rows = [];
+  for (let m = 1; m <= 12; m++){
+    const k = PL_YEAR * 100 + m, p = plMonth(k);
+    yi += p.inc; ye += p.exp;
+    rows.push(`<tr><td>${monthLabel(k)}</td><td>${money(p.inc)}</td><td>${money(p.outs)}</td><td>${money(p.misc)}</td>
+      <td>${money(p.chks)}</td><td>${money(p.exp)}</td>
+      <td class="${p.profit < 0 ? 'bad' : 'ok'}">${money(p.profit)}</td></tr>`);
+  }
+  return `
+  <p>سال: <input type="text" id="plYear" value="${PL_YEAR}" style="width:80px">
+     <button class="secondary" onclick="PL_YEAR=+toLatin(document.getElementById('plYear').value);render()"><i class="fa-solid fa-eye"></i> نمایش</button></p>
+  <div class="cards">
+    <div class="card"><h4><i class="fa-solid fa-arrow-trend-up"></i> درآمد سال</h4><div class="num">${money(yi)} ریال</div></div>
+    <div class="card"><h4><i class="fa-solid fa-arrow-trend-down"></i> هزینه سال</h4><div class="num">${money(ye)} ریال</div></div>
+    <div class="card"><h4><i class="fa-solid fa-scale-balanced"></i> سود سال</h4><div class="num ${yi - ye < 0 ? 'bad' : 'ok'}">${money(yi - ye)} ریال</div></div>
+  </div>
+  <div class="chart-box"><div class="chart-title"><i class="fa-solid fa-chart-column"></i> درآمد، هزینه و سود ماهانه (ریال)</div>
+    <div id="plChart" style="height:320px"></div></div>
+  <table><tr><th>ماه</th><th>درآمد</th><th>خروجی</th><th>متفرقه</th><th>چک پاس‌شده</th><th>هزینهٔ کل</th><th>سود</th></tr>${rows.join('')}</table>
+
+  <h3><i class="fa-solid fa-circle-info"></i> نحوهٔ محاسبهٔ سود و زیان</h3>
+  <p>سود (یا زیان) هر ماه = <strong>درآمد آن ماه − هزینهٔ کل آن ماه</strong>. ماه برای ورودی، خروجی و متفرقه بر اساس <em>تاریخ تراکنش</em> و برای چک پاس‌شده بر اساس سررسید تعیین می‌شود و معیار تقسیم، ماه شمسی است (مثلاً ۱۴۰۵/۰۹). سال هم قابل تغییر است و اعداد بر مبنای سال انتخاب‌شده محاسبه می‌شوند.</p>
+  <p><strong>درآمد ماه</strong> = جمع مبلغ همهٔ ردیف‌های <em>ورودی</em> (تب ورودی) که تاریخشان در همان ماه است. نوع «بیمه» که در تب ورودی ثبت شده باشد هم جزء درآمد حساب می‌شود؛ اما ردیف‌های تب <em>بیمه</em> (تب جدا) به‌هیچ‌وجه در سود و زیان نمی‌آیند، صرفاً اطلاعاتی‌اند.</p>
+  <p><strong>هزینهٔ کل ماه</strong> = <em>خروجی‌ها + متفرقه‌ها + چک‌های پاس‌شده</em>:
+  <br>• <strong>خروجی</strong> = جمع ردیف‌های تب خروجی با تاریخ در همان ماه.
+  <br>• <strong>متفرقه</strong> = جمع ردیف‌های متفرقه (هزینه‌های خرد) با تاریخ در همان ماه.
+  <br>• <strong>چک پاس‌شده</strong> = جمع مبلغ چک‌هایی که وضعیتشان «پاس‌شده» است و <em>سررسیدشان</em> در همان ماه افتاده. چک «در جریان» هزینه محسوب نمی‌شود (تنها تعهد است) و چک «برگشتی» هم در سود و زیان تأثیر ندارد.</p>
+  <p><strong>تبادل</strong> (انتقال پول میان دو بانک) و <strong>بیمهٔ واریزی/واریزنشده</strong> در سود و زیان محاسبه نمی‌شوند، زیرا جابجایی میان حساب‌ها و تعهدات بیمه‌ای نه درآمد و نه هزینه‌اند. <strong>موجودی اولیهٔ بانک‌ها</strong> هم فقط ماندهٔ اولیه است و در سود و زیان دیده نمی‌شود.</p>
+  <p class="muted"><i class="fa-solid fa-circle-info"></i> تبادل هرگز درآمد یا هزینه نیست. بیمه در سود و زیان نمی‌آید. چک «در جریان» هزینه نیست و فقط در تعهد دیده می‌شود.</p>`;
+};
+
+/* ==================== ورودی، خروجی، تبادل، موجودی اولیه، بیمه ==================== */
+const EXP_TYPES = ['پوز(کارمزد)','کارمزد بانکی','نقدی','حقوق پرسنل','قبوض','خوراکی','مالیات','عوارض','متفرقه','سایر'];
+
+// ویرایش inline رکوردها: نگاشت «نوع‌شیت → شناسهٔ رکوردِ در‌حال‌ویرایش»
+const EDIT_ROW = {};   // مثلاً { incomes: 'id123' }
+
+function startEdit(kind, id){ EDIT_ROW[kind] = id; render(); }
+function cancelEdit(kind){ delete EDIT_ROW[kind]; render(); }
+// ذخیرهٔ ویرایش برای incomes / outflows / misc (ساختار یکسان: bankId, date, amount, type, desc)
+function saveEditIOD(kind, id){
+  const row = DATA[kind].find(x => x.id === id); if (!row) { cancelEdit(kind); return; }
+  const p = parseJalali(document.getElementById('e_date').value);
+  if (!p) { alert('تاریخ نامعتبر است'); return; }
+  const a = parseAmount(document.getElementById('e_amt').value);
+  if (!a || a <= 0) { alert('مبلغ باید عدد مثبت باشد'); return; }
+  row.bankId = document.getElementById('e_bank').value;
+  row.dateKey = p.key; row.date = p.str;
+  row.amount = a;
+  row.desc = document.getElementById('e_desc').value.trim();
+  const typeEl = document.getElementById('e_type');
+  if (typeEl){ row.type = typeEl.value; if (!row.desc && kind === 'incomes') row.desc = row.type; }
+  save(); cancelEdit(kind);
+}
+// ذخیرهٔ ویرایش تبادل
+function saveEditTransfer(id){
+  const row = DATA.transfers.find(x => x.id === id); if (!row) { cancelEdit('transfers'); return; }
+  const from = document.getElementById('e_from').value, to = document.getElementById('e_to').value;
+  if (from === to) { alert('مبدأ و مقصد نباید یکی باشند'); return; }
+  const p = parseJalali(document.getElementById('e_date').value); if (!p) { alert('تاریخ نامعتبر است'); return; }
+  const a = parseAmount(document.getElementById('e_amt').value);
+  if (!a || a <= 0) { alert('مبلغ نامعتبر'); return; }
+  row.from = from; row.to = to; row.dateKey = p.key; row.date = p.str; row.amount = a;
+  save(); cancelEdit('transfers');
+}
+// ذخیرهٔ ویرایش بیمه
+function saveEditInsurance(id){
+  const row = DATA.insurance.find(x => x.id === id); if (!row) { cancelEdit('insurance'); return; }
+  const name = document.getElementById('e_name').value.trim(); if (!name) { alert('نام/نوع را وارد کنید'); return; }
+  const reg = parseJalali(document.getElementById('e_reg').value); if (!reg) { alert('تاریخ ثبت نامعتبر'); return; }
+  const a = parseAmount(document.getElementById('e_amt').value);
+  if (!a || a <= 0) { alert('مبلغ نامعتبر'); return; }
+  const depRaw = document.getElementById('e_dep').value.trim();
+  const dep = depRaw ? parseJalali(depRaw) : null;
+  if (depRaw && !dep) { alert('تاریخ واریز نامعتبر است'); return; }
+  // مبلغ واریز (اختیاری)
+  const depAmtRaw = document.getElementById('e_dep_amt').value.trim();
+  let depAmt = null;
+  if (depAmtRaw){
+    depAmt = parseAmount(depAmtRaw);
+    if (!Number.isSafeInteger(depAmt) || depAmt < 0) { alert('مبلغ واریز نامعتبر است'); return; }
+  }
+  if (depAmt != null && !dep) { alert('مبلغ واریز وارد شده ولی تاریخ واریز خالی است'); return; }
+  row.name = name; row.regDate = reg.str; row.regKey = reg.key; row.amount = a;
+  row.depDate = dep ? dep.str : null; row.depKey = dep ? dep.key : null;
+  row.depAmount = depAmt;
+  save(); cancelEdit('insurance');
+}
+
+function deleteRow(list, id){
+  if (!confirm('این ردیف حذف شود؟')) return;
+  DATA[list] = DATA[list].filter(x => x.id !== id); save(); render();
+}
+function bankOptions(sel){
+  return DATA.banks.map(b => `<option value="${b.id}" ${sel === b.id ? 'selected' : ''}>${esc(b.name)}</option>`).join('');
+}
+// گزینه‌های طرف حساب چک: فهرست شرکت‌های دارویی + گزینهٔ «سایر» برای ورود دستی
+function partyOptions(sel){
+  const list = DATA.settings.pharmacies || [];
+  const opts = list.map(p => `<option ${String(sel) === String(p) ? 'selected' : ''}>${esc(p)}</option>`).join('');
+  const other = sel && !list.includes(sel) ? `<option value="__other__" selected>سایر (ورود دستی)</option>` : '<option value="__other__">سایر (ورود دستی)</option>';
+  return opts + other;
+}
+// گزینه‌های نوع ورودی: پوز - نقدی - بیمه - ورود نقدینگی + موارد اضافه‌شده
+function incomeTypeOptions(sel){
+  const list = [...new Set([...(DATA.settings.incomeTypes || DEFAULT_INCOME_TYPES), ...(sel ? [sel] : [])])];
+  return list.map(t => `<option ${String(sel) === String(t) ? 'selected' : ''}>${esc(t)}</option>`).join('');
+}
+// گزینه‌های نوع بیمه: تامین اجتماعی، خدمات، ارتش، دی، صادرات، ملی، البرز + موارد اضافه‌شده از تنظیمات
+function insTypeOptions(sel){
+  const list = [...new Set([...(DATA.settings.insTypes || DEFAULT_INS_TYPES), ...(sel ? [sel] : [])])];
+  return list.map(t => `<option ${String(sel) === String(t) ? 'selected' : ''}>${esc(t)}</option>`).join('');
+}
+function addIncomeOrOutflow(kind){
+  const p = parseJalali(document.getElementById('a_date').value); if (!p) { alert('تاریخ نامعتبر است'); return; }
+  const a = parseAmount(document.getElementById('a_amt').value);
+  if (!a || a <= 0) { alert('مبلغ باید عدد مثبت باشد'); return; }
+  const row = { id: newId(), bankId: document.getElementById('a_bank').value, dateKey: p.key, date: p.str,
+    amount: a, desc: document.getElementById('a_desc').value.trim() };
+  if (kind === 'incomes') {
+    const tSel = document.getElementById('a_type').value;
+    row.type = tSel;
+    // اگر شرح خالی بود، شرح را برابر نوع بگذار (مثل فایل قدیمی)
+    if (!row.desc) row.desc = tSel;
+  } else {
+    row.type = document.getElementById('a_type').value;
+  }
+  DATA[kind].push(row); save(); render();
+}
+function addTransfer(){
+  const from = document.getElementById('t_from').value, to = document.getElementById('t_to').value;
+  if (from === to) { alert('مبدأ و مقصد نباید یکی باشند'); return; }
+  const p = parseJalali(document.getElementById('t_date').value); if (!p) { alert('تاریخ نامعتبر است'); return; }
+  const a = parseAmount(document.getElementById('t_amt').value);
+  if (!a || a <= 0) { alert('مبلغ نامعتبر'); return; }
+  DATA.transfers.push({ id: newId(), from, to, dateKey: p.key, date: p.str, amount: a }); save(); render();
+}
+function addIns(){
+  const name = document.getElementById('i_name').value.trim(); if (!name) { alert('نام/نوع را وارد کنید'); return; }
+  const reg = parseJalali(document.getElementById('i_reg').value); if (!reg) { alert('تاریخ ثبت نامعتبر'); return; }
+  const a = parseAmount(document.getElementById('i_amt').value);
+  if (!a || a <= 0) { alert('مبلغ نامعتبر'); return; }
+  const depRaw = document.getElementById('i_dep').value.trim();
+  const dep = depRaw ? parseJalali(depRaw) : null;
+  if (depRaw && !dep) { alert('تاریخ واریز نامعتبر است'); return; }
+  // مبلغ واریز (اختیاری): خالی = نامشخص؛ ۰ = واریزنشده
+  const depAmtRaw = document.getElementById('i_dep_amt').value.trim();
+  let depAmt = null;
+  if (depAmtRaw){
+    depAmt = parseAmount(depAmtRaw);
+    if (!Number.isSafeInteger(depAmt) || depAmt < 0) { alert('مبلغ واریز نامعتبر است'); return; }
+  }
+  if (depAmt != null && !dep) { alert('مبلغ واریز وارد شده ولی تاریخ واریز خالی است. ابتدا تاریخ واریز را وارد کنید'); return; }
+  DATA.insurance.push({ id: newId(), name, regDate: reg.str, regKey: reg.key, amount: a,
+    depDate: dep ? dep.str : null, depKey: dep ? dep.key : null, depAmount: depAmt });
+  save(); render();
+}
+function setInsDeposit(id, val){
+  const row = DATA.insurance.find(x => x.id === id); if (!row) return;
+  const p = parseJalali(val);
+  if (val.trim() && !p) { alert('تاریخ نامعتبر'); return; }
+  if(!p && row.depAmount > 0){alert('ابتدا مبلغ واریز را از طریق ویرایش حذف کنید');render();return;} row.depDate = p ? p.str : null; row.depKey = p ? p.key : null; save(); render();
+}
+function listTable(kind, title){
+  const typeOptsFor = sel => {
+    if (kind === 'incomes') return incomeTypeOptions(sel);
+    if (kind === 'outflows') return [...new Set([...EXP_TYPES,...(sel?[sel]:[])])].map(t => `<option ${String(sel) === String(t) ? 'selected' : ''}>${esc(t)}</option>`).join('');
+    return '';   // misc: ستون نوع ندارد
+  };
+  // مرتب‌سازی نزولی بر اساس تاریخ (آخرین ثبت در بالاترین سطر)
+  const rows = DATA[kind].slice().sort((a, b) => b.dateKey - a.dateKey).map(x => {
+    const editing = EDIT_ROW[kind] === x.id;
+    if (editing){
+      return `<tr>
+        <td><input id="e_date" value="${x.date}" placeholder="۱۴۰۵/۰۹/۱۰" style="width:90px"></td>
+        <td><select id="e_bank" style="width:100%">${bankOptions(x.bankId)}</select></td>
+        <td><input id="e_amt" value="${money(x.amount)}" style="width:90px"></td>
+        ${kind === 'misc' ? '<td>—</td>' : `<td><select id="e_type" style="width:100%">${typeOptsFor(x.type)}</select></td>`}
+        <td><input id="e_desc" value="${esc(x.desc)}" style="width:100%"></td>
+        <td><button class="primary" onclick="saveEditIOD('${kind}','${x.id}')" title="ذخیره"><i class="fa-solid fa-check"></i></button>
+            <button class="secondary" onclick="cancelEdit('${kind}')" title="انصراف"><i class="fa-solid fa-xmark"></i></button></td></tr>`;
+    }
+    return `<tr>
+      <td>${x.date}</td><td>${esc(bankName(x.bankId))}</td><td>${money(x.amount)}</td><td>${esc(x.type || '')}</td><td>${esc(x.desc)}</td>
+      <td><button class="secondary" onclick="startEdit('${kind}','${x.id}')" title="ویرایش"><i class="fa-solid fa-pen"></i></button>
+          <button class="danger" onclick="deleteRow('${kind}','${x.id}')" title="حذف"><i class="fa-solid fa-trash"></i></button></td></tr>`;
+  }).join('');
+  return `<h3>${title}</h3><table><tr><th>تاریخ</th><th>بانک</th><th>مبلغ</th><th>نوع</th><th>شرح</th><th></th></tr>${rows}</table>`;
+}
+
+VIEWS[4] = function(){
+  return `<div class="form"><h3><i class="fa-solid fa-arrow-down"></i> ورودی جدید</h3>
+    <label>بانک<br><select id="a_bank">${bankOptions('')}</select></label>
+    <label>تاریخ<br><input id="a_date" placeholder="۱۴۰۵/۰۹/۱۰"></label>
+    <label>مبلغ (ریال)<br><input id="a_amt"></label>
+    <label>نوع<br><select id="a_type">${incomeTypeOptions('')}</select>
+       <button class="secondary" type="button" onclick="render()" title="اگر نوع جدید از تنظیمات اضافه کردید، اینجا بازخوانی می‌شود" style="padding:4px 8px"><i class="fa-solid fa-rotate"></i></button></label>
+    <label>شرح<br><input id="a_desc"></label>
+    <p><span class="muted"><i class="fa-solid fa-circle-info"></i> برای افزودن/حذف گزینه‌های نوع، به تب «تنظیمات و خروجی‌ها» بروید.</span></p>
+    <p><button class="primary" onclick="addIncomeOrOutflow('incomes')"><i class="fa-solid fa-floppy-disk"></i> ثبت ورودی</button></p></div>
+    ${listTable('incomes', 'ورودی‌ها')}`;
+};
+VIEWS[5] = function(){
+  return `<div class="form"><h3><i class="fa-solid fa-arrow-up"></i> خروجی جدید</h3>
+    <label>بانک<br><select id="a_bank">${bankOptions('')}</select></label>
+    <label>تاریخ<br><input id="a_date" placeholder="۱۴۰۵/۰۹/۱۰"></label>
+    <label>مبلغ (ریال)<br><input id="a_amt"></label>
+    <label>نوع پرداخت<br><select id="a_type">${EXP_TYPES.map(t => `<option>${esc(t)}</option>`).join('')}</select></label>
+    <label>شرح<br><input id="a_desc"></label>
+    <p><button class="primary" onclick="addIncomeOrOutflow('outflows')"><i class="fa-solid fa-floppy-disk"></i> ثبت خروجی</button>
+       <span class="muted">چک‌ها از دفتر چک ثبت می‌شوند؛ نوع «چک» در اینجا نیست.</span></p></div>
+    ${listTable('outflows', 'خروجی‌ها')}
+    <div class="form"><h3><i class="fa-solid fa-receipt"></i> متفرقهٔ جدید (هزینه، از موجودی بانک کسر می‌شود)</h3>
+      <label>بانک<br><select id="m_bank">${bankOptions('')}</select></label>
+      <label>تاریخ<br><input id="m_date" placeholder="۱۴۰۵/۰۹/۱۰"></label>
+      <label>مبلغ (ریال)<br><input id="m_amt"></label>
+      <label>شرح<br><input id="m_desc"></label>
+      <p><button class="primary" onclick="addMisc()"><i class="fa-solid fa-floppy-disk"></i> ثبت متفرقه</button></p></div>
+    ${listTable('misc', 'متفرقه‌ها')}`;
+};
+function addMisc(){
+  const p = parseJalali(document.getElementById('m_date').value); if (!p) { alert('تاریخ نامعتبر است'); return; }
+  const a = parseAmount(document.getElementById('m_amt').value);
+  if (!a || a <= 0) { alert('مبلغ باید عدد مثبت باشد'); return; }
+  DATA.misc.push({ id: newId(), bankId: document.getElementById('m_bank').value, dateKey: p.key, date: p.str,
+    amount: a, desc: document.getElementById('m_desc').value.trim() });
+  save(); render();
+}
+
+VIEWS[6] = function(){
+  const opts = bankOptions('');
+  const rows = DATA.transfers.slice().sort((a, b) => a.dateKey - b.dateKey).map(x => {
+    const editing = EDIT_ROW.transfers === x.id;
+    if (editing){
+      return `<tr>
+        <td><input id="e_date" value="${x.date}" placeholder="۱۴۰۵/۰۹/۱۰" style="width:90px"></td>
+        <td><select id="e_from" style="width:100%">${bankOptions(x.from)}</select></td>
+        <td><select id="e_to" style="width:100%">${bankOptions(x.to)}</select></td>
+        <td><input id="e_amt" value="${money(x.amount)}" style="width:90px"></td>
+        <td><button class="primary" onclick="saveEditTransfer('${x.id}')" title="ذخیره"><i class="fa-solid fa-check"></i></button>
+            <button class="secondary" onclick="cancelEdit('transfers')" title="انصراف"><i class="fa-solid fa-xmark"></i></button></td></tr>`;
+    }
+    return `<tr>
+      <td>${x.date}</td><td>${esc(bankName(x.from))}</td><td>${esc(bankName(x.to))}</td><td>${money(x.amount)}</td>
+      <td><button class="secondary" onclick="startEdit('transfers','${x.id}')" title="ویرایش"><i class="fa-solid fa-pen"></i></button>
+          <button class="danger" onclick="deleteRow('transfers','${x.id}')" title="حذف"><i class="fa-solid fa-trash"></i></button></td></tr>`;
+  }).join('');
+  return `<div class="form"><h3><i class="fa-solid fa-right-left"></i> تبادل جدید</h3>
+    <label>از<br><select id="t_from">${opts}</select></label>
+    <label>به<br><select id="t_to">${opts}</select></label>
+    <label>تاریخ<br><input id="t_date" placeholder="۱۴۰۵/۰۹/۱۰"></label>
+    <label>مبلغ (ریال)<br><input id="t_amt"></label>
+    <p><button class="primary" onclick="addTransfer()"><i class="fa-solid fa-floppy-disk"></i> ثبت تبادل</button>
+       <span class="muted">تبادل هرگز درآمد یا هزینه نیست.</span></p></div>
+    <table><tr><th>تاریخ</th><th>از</th><th>به</th><th>مبلغ</th><th></th></tr>${rows}</table>`;
+};
+VIEWS[7] = function(){
+  const rows = DATA.banks.map(b => `<tr><td>${esc(b.name)}</td><td>${money(b.opening)}</td></tr>`).join('');
+  return `<p class="muted"><i class="fa-solid fa-circle-info"></i> موجودی اولیه هر بانک از تب «داشبورد» (مدیریت بانک‌ها) ویرایش می‌شود.</p>
+    <table><tr><th>بانک</th><th>موجودی اولیه (ریال)</th></tr>${rows}</table>`;
+};
+VIEWS[8] = function(){
+  const today = todayJ().key, warnDays = 30;
+  const rows = DATA.insurance.slice().sort((a, b) => a.regKey - b.regKey).map(x => {
+    const diff = x.depKey ? dayDiff(x.regKey, x.depKey) : null;
+    const info = x.depKey
+      ? `<span class="${diff > warnDays ? 'bad' : ''}">${diff} روز</span>`
+      : `<span class="bad">واریزنشده — ${dayDiff(x.regKey, today)} روز از ثبت</span>`;
+    const depAmountColor = (x.depAmount != null && x.depAmount < x.amount) ? 'bad' : (x.depKey ? 'ok' : '');
+    const editing = EDIT_ROW.insurance === x.id;
+    if (editing){
+      return `<tr>
+        <td><select id="e_name" style="width:100%">${insTypeOptions(x.name)}</select></td>
+        <td><input id="e_reg" value="${x.regDate}" placeholder="۱۴۰۵/۰۹/۰۱" style="width:90px"></td>
+        <td><input id="e_amt" value="${money(x.amount)}" style="width:90px"></td>
+        <td><input id="e_dep" value="${x.depDate || ''}" placeholder="خالی = واریزنشده" style="width:90px"></td>
+        <td><input id="e_dep_amt" value="${x.depAmount != null ? money(x.depAmount) : ''}" placeholder="خالی = نامشخص" style="width:90px"></td>
+        <td>—</td>
+        <td><button class="primary" onclick="saveEditInsurance('${x.id}')" title="ذخیره"><i class="fa-solid fa-check"></i></button>
+            <button class="secondary" onclick="cancelEdit('insurance')" title="انصراف"><i class="fa-solid fa-xmark"></i></button></td></tr>`;
+    }
+    return `<tr><td>${esc(x.name)}</td><td>${x.regDate}</td><td>${money(x.amount)}</td>
+      <td><input type="text" value="${x.depDate || ''}" placeholder="خالی = واریزنشده" onchange="setInsDeposit('${x.id}', this.value)"></td>
+      <td class="${depAmountColor}">${x.depAmount != null ? money(x.depAmount) : '<span class="muted">—</span>'}</td>
+      <td>${info}</td>
+      <td><button class="secondary" onclick="startEdit('insurance','${x.id}')" title="ویرایش"><i class="fa-solid fa-pen"></i></button>
+          <button class="danger" onclick="deleteRow('insurance','${x.id}')" title="حذف"><i class="fa-solid fa-trash"></i></button></td></tr>`;
+  }).join('');
+  return `<p class="muted"><i class="fa-solid fa-circle-info"></i> فقط اطلاعاتی؛ بیرون از همهٔ محاسبات. «مبلغ واریز» می‌تواند با «مبلغ» متفاوت باشد (مثلاً کسر کارمزد یا کم‌واریز). فاصله = تاریخ واریز − تاریخ ثبت.</p>
+    <div class="form"><h3><i class="fa-solid fa-shield-halved"></i> بیمهٔ جدید</h3>
+      <label>نام/نوع<br><select id="i_name">${insTypeOptions('')}</select>
+         <button class="secondary" type="button" onclick="render()" title="اگر نوع بیمهٔ جدید از تنظیمات اضافه کردید، اینجا بازخوانی می‌شود" style="padding:4px 8px"><i class="fa-solid fa-rotate"></i></button></label>
+      <label>تاریخ ثبت<br><input id="i_reg" placeholder="۱۴۰۵/۰۹/۰۱"></label>
+      <label>مبلغ (ریال)<br><input id="i_amt"></label>
+      <label>تاریخ واریز (اختیاری)<br><input id="i_dep" placeholder="خالی = واریزنشده"></label>
+      <label>مبلغ واریز (اختیاری)<br><input id="i_dep_amt" placeholder="خالی = نامشخص"></label>
+      <p><span class="muted"><i class="fa-solid fa-circle-info"></i> برای افزودن/حذف گزینه‌های نوع بیمه، به تب «تنظیمات و خروجی‌ها» بروید.</span></p>
+      <p><button class="primary" onclick="addIns()"><i class="fa-solid fa-floppy-disk"></i> ثبت</button></p></div>
+    <table><tr><th>نام/نوع</th><th>تاریخ ثبت</th><th>مبلغ</th><th>تاریخ واریز</th><th>مبلغ واریز</th><th>فاصله</th><th></th></tr>${rows}</table>`;
+};
+
+/* Local XLSX reader/writer, limited to standard unencrypted OOXML data sheets. */
+const LocalExcel = (() => {
+  const enc = new TextEncoder(), dec = new TextDecoder('utf-8', {fatal:true});
+  const MAX = 64 * 1024 * 1024, ROWS = 100001, COLS = 128;
+  const fail = m => { throw new Error(m); };
+  const xml = s => { if (/<!DOCTYPE|<!ENTITY/i.test(s)) fail('XML نامعتبر'); const d = new DOMParser().parseFromString(s,'application/xml'); if(d.getElementsByTagName('parsererror').length) fail('ساختار XML اکسل نامعتبر است'); return d; };
+  const tags = (e,n) => Array.from(e.getElementsByTagNameNS('*',n));
+  const child = (e,n) => Array.from(e.children).find(c=>c.localName===n);
+  const crcTable = Array.from({length:256},(_,i)=>{for(let j=0;j<8;j++)i=i&1?0xedb88320^(i>>>1):i>>>1;return i>>>0;});
+  function crc(a){let c=0xffffffff;for(const b of a)c=crcTable[(c^b)&255]^(c>>>8);return (c^0xffffffff)>>>0;}
+  async function unzip(buf){
+    const a=new Uint8Array(buf), v=new DataView(buf); if(a.length<22||a.length>20*1024*1024)fail('حجم فایل اکسل نامعتبر یا بیش از ۲۰ مگابایت است');
+    let end=-1;for(let i=a.length-22;i>=Math.max(0,a.length-65557);i--)if(v.getUint32(i,true)===0x06054b50&&i+22+v.getUint16(i+20,true)===a.length){end=i;break;}
+    if(end<0)fail('فایل XLSX سالم نیست؛ فایل XLS قدیمی را ابتدا به XLSX تبدیل کنید');
+    if(v.getUint16(end+4,true)||v.getUint16(end+6,true))fail('فایل چندبخشی پشتیبانی نمی‌شود');
+    const count=v.getUint16(end+10,true), start=v.getUint32(end+16,true);if(count>1000||start>=end||v.getUint16(end+8,true)!==count)fail('ساختار ZIP نامعتبر');
+    let p=start,total=0; const entries=new Map();
+    for(let i=0;i<count;i++){
+      if(p+46>end||v.getUint32(p,true)!==0x02014b50)fail('فهرست ZIP نامعتبر');
+      const flags=v.getUint16(p+8,true),method=v.getUint16(p+10,true),checksum=v.getUint32(p+16,true),size=v.getUint32(p+20,true),raw=v.getUint32(p+24,true),nl=v.getUint16(p+28,true),el=v.getUint16(p+30,true),cl=v.getUint16(p+32,true),off=v.getUint32(p+42,true);
+      if(p+46+nl+el+cl>end||flags&1||raw>MAX|| (total+=raw)>MAX)fail('فایل رمزدار یا بیش از حد بزرگ است');
+      const name=dec.decode(a.subarray(p+46,p+46+nl));p+=46+nl+el+cl;
+      if(entries.has(name)||off+30>start||v.getUint32(off,true)!==0x04034b50)fail('ساختار ZIP نامعتبر');
+      const pos=off+30+v.getUint16(off+26,true)+v.getUint16(off+28,true);if(pos+size>start)fail('فایل ZIP ناقص');
+      entries.set(name,{pos,size,raw,method,checksum});
+    }
+    return async name=>{const e=entries.get(name);if(!e)return null;let b=a.subarray(e.pos,e.pos+e.size);
+      if(e.method===8){if(typeof DecompressionStream==='undefined')fail('مرورگر قدیمی است؛ Chrome یا Edge به‌روز استفاده کنید');const reader=new Blob([b]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader();let parts=[],n=0;try{for(;;){const {value,done}=await reader.read();if(done)break;n+=value.length;if(n>e.raw||n>MAX){await reader.cancel();fail('حجم واقعی فایل بیش از حد مجاز است');}parts.push(value);}}finally{reader.releaseLock();}b=new Uint8Array(n);let q=0;for(const part of parts){b.set(part,q);q+=part.length;}}
+      else if(e.method!==0)fail('روش فشرده‌سازی پشتیبانی نمی‌شود');if(b.length!==e.raw||crc(b)!==e.checksum)fail('فایل اکسل آسیب دیده است');return dec.decode(b);};
+  }
+  function resolve(base,target){if(!target||target.includes('\\')||target.includes(':'))fail('مسیر داخلی اکسل نامعتبر');const out=target.startsWith('/')?[]:base.split('/').slice(0,-1);for(const x of target.split('/')){if(!x||x==='.')continue;if(x==='..'){if(!out.length)fail('مسیر داخلی نامعتبر');out.pop();}else out.push(x);}return out.join('/');}
+  async function read(buf){
+    const get=await unzip(buf);const load=async path=>{const s=await get(path);if(s===null)fail('بخش ضروری اکسل پیدا نشد: '+path);return xml(s);};
+    const root=await load('_rels/.rels');const office=tags(root,'Relationship').find(r=>r.getAttribute('Type')?.endsWith('/officeDocument')&&r.getAttribute('TargetMode')!=='External');if(!office)fail('فایل دفتر کار اکسل نیست');
+    const path=resolve('',office.getAttribute('Target')), book=await load(path), slash=path.lastIndexOf('/'), rel=await load(path.slice(0,slash+1)+'_rels/'+path.slice(slash+1)+'.rels');
+    const links=new Map(tags(rel,'Relationship').filter(r=>r.getAttribute('TargetMode')!=='External').map(r=>[r.getAttribute('Id'),r]));
+    const ssrel=[...links.values()].find(r=>r.getAttribute('Type')?.endsWith('/sharedStrings'));let shared=[];
+    if(ssrel){const doc=await load(resolve(path,ssrel.getAttribute('Target')));shared=tags(doc,'si').map(e=>tags(e,'t').filter(t=>t.parentElement?.localName!=='rPh').map(t=>t.textContent).join(''));}
+    const date1904=['1','true'].includes(tags(book,'workbookPr')[0]?.getAttribute('date1904')); const sheets=[];const listed=tags(book,'sheet');if(listed.length>50)fail('حداکثر ۵۰ شیت مجاز است');let cells=0;
+    for(const sh of listed){const name=sh.getAttribute('name');const rid=Array.from(sh.attributes).find(a=>a.localName==='id')?.value;const link=links.get(rid);if(!link||!link.getAttribute('Type')?.endsWith('/worksheet'))continue;
+      const doc=await load(resolve(path,link.getAttribute('Target'))), rows=[];
+      for(const row of tags(doc,'row')){const rn=Number(row.getAttribute('r')||rows.length+1);if(!Number.isInteger(rn)||rn<1||rn>ROWS)fail('حداکثر ۱۰۰ هزار ردیف داده مجاز است');const out=[];
+        for(const c of Array.from(row.children).filter(e=>e.localName==='c')){if(++cells>1000000)fail('حداکثر یک میلیون سلول مجاز است');const ref=c.getAttribute('r')||'', letters=ref.match(/^[A-Z]+/i)?.[0]?.toUpperCase();let ci=letters?Array.from(letters).reduce((n,ch)=>n*26+ch.charCodeAt(0)-64,0)-1:out.length;if(ci<0||ci>=COLS)fail('حداکثر ۱۲۸ ستون مجاز است');const t=c.getAttribute('t'),val=child(c,'v')?.textContent;
+          if(child(c,'f')||t==='e'){out[ci]={invalid:true};continue;}
+          if(t==='inlineStr')out[ci]=tags(child(c,'is')||c,'t').filter(e=>e.parentElement?.localName!=='rPh').map(e=>e.textContent).join('');
+          else if(t==='s'){if(val==null||!/^\d+$/.test(val)||shared[+val]===undefined)fail('رشتهٔ مشترک نامعتبر');out[ci]=shared[+val];}
+          else if(t==='str'||t==='d')out[ci]=val||'';else if(t==='b')out[ci]=val==='1';else if(val!=null&&val!==''){const n=Number(val);out[ci]=Number.isFinite(n)?n:{invalid:true};}else out[ci]='';
+        } rows[rn-1]=Array.from({length:out.length},(_,i)=>out[i]??'');
+      }sheets.push({name,rows:Array.from({length:rows.length},(_,i)=>rows[i]||[]),date1904});
+    }return sheets;
+  }
+  const xe=s=>String(s??'').replace(/[\x00-\x08\x0b\x0c\x0e-\x1f]/g,'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  const col=n=>{let s='';for(n++;n;n=Math.floor((n-1)/26))s=String.fromCharCode(65+(n-1)%26)+s;return s;};
+  const ns='http://schemas.openxmlformats.org/spreadsheetml/2006/main', rn='http://schemas.openxmlformats.org/officeDocument/2006/relationships', pr='http://schemas.openxmlformats.org/package/2006/relationships';
+  function zip(files){let parts=[],central=[],offset=0,cs=0;for(const [name,text] of Object.entries(files)){const n=enc.encode(name),b=enc.encode(text),crc32=crc(b),l=new Uint8Array(30+n.length),v=new DataView(l.buffer),c=new Uint8Array(46+n.length),w=new DataView(c.buffer);v.setUint32(0,0x04034b50,true);v.setUint16(4,20,true);v.setUint16(6,2048,true);v.setUint32(14,crc32,true);v.setUint32(18,b.length,true);v.setUint32(22,b.length,true);v.setUint16(26,n.length,true);l.set(n,30);w.setUint32(0,0x02014b50,true);w.setUint16(4,20,true);w.setUint16(6,20,true);w.setUint16(8,2048,true);w.setUint32(16,crc32,true);w.setUint32(20,b.length,true);w.setUint32(24,b.length,true);w.setUint16(28,n.length,true);w.setUint32(42,offset,true);c.set(n,46);parts.push(l,b);central.push(c);offset+=l.length+b.length;cs+=c.length;}
+    const end=new Uint8Array(22),v=new DataView(end.buffer);v.setUint32(0,0x06054b50,true);v.setUint16(8,central.length,true);v.setUint16(10,central.length,true);v.setUint32(12,cs,true);v.setUint32(16,offset,true);return new Blob([...parts,...central,end],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});}
+  function write(sheets){const files={};files['[Content_Types].xml']=`<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>${sheets.map((s,i)=>`<Override PartName="/xl/worksheets/sheet${i+1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`).join('')}</Types>`;
+    files['_rels/.rels']=`<Relationships xmlns="${pr}"><Relationship Id="rId1" Type="${rn}/officeDocument" Target="xl/workbook.xml"/></Relationships>`;
+    files['xl/workbook.xml']=`<workbook xmlns="${ns}" xmlns:r="${rn}"><sheets>${sheets.map((s,i)=>`<sheet name="${xe(s.name)}" sheetId="${i+1}" r:id="rId${i+1}"/>`).join('')}</sheets></workbook>`;
+    files['xl/_rels/workbook.xml.rels']=`<Relationships xmlns="${pr}">${sheets.map((s,i)=>`<Relationship Id="rId${i+1}" Type="${rn}/worksheet" Target="worksheets/sheet${i+1}.xml"/>`).join('')}<Relationship Id="rId${sheets.length+1}" Type="${rn}/styles" Target="styles.xml"/></Relationships>`;
+    files['xl/styles.xml']=`<styleSheet xmlns="${ns}"><fonts count="2"><font><sz val="11"/><name val="Tahoma"/></font><font><b/><color rgb="FFFFFFFF"/><sz val="11"/><name val="Tahoma"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF5140A3"/><bgColor indexed="64"/></patternFill></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="4"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="2" borderId="0" xfId="0" applyFont="1" applyFill="1"/><xf numFmtId="49" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1"/><xf numFmtId="3" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1"/></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>`;
+    sheets.forEach((s,i)=>{const rows=s.rows,maxcol=Math.max(1,...rows.slice(0,100).map(r=>r.length));const colStyle=j=>/شناسه|شماره چک|صیادی|تاریخ|سررسید/.test(String(rows[0]?.[j]||''))?2:/مبلغ|موجودی اولیه/.test(String(rows[0]?.[j]||''))?3:0;files[`xl/worksheets/sheet${i+1}.xml`]=`<worksheet xmlns="${ns}"><sheetViews><sheetView rightToLeft="1" workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews><cols>${Array.from({length:maxcol},(_,j)=>`<col min="${j+1}" max="${j+1}" width="${Math.min(48,Math.max(18,...rows.slice(0,100).map(r=>String(r[j]??'').length+2)))}" customWidth="1" style="${colStyle(j)}"/>`).join('')}</cols><sheetData>${rows.map((r,j)=>`<row r="${j+1}">${r.map((v,k)=>{if(v===null||v===undefined||v==='')return '';const ref=col(k)+(j+1),style=j===0?' s="1"':colStyle(k)?' s="'+colStyle(k)+'"':'';return typeof v==='number'&&Math.abs(v)<1e15?`<c r="${ref}"${style}><v>${v}</v></c>`:`<c r="${ref}"${style} t="inlineStr"><is><t xml:space="preserve">${xe(v)}</t></is></c>`;}).join('')}</row>`).join('')}</sheetData></worksheet>`;});return zip(files);}
+  function csv(text){const rows=[];let row=[],s='',q=false;for(let i=0;i<text.length;i++){const c=text[i];if(c==='"'){if(q&&text[i+1]==='"'){s+='"';i++;}else if(q||!s)q=!q;else s+=c;}else if(!q&&c===','){row.push(s);s='';}else if(!q&&(c==='\n'||c==='\r')){if(c==='\r'&&text[i+1]==='\n')i++;row.push(s);rows.push(row);row=[];s='';}else s+=c;}if(q)fail('CSV نامعتبر');if(s||row.length){row.push(s);rows.push(row);}return rows;}
+  return {read,write,csv};
+})();
+
+/* All-data Excel import: plan, validate, preview, confirm, commit. */
+let IMPORT_PLAN = null, IMPORT_SOURCE = null, IMPORT_TOKEN = 0;
+const normHead = s => toLatin(s).replace(/[\u200c\u200d\s\u064b-\u065f\u0670ـ:()（）.،/_-]/g,'').replace(/ي/g,'ی').replace(/ك/g,'ک').toLowerCase();
+const normSheet = normHead;
+const KINDS = {banks:'بانک‌ها',opening:'موجودی اولیه',incomes:'ورودی',outflows:'خروجی',transfers:'تبادل',checks:'چک‌ها',insurance:'بیمه',misc:'متفرقه',lists:'لیست‌ها',holidays:'تعطیلات'};
+const FIN_KINDS = ['incomes','outflows','transfers','checks','insurance','misc'];
+const aliases = {banks:['بانک‌ها','بانک','حساب‌ها','banks'],opening:['موجودی اولیه','opening'],incomes:['ورودی','ورودی‌ها','درآمد','incomes'],outflows:['خروجی','خروجی‌ها','هزینه','outflows'],transfers:['تبادل','تبادل‌ها','انتقال','transfers'],checks:['چک','چک‌ها','چک‌های صادره','لیست چک','checks'],insurance:['بیمه','بیمه‌ها','insurance'],misc:['متفرقه','متفرقه‌ها','misc'],lists:['لیست‌ها','فهرست‌ها','lists'],holidays:['تعطیلات','holidays'],pharma:['شرکت‌های دارویی','شرکت دارویی','pharmacies']};
+const sheetKind = n => Object.keys(aliases).find(k=>aliases[k].some(x=>normSheet(x)===normSheet(n)))||'unknown';
+const HEAD = {id:['شناسه','شناسه رکورد','id'],bank:['بانک','نام بانک','حساب','bank'],name:['نام','نام بانک','بانک','شرکت دارویی','name'],opening:['موجودی اولیه','موجودی','مانده اولیه','opening'],savings:['پس‌انداز','نوع حساب','نوع','isSavings'],date:['تاریخ','تاریخ تراکنش','date'],amount:['مبلغ','مبلغ چک','وجه چک','وجه','amount'],type:['نوع','نوع پرداخت','نوع ورودی','type'],desc:['شرح','توضیحات','یادداشت','desc'],from:['از','بانک مبدا','بانک مبدأ','از بانک','from'],to:['به','بانک مقصد','به بانک','to'],chqNo:['شماره چک','سری چک','سریال','chqNo'],sayadi:['صیادی','شناسه صیادی','کد صیادی','sayadi'],issueDate:['تاریخ ثبت','تاریخ صدور','تاریخ تنظیم','issueDate'],dueDate:['سررسید','تاریخ سررسید','تاریخ چک','تاریخ پرداخت','dueDate'],party:['طرف حساب','در وجه','ذینفع','دریافت کننده','بابت','party'],status:['وضعیت','حالت چک','status'],passDate:['تاریخ پاس شدن','تاریخ پاس','تاریخ وصول','تاریخ پرداخت شد','passDate'],migrated:['مهاجرت‌شده','مهاجرت شده','migrated'],insName:['نام/نوع','نام','نوع','name'],regDate:['تاریخ ثبت','تاریخ','regDate'],depDate:['تاریخ واریز','واریز','depDate'],depAmount:['مبلغ واریز','مبلغ وصول','depAmount'],group:['گروه','group'],value:['نام','مقدار','value']};
+const required = {banks:['name','opening'],opening:['bank','opening'],incomes:['bank','date','amount'],outflows:['bank','date','amount'],misc:['bank','date','amount'],transfers:['from','to','date','amount'],checks:['bank','chqNo','issueDate','dueDate','amount'],insurance:['insName','regDate','amount'],holidays:['date'],pharma:['name']};
+const fields = {banks:['id','name','opening','savings'],opening:['bank','opening'],incomes:['id','bank','date','amount','type','desc'],outflows:['id','bank','date','amount','type','desc'],misc:['id','bank','date','amount','desc','type'],transfers:['id','from','to','date','amount'],checks:['id','bank','chqNo','sayadi','issueDate','dueDate','amount','party','desc','status','passDate','migrated'],insurance:['id','insName','regDate','amount','depDate','depAmount'],holidays:['date','desc'],pharma:['name']};
+const STATUS_MAP = {'درجریان':'در جریان','جاری':'در جریان','نزدصادرکننده':'در جریان','معوق':'در جریان','پاسشده':'پاس‌شده','وصولشده':'پاس‌شده','پرداختشده':'پاس‌شده','تسویهشده':'پاس‌شده','برگشتخورده':'برگشتی','برگشتی':'برگشتی','برگشت':'برگشتی','وصولنشده':'برگشتی'};
+const blank=v=>v===undefined||v===null||typeof v==='string'&&!v.trim();
+const fail=m=>{throw new Error(m);};
+const copy=v=>JSON.parse(JSON.stringify(v));
+function textCell(v,label,optional=false){if(blank(v)){if(optional)return '';fail(label+' خالی است');}if(typeof v==='object'||typeof v==='boolean')fail(label+' باید متن یا عدد معتبر باشد');const t=String(v);if(t.length>2000||/[\x00-\x08\x0b\x0c\x0e-\x1f]/.test(t))fail(label+' نامعتبر یا بیش از حد طولانی است');return t;}
+function idCell(v){if(blank(v))return '';const s=textCell(v,'شناسه');if(!/^[\p{L}\p{N}_-]{1,120}$/u.test(s))fail('شناسهٔ رکورد نامعتبر است');return s;}
+function boolCell(v, label, def=false){if(blank(v))return def;const t=normHead(v);if(['بله','true','yes','1','پسانداز'].includes(t))return true;if(['خیر','false','no','0','جاری','عادی'].includes(t))return false;fail(label+' باید بله یا خیر باشد');}
+function excelDate(v, sheet, label, optional=false){if(blank(v)){if(optional)return null;fail(label+' خالی است');}if(typeof v==='object'||typeof v==='boolean')fail(label+' نامعتبر است');let p=null;const s=toLatin(v).trim();if(/^1[345]\d{6}$/.test(s))p=parseJalali(s.slice(0,4)+'/'+s.slice(4,6)+'/'+s.slice(6));else if(/^\d{1,5}(\.0+)?$/.test(s)&&Number(s)<=80000){const n=Number(s)+(sheet.date1904?1462:0);if(n>=61)p=gregToJalali(new Date(Date.UTC(1899,11,30)+n*864e5));}else if(/^\d{4}-\d{2}-\d{2}(T00:00:00(?:\.000)?Z?)?$/.test(s)&&+s.slice(0,4)>=1900){const d=new Date(s.slice(0,10)+'T00:00:00Z');if(!isNaN(d)&&d.toISOString().slice(0,10)===s.slice(0,10))p=gregToJalali(d);}else p=parseJalali(s);if(!p||!parseJalali(p.str))fail(label+' نامعتبر است: '+s);return p;}
+function amountCell(v, header, label, zero=false, optional=false){if(blank(v)){if(optional)return null;fail(label+' خالی است');}if(typeof v==='object'||typeof v==='boolean')fail(label+' نامعتبر است');if(typeof v==='number'&&v>=1e15)fail(label+' بیش از ۱۵ رقم است؛ برای حفظ دقت اکسل آن را به صورت متن وارد کنید');let s=toLatin(v).trim(),unit=normHead(header).includes('تومان')||/irt$/i.test(normHead(header))?'toman':'rial';const u=s.match(/\s*(ریال|تومان|rial|irt)$/i);if(u){const c=/تومان|irt/i.test(u[1])?'toman':'rial';if(c!==unit)fail(label+' با واحد سرستون هم‌خوان نیست');s=s.slice(0,u.index).trim();}s=s.replace(/٬/g,',');if(!/^(?:\d+|\d{1,3}(?:,\d{3})+)$/.test(s))fail(label+' باید عدد صحیح و بدون علامت منفی باشد');const n=Number(s.replace(/,/g,''))*(unit==='toman'?10:1);if(!Number.isSafeInteger(n)||n<0||(!zero&&n===0))fail(label+' خارج از محدوده یا صفر است');return n;}
+function headerIndexes(h,field){return h.map(normHead).map((s,i)=>(HEAD[field]||[]).some(a=>{const n=normHead(a);return s===n||(['amount','opening','depAmount'].includes(field)&&['ریال','بهریال','تومان','بهتومان','rial','irt'].some(u=>s===n+u));})?i:-1).filter(i=>i>=0);}
+function headerIndex(h,field){return headerIndexes(h,field)[0]??-1;}
+function bankFind(d,v){const n=textCell(v,'بانک').trim();const b=d.banks.find(b=>b.id===n||normSheet(b.name)===normSheet(n));if(!b)fail('بانک ناشناخته: '+n+' (ابتدا در شیت بانک‌ها تعریف کنید)');return b;}
+function same(a,b){const canon=x=>JSON.stringify(Object.keys(x).sort().map(k=>[k,x[k]]));return canon(a)===canon(b);}
+function recordKey(x){const {id,...r}=x;return JSON.stringify(Object.keys(r).sort().map(k=>[k,r[k]]));}
+const listGroup=v=>{const t=normHead(v);return ['شرکتهایداروییطرفحساب','شرکتهایدارویی','شرکتدارویی','pharmacies'].includes(t)?'pharmacies':['انواعورودی','نوعورودی','incometypes'].includes(t)?'incomeTypes':['انواعبیمه','نوعبیمه','instypes'].includes(t)?'insTypes':null;};
+function makePlan(source,mode){
+  const base=copy(DATA), d=copy(DATA), sheets=source.map(s=>({...s,kind:s.kind||sheetKind(s.name),ok:[],err:[],warn:[],skip:0}));const full=mode==='restore';
+  const error=(s,row,msg)=>s.err.push({row,msg});const warning=(s,row,msg)=>s.warn.push({row,msg});
+  const recognized=sheets.filter(s=>s.kind!=='unknown');const present=new Set(recognized.map(s=>s.kind));
+  if(full){const missing=['banks',...FIN_KINDS,'lists','holidays'].filter(k=>!present.has(k));if(missing.length){error(sheets[0],0,'برای بازگردانی کامل این شیت‌ها لازم‌اند: '+missing.map(k=>KINDS[k]).join('، '));return {sheets,next:d,mode};}d.banks=[];for(const k of FIN_KINDS)d[k]=[];d.settings={holidays:{},pharmacies:[],incomeTypes:[],insTypes:[]};}
+  if(mode==='replace'){for(const k of FIN_KINDS)if(present.has(k))d[k]=[];if(present.has('lists'))for(const k of ['pharmacies','incomeTypes','insTypes'])d.settings[k]=[];if(present.has('holidays'))d.settings.holidays={};}
+  const seenIds=new Set(), bankRows=new Set(), matching=new Map(), matchedExisting=new Set();const byId=Object.fromEntries(FIN_KINDS.map(k=>[k,new Map(d[k].map(x=>[x.id,x]))]));const checkNumbers=new Set(d.checks.filter(c=>c.chqNo).map(c=>c.bankId+'|'+c.chqNo));if(mode==='add'){for(const k of FIN_KINDS)for(const x of base[k]){const key=k+'|'+recordKey(x);if(!matching.has(key))matching.set(key,[]);matching.get(key).push(x);}}
+  const addList=(k,v)=>{if(d.settings[k].includes(v))return false;d.settings[k].push(v);return true;};
+  const order=['banks','opening','lists','pharma','holidays',...FIN_KINDS];
+  for(const kind of order)for(const s of sheets.filter(s=>s.kind===kind)){
+    const rows=s.rows;
+    if(kind==='lists'){
+      const first=rows.findIndex(r=>r.some(v=>!blank(v)));if(first<0){error(s,0,'سرستون فهرست‌ها موجود نیست');continue;}
+      const h=rows[first], gi=headerIndex(h,'group'), vi=headerIndex(h,'value');
+      for(let r=first+(gi>=0&&vi>=0?1:0);r<rows.length;r++){if(rows[r].every(blank))continue;try{const k=listGroup(rows[r][gi>=0&&vi>=0?gi:0]);if(!k)fail('گروه فهرست ناشناخته');const vals=gi>=0&&vi>=0?[rows[r][vi]]:rows[r].slice(1);const names=vals.filter(v=>!blank(v)).map(v=>textCell(v,'نام'));let added=0;names.forEach(v=>{if(addList(k,v))added++;});if(added||mode!=='add')s.ok.push({row:r+1});else s.skip++;}catch(e){error(s,r+1,e.message);}}
+      continue;
+    }
+    let hi=-1, ix={};for(let r=0;r<Math.min(20,rows.length);r++){const h=rows[r];const x=Object.fromEntries(fields[kind].map(k=>[k,headerIndex(h,k)]));if(required[kind].every(k=>x[k]>=0)){hi=r;ix=x;break;}}
+    if(hi<0){error(s,0,'سرستون‌های الزامی یافت نشد: '+required[kind].map(k=>HEAD[k][0]).join('، '));continue;}const ambiguous=fields[kind].filter(k=>headerIndexes(rows[hi],k).length>1);if(ambiguous.length){error(s,hi+1,'سرستون تکراری یا مبهم: '+ambiguous.map(k=>HEAD[k][0]).join('، '));continue;}
+    for(let r=hi+1;r<rows.length;r++){const row=rows[r];if(row.every(blank))continue;const val=k=>row[ix[k]], hd=k=>rows[hi][ix[k]], txt=(k,optional=true)=>textCell(val(k),HEAD[k][0],optional), dt=(k,optional=false)=>excelDate(val(k),s,HEAD[k][0],optional), amt=(k,zero=false,optional=false)=>amountCell(val(k),hd(k),HEAD[k][0],zero,optional);
+      try{
+        if(fields[kind].some(k=>val(k)?.invalid))fail('فرمول یا سلول دارای خطا؛ ابتدا مقادیر را به‌صورت ثابت ذخیره کنید');
+        if(kind==='banks'){
+          const name=txt('name',false).trim(), id=idCell(val('id')), opening=amt('opening',true), key=normSheet(name);if(bankRows.has(key))fail('بانک تکراری در فایل');bankRows.add(key);
+          let b=d.banks.find(x=>normSheet(x.name)===key);if(id&&d.banks.some(x=>x.id===id&&x!==b))fail('شناسهٔ بانک با نام دیگری ثبت شده است');const savings=boolCell(val('savings'),'پس‌انداز',b?.isSavings||false);
+          if(b){if(mode==='add'){if(b.opening!==opening||b.isSavings!==savings)warning(s,r+1,'مانده/نوع بانک موجود تغییر نکرد؛ برای تغییر، حالت جایگزینی را انتخاب کنید');s.skip++;}else{b.opening=opening;b.isSavings=savings;s.ok.push({row:r+1});}}
+          else{d.banks.push({id:id||'b_'+newId(),name,opening,isSavings:savings});s.ok.push({row:r+1});}continue;
+        }
+        if(kind==='opening'){const b=bankFind(d,val('bank')),opening=amt('opening',true);if(mode==='add'&&base.banks.some(x=>x.id===b.id)&&b.opening!==opening){warning(s,r+1,'موجودی اولیهٔ بانک موجود تغییر نکرد؛ حالت جایگزینی را انتخاب کنید');s.skip++;}else if(mode==='add'&&b.opening===opening){s.skip++;}else{b.opening=opening;s.ok.push({row:r+1});}continue;}
+        if(kind==='holidays'){const p=dt('date'),desc=txt('desc')||'تعطیل';if(mode==='add'&&Object.hasOwn(d.settings.holidays,p.str)){if(d.settings.holidays[p.str]!==desc)warning(s,r+1,'تعطیلی موجود تغییر نکرد');s.skip++;}else{d.settings.holidays[p.str]=desc;s.ok.push({row:r+1});}continue;}
+        if(kind==='pharma'){if(addList('pharmacies',txt('name',false)))s.ok.push({row:r+1});else s.skip++;continue;}
+        const id=idCell(val('id')), amount=amt('amount');let rec={id:id||newId()};
+        if(kind==='checks'){
+          const b=bankFind(d,val('bank')),iss=dt('issueDate'),due=dt('dueDate');const st=normHead(val('status')),status=st?STATUS_MAP[st]:'در جریان';if(!status)fail('وضعیت چک ناشناخته');let pass=dt('passDate',true);if(status==='پاس‌شده'&&!pass){pass=due;warning(s,r+1,'تاریخ پاس‌شدن خالی بود؛ سررسید ثبت می‌شود');}
+          const chqNo=toLatin(txt('chqNo')).trim(),sayadi=toLatin(txt('sayadi')).replace(/\s/g,'');if(typeof val('chqNo')==='number'&&val('chqNo')>=1e15)fail('شماره چک طولانی باید به صورت متن باشد');if(typeof val('sayadi')==='number'&&sayadi)fail('شناسه صیادی باید به‌صورت متن باشد (اکسل ممکن است رقم‌ها را تغییر دهد)');if(sayadi&&!/^\d{16}$/.test(sayadi))fail('شناسه صیادی باید ۱۶ رقم باشد');const migrated=boolCell(val('migrated'),'مهاجرت‌شده',!chqNo&&status==='پاس‌شده');if(!chqNo&&!migrated)fail('شماره چک الزامی است');if(b.isSavings)fail('چک برای حساب پس‌انداز مجاز نیست');
+          Object.assign(rec,{bankId:b.id,chqNo,sayadi,issueDate:iss.str,issueKey:iss.key,dueDate:due.str,dueKey:due.key,amount,party:txt('party'),desc:txt('desc'),status,passDate:pass?.str||'',passKey:pass?.key||0,migrated});
+        }else if(kind==='insurance'){
+          const reg=dt('regDate'),dep=dt('depDate',true),depAmount=amt('depAmount',true,true);if(depAmount!==null&&!dep&&depAmount!==0)fail('مبلغ واریز بدون تاریخ واریز');Object.assign(rec,{name:txt('insName',false),regDate:reg.str,regKey:reg.key,amount,depDate:dep?.str||null,depKey:dep?.key||null,depAmount});
+        }else if(kind==='transfers'){const from=bankFind(d,val('from')).id,to=bankFind(d,val('to')).id;if(from===to)fail('مبدأ و مقصد یکسان است');const p=dt('date');Object.assign(rec,{from,to,dateKey:p.key,date:p.str,amount});}
+        else{const bankId=bankFind(d,val('bank')).id,p=dt('date');Object.assign(rec,{bankId,dateKey:p.key,date:p.str,amount});if(kind==='misc')rec.desc=txt('desc')||txt('type');else{rec.type=txt('type')||'نقدی';rec.desc=ix.desc>=0?txt('desc'):(kind==='incomes'?rec.type:'');if(kind==='outflows'&&normHead(rec.type)==='چک')fail('چک را فقط در شیت چک‌ها وارد کنید');}}
+        const tag=kind+'|'+rec.id;if(id&&seenIds.has(tag))fail('شناسهٔ تکراری در فایل');if(id)seenIds.add(tag);
+        const prior=byId[kind].get(rec.id);if(prior){if(mode==='add'&&same(prior,rec)){s.skip++;matchedExisting.add(kind+'|'+prior.id);continue;}fail('شناسهٔ موجود با اطلاعات متفاوت؛ برای اصلاح از حالت جایگزینی استفاده کنید');}
+        if(mode==='add'&&!id){const key=kind+'|'+recordKey(rec);const candidates=matching.get(key)||[];let match;while(candidates.length){const x=candidates.pop();if(!matchedExisting.has(kind+'|'+x.id)){match=x;break;}}if(match){matchedExisting.add(kind+'|'+match.id);s.skip++;continue;}}
+        if(kind==='checks'&&rec.chqNo&&checkNumbers.has(rec.bankId+'|'+rec.chqNo)){fail('شماره چک تکراری برای این بانک؛ اطلاعات قبلی را بررسی کنید');}
+        d[kind].push(rec);byId[kind].set(rec.id,rec);if(kind==='checks'&&rec.chqNo)checkNumbers.add(rec.bankId+'|'+rec.chqNo);s.ok.push({row:r+1,rec});
+      }catch(e){error(s,r+1,e.message);}
+    }
+  }
+  if(!recognized.length)error(sheets[0],0,'هیچ شیت شناخته‌شده‌ای یافت نشد؛ از قالب سامانه استفاده کنید');
+  if(full&&sheets.some(s=>s.kind==='unknown'&&normSheet(s.name)!=='راهنما'))error(sheets.find(s=>s.kind==='unknown'),0,'شیت ناشناخته در بازگردانی کامل');
+  if(!sheets.some(s=>s.err.length)){try{validateData(d);}catch(e){error(sheets[0],0,e.message);}}
+  return {sheets,next:d,mode,baseline:JSON.stringify(DATA)};
+}
+function validateData(d){
+  if(!d||d.version!==1||d.unit!=='rial'||!d.settings||typeof d.settings.holidays!=='object'||!d.settings.holidays||Array.isArray(d.settings.holidays))fail('ساختار یا واحد پشتیبان نامعتبر است');
+  const str=(v,field)=>{if(typeof v!=='string')fail(field+' نامعتبر');return v;}, integer=(n,min=0)=>{if(!Number.isSafeInteger(n)||n<min)fail('مبلغ نامعتبر');}, date=(v,k)=>{if(typeof v!=='string'||parseJalali(v)?.key!==k)fail('تاریخ یا کلید تاریخ نامعتبر');};
+  for(const k of ['pharmacies','incomeTypes','insTypes']){if(!Array.isArray(d.settings[k]))fail('فهرست تنظیمات نامعتبر');d.settings[k].forEach(v=>str(v,k));}for(const [k,v] of Object.entries(d.settings.holidays)){if(parseJalali(k)?.str!==k)fail('تاریخ تعطیلی نامعتبر');str(v,'تعطیلی');}
+  const allIds=new Set(), names=new Set();for(const k of ['banks',...FIN_KINDS]){if(!Array.isArray(d[k]))fail('بخش '+k+' وجود ندارد');for(const x of d[k]){if(!x||typeof x!=='object'||!idCell(x.id)||allIds.has(x.id))fail('شناسهٔ نامعتبر یا تکراری');allIds.add(x.id);}}
+  for(const b of d.banks){if(!str(b.name,'نام بانک').trim()||names.has(normSheet(b.name))||typeof b.isSavings!=='boolean')fail('نام یا نوع بانک نامعتبر یا تکراری');names.add(normSheet(b.name));integer(b.opening);}
+  const banks=new Set(d.banks.map(b=>b.id));const ref=v=>{if(!banks.has(v))fail('ارجاع به بانک ناموجود');};let sum=0;for(const b of d.banks){sum+=b.opening;}for(const k of FIN_KINDS)for(const x of d[k]){integer(x.amount,1);sum+=x.amount;if(k==='transfers'){ref(x.from);ref(x.to);if(x.from===x.to)fail('تبادل به همان حساب');date(x.date,x.dateKey);}else if(k==='insurance'){str(x.name,'بیمه');date(x.regDate,x.regKey);if(x.depDate)date(x.depDate,x.depKey);else if(x.depKey!=null&&x.depKey!==0)fail('تاریخ واریز نامعتبر');if(x.depAmount!=null){integer(x.depAmount);if(x.depAmount&&!x.depDate)fail('مبلغ واریز بدون تاریخ');sum+=x.depAmount;}}else{ref(x.bankId);if(k==='checks'){date(x.issueDate,x.issueKey);date(x.dueDate,x.dueKey);for(const f of ['chqNo','sayadi','party','desc','status','passDate'])str(x[f],f);if(!STATUSES.includes(x.status))fail('وضعیت چک نامعتبر');if(x.passDate)date(x.passDate,x.passKey);else if(x.passKey||x.status==='پاس‌شده')fail('تاریخ پاس‌شدن نامعتبر');}else{date(x.date,x.dateKey);str(x.desc,'شرح');if(k!=='misc')str(x.type,'نوع');}}}
+  if(!Number.isSafeInteger(sum))fail('جمع مبالغ خارج از محدودهٔ دقت ریال است');return d;
+}
+async function readImport(file,scope='all'){
+  const token=++IMPORT_TOKEN;IMPORT_PLAN=null;IMPORT_SOURCE=null;if(!file)return;const status=document.getElementById('excelStatus');if(status)status.textContent='در حال خواندن و بررسی فایل...';
+  try{if(file.size>20*1024*1024)fail('حداکثر حجم فایل ۲۰ مگابایت است');let sheets;if(/\.csv$/i.test(file.name)){if(scope==='all')fail('برای ورود همهٔ داده‌ها از فایل XLSX استفاده کنید');sheets=[{name:scope==='checks'?'چک‌ها':'شرکت‌های دارویی',rows:LocalExcel.csv(await file.text())}];}else if(/\.xlsx$/i.test(file.name))sheets=await LocalExcel.read(await file.arrayBuffer());else fail('فقط XLSX پشتیبانی می‌شود؛ XLS قدیمی را ابتدا تبدیل کنید');if(token!==IMPORT_TOKEN)return;if(scope==='checks'){let list=sheets.filter(s=>sheetKind(s.name)==='checks');if(!list.length&&sheets.length===1)list=[{...sheets[0],kind:'checks'}];sheets=list;}if(scope==='pharma'){let list=sheets.filter(s=>sheetKind(s.name)==='pharma');if(!list.length&&sheets.length===1)list=[{...sheets[0],kind:'pharma'}];sheets=list;}if(!sheets.length)fail('شیت موردنظر پیدا نشد');IMPORT_SOURCE=sheets;const empty=JSON.stringify(DATA)===JSON.stringify(defaultData());const complete=['banks',...FIN_KINDS,'lists','holidays'].every(k=>sheets.some(s=>sheetKind(s.name)===k));const mode=scope==='all'&&empty?(complete?'restore':'replace'):'add';IMPORT_PLAN=makePlan(sheets,mode);currentTab=9;render();}catch(e){if(token!==IMPORT_TOKEN)return;render();alert('خطا در خواندن اکسل: '+e.message);}
+}
+function importFile(file){return readImport(file);}
+function importChecksFile(file){return readImport(file,'checks');}
+function importPharmaFile(file){return readImport(file,'pharma');}
+function changeImportMode(mode){if(IMPORT_SOURCE){IMPORT_PLAN=makePlan(IMPORT_SOURCE,mode);render();}}
+function cancelImport(){++IMPORT_TOKEN;IMPORT_PLAN=null;IMPORT_SOURCE=null;render();}
+function persistReplacement(next){validateData(next);const previous=JSON.stringify(DATA),serialized=JSON.stringify(next);localStorage.setItem(AUTO_KEY,previous);localStorage.setItem(KEY,serialized);DATA=next;CHECK_FORM=null;Object.keys(EDIT_ROW).forEach(k=>delete EDIT_ROW[k]);CHK_FILTER={month:'',bank:'',status:''};}
+function commitImport(){const p=IMPORT_PLAN;if(!p)return;if(p.sheets.some(s=>s.err.length))return alert('ابتدا خطاهای فایل را رفع کنید');if(p.baseline!==JSON.stringify(DATA)||localStorage.getItem(KEY)!==p.baseline){return alert('داده‌ها پس از پیش‌نمایش تغییر کرده‌اند؛ فایل را دوباره انتخاب کنید');}if(!p.sheets.some(s=>s.ok.length)&&p.mode==='add')return alert('رکورد جدیدی برای ثبت وجود ندارد');const action=p.mode==='restore'?'تمام اطلاعات فعلی با محتوای فایل جایگزین می‌شوند.':p.mode==='replace'?'اطلاعات قبلی بخش‌های موجود در فایل (حتی بخش‌های بدون ردیف) جایگزین می‌شوند.':'رکوردهای جدید به اطلاعات فعلی اضافه می‌شوند.';if(!confirm(action+'\nقبل: '+summarize(DATA)+'\nبعد: '+summarize(p.next)+'\nپشتیبان خودکار ذخیره می‌شود. ادامه می‌دهید؟'))return;try{persistReplacement(p.next);}catch(e){alert('ذخیره انجام نشد: '+e.message);return;}cancelImport();alert('ورود اکسل با موفقیت انجام شد.');}
+function undoRestore(){try{const raw=localStorage.getItem(AUTO_KEY);if(!raw)fail('پشتیبان خودکار موجود نیست');const next=validateData(JSON.parse(raw));if(!confirm('داده‌های فعلی با پشتیبان قبل از آخرین ورود جایگزین شوند؟'))return;persistReplacement(next);cancelImport();alert('پشتیبان قبلی بازگردانی شد.');}catch(e){alert(e.message);}}
+function downloadAutoBackup(){const raw=localStorage.getItem(AUTO_KEY);if(!raw)return alert('پشتیبان خودکار موجود نیست');downloadBlob(new Blob([raw],{type:'application/json'}),'maryam_previous.json');}
+function bookFor(d){return d.banks.reduce((a,b)=>a+b.opening,0)+d.incomes.reduce((a,x)=>a+x.amount,0)-[...d.outflows,...d.misc,...d.checks.filter(c=>c.status==='پاس‌شده')].reduce((a,x)=>a+x.amount,0);}
+VIEWS.importTab=function(){if(!IMPORT_PLAN)return '';const p=IMPORT_PLAN,errors=p.sheets.flatMap(s=>s.err.map(e=>s.name+' — '+(e.row?'ردیف '+e.row+' — ':'')+e.msg)),warns=p.sheets.flatMap(s=>s.warn.map(e=>s.name+' — ردیف '+e.row+' — '+e.msg)),rows=p.sheets.map(s=>`<tr><td>${esc(s.name)}</td><td>${esc(KINDS[s.kind]||(s.kind==='pharma'?'شرکت‌ها':'نادیده گرفته شد'))}</td><td>${nf.format(s.ok.length)}</td><td>${nf.format(s.skip)}</td><td>${nf.format(s.err.length)}</td></tr>`).join('');return `<div class="form" id="excel-preview"><h3>پیش‌نمایش ورود اکسل</h3><label for="imp_mode">روش ثبت:</label><select id="imp_mode" onchange="changeImportMode(this.value)"><option value="add" ${p.mode==='add'?'selected':''}>افزودن (حفظ اطلاعات فعلی)</option><option value="replace" ${p.mode==='replace'?'selected':''}>جایگزینی بخش‌های موجود در فایل</option><option value="restore" ${p.mode==='restore'?'selected':''}>بازگردانی کامل همهٔ داده‌ها</option></select><p class="muted">در حالت جایگزینی، حتی شیت دارای فقط سرستون، بخش متناظر را خالی می‌کند. در حالت افزودن، ماندهٔ بانک‌های موجود تغییر نمی‌کند.</p><div class="table-scroll"><table><tr><th>شیت</th><th>بخش</th><th>آماده ثبت</th><th>تکراری / حفظ‌شده</th><th>خطا</th></tr>${rows}</table></div>${errors.length?`<div class="warn" role="alert"><div><strong>ثبت متوقف شد (${nf.format(errors.length)} خطا)</strong><div class="import-messages">${errors.map(esc).join('<br>')}</div></div></div>`:`<p><strong>موجودی کل قبل:</strong> ${money(bookFor(DATA))} ریال <strong> / بعد:</strong> ${money(bookFor(p.next))} ریال</p><p class="muted">${esc(summarize(p.next))}</p>`}${warns.length?`<div class="warn"><div><strong>هشدارها (${nf.format(warns.length)})</strong><div class="import-messages">${warns.map(esc).join('<br>')}</div></div></div>`:''}<p><button class="primary" id="commitExcel" onclick="commitImport()" ${errors.length?'disabled':''}>تأیید و ثبت</button> <button class="secondary" onclick="cancelImport()">انصراف</button></p></div>`;};
+function downloadBlob(blob,name){const a=document.createElement('a'),url=URL.createObjectURL(blob);a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}
+function dataSheets(d){const bn=id=>d.banks.find(b=>b.id===id)?.name||id;const sheet=(name,head,rows)=>({name,rows:[head,...rows]});return [
+ sheet('بانک‌ها',['شناسه','نام','موجودی اولیه (ریال)','پس‌انداز'],d.banks.map(b=>[b.id,b.name,b.opening,b.isSavings?'بله':'خیر'])),
+ sheet('ورودی',['شناسه','بانک','تاریخ','مبلغ (ریال)','نوع','شرح'],d.incomes.map(x=>[x.id,bn(x.bankId),x.date,x.amount,x.type,x.desc])),
+ sheet('خروجی',['شناسه','بانک','تاریخ','مبلغ (ریال)','نوع پرداخت','شرح'],d.outflows.map(x=>[x.id,bn(x.bankId),x.date,x.amount,x.type,x.desc])),
+ sheet('تبادل',['شناسه','از','به','تاریخ','مبلغ (ریال)'],d.transfers.map(x=>[x.id,bn(x.from),bn(x.to),x.date,x.amount])),
+ sheet('چک‌ها',['شناسه','بانک','شماره چک','صیادی','تاریخ ثبت','سررسید','مبلغ (ریال)','طرف حساب','شرح','وضعیت','تاریخ پاس‌شدن','مهاجرت‌شده'],d.checks.map(x=>[x.id,bn(x.bankId),x.chqNo,x.sayadi,x.issueDate,x.dueDate,x.amount,x.party,x.desc,x.status,x.passDate,x.migrated?'بله':'خیر'])),
+ sheet('بیمه',['شناسه','نام/نوع','تاریخ ثبت','مبلغ (ریال)','تاریخ واریز','مبلغ واریز (ریال)'],d.insurance.map(x=>[x.id,x.name,x.regDate,x.amount,x.depDate,x.depAmount])),
+ sheet('متفرقه',['شناسه','بانک','تاریخ','مبلغ (ریال)','شرح'],d.misc.map(x=>[x.id,bn(x.bankId),x.date,x.amount,x.desc])),
+ sheet('لیست‌ها',['گروه','نام'],['pharmacies','incomeTypes','insTypes'].flatMap(k=>d.settings[k].map(v=>[({pharmacies:'شرکت‌های دارویی',incomeTypes:'انواع ورودی',insTypes:'انواع بیمه'})[k],v]))),
+ sheet('تعطیلات',['تاریخ','شرح'],Object.entries(d.settings.holidays))];}
+function exportExcel(){downloadBlob(LocalExcel.write(dataSheets(DATA)),'maryam_all_'+todayJ().str.replace(/\//g,'-')+'.xlsx');}
+function exportChecksExcel(){downloadBlob(LocalExcel.write(dataSheets(DATA).filter(s=>s.name==='چک‌ها')),'maryam_checks_'+todayJ().str.replace(/\//g,'-')+'.xlsx');}
+function exportPharmaExcel(){downloadBlob(LocalExcel.write([{name:'شرکت‌های دارویی',rows:[['نام'],...DATA.settings.pharmacies.map(x=>[x])]}]),'maryam_pharma.xlsx');}
+function downloadAllTemplate(){const empty=defaultData();empty.banks=[];empty.settings={holidays:{},pharmacies:[],incomeTypes:[],insTypes:[]};const sheets=dataSheets(empty);sheets.push({name:'راهنما',rows:[['بخش','راهنما'],['بانک‌ها','بانک جدید: نام، مانده اولیه و پس‌انداز (بله/خیر). شناسه اختیاری.'],['تاریخ','شمسی مانند 1405/09/12، یا تاریخ استاندارد اکسل.'],['مبالغ','عدد صحیح ریال؛ برای تومان عنوان ستون را به تومان تغییر دهید.'],['شناسه','برای رکورد جدید خالی بگذارید؛ شناسه‌های خروجی موجود را تغییر ندهید.'],['چک','شماره صیادی را به صورت متن وارد کنید.'],['ثبت','افزودن اطلاعات فعلی را حفظ می‌کند. جایگزینی بخش‌ها را با دقت انتخاب کنید.'],['فرمول','فقط مقادیر ثابت؛ فرمول‌ها را ابتدا به مقدار تبدیل کنید.'],['لیست‌ها','گروه: شرکت‌های دارویی، انواع ورودی یا انواع بیمه.']]});downloadBlob(LocalExcel.write(sheets),'maryam_template.xlsx');}
+function downloadCheckTemplate(){const s=dataSheets(defaultData()).find(s=>s.name==='چک‌ها');downloadBlob(LocalExcel.write([s]),'maryam_checks_template.xlsx');}
+
+function printChecksReport(){
+  const m = CHK_FILTER.month || String(monthKey(todayJ().key));
+  const list = DATA.checks.filter(c => String(monthKey(c.dueKey)) === m).sort((a, b) => (b.issueKey || b.dueKey) - (a.issueKey || a.dueKey));
+  const sum = s => sumBy(list.filter(c => c.status === s), c => c.amount);
+  const rate = sumBy(list, c => c.amount) ? Math.round(sum('برگشتی') / sumBy(list, c => c.amount) * 100) : 0;
+  const rows = list.map(c => `<tr><td>${c.issueDate || c.dueDate}</td><td>${c.dueDate}</td><td>${esc(bankName(c.bankId))}</td><td>${money(c.amount)}</td>
+    <td>${esc(c.party)}</td><td>${c.status}</td><td>${c.passDate || '—'}</td></tr>`).join('');
+  const w = window.open('', '_blank');
+  w.document.write(`<html dir="rtl"><head><meta charset="utf-8"><title>گزارش چک ${monthLabel(+m)}</title>
+    <style>body{font-family:Tahoma;font-size:12px} table{border-collapse:collapse;width:100%} td,th{border:1px solid #999;padding:4px}</style></head><body>
+    <h3>گزارش ماهانهٔ چک‌ها — ${monthLabel(+m)} (بر مبنای سررسید)</h3>
+    <p>جمع: ${money(sumBy(list, c => c.amount))} ریال · در جریان: ${money(sum('در جریان'))} · پاس‌شده: ${money(sum('پاس‌شده'))} · برگشتی: ${money(sum('برگشتی'))} · نرخ برگشت: ${rate}٪</p>
+    <table><tr><th>تاریخ ثبت</th><th>سررسید</th><th>بانک</th><th>مبلغ</th><th>طرف حساب</th><th>وضعیت</th><th>تاریخ پاس‌شدن</th></tr>${rows}</table>
+    <script>window.onload=()=>window.print();<\/script></body></html>`);
+  w.document.close();
+}
+function importPanelHTML(){
+  const pharmaRows = (DATA.settings.pharmacies || []).map((p, i) => `<tr>
+    <td>${esc(p)}</td>
+    <td><button class="danger" onclick="delPharma(${i})"><i class="fa-solid fa-trash"></i> حذف</button></td></tr>`).join('');
+  const incomeTypeRows = (DATA.settings.incomeTypes || DEFAULT_INCOME_TYPES).map((t, i) => `<tr>
+    <td>${esc(t)}</td>
+    <td><button class="danger" onclick="delIncomeType(${i})"><i class="fa-solid fa-trash"></i> حذف</button></td></tr>`).join('');
+  const insTypeRows = (DATA.settings.insTypes || DEFAULT_INS_TYPES).map((t, i) => `<tr>
+    <td>${esc(t)}</td>
+    <td><button class="danger" onclick="delInsType(${i})"><i class="fa-solid fa-trash"></i> حذف</button></td></tr>`).join('');
+  return `<h3><i class="fa-solid fa-database"></i> پشتیبان و بازگردانی</h3>
+  <p><button class="primary" onclick="downloadBackup()"><i class="fa-solid fa-download"></i> دانلود پشتیبان JSON</button>
+     <button class="secondary" onclick="exportExcel()"><i class="fa-solid fa-file-excel"></i> خروجی اکسل همهٔ داده‌ها</button>
+     <button class="secondary" onclick="printChecksReport()"><i class="fa-solid fa-print"></i> گزارش PDF چک‌های ماه (چاپ مرورگر)</button></p>
+  <p><input type="file" accept=".json,application/json" onchange="if(this.files[0])restoreFile(this.files[0])">
+     <span class="muted">بازگردانی از پشتیبان یا فایل قدیمی فشرده (نسخهٔ خودکار قبل از جایگزینی)</span></p>
+
+  <div class="form" id="all-excel-panel"><h3><i class="fa-solid fa-file-excel"></i> ورود اکسل همهٔ داده‌ها</h3>
+  <p>بانک‌ها، موجودی اولیه، ورودی، خروجی، تبادل، چک‌ها، بیمه، متفرقه، فهرست‌ها و تعطیلات را از یک فایل اکسل وارد کنید.</p>
+  <p class="muted">فایل XLSX تا ۲۰ مگابایت؛ ورود و خروج اکسل بدون اینترنت. پیش‌نمایش و تأیید قبل از ذخیره؛ در صورت وجود خطا هیچ داده‌ای ثبت نمی‌شود.</p>
+  <label for="allExcelFile">انتخاب فایل اکسل همهٔ داده‌ها</label>
+  <p><input id="allExcelFile" type="file" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" onchange="if(this.files[0])importFile(this.files[0])" aria-label="انتخاب فایل اکسل همه داده‌ها">
+  <button class="secondary" onclick="downloadAllTemplate()"><i class="fa-solid fa-file-download"></i> دانلود قالب همهٔ داده‌ها</button></p>
+  <p class="muted" id="excelStatus" role="status" aria-live="polite"></p>
+  <p><button class="secondary" onclick="downloadAutoBackup()">دانلود پشتیبان قبل از آخرین ورود</button> <button class="danger" onclick="undoRestore()">بازگردانی پشتیبان قبلی</button></p></div>
+  ${VIEWS.importTab()}
+  <h3><i class="fa-solid fa-file-excel"></i> ایمپورت و خروجی اکسل</h3>
+
+  <p class="muted"><strong>۱) ورود چک‌ها از اکسل</strong> — اطلاعات ورودی کافی است تا چک‌ها ثبت شوند. ستون‌های الزامی: <b>بانک، شمارهٔ چک، تاریخ ثبت، سررسید، مبلغ</b> (ستون «وضعیت» اختیاری است؛ اگر نباشد «در جریان» ثبت می‌شود). ستون‌های اختیاری: صیادی، طرف حساب، شرح، تاریخ پاس‌شدن.</p>
+  <p><input type="file" accept=".xlsx,.csv" onchange="if(this.files[0])importChecksFile(this.files[0])">
+     <button class="secondary" onclick="downloadCheckTemplate()" title="یک فایل اکسل نمونه با ستون‌ها و چند ردیف آزمایشی + شیت راهنما دانلود کنید"><i class="fa-solid fa-file-download"></i> دانلود قالب چک‌ها</button></p>
+
+  <p class="muted"><strong>۲) خروجی چک‌ها به اکسل</strong> — همهٔ چک‌های ثبت‌شده در یک فایل اکسل (شیت «چک‌ها») خروجی گرفته می‌شود. می‌توان آن را برای ایمپورت مجدد یا آرشیو استفاده کرد.</p>
+  <p><button class="secondary" onclick="exportChecksExcel()"><i class="fa-solid fa-file-export"></i> خروجی اکسل چک‌ها</button></p>
+
+  <p class="muted"><strong>۳) شرکت‌های دارویی از اکسل</strong> — افزودن شرکت‌های دارویی از فایل اکسل (ستون «شرکت دارویی»). موارد تکراری نادیده گرفته می‌شوند. همچنین می‌توان فهرست فعلی را به اکسل خروجی گرفت.</p>
+  <p>
+    <input type="file" accept=".xlsx,.csv" onchange="if(this.files[0])importPharmaFile(this.files[0])">
+    <button class="secondary" onclick="exportPharmaExcel()"><i class="fa-solid fa-file-export"></i> خروجی اکسل شرکت‌های دارویی</button>
+  </p>
+
+  <h3><i class="fa-solid fa-pills"></i> شرکت‌های دارویی (طرف حساب چک‌ها)</h3>
+  <p class="muted">این فهرست به‌عنوان گزینه‌های کمبوباکس «طرف حساب» در دفتر چک استفاده می‌شود. با دکمهٔ زیر افزودن/حذف کنید.</p>
+  <table><tr><th>نام شرکت دارویی</th><th></th></tr>${pharmaRows || '<tr><td colspan="2" class="muted">هیچ موردی ثبت نشده.</td></tr>'}</table>
+  <p>
+    <input type="text" id="newPharma" placeholder="نام شرکت دارویی جدید">
+    <button class="primary" onclick="addPharma()"><i class="fa-solid fa-plus"></i> افزودن شرکت دارویی</button>
+  </p>
+
+  <h3><i class="fa-solid fa-tags"></i> انواع ورودی</h3>
+  <p class="muted">این فهرست به‌عنوان گزینه‌های کمبوباکس «نوع» در تب ورودی استفاده می‌شود (پیش‌فرض: پوز، نقدی، بیمه، ورود نقدینگی). با دکمهٔ زیر افزودن/حذف کنید.</p>
+  <table><tr><th>نوع ورودی</th><th></th></tr>${incomeTypeRows}</table>
+  <p>
+    <input type="text" id="newIncomeType" placeholder="نوع ورودی جدید">
+    <button class="primary" onclick="addIncomeType()"><i class="fa-solid fa-plus"></i> افزودن نوع ورودی</button>
+  </p>
+
+  <h3><i class="fa-solid fa-shield-halved"></i> انواع بیمه</h3>
+  <p class="muted">این فهرست به‌عنوان گزینه‌های کمبوباکس «نام/نوع» در تب بیمه استفاده می‌شود (پیش‌فرض: تامین اجتماعی، خدمات، ارتش، دی، صادرات، ملی، البرز). با دکمهٔ زیر افزودن/حذف کنید.</p>
+  <table><tr><th>نوع بیمه</th><th></th></tr>${insTypeRows || '<tr><td colspan="2" class="muted">هیچ موردی ثبت نشده.</td></tr>'}</table>
+  <p>
+    <input type="text" id="newInsType" placeholder="نوع بیمهٔ جدید">
+    <button class="primary" onclick="addInsType()"><i class="fa-solid fa-plus"></i> افزودن نوع بیمه</button>
+  </p>
+
+  <h3><i class="fa-solid fa-calendar-xmark"></i> تعطیلات</h3>
+  <p class="muted">هر خط: تاریخ شمسی و توضیح اختیاری، مثلاً «۱۴۰۶/۰۱/۰۱ نوروز». برای سال‌های بعد همین‌جا اضافه کنید.</p>
+  <p><input type="file" accept=".txt,text/plain" onchange="if(this.files[0])loadHolidayFile(this.files[0])"></p>
+  <textarea id="hol">${esc(Object.entries(DATA.settings.holidays).map(([k, v]) => `${k} ${v}`).join('\n'))}</textarea>
+  <p><button class="secondary" onclick="saveHolidays()"><i class="fa-solid fa-floppy-disk"></i> ذخیرهٔ تعطیلات</button>
+     <span class="muted">${Object.keys(DATA.settings.holidays).length} روز ثبت شده</span></p>
+  <h3><i class="fa-solid fa-circle-info"></i> خلاصه</h3>
+  <p class="muted">${summarize(DATA)} · کلید: ${KEY} · واحد: ریال · امروز: ${todayJ().str} · شرکت‌های دارویی: ${nf.format((DATA.settings.pharmacies || []).length)} · انواع ورودی: ${nf.format((DATA.settings.incomeTypes || []).length)} · انواع بیمه: ${nf.format((DATA.settings.insTypes || []).length)}</p>`;
+}
+// مدیریت شرکت‌های دارویی
+function addPharma(){
+  const inp = document.getElementById('newPharma');
+  const name = (inp.value || '').trim();
+  if (!name) { alert('نام شرکت دارویی را وارد کنید'); return; }
+  if (!Array.isArray(DATA.settings.pharmacies)) DATA.settings.pharmacies = [];
+  if (DATA.settings.pharmacies.some(p => p === name)) { alert('این شرکت قبلاً در فهرست است'); return; }
+  DATA.settings.pharmacies.push(name); save(); render();
+}
+function delPharma(i){
+  if (!confirm('این شرکت از فهرست حذف شود؟ (چک‌های قبلی که با این نام ثبت شده‌اند تغییری نمی‌کنند)')) return;
+  DATA.settings.pharmacies.splice(i, 1); save(); render();
+}
+// مدیریت انواع ورودی
+function addIncomeType(){
+  const inp = document.getElementById('newIncomeType');
+  const name = (inp.value || '').trim();
+  if (!name) { alert('نوع ورودی را وارد کنید'); return; }
+  if (!Array.isArray(DATA.settings.incomeTypes)) DATA.settings.incomeTypes = DEFAULT_INCOME_TYPES.slice();
+  if (DATA.settings.incomeTypes.some(t => t === name)) { alert('این نوع قبلاً در فهرست است'); return; }
+  DATA.settings.incomeTypes.push(name); save(); render();
+}
+function delIncomeType(i){
+  if (!confirm('این نوع از فهرست حذف شود؟ (ورودی‌های قبلی که با این نوع ثبت شده‌اند تغییری نمی‌کنند)')) return;
+  DATA.settings.incomeTypes.splice(i, 1); save(); render();
+}
+// مدیریت انواع بیمه
+function addInsType(){
+  const inp = document.getElementById('newInsType');
+  const name = (inp.value || '').trim();
+  if (!name) { alert('نوع بیمه را وارد کنید'); return; }
+  if (!Array.isArray(DATA.settings.insTypes)) DATA.settings.insTypes = DEFAULT_INS_TYPES.slice();
+  if (DATA.settings.insTypes.some(t => t === name)) { alert('این نوع قبلاً در فهرست است'); return; }
+  DATA.settings.insTypes.push(name); save(); render();
+}
+function delInsType(i){
+  if (!confirm('این نوع از فهرست حذف شود؟ (بیمه‌های قبلی که با این نوع ثبت شده‌اند تغییری نمی‌کنند)')) return;
+  DATA.settings.insTypes.splice(i, 1); save(); render();
+}
+function parseHolidayText(text){
+  const out = {};
+  text.split(/\r?\n/).forEach(line => {
+    const t = toLatin(line).trim(); if (!t) return;
+    const m = t.match(/^(\S+)\s*(.*)$/); const p = parseJalali(m[1]);
+    if (p) out[p.str] = m[2] || 'تعطیل';
+  });
+  return out;
+}
+function saveHolidays(){
+  const parsed = parseHolidayText(document.getElementById('hol').value);
+  DATA.settings.holidays = parsed; save(); render();
+  alert(Object.keys(parsed).length + ' روز تعطیل ثبت شد.');
+}
+function loadHolidayFile(file){
+  const r = new FileReader(); r.onload = () => { document.getElementById('hol').value = r.result; saveHolidays(); }; r.readAsText(file);
+}
+/* ==================== نمودارها (ECharts) ==================== */
+const CHARTS = {};
+function disposeCharts(){ Object.keys(CHARTS).forEach(k => { CHARTS[k].dispose(); delete CHARTS[k]; }); }
+function initChart(id, option){
+  const el = document.getElementById(id); if (!el) return;
+  if (!window.echarts) {
+    const ss=option.series||[], labels=option.xAxis?.data;
+    if(labels){el.innerHTML='<div class="table-scroll"><table><tr><th>ماه</th>'+ss.map(s=>'<th>'+esc(s.name)+'</th>').join('')+'</tr>'+labels.map((l,i)=>'<tr><td>'+esc(l)+'</td>'+ss.map(s=>'<td>'+money(s.data[i])+'</td>').join('')+'</tr>').join('')+'</table></div>';}
+    else if(ss[0]?.data){el.innerHTML='<div class="table-scroll"><table><tr><th>بانک</th><th>مبلغ (ریال)</th></tr>'+ss[0].data.map(x=>'<tr><td>'+esc(x.name)+'</td><td>'+money(x.value)+'</td></tr>').join('')+'</table></div>';}
+    else el.textContent=option.title?.text||'داده‌ای موجود نیست';
+    el.style.height='auto';return;
+  }
+  const c = echarts.init(el, null, { renderer: 'canvas' });
+  c.setOption({
+    textStyle: { fontFamily: 'Vazirmatn, Tahoma, sans-serif', fontSize: 12, color: getComputedStyle(document.body).getPropertyValue('--text') || '#1d2733' },
+    color: THEME_PALETTES[CURRENT_THEME],
+    animationDuration: 600,
+    ...option
+  });
+  CHARTS[id] = c;
+}
+const axisMillion = { axisLabel: { formatter: v => nf.format(Math.round(v / 1e6)) + ' م' } };
+function drawDashboardCharts(){
+  const y = todayJ().y, months = Array.from({ length: 12 }, (_, i) => y * 100 + i + 1);
+  const series = STATUSES.map(s => ({ name: s, type: 'bar', stack: 'checks', itemStyle:{ color: STATUS_COLORS[s] },
+    data: months.map(k => sumBy(DATA.checks.filter(c => c.status === s && monthKey(c.dueKey) === k), c => c.amount)) }));
+  initChart('chkYearChart', { tooltip: { trigger: 'axis' }, legend: { top: 0, icon: 'circle' }, grid: { left: 90, right: 20, top: 40, bottom: 30 },
+    xAxis: { type: 'category', data: months.map(monthLabel) }, yAxis: { type: 'value', ...axisMillion }, series });
+  const cur = monthKey(todayJ().key);
+  const byBank = DATA.banks.map(b => ({ name: b.name, value: sumBy(DATA.checks.filter(c => c.bankId === b.id && monthKey(c.dueKey) === cur), c => c.amount) })).filter(x => x.value > 0);
+  initChart('bankShareChart', byBank.length
+    ? { tooltip: { trigger: 'item', formatter: '{b}: {c} ریال ({d}٪)' }, legend: { bottom: 0, icon: 'circle' },
+        series: [{ type: 'pie', radius: ['42%', '70%'], center: ['50%', '45%'], label: { formatter: '{b}' }, data: byBank,
+          itemStyle: { borderColor: getComputedStyle(document.body).getPropertyValue('--card-solid') || '#fff', borderWidth: 2 } }] }
+    : { title: { text: 'چکی در این ماه نیست', left: 'center', top: 'middle', textStyle: { color: '#6b7785', fontSize: 14 } } });
+}
+function drawPlChart(){
+  const months = Array.from({ length: 12 }, (_, i) => PL_YEAR * 100 + i + 1), ps = months.map(plMonth);
+  initChart('plChart', { tooltip: { trigger: 'axis' }, legend: { top: 0, icon: 'circle' }, grid: { left: 90, right: 20, top: 40, bottom: 30 },
+    xAxis: { type: 'category', data: months.map(monthLabel) }, yAxis: { type: 'value', ...axisMillion },
+    series: [{ name: 'درآمد', type: 'bar', itemStyle:{ color:'#16a34a' }, data: ps.map(p => p.inc) },
+             { name: 'هزینه', type: 'bar', itemStyle:{ color:'#dc2626' }, data: ps.map(p => p.exp) },
+             { name: 'سود', type: 'line', smooth:true, itemStyle:{ color: getComputedStyle(document.body).getPropertyValue('--c-primary') || '#1f4e79' },
+               lineStyle:{ width:3 }, symbol:'circle', symbolSize:7, data: ps.map(p => p.profit) }] });
+}
+function afterRender(){
+  disposeCharts();
+  if (currentTab === 0) drawDashboardCharts();
+  if (currentTab === 3) drawPlChart();
+}
+window.addEventListener('resize', () => Object.values(CHARTS).forEach(c => c.resize()));
+
+VIEWS[9] = importPanelHTML;
+
+/* اعمال پوستهٔ ذخیره‌شده و رندر اولیه */
+applyTheme(CURRENT_THEME);
+render();
+</script>
+</body>
+</html>
