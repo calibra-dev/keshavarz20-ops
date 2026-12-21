@@ -1,0 +1,67 @@
+name: Product count browser diagnostic
+on:
+  push:
+    branches: [product-count-engine-lab]
+    paths: ['.github/workflows/product-count-browser.yml']
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install normal browser
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Read public category page once
+        run: |
+          python3 - <<'PY'
+          import json, re
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          url=Path("category-url.txt").read_text().strip()
+          report={"status":"UNVERIFIED","bulk_extraction_started":False}
+          with sync_playwright() as p:
+              browser=p.chromium.launch()
+              page=browser.new_page(locale="fa-IR")
+              errors=[]
+              page.on("requestfailed",lambda req:errors.append({"host":req.url.split("/")[2] if "://" in req.url else "", "failure":req.failure}))
+              try:
+                  response=page.goto(url,wait_until="domcontentloaded",timeout=30000)
+                  report["http_status"]=response.status if response else None
+                  report["final_url"]=page.url
+                  if response and response.status >= 400:
+                      report["status"]="ACCESS_OR_HTTP_ERROR"
+                  else:
+                      try:
+                          page.locator('a[href*="/product/dkp-"]').first.wait_for(timeout=15000)
+                      except Exception:
+                          pass
+                      body=page.locator("body").inner_text(timeout=5000)
+                      report["title"]=page.title()
+                      report["visible_count_candidates"]=[line.strip()[:160] for line in body.splitlines() if re.search(r'[0-9۰-۹٠-٩][0-9۰-۹٠-٩,.،٬\s]*\s*(کالا|محصول|نتیجه)',line)][:20]
+                      report["visible_product_link_count"]=page.locator('a[href*="/product/dkp-"]').count()
+                      report["status"]="CANDIDATES_ONLY" if report["visible_count_candidates"] else "NO_COUNT_VISIBLE"
+                  page.screenshot(path="category-page.png",timeout=10000)
+              except Exception as exc:
+                  report["error"]=str(exc)[:500]
+                  report["status"]="BLOCKED"
+              finally:
+                  report["failed_requests"]=errors[:20]
+                  browser.close()
+          Path("browser-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+          print(json.dumps(report,ensure_ascii=False,indent=2))
+          PY
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: browser-count-report
+          path: |
+            browser-report.json
+            category-page.png
+          retention-days: 7
