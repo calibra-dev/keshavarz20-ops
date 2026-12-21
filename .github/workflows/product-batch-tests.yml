@@ -1,0 +1,16 @@
+name: Product ZIP batch tests
+on:
+  push:
+    branches: [product-count-engine-lab]
+    paths: ['pack_batches.py', 'test_pack_batches.py', '.github/workflows/product-batch-tests.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest -v test_count test_pack_batches
