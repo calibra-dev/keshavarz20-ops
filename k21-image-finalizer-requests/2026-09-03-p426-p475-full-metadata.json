@@ -1,6 +1,0 @@
-{
-  "summary_paths": [
-    "k21-fast-results/2026-09-03-p426-p475-50products-k21/summary.json"
-  ],
-  "scope": "Finalize featured image ALT, title, caption and description for the already-passed P426-P475 batch only. Preserve product title, URL, price, stock and publish status; clone shared attachments before product-specific edits; keep Persian metadata human-readable; do not invent product specifications or claims; verify final image state and protected product fields before marking complete."
-}

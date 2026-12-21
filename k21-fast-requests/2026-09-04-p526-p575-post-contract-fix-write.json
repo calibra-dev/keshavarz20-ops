@@ -1,7 +1,0 @@
-{
-  "batch_path": "k21-batches/2026-09-03-p526-p575-50products-k21.json",
-  "preflight_summary": "k21-preflight-results/2026-09-03-p526-p575-50products-k21/summary.json",
-  "require_preflight_ok": true,
-  "require_exact_route_counts": true,
-  "scope": "Approved targeted write for P526-P575 only after successful post-contract-fix strict live preflight. Require exact routes: 45 equipment, 1 agricultural input, 1 live plant material, 3 spray adjuvants, no seed/pesticide/other. Preserve title, URL, price, stock and status; validate every product live after write; do not touch prior successful batches."
-}

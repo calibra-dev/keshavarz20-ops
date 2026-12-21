@@ -1,4 +1,0 @@
-{
-  "path": "/wp-json/wp/v2/product?product_cat=799&per_page=100&_fields=id,slug,title,status,link",
-  "note": "retry-after-workflow-fix"
-}

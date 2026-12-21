@@ -1,6 +1,0 @@
-{
-  "mode": "read_only",
-  "scope": "all_published_products",
-  "purpose": "Baseline full catalog quality audit before priority product rewrites. Do not modify WordPress content, price, URL, discount, stock, schema, canonical or robots.",
-  "requested_at": "2026-09-02"
-}

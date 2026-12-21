@@ -1,4 +1,0 @@
-{
-  "path": "/wp-json/wc/store/v1/products?include=141523,141518,141517,141516,141515,135856,135854,135523,135525,135527,135529,135531,135533,135699,135701,140373,135499,135483,140374,134980&per_page=100",
-  "purpose": "Read-only Store API snapshot of the 20 priority products: exact SKU, images, categories, tags, brands, attributes and related endpoints. No writes."
-}

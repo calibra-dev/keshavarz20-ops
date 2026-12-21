@@ -1,9 +1,0 @@
-{
-  "batch_path": "k21-batches/2026-09-03-p326-p375-50products-k21.json",
-  "result_dir": "k21-fast-results/2026-09-03-p326-p375-50products-k21",
-  "expected_count": 50,
-  "preflight_run_id": 33731981834,
-  "preflight_ok": true,
-  "routing_version": "hardened-persian-arabic-v2",
-  "scope": "Execute only after shared product-write concurrency lock is free. Preserve title, URL, price, stock and status; use dedicated safe agronomic-input content path where applicable; enforce live QA 50/50."
-}

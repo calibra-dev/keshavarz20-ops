@@ -1,8 +1,0 @@
-{
-  "batch_path": "k21-batches/2026-09-03-p526-p575-50products-k21.json",
-  "mode": "fresh-live-read-only",
-  "require_exact_route_counts": true,
-  "require_zero_errors": true,
-  "require_zero_other": true,
-  "scope": "Strict second read-only gate for P526-P575 after adding explicit spray-adjuvant and nursery-equipment routes. Require exactly 45 equipment, 1 agricultural input, 1 live plant material, 3 spray adjuvants, 0 seed, 0 pesticide and 0 other. No product writes."
-}

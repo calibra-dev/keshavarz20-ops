@@ -1,8 +1,0 @@
-{
-  "action": "apply",
-  "plan_path": "batch-prep/k20-313-live-cleanup-plan-20260909.json",
-  "scope": "positions 151-200, 401-500, 601-650, 951-1063 in frozen ID-ascending non-trash product universe",
-  "dedupe": "idempotent; already-applied fields become PASS_NO_OP",
-  "runner": "self-hosted Windows X64",
-  "requested_by_user": true
-}

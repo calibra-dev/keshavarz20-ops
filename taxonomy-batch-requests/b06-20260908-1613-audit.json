@@ -1,7 +1,0 @@
-{
-  "action": "audit",
-  "status": "any",
-  "per_page": 50,
-  "page": 6,
-  "scope": "positions-251-300-only"
-}

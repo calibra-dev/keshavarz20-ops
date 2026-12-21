@@ -1,5 +1,0 @@
-{
-  "core_summary": "k21-fast-results/2026-09-03-p122-p171-k21/summary.json",
-  "failed_summary": "k21-image-finalizer-results/2026-09-03-p122-p171-full-metadata/summary.json",
-  "reason": "repair only failed image metadata using fixed Bridge V2 featured_media handling and UTF-8 URL quoting"
-}

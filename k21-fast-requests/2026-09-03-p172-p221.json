@@ -1,8 +1,0 @@
-{
-  "batch_path": "priority72-121-batches/2026-09-03-p172-p221-k21.json",
-  "start_priority": 172,
-  "end_priority": 221,
-  "count": 50,
-  "ruleset": "K21 + previous Keshavarz20 product rules + current Google people-first/AI Search guidance",
-  "full_exclusion_guard": true
-}

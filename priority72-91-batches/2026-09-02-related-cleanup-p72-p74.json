@@ -1,7 +1,0 @@
-{
-  "products": [
-    {"priority":72,"id":140376,"family":"pe_female","display_title":"اتصال ماده پلی اتیلن ۵۰ میلیمتر","focuskw":"اتصال ماده پلی اتیلن ۵۰ میلیمتر","pipe":"۵۰","brand":"","related_ids":[135483,135481,140371,135854],"set_alt":false},
-    {"priority":73,"id":135481,"family":"pe_female","display_title":"اتصال ماده آبلوله ۶۳ میلیمتر","focuskw":"اتصال ماده پلی اتیلن ۶۳ میلیمتر آبلوله","pipe":"۶۳","brand":"آبلوله","related_ids":[140376,135483,140371,135856],"set_alt":false},
-    {"priority":74,"id":140371,"family":"pe_female","display_title":"اتصال ماده پلی رود ۳۲ میلیمتر × ۱/۲ اینچ","focuskw":"اتصال ماده پلی رود ۳۲ میلیمتر ۱/۲ اینچ","pipe":"۳۲","thread":"۱/۲","brand":"پلی رود","related_ids":[135483,140376,135481,135854],"set_alt":false}
-  ]
-}

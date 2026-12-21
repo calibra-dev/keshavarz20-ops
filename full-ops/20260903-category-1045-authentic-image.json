@@ -1,8 +1,0 @@
-{
-  "mode": "apply",
-  "resource": "product_category",
-  "id": 1045,
-  "changes": {
-    "thumbnail_id": 143045
-  }
-}

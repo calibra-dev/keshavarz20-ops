@@ -1,6 +1,0 @@
-{
-  "scope": ["501-550", "801-850"],
-  "mode": "read-only-preflight",
-  "reason": "retry after fixing Windows Store python alias resolution",
-  "requested_utc": "2026-09-12T05:49:00Z"
-}

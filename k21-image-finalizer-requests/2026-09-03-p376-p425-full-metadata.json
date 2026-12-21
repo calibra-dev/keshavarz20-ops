@@ -1,7 +1,0 @@
-{
-  "summary_paths": [
-    "k21-fast-results/2026-09-03-p326-p375-50products-k21/summary.json",
-    "k21-fast-results/2026-09-03-p376-p425-50products-k21/summary.json"
-  ],
-  "scope": "Single serialized stable-image finalization for P326-P425 (100 already-passed products), replacing separate requests that were cancelled while pending by GitHub concurrency. Finalize featured image ALT, title, caption and description; clone shared attachments before product-specific edits; preserve title, URL, price, stock and publish status; verify final state. For fertilizer/nutrition products, do not invent analysis, dose, compatibility or efficacy claims."
-}

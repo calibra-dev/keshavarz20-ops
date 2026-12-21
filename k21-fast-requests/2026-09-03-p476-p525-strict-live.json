@@ -1,7 +1,0 @@
-{
-  "batch_path": "k21-batches/2026-09-03-p476-p525-50products-k21.json",
-  "preflight_summary": "k21-preflight-results/2026-09-03-p476-p525-50products-k21/summary.json",
-  "require_preflight_ok": true,
-  "require_exact_route_counts": true,
-  "scope": "Single write request for the already-approved P476-P525 batch after fresh audit-live preflight. Preserve title, URL, price, stock and status; use specialty routes for plant-protection products, hardware/pumps and nursery plant material; validate every product live after write."
-}

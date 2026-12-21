@@ -1,6 +1,0 @@
-{
-  "mode": "list",
-  "resource": "post",
-  "query": {"per_page": 100, "page": 1, "status": "publish", "orderby":"date", "order":"desc"},
-  "changes": {}
-}

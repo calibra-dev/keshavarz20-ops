@@ -1,5 +1,0 @@
-{
-  "scope": ["501-550", "801-850"],
-  "mode": "read-only-preflight",
-  "reason": "authoritative strict gate after runner access verification; require 100 unique IDs, 50 page17 drafts, zero blocked prewrite, read_only true, zero writes"
-}

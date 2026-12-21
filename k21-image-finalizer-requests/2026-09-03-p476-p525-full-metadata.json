@@ -1,6 +1,0 @@
-{
-  "summary_paths": [
-    "k21-fast-results/2026-09-03-p476-p525-50products-k21/summary.json"
-  ],
-  "scope": "Finalize featured image ALT, title, caption and description for the already-passed P476-P525 batch exactly once. Preserve product title, URL, price, stock and status; clone shared attachments before product-specific edits; use specialty-aware metadata for plant-protection products, pumps/power tools, irrigation equipment and live plant material; do not invent technical specifications, dose, efficacy or plant traits; verify final state."
-}

@@ -1,7 +1,0 @@
-{
-  "batch_path": "k21-batches/2026-09-03-p476-p525-50products-k21.json",
-  "mode": "read-only",
-  "routing_version": "pesticide-alias-hardware-v3-current",
-  "expected_count": 50,
-  "scope": "Authoritative read-only discovery using the current composed routing: pesticide aliases plus dedicated pump/power/tool routes. Confirm P476-P483 pesticides, P484-P501 hardware, irrigation fittings as equipment, and expose live identity/category/profile for ambiguous P502 numeric slug and P507 'بابونه'. No site writes."
-}

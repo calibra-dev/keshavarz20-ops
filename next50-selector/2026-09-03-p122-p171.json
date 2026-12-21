@@ -1,8 +1,0 @@
-{
-  "start_priority": 122,
-  "count": 50,
-  "audit_file": "catalog-audit-results/2026-09-02-full-published-products-fast.json",
-  "ruleset": "K21 + prior Keshavarz20 product rules",
-  "exclude_previously_batched": true,
-  "scope": "published irrigation products and compatible agricultural water-system accessories"
-}

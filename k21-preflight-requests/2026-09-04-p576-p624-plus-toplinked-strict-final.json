@@ -1,8 +1,0 @@
-{
-  "batch_path": "k21-batches/2026-09-04-p576-p624-plus-toplinked-50products-k21.json",
-  "mode": "fresh-live-read-only-strict",
-  "require_exact_route_counts": true,
-  "require_zero_writes": true,
-  "require_dry_render_contract": true,
-  "scope": "Final strict read-only gate for the next 50 products. Require exact routes 35 equipment, 2 agri inputs, 1 pesticide input, 10 plant materials, 2 growing-media products, zero seed/spray/other; dry-render all content and SEO in memory with >=760 body words, >=70 excerpt words, exactly 8 FAQs and zero contract errors. No product writes."
-}

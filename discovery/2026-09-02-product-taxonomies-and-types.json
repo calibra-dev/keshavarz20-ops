@@ -1,4 +1,0 @@
-{
-  "path": "/wp-json/wp/v2/taxonomies?context=view",
-  "purpose": "Read-only discovery of actual public product taxonomies before extending the safe SEO bridge. No WordPress writes."
-}

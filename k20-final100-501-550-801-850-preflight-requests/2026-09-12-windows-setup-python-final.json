@@ -1,8 +1,0 @@
-{
-  "scope": ["501-550", "801-850"],
-  "mode": "read-only-preflight",
-  "runner": "self-hosted-windows-x64",
-  "python": "actions/setup-python@v5:3.12",
-  "reason": "final guarded retry after runner recovery",
-  "requested_utc": "2026-09-12T06:43:00Z"
-}

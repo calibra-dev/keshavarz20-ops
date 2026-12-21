@@ -1,7 +1,0 @@
-{
-  "scope": ["501-550", "801-850"],
-  "mode": "read-only-preflight",
-  "runner": "ubuntu-latest",
-  "reason": "complete Final100 despite stale local Windows runner session",
-  "requested_utc": "2026-09-12T06:12:00Z"
-}

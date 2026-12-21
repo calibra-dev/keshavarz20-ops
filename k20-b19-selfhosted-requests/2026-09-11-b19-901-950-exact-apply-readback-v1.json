@@ -1,1 +1,0 @@
-{"action":"exact_apply_readback","scope":"products_901_950","expected_count":50,"source_glob":"bridge-v3-queue/0000-0-b19-apply-*-v1.json","preserve_status":"draft","protect_commerce_and_url":true,"require_readback":true}

@@ -1,8 +1,0 @@
-{
-  "batch_path": "k21-batches/2026-09-04-p640-p654-p656-p681-41products-k21.json",
-  "mode": "fresh-live-read-only",
-  "require_exact_route_counts": true,
-  "require_zero_errors": true,
-  "require_zero_other": true,
-  "scope": "ARM fallback preflight for remaining 41 products only. Expected equipment 24, agri_input 16, pesticide_input 1, all other routes 0."
-}

@@ -1,9 +1,0 @@
-{
-  "batch_path": "priority72-121-batches/2026-09-03-p122-p171-k21.json",
-  "start_priority": 122,
-  "end_priority": 171,
-  "count": 50,
-  "ruleset": "K21 + previous Keshavarz20 product rules",
-  "full_exclusion_guard": true,
-  "retry_reason": "runner import path fixed before any product write"
-}

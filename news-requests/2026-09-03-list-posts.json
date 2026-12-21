@@ -1,7 +1,0 @@
-{
-  "operation": "list_posts",
-  "per_page": 100,
-  "page": 1,
-  "orderby": "date",
-  "order": "desc"
-}

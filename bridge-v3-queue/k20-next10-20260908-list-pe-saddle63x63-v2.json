@@ -1,7 +1,0 @@
-{
-  "mode": "list",
-  "resource": "product",
-  "query": {"search": "کمربند 63 63 میلی متر", "status": "any", "per_page": 20, "page": 1},
-  "changes": {},
-  "confirm": false
-}

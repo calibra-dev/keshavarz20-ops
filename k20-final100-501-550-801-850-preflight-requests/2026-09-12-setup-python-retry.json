@@ -1,5 +1,0 @@
-{
-  "scope": ["501-550", "801-850"],
-  "mode": "read-only-preflight",
-  "reason": "diagnostic retry after setup-python failure; persist sanitized provisioning evidence if Python 3.12 provisioning fails"
-}

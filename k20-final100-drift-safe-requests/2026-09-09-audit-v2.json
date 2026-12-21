@@ -1,9 +1,0 @@
-{
-  "action": "audit",
-  "scope": "original universe products 951-1050 only",
-  "original_universe_total": 1064,
-  "expected_live_total": 1070,
-  "drift_strategy": "select live positions (951 + delta) through (1050 + delta)",
-  "confirm": false,
-  "wordpress_writes": false
-}

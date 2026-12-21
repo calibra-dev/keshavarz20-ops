@@ -1,6 +1,0 @@
-{
-  "batch_path": "k21-batches/2026-09-04-p576-p624-plus-toplinked-50products-k21.json",
-  "mode": "fresh-live-read-only",
-  "require_zero_writes": true,
-  "scope": "Discovery preflight for the next 50-product batch after P575. Resolve all products live, validate specialty routing and duplicates, and record actual route counts. No product writes."
-}

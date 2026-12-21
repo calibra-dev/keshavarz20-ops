@@ -1,11 +1,2 @@
-# keshavarz20-ops
-
-Private operations/evidence repository for keshavarz20.com.
-
-## Bridge v3.3 operating model
-
-The installable Bridge package is canonical in `calibra-dev/keshavarz20-actions` release `v3.3.0`.
-
-This repository does **not** require a Windows/self-hosted runner for Bridge v3.3 operation or release mirroring. Site operations use the GitHub control plane and Keshavarz20 Bridge; private operational evidence remains here.
-
-See `bridge-v3-release-source.json` for the canonical package and checksum locations.
+# Product Count Engine v0.1 - isolated lab
+This branch is standalone and must not be merged into main. No production operations, no secret access, and no bulk extraction. The public API endpoint is a candidate, not a verified live integration. Reported totals are not independently enumerated; filter application must be verified before approval. Respect source access and terms; do not bypass restrictions. Tests: python3 -m unittest -v. The branch-specific workflow reads category-url.txt and requests only page 1.

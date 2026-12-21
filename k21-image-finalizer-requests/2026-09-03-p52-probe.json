@@ -1,6 +1,0 @@
-{
-  "summary_paths": [
-    "k21-image-finalizer-probes/p52-summary.json"
-  ],
-  "purpose": "validate full ALT/title/caption/description plus shared-image handling before final 100-product pass"
-}

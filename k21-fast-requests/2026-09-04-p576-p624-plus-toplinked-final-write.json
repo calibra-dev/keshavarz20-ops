@@ -1,8 +1,0 @@
-{
-  "batch_path": "k21-batches/2026-09-04-p576-p624-plus-toplinked-50products-k21.json",
-  "preflight_summary": "k21-preflight-results/2026-09-04-p576-p624-plus-toplinked-50products-k21/summary.json",
-  "require_preflight_ok": true,
-  "require_exact_route_counts": true,
-  "require_dry_render_ok": true,
-  "scope": "Single approved write for the next 50 products after strict live preflight and dry render. Routes are frozen at 35 equipment, 2 agri inputs, 1 pesticide input, 10 plant materials, 2 growing-media products, zero seed/spray/other. Preserve title, URL, price, stock and publication status; update long content, excerpt, Yoast fields, internal links and image ALT; run live QA for every product."
-}

@@ -1,0 +1,26 @@
+name: Product count lab
+on:
+  push:
+    branches: [product-count-engine-lab]
+    paths: ['category-url.txt', 'count.py', 'test_count.py', '.github/workflows/product-count-lab.yml']
+permissions:
+  contents: read
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Unit tests
+        run: python3 -m unittest -v
+      - name: Count only
+        run: python3 count.py "$(cat category-url.txt)"
+      - name: Upload report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: count-report
+          path: count-report.json
+          retention-days: 7

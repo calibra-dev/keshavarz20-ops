@@ -1,6 +1,0 @@
-scope,count,status,required_source,decision
-"published products with empty current _price",91,"BLOCKED_REAL_DATA","current inventory/pricing/accounting source","Do not infer, copy from order history, or fabricate current price."
-"published products with empty _price and stock_status=instock",74,"BLOCKED_REAL_DATA","current inventory/pricing/accounting source","Highest commercial priority: reconcile stock flag and current price with business records."
-"published products with empty _price and stock_status=outofstock",17,"BLOCKED_REAL_DATA","current inventory/pricing/accounting source","Keep separate from in-stock backlog; do not invent a price."
-"Trinox Organic product 140226 missing current price",1,"BLOCKED_REAL_DATA","current inventory/pricing/accounting source","SEO mismatch already resolved; only real commercial value remains."
-"Trinox Organic product 140226 missing SKU",1,"BLOCKED_REAL_DATA","PIM/inventory/accounting source","Do not derive SKU from title, URL, legacy orders, or another product."

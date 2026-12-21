@@ -1,5 +1,0 @@
-{
-  "scope": ["501-550", "801-850"],
-  "mode": "read-only-preflight",
-  "reason": "retry with portable Python 3.12 and explicit PowerShell ExecutionPolicy Bypass after exact unsigned-script failure"
-}
