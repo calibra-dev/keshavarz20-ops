@@ -1,0 +1,138 @@
+name: Product research sample
+on:
+  push:
+    branches: [product-count-engine-lab]
+    paths: ['.github/workflows/product-research-sample.yml']
+permissions:
+  contents: read
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install Chromium
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Collect one public page research sample
+        run: |
+          python3 - <<'PY'
+          import csv, json, re, time, urllib.parse, urllib.robotparser, urllib.request
+          from pathlib import Path
+          from zipfile import ZipFile, ZIP_DEFLATED
+          from playwright.sync_api import sync_playwright
+          url=Path("category-url.txt").read_text().strip()
+          report={"purpose":"noncommercial research with attribution","scope":"single user-directed listing view; no filtered pagination","target":200,"status":"INCOMPLETE","products":[],"missing":[],"terms":"https://www.digikala.com/page/terms/","robots":"https://www.digikala.com/robots.txt"}
+          robots=urllib.robotparser.RobotFileParser()
+          try:
+              with urllib.request.urlopen(report["robots"],timeout=15) as f:
+                  robots.parse(f.read().decode("utf-8").splitlines())
+              robots_ok=True
+          except Exception as e:
+              robots_ok=False
+              report["robots_error"]=str(e)[:200]
+          with sync_playwright() as p:
+              browser=p.chromium.launch()
+              listing=browser.new_page(locale="fa-IR")
+              try:
+                  response=listing.goto(url,wait_until="domcontentloaded",timeout=30000)
+                  if not response or response.status!=200: raise RuntimeError("Listing unavailable")
+                  listing.locator('a[href*="/product/dkp-"]').first.wait_for(timeout=20000)
+                  candidates=listing.locator('a[href*="/product/dkp-"]').evaluate_all("""els => els.map(a => ({url:a.href,title:(a.querySelector('h2,h3')?.innerText || a.getAttribute('title') || a.querySelector('img')?.alt || '').trim()}))""")
+                  seen=set()
+                  for candidate in candidates:
+                      u=urllib.parse.urlsplit(candidate["url"])
+                      m=re.search(r'/product/dkp-(\d+)(?:/|$)',u.path)
+                      if not m or u.hostname!='www.digikala.com' or m[1] in seen: continue
+                      seen.add(m[1])
+                      record={"dkp":m[1],"name":candidate["title"] or None,"source_url":urllib.parse.urlunsplit(("https",u.hostname,u.path,"","")),"rank_on_observed_page":len(seen),"brand":None,"model":None,"specifications":{},"image_reference":None,"description":None,"status":"listing_reference_only"}
+                      report["products"].append(record)
+                  report["listing_unique_count"]=len(seen)
+                  if robots_ok:
+                      detail=browser.new_page(locale="fa-IR")
+                      for record in report["products"][:20]:
+                          u=record["source_url"]
+                          if not robots.can_fetch("*",u):
+                              record["status"]="ROBOTS_DISALLOWED"; continue
+                          time.sleep(2)
+                          try:
+                              response=detail.goto(u,wait_until="domcontentloaded",timeout=15000)
+                              if not response or response.status!=200:
+                                  record["status"]="HTTP_"+str(response.status if response else "none")
+                                  if response and response.status in (403,429): break
+                                  continue
+                              raw=detail.locator('script[type="application/ld+json"]').all_text_contents()
+                              objects=[]
+                              def walk(x):
+                                  if isinstance(x,list):
+                                      for a in x: walk(a)
+                                  elif isinstance(x,dict):
+                                      if x.get("@type")=="Product" or isinstance(x.get("@type"),list) and "Product" in x["@type"]: objects.append(x)
+                                      if "@graph" in x: walk(x["@graph"])
+                              for s in raw:
+                                  try: walk(json.loads(s))
+                                  except Exception: pass
+                              if objects:
+                                  obj=objects[0]
+                                  record["name"]=obj.get("name") or record["name"]
+                                  brand=obj.get("brand")
+                                  record["brand"]=brand.get("name") if isinstance(brand,dict) else brand if isinstance(brand,str) else None
+                                  record["model"]=obj.get("model") if isinstance(obj.get("model"),str) else None
+                                  for k in ("sku","mpn","gtin","gtin13","color","size","weight"):
+                                      if isinstance(obj.get(k),(str,int,float)): record["specifications"][k]=obj[k]
+                                  props=obj.get("additionalProperty") or []
+                                  if isinstance(props,dict): props=[props]
+                                  for prop in props:
+                                      if isinstance(prop,dict) and isinstance(prop.get("name"),str) and isinstance(prop.get("value"),(str,int,float)): record["specifications"][prop["name"]]=prop["value"]
+                                  image=obj.get("image")
+                                  if isinstance(image,list): image=image[0] if image else None
+                                  if isinstance(image,dict): image=image.get("url") or image.get("contentUrl")
+                                  if isinstance(image,str) and image.startswith("https://"): record["image_reference"]=image
+                                  record["status"]="public_product_metadata"
+                              else:
+                                  h=detail.locator("h1").first
+                                  if h.count(): record["name"]=h.inner_text(timeout=3000).strip() or record["name"]
+                                  record["status"]="title_only"
+                              if record["name"]:
+                                  record["description"]="عنوان ثبت‌شده در منبع: "+record["name"]+"؛ مشخصات فنی فقط در صورت وجود در داده ساختاریافته ثبت شده‌اند."
+                          except Exception as e:
+                              record["status"]="DETAIL_UNAVAILABLE"
+                              record["error"]=str(e)[:200]
+              except Exception as e:
+                  report["error"]=str(e)[:400]
+              finally:
+                  browser.close()
+          items=report["products"]
+          report["verified_metadata_count"]=sum(x["status"]=="public_product_metadata" for x in items)
+          report["missing_image_files"]=len(items)
+          report["limitations"]=["Not the first 200: one listing view only.","No image binaries or source descriptions copied; image URLs only where available.","No claims of complete specifications; null denotes missing.","Listing order is observed DOM order, not independently verified ranking."]
+          Path("research-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+          if items:
+              with ZipFile("research-sample-PARTIAL.zip","w",ZIP_DEFLATED) as z:
+                  z.writestr("research-report.json",json.dumps(report,ensure_ascii=False,indent=2))
+                  import io
+                  s=io.StringIO(); w=csv.writer(s); w.writerow(["rank","dkp","name","brand","model","source_url","image_reference","status"])
+                  for r in items:
+                      w.writerow([r["rank_on_observed_page"],r["dkp"],r["name"],r["brand"],r["model"],r["source_url"],r["image_reference"],r["status"]])
+                      name=re.sub(r'[\\/:*?"<>|\x00-\x1f]','_',r["name"] or "نام نامشخص")[:100].strip(" .")
+                      folder=f'{r["rank_on_observed_page"]:03d} - {name} - DKP-{r["dkp"]}'
+                      z.writestr(folder+"/product.json",json.dumps(r,ensure_ascii=False,indent=2))
+                      z.writestr(folder+"/source.txt",r["source_url"]+"\n")
+                      if r["image_reference"]: z.writestr(folder+"/image-reference.txt",r["image_reference"]+"\n")
+                  z.writestr("products.csv",s.getvalue().encode("utf-8-sig"))
+              with ZipFile("research-sample-PARTIAL.zip") as z:
+                  assert z.testzip() is None
+          print(json.dumps({k:v for k,v in report.items() if k!="products"},ensure_ascii=False,indent=2))
+          PY
+      - name: Upload research evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: product-research-sample
+          path: |
+            research-report.json
+            research-sample-PARTIAL.zip
+          retention-days: 7
