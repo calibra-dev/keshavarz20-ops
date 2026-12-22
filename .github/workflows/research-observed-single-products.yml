@@ -33,7 +33,7 @@ jobs:
           def norm(s):
               return re.sub(r"\s+"," ",unicodedata.normalize("NFKC",s or "").replace("\u200c"," ").replace("ي","ی").replace("ك","ک")).strip()
           def key(s):
-              return re.sub(r"[\s\u200e\u200f\u202a-\u202e\u2066-\u2069]","",norm(s)).translate(str.maketrans("۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩","01234567890123456789")).casefold()
+              return re.sub(r"[\s\u200e\u200f\u202a-\u202e\u2066-\u2069]","",norm(s).removeprefix("خرید و قیمت ")).translate(str.maketrans("۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩","01234567890123456789")).casefold()
           try:
               with urllib.request.urlopen("https://www.digikala.com/robots.txt",timeout=15) as f:
                   text=f.read().decode()
@@ -96,10 +96,14 @@ jobs:
                           section.scroll_into_view_if_needed(timeout=8000)
                           page.wait_for_function("""() => [...document.querySelectorAll('div[class*="InfoSection__rightSection"] img')].some(e=>e.complete&&e.naturalWidth>=150&&e.getBoundingClientRect().width>=150)""",timeout=15000)
                           main=None
+                          row["specification_row_count"]=len(allrows)
+                          row["main_candidates"]=[]
                           for i in range(section.locator("img").count()):
                               im=section.locator("img").nth(i)
                               m=im.evaluate("""e=>({alt:e.alt,aria:e.parentElement?.getAttribute('aria-label')||'',w:e.naturalWidth,h:e.naturalHeight,r:e.getBoundingClientRect().width,src:e.currentSrc||e.src})""")
                               u=urlsplit(m["src"])
+                              if min(m["w"],m["h"],m["r"])>=150:
+                                  row["main_candidates"].append({"alt":m["alt"],"aria":m["aria"],"width":m["w"],"height":m["h"],"display_width":m["r"],"host":u.hostname,"title_match":key(m["alt"])==key(title) or key(m["aria"])==key(title)})
                               if u.scheme=="https" and u.hostname=="dkstatics-public.digikala.com" and min(m["w"],m["h"],m["r"])>=150 and (key(m["alt"])==key(title) or key(m["aria"])==key(title)):
                                   main=m;break
                           if not main:raise ValueError("Main image did not match title")
@@ -114,6 +118,7 @@ jobs:
                           folder=f"{rank:04d} - DKP-{pid} - "+image_filename(title)[:-4].encode("utf-8")[:180].decode("utf-8","ignore").rstrip(". ")
                           dest=source/folder;dest.mkdir()
                           (dest/"main.jpg").write_bytes(raw)
+                          data["main_image_sha256"]=hashlib.sha256(raw).hexdigest()
                           (dest/"product.json").write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding="utf-8")
                           records.append({"dkp":pid,"folder":folder})
                           row.update(status="PASS",specification_row_count=len(allrows),main_sha256=hashlib.sha256(raw).hexdigest())
