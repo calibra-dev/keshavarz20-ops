@@ -1,0 +1,89 @@
+name: Research sample product photos
+on:
+  push:
+    branches: [product-count-engine-lab]
+    paths: ['.github/workflows/research-sample-photos.yml']
+permissions:
+  contents: read
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m pip install playwright pillow
+          python3 -m playwright install --with-deps chromium
+      - name: Save actual visible product images by exact DKP
+        run: |
+          python3 - <<'PY'
+          import json,re,io,hashlib
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          from PIL import Image
+          from playwright.sync_api import sync_playwright
+          ids="302208 9975369 9717603 12539315 487232 9229300 13797773 12733815 9434869 3364307 9434348 21433690 18430242 8401168 487538 14502874 12559357 9434399".split()
+          output=Path("photos"); output.mkdir()
+          report={"purpose":"noncommercial research","source":"single listing view","photos":[],"missing":[]}
+          with sync_playwright() as p:
+              browser=p.chromium.launch()
+              page=browser.new_page(locale="fa-IR",viewport={"width":1280,"height":900})
+              observed={}
+              def remember(response):
+                  try:
+                      if response.request.resource_type=="image" and response.status==200:
+                          observed[response.url]=response
+                  except Exception: pass
+              page.on("response",remember)
+              try:
+                  response=page.goto(Path("category-url.txt").read_text().strip(),wait_until="domcontentloaded",timeout=30000)
+                  if not response or response.status!=200: raise RuntimeError("listing unavailable")
+                  page.locator('a[href*="/product/dkp-"]').first.wait_for(timeout=20000)
+                  for pid in ids:
+                      try:
+                          links=page.locator('a[href*="/product/dkp-'+pid+'/"],a[href$="/product/dkp-'+pid+'"]')
+                          if not links.count(): raise ValueError("ID absent from current page")
+                          link=links.first
+                          img=link.locator("img").first
+                          if not img.count(): raise ValueError("No image in product card")
+                          img.scroll_into_view_if_needed(timeout=6000)
+                          img.evaluate("el => el.decode()",timeout=8000)
+                          meta=img.evaluate("el => ({src:el.currentSrc,alt:el.alt,w:el.naturalWidth,h:el.naturalHeight})")
+                          if not meta["src"].startswith("https://") or min(meta["w"],meta["h"])<80: raise ValueError("Image not loaded")
+                          src=meta["src"]
+                          parsed=urlsplit(src)
+                          if parsed.hostname not in ("dkstatics-public.digikala.com","dkstatics-public.digikala.com"): raise ValueError("Unexpected image host")
+                          data=None
+                          mode="original_listing_image"
+                          if src in observed:
+                              try: data=observed[src].body()
+                              except Exception: pass
+                          if not data:
+                              mode="rendered_listing_thumbnail"
+                              data=img.screenshot(timeout=6000)
+                          with Image.open(io.BytesIO(data)) as im:
+                              im.verify()
+                          with Image.open(io.BytesIO(data)) as im:
+                              ext={"JPEG":"jpg","PNG":"png","WEBP":"webp","AVIF":"avif"}.get(im.format)
+                              w,h=im.size
+                          if not ext or min(w,h)<80: raise ValueError("Invalid image bytes")
+                          file=output/(pid+"."+ext); file.write_bytes(data)
+                          report["photos"].append({"dkp":pid,"file":file.name,"width":w,"height":h,"mode":mode,"sha256":hashlib.sha256(data).hexdigest(),"alt":meta["alt"]})
+                      except Exception as e:
+                          report["missing"].append({"dkp":pid,"error":str(e)[:250]})
+              except Exception as e:
+                  report["error"]=str(e)[:400]
+              finally: browser.close()
+          Path("photo-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+          print(json.dumps(report,ensure_ascii=False,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: research-sample-photos
+          path: |
+            photos/
+            photo-report.json
+          retention-days: 7
