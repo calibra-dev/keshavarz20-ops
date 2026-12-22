@@ -1,0 +1,109 @@
+name: Repair missing sample main photos
+on:
+  push:
+    branches: [product-count-engine-lab]
+    paths: ['.github/workflows/repair-missing-main.yml']
+permissions:
+  contents: read
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m pip install playwright pillow
+          python3 -m playwright install --with-deps chromium
+      - name: Read exact product pages and capture main images
+        run: |
+          python3 - <<'PY'
+          import json, re, io, hashlib, time, urllib.robotparser, urllib.request
+          from pathlib import Path
+          from urllib.parse import urlsplit, urljoin
+          from PIL import Image
+          from playwright.sync_api import sync_playwright
+          ids="302208 9975369 9229300 3364307 9434348 21433690 18430242 8401168 487538 14502874 12559357 9434399".split()
+          output=Path("photos"); output.mkdir()
+          report={"purpose":"noncommercial research","photos":[],"missing":[]}
+          robots=urllib.robotparser.RobotFileParser()
+          try:
+              with urllib.request.urlopen("https://www.digikala.com/robots.txt",timeout=15) as f:
+                  robots.parse(f.read().decode("utf-8").splitlines())
+              robots_ok=True
+          except Exception as e:
+              robots_ok=False; report["robots_error"]=str(e)[:200]
+          with sync_playwright() as p:
+              browser=p.chromium.launch()
+              context=browser.new_context(locale="fa-IR",viewport={"width":1280,"height":900})
+              page=context.new_page()
+              for pid in ids:
+                  source="https://www.digikala.com/product/dkp-"+pid+"/"
+                  try:
+                      if not robots_ok or not robots.can_fetch("*",source): raise ValueError("Robots permission unavailable or disallowed")
+                      response=page.goto(source,wait_until="domcontentloaded",timeout=20000)
+                      if not response or response.status!=200:
+                          if response and response.status in (403,429):
+                              report["missing"].append({"dkp":pid,"error":"Access restricted; stopped"}); break
+                          raise ValueError("HTTP "+str(response.status if response else "none"))
+                      final=urlsplit(page.url)
+                      if final.hostname!="www.digikala.com" or not re.match(r"^/product/dkp-"+pid+r"(?:/|$)",final.path) or not robots.can_fetch("*",page.url): raise ValueError("Product identity or access mismatch")
+                      page.locator("h1").first.wait_for(timeout=10000)
+                      title=page.locator("h1").first.inner_text(timeout=5000).strip()
+                      candidates=page.evaluate("""() => {
+                          let a=[];
+                          for(const prop of ['og:image','og:image:secure_url','twitter:image']) {
+                              for(const e of document.querySelectorAll('meta[property="'+prop+'"],meta[name="'+prop+'"]')) if(e.content) a.push({url:e.content,method:prop});
+                          }
+                          for(const e of document.querySelectorAll('script[type="application/ld+json"]')) {
+                              try {
+                                  const walk=x=>{if(Array.isArray(x))x.forEach(walk);else if(x&&typeof x==='object'){if(x['@type']==='Product'||Array.isArray(x['@type'])&&x['@type'].includes('Product')){let i=Array.isArray(x.image)?x.image:[x.image];i.forEach(v=>{if(v)a.push({url:typeof v==='string'?v:v.url||v.contentUrl,method:'Product JSON-LD'})})}if(x['@graph'])walk(x['@graph'])}};
+                                  walk(JSON.parse(e.textContent))
+                              } catch {}
+                          }
+                          const norm=s=>(s||'').replace(/\\s+/g,' ').trim();
+                          let h=norm(document.querySelector('h1')?.innerText);
+                          for(const e of document.images) {
+                              if(h&&norm(e.alt)===h&&e.naturalWidth>=150&&e.naturalHeight>=150) a.push({url:e.currentSrc||e.src,method:'exact product title alt'});
+                          }
+                          return a;
+                      }""")
+                      success=False
+                      for candidate in candidates:
+                          image_url=urljoin(page.url,candidate.get("url") or "")
+                          u=urlsplit(image_url)
+                          if u.scheme!="https" or u.hostname not in ("dkstatics-public.digikala.com",): continue
+                          r=context.request.get(image_url,timeout=15000,max_redirects=0)
+                          if r.status in (403,429): raise RuntimeError("Image access restricted")
+                          if r.status!=200: continue
+                          data=r.body()
+                          try:
+                              with Image.open(io.BytesIO(data)) as im:
+                                  im.verify()
+                              with Image.open(io.BytesIO(data)) as im:
+                                  w,h=im.size
+                                  if min(w,h)<150: continue
+                                  ext={"JPEG":"jpg","PNG":"png","WEBP":"webp","AVIF":"avif"}.get(im.format)
+                                  if not ext: continue
+                              name=pid+"."+ext; (output/name).write_bytes(data)
+                              report["photos"].append({"dkp":pid,"file":name,"width":w,"height":h,"method":candidate["method"],"title":title,"sha256":hashlib.sha256(data).hexdigest()})
+                              success=True; break
+                          except (OSError,ValueError): continue
+                      if not success: raise ValueError("No verifiable main photo on product page")
+                  except Exception as e:
+                      report["missing"].append({"dkp":pid,"error":str(e)[:250]})
+                  time.sleep(2)
+              browser.close()
+          report["count"]=len(report["photos"])
+          Path("photo-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+          print(json.dumps(report,ensure_ascii=False,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: missing-main-photos
+          path: |
+            photos/
+            photo-report.json
+          retention-days: 7
