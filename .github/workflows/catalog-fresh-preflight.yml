@@ -1,0 +1,60 @@
+name: Fresh catalog start - Chromium source gate
+on:
+  push:
+    branches: [product-count-engine-lab]
+    paths: ['catalog_snapshot.py', 'test_catalog_snapshot.py', '.github/workflows/catalog-fresh-preflight.yml']
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install playwright Pillow
+      - run: python3 -m unittest -v test_catalog_snapshot test_count test_pack_batches
+      - run: python3 -m playwright install --with-deps chromium
+      - name: Check published access policy in Chromium before fresh catalog observation
+        run: |
+          python3 - <<'PY'
+          from datetime import datetime,timezone
+          from pathlib import Path
+          import json,hashlib
+          from playwright.sync_api import sync_playwright
+          from catalog_snapshot import validate_scope,check_robots
+          url=Path("category-url.txt").read_text().strip()
+          validate_scope(url)
+          report={"status":"BLOCKED_UNVERIFIED","fresh_start":True,"reuse_previous_products":False,
+                  "browser":"Chromium","observed_at":datetime.now(timezone.utc).isoformat(),
+                  "category_url":url,"products_enumerated":0,"product_zips_created":0,"bulk_extraction_started":False}
+          try:
+              with sync_playwright() as p:
+                  browser=p.chromium.launch()
+                  page=browser.new_page(locale="fa-IR")
+                  response=page.goto("https://www.digikala.com/robots.txt",wait_until="load",timeout=30000)
+                  report["robots_http_status"]=response.status if response else None
+                  if not response or response.status!=200 or page.url!="https://www.digikala.com/robots.txt":
+                      raise ValueError("Unable to verify published policy")
+                  policy=page.locator("body").inner_text(timeout=5000)
+                  Path("robots-evidence.txt").write_text(policy,encoding="utf-8")
+                  report["policy_sha256"]=hashlib.sha256(policy.encode()).hexdigest()
+                  decision=check_robots(policy,url)
+                  report["decision"]=decision
+                  report["status"]="PREFLIGHT_ALLOWED_NOT_ENUMERATED" if decision["allowed"] else "BLOCKED_BY_PUBLISHED_POLICY"
+                  browser.close()
+          except Exception as exc:
+              report["error"]=str(exc)[:300]
+          finally:
+              Path("fresh-catalog-preflight.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+              print(json.dumps(report,ensure_ascii=False,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fresh-catalog-preflight
+          path: |
+            fresh-catalog-preflight.json
+            robots-evidence.txt
+          retention-days: 7
