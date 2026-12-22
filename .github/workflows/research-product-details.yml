@@ -1,0 +1,117 @@
+name: Extract source product introduction and specification sections
+on:
+  push:
+    branches: [product-count-engine-lab]
+    paths: ['.github/workflows/research-product-details.yml']
+permissions:
+  contents: read
+jobs:
+  details:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Read exact product detail sections from the existing public browser engine
+        run: |
+          python3 - <<'PY'
+          import json,re,time,urllib.robotparser,urllib.request
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          from playwright.sync_api import sync_playwright
+          ids="302208 9975369 12539315 9717603 487232 9229300 13797773 9434869 12733815 3364307 21433690 9434348 487538 8401168 18430242 14502874 12559357 9434399 659577 12987236 8162269 16905598 20955129 22537750 14881616 21317860 20981805 487503 17060756 15902932 14016485 21867596 8306227 9252270 16278828 17539469 14881651 15523937 13886446 12926288 2338710 742348 13263378 148602".split()
+          report={"purpose":"noncommercial research","products":[],"requested":len(ids)}
+          rp=urllib.robotparser.RobotFileParser()
+          try:
+              with urllib.request.urlopen("https://www.digikala.com/robots.txt",timeout=15) as f: rp.parse(f.read().decode().splitlines())
+          except Exception as e:
+              raise SystemExit("Cannot verify source permission: "+str(e))
+          with sync_playwright() as p:
+              browser=p.chromium.launch()
+              ctx=browser.new_context(locale="fa-IR",viewport={"width":1280,"height":900})
+              page=ctx.new_page()
+              for pid in ids:
+                  row={"dkp":pid,"errors":[]}
+                  report["products"].append(row)
+                  url="https://www.digikala.com/product/dkp-"+pid+"/"
+                  try:
+                      if not rp.can_fetch("*",url):raise PermissionError("Robots permission denied")
+                      r=page.goto(url,wait_until="load",timeout=30000)
+                      if not r or r.status!=200:
+                          if r and r.status in (403,429):raise PermissionError("HTTP restricted")
+                          raise ValueError("Page HTTP "+str(r.status if r else None))
+                      if urlsplit(page.url).hostname!="www.digikala.com" or not re.match(r"^/product/dkp-"+pid+r"(?:/|$)",urlsplit(page.url).path) or not rp.can_fetch("*",page.url):
+                          raise PermissionError("Unexpected or restricted product page")
+                      row["source_url"]=page.url
+                      row["title"]=page.locator("h1").first.inner_text(timeout=10000)
+                      page.wait_for_function("document.readyState === 'complete'",timeout=10000)
+                      specs=page.locator('[class*="SpecificationAttribute__valuesBox"]').first
+                      try:specs.wait_for(state="attached",timeout=8000)
+                      except Exception:pass
+                      # Expand only visible controls inside the introduction or specifications section.
+                      for label in ("معرفی","معرفی کالا","مشخصات","جدول مشخصات"):
+                          h=page.get_by_role("heading",name=label,exact=True).first
+                          if not h.count():continue
+                          try:
+                              h.scroll_into_view_if_needed(timeout=5000)
+                              for level in range(1,5):
+                                  scope=h.locator("xpath="+"../"* (level-1)+"..")
+                                  button=scope.get_by_text(re.compile(r"^(?:مشاهده|نمایش)\s+(?:بیشتر|همه|ادامه|تمام مشخصات)$")).first
+                                  if button.count() and button.is_visible():
+                                      button.click(timeout=4000)
+                                      break
+                          except Exception as e:row["errors"].append("Expand "+label+": "+str(e)[:100])
+                      detail=page.evaluate("""() => {
+                        const clean=s=>(s||'').replace(/\\r/g,'').trim();
+                        const norm=s=>clean(s).replace(/\\s+/g,' ');
+                        const sections=[];
+                        for(const box of document.querySelectorAll('[class*="SpecificationBox__main"]')){
+                          const rows=[];
+                          for(const el of box.querySelectorAll('[class*="SpecificationAttribute__valuesBox"]')){
+                            const children=[...el.children].map(c=>clean(c.innerText||c.textContent)).filter(Boolean);
+                            if(children.length>=2)rows.push({label:norm(children[0]),value:children.slice(1).join('\\n')});
+                          }
+                          if(rows.length)sections.push({title:norm(box.querySelector('[class*="SpecificationBox__title"]')?.innerText)||'مشخصات',rows});
+                        }
+                        const headings=[...document.querySelectorAll('h2,h3,h4,[role="heading"]')];
+                        const heading=headings.find(e=>/^(معرفی|معرفی کالا)$/.test(norm(e.innerText)));
+                        let intro={status:'section_not_detected',text:null,method:null,candidates:[]};
+                        if(heading){
+                          intro.status='section_found_body_unresolved';
+                          let root=heading.parentElement;
+                          for(let depth=1;root&&depth<=6;root=root.parentElement,depth++){
+                            if(root.querySelector('[class*="SpecificationBox__main"]')||[...root.querySelectorAll('h2,h3,h4')].some(h=>h!==heading&&/^(مشخصات|جدول مشخصات|دیدگاه‌ها|نظرات کاربران|پرسش‌ها)$/.test(norm(h.innerText))))break;
+                            let text=clean(root.innerText||root.textContent).replace(/^(معرفی کالا|معرفی)\\s*/,'').replace(/(?:مشاهده بیشتر|نمایش بیشتر|مشاهده کمتر|نمایش کمتر)\\s*$/,'').trim();
+                            intro.candidates.push({depth,cls:String(root.className||''),chars:text.length});
+                            if(text.length>=35&&text.length<=10000){
+                              intro.status='body_captured';
+                              intro.text=text;
+                              intro.method='nearest heading-scoped visible content';
+                              break;
+                            }
+                          }
+                        }
+                        return {introduction:intro,specification_sections:sections};
+                      }""")
+                      row.update(detail)
+                      row["specification_row_count"]=sum(len(x["rows"]) for x in detail["specification_sections"])
+                  except PermissionError as e:
+                      row["errors"].append(str(e));break
+                  except Exception as e:row["errors"].append(str(e)[:250])
+                  finally:
+                      Path("product-details-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+                      print(pid,row.get("specification_row_count",0),row.get("introduction",{}).get("status"),row["errors"],flush=True)
+                      time.sleep(2)
+              browser.close()
+          print("processed",len(report["products"]),"specs",sum(bool(x.get("specification_row_count")) for x in report["products"]),"intro",sum(x.get("introduction",{}).get("status")=="body_captured" for x in report["products"]))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: research-product-details
+          path: product-details-report.json
+          retention-days: 7
