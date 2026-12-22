@@ -8,7 +8,7 @@ permissions:
 jobs:
   photos:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
         with:
@@ -42,7 +42,7 @@ jobs:
                   source="https://www.digikala.com/product/dkp-"+pid+"/"
                   try:
                       if not robots_ok or not robots.can_fetch("*",source): raise ValueError("Robots permission unavailable or disallowed")
-                      response=page.goto(source,wait_until="domcontentloaded",timeout=20000)
+                      response=page.goto(source,wait_until="load",timeout=30000)
                       if not response or response.status!=200:
                           if response and response.status in (403,429):
                               report["missing"].append({"dkp":pid,"error":"Access restricted; stopped"}); break
@@ -51,6 +51,24 @@ jobs:
                       if final.hostname!="www.digikala.com" or not re.match(r"^/product/dkp-"+pid+r"(?:/|$)",final.path) or not robots.can_fetch("*",page.url): raise ValueError("Product identity or access mismatch")
                       page.locator("h1").first.wait_for(timeout=10000)
                       title=page.locator("h1").first.inner_text(timeout=5000).strip()
+                      page.wait_for_function("document.readyState === 'complete'",timeout=10000)
+                      # Trigger ordinary lazy loading in the visible product area.
+                      page.locator("h1").first.scroll_into_view_if_needed(timeout=5000)
+                      page.evaluate("window.scrollTo(0, 0)")
+                      try:
+                          page.wait_for_function("""() => Array.from(document.images).some(e => {
+                              const r=e.getBoundingClientRect();
+                              return e.complete && e.naturalWidth>=150 && e.naturalHeight>=150 && r.top>=0 && r.top<innerHeight && r.width>=100 && r.height>=100;
+                          })""",timeout=12000)
+                      except Exception:
+                          pass
+                      # Decode loaded images, with a bounded wait for stalled requests.
+                      readiness=page.evaluate("""async () => {
+                          const imgs=Array.from(document.images).filter(e=>{const r=e.getBoundingClientRect();return r.top>=0&&r.top<innerHeight&&r.width>=100&&r.height>=100});
+                          await Promise.race([Promise.allSettled(imgs.map(e=>e.decode())),new Promise(r=>setTimeout(r,5000))]);
+                          return {readyState:document.readyState, visibleImages:imgs.length, decoded:imgs.filter(e=>e.complete&&e.naturalWidth>=150&&e.naturalHeight>=150).length, hosts:[...new Set(imgs.map(e=>{try{return new URL(e.currentSrc||e.src,location.href).hostname}catch{return ''}}))]};
+                      }""")
+                      report.setdefault("page_readiness",[]).append({"dkp":pid,**readiness})
                       candidates=page.evaluate("""() => {
                           let a=[];
                           for(const prop of ['og:image','og:image:secure_url','twitter:image']) {
@@ -69,13 +87,14 @@ jobs:
                           }
                           return a;
                       }""")
+                      report["page_readiness"][-1]["candidate_count"]=len(candidates)
                       success=False
                       for candidate in candidates:
                           image_url=urljoin(page.url,candidate.get("url") or "")
                           u=urlsplit(image_url)
                           if u.scheme!="https" or u.hostname not in ("dkstatics-public.digikala.com",): continue
                           r=context.request.get(image_url,timeout=15000,max_redirects=0)
-                          if r.status in (403,429): raise RuntimeError("Image access restricted")
+                          if r.status in (403,429): raise PermissionError("Image access restricted")
                           if r.status!=200: continue
                           data=r.body()
                           try:
@@ -91,6 +110,8 @@ jobs:
                               success=True; break
                           except (OSError,ValueError): continue
                       if not success: raise ValueError("No verifiable main photo on product page")
+                  except PermissionError as e:
+                      report["missing"].append({"dkp":pid,"error":str(e)[:250]}); break
                   except Exception as e:
                       report["missing"].append({"dkp":pid,"error":str(e)[:250]})
                   time.sleep(2)
