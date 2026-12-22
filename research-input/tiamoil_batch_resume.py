@@ -120,7 +120,7 @@ if len(sys.argv)>1 and sys.argv[1]=="prepare":
     state["pending"]=[pid for pid in ids if pid not in state["done"]]
     write_json("prepared/checkpoint.json",state)
     output_more(bool(state["pending"]))
-    print(f"RESUME verified completed={len(state['done'])} remaining={len(state['pending'])}",flush=True)
+    print(f"RESUME verified completed={len(state['done'])} remaining={len(state['pending'])} successful={sum(v=='PASS' for v in state['done'].values())}",flush=True)
     sys.exit(0)
 
 assert len(sys.argv)==3 and sys.argv[1]=="batch"
@@ -154,14 +154,18 @@ try:
             row={"rank":rank,"dkp":pid,"status":"UNVERIFIED"};report["rows"].append(row)
             src="https://www.digikala.com/product/dkp-"+pid+"/"
             images={}
+            image_status={}
             def record(r):
-                if r.request.resource_type=="image" and r.status==200:images[r.url]=r
+                if r.request.resource_type=="image":
+                    image_status[r.url]=r.status
+                    if r.status==200:images[r.url]=r
             page.on("response",record)
             try:
                 if not rp.can_fetch("*",src):raise PermissionError("Published product restriction")
                 response=page.goto(src,wait_until="load",timeout=30000)
-                if response and response.status in (403,429):raise PermissionError("Page access restricted")
-                if not response or response.status!=200:raise ValueError("Invalid HTTP response")
+                row["http_status"]=response.status if response else None
+                if response and response.status in (401,403,429,503):raise PermissionError(f"Source access restricted or unavailable: HTTP {response.status}")
+                if not response or response.status!=200:raise ValueError(f"Invalid HTTP response: {row['http_status']}")
                 target=urlsplit(page.url)
                 if target.hostname!="www.digikala.com" or target.query or not re.match(r"^/product/dkp-"+pid+r"(?:/|$)",target.path) or not rp.can_fetch("*",page.url):
                     raise PermissionError("Unexpected or restricted product page")
@@ -220,6 +224,7 @@ try:
                     if u.scheme=="https" and u.hostname=="dkstatics-public.digikala.com" and min(m["w"],m["h"],m["r"])>=150 and (title_key(m["alt"])==title_key(title) or title_key(m["aria"])==title_key(title)):
                         main=m;break
                 if not main:raise ValueError("Main image did not match title")
+                if image_status.get(main["src"]) in (401,403,429,503):raise PermissionError(f"Main image source unavailable: HTTP {image_status[main['src']]}")
                 asset=images.get(main["src"])
                 raw=None
                 if asset is not None:
@@ -227,8 +232,8 @@ try:
                     except Exception:pass
                 if not raw:
                     response=ctx.request.get(main["src"],timeout=12000,max_redirects=0)
-                    if response.status in (403,429):raise PermissionError("Image access restricted")
-                    if response.status!=200:raise ValueError("No matching image response")
+                    if response.status in (401,403,429,503):raise PermissionError(f"Image source restricted or unavailable: HTTP {response.status}")
+                    if response.status!=200:raise ValueError(f"No matching image response: HTTP {response.status}")
                     raw=response.body()
                 if len(raw)>25*1024*1024:raise ValueError("Image too large")
                 with Image.open(io.BytesIO(raw)) as im:
@@ -255,7 +260,7 @@ try:
                 print(pid,row["status"],row.get("specification_row_count"),row.get("error"),flush=True)
                 print(f"BATCH {batch_number} checked={len(report['rows'])}/{len(batch_ids)} successful={len(records)}",flush=True)
                 failed_streak=failed_streak+1 if row["status"]=="FAILED" else 0
-                time.sleep(2)
+                time.sleep(3)
         browser.close()
     report["successful"]=len(records)
     report["complete"]=len(report["rows"])==len(batch_ids) and all(r["status"] in TERMINAL for r in report["rows"])
@@ -296,6 +301,6 @@ state["last_batch_complete"]=report.get("complete",False)
 if not state["blocked"]:
     validate_state(state)
 write_json(out/"checkpoint.json",state)
-output_more(bool(state["pending"]) and report.get("complete",False) and not state["blocked"])
+output_more(bool(state["pending"]) and len(report["rows"])==len(batch_ids) and not report.get("stop_reason") and not state["blocked"])
 print(f"CHECKPOINT completed={len(state['done'])}/{len(ids)} remaining={len(state['pending'])} batch_successful={len(records)}",flush=True)
 
