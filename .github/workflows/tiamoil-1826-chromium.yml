@@ -38,11 +38,25 @@ jobs:
           records=[]
           def norm(s):
               return re.sub(r"\s+"," ",unicodedata.normalize("NFKC",s or "").replace("\u200c"," ").replace("ي","ی").replace("ك","ک")).strip()
+          def clean_title(s):
+              t=norm(s)
+              t=re.sub(r"^[\u200e\u200f\u202a-\u202e\u2066-\u2069]+","",t)
+              for prefix in ("خرید و قیمت ","ناموجود"):
+                  if t.startswith(prefix):t=t[len(prefix):].strip()
+              return t
           def key(s):
-              return re.sub(r"[\s\u200e\u200f\u202a-\u202e\u2066-\u2069]","",norm(s).removeprefix("خرید و قیمت ")).translate(str.maketrans("۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩","01234567890123456789")).casefold()
+              return re.sub(r"[\s\u200e\u200f\u202a-\u202e\u2066-\u2069]","",norm(s)).translate(str.maketrans("۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩","01234567890123456789")).casefold()
+          def title_key(s):
+              return key(clean_title(s))
+          regression_pairs=[["ناموجودمکمل روغن موتور لیکومولی مدل Motil ver حجم 300 میلی لیتر","خرید و قیمت مکمل روغن موتور لیکومولی مدل Motil ver حجم 300 میلی لیتر"],["ناموجودفیلتر روغن خودرو آترود کد 55 مناسب برای  پراید","خرید و قیمت فیلتر روغن خودرو آترود کد 55 مناسب برای  پراید"],["ناموجودروغن گیربکس کانادا لوبریفنت مدل 250 حجم 0.946 لیتر","خرید و قیمت روغن گیربکس کانادا لوبریفنت مدل 250 حجم 0.946 لیتر"],["ناموجودروغن موتور لوبریفنت کانادا مدل 25000 20W50 SL حجم 1 لیتر","خرید و قیمت روغن موتور لوبریفنت کانادا مدل 25000 20W50 SL حجم 1 لیتر"],["ناموجودانژکتور شوی لیکومولی مدل Injection Cleaner حجم 300 میلی لیتر","خرید و قیمت انژکتور شوی لیکومولی مدل Injection Cleaner حجم 300 میلی لیتر"],["ناموجود فیلتر روغن خودرو امان مدل AFL 01118 مناسب لیفان 520","خرید و قیمت  فیلتر روغن خودرو امان مدل AFL 01118 مناسب لیفان 520"]]
+          for original,alt in regression_pairs:
+              assert title_key(original)==title_key(alt), (original,alt)
+          assert title_key("روغن موتور حجم ۱ لیتر")!=title_key("روغن موتور حجم ۴ لیتر")
+          assert title_key("روغن موتور 10W40")!=title_key("روغن موتور 20W50")
+          print("REGRESSION: six real title mismatches and two distinct-variant tests PASS",flush=True)
           def excluded(title,rows):
               t=norm(title).translate(str.maketrans("۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩","01234567890123456789"))
-              if re.search(r"(?:^|\s)(?:مجموعه|پک|کیت|ست)(?:\s|$)",t) or re.search(r"(?:بسته|پک)\s*(?:ی|ای)?\s*[2-9][0-9]*\s*(?:عدد|تایی|تاییه|تکه)?",t):return True
+              if re.search(r"(?:^|\s)(?:مجموعه|پک|کیت|ست)(?:\s|$)",t) or any(int(n)>=2 for n in re.findall(r"(?:بسته|پک)\s*(?:ی|ای)?\s*(\d+)\s*(?:عدد|تایی|تکه)",t)):return True
               if is_multipack({"title":title,"source_page_facts_unverified":{"specs":[[r["name"],r["value"]] for r in rows]}}):return True
               for r in rows:
                   if re.search(r"تعداد\s*(?:در\s*)?(?:بسته\s*بندی|بسته|پک|قطعه|تکه)",norm(r["name"])):
@@ -74,8 +88,10 @@ jobs:
                           target=urlsplit(page.url)
                           if target.hostname!="www.digikala.com" or target.query or not re.match(r"^/product/dkp-"+pid+r"(?:/|$)",target.path) or not rp.can_fetch("*",page.url):
                               raise PermissionError("Unexpected or restricted product page")
-                          title=page.locator("h1").first.inner_text(timeout=12000).strip()
-                          row["title"]=title
+                          raw_title=page.locator("h1").first.inner_text(timeout=12000).strip()
+                          title=clean_title(raw_title)
+                          if not title:raise ValueError("Empty normalized product title")
+                          row.update(title=title,source_title=raw_title)
                           if excluded(title,[]):row["status"]="EXCLUDED_COLLECTION_OR_MULTIPACK";continue
                           info=page.evaluate("""() => {
                             const clean=s=>(s||'').trim();
@@ -103,7 +119,7 @@ jobs:
                           concise=[r for r in allrows if len(r["value"].split())<=12 and not re.search(r"سایر توضیحات|توضیحات",r["name"])]
                           intro="این کالا با عنوان «"+title+"» عرضه شده است."
                           if concise:intro+=" مشخصات اعلام‌شده شامل "+ "؛ ".join(r["name"]+": "+r["value"] for r in concise[:5])+" است."
-                          data={"rank":rank,"dkp":pid,"name_fa":title,"brand":info["brands"][0] if len(info["brands"])==1 else None,
+                          data={"rank":rank,"dkp":pid,"name_fa":title,"source_availability_status":"unavailable" if norm(raw_title).startswith("ناموجود") else "not_verified","brand":info["brands"][0] if len(info["brands"])==1 else None,
                                 "introduction":intro,"introduction_status":"summary_of_source_specifications",
                                 "specifications":specs,"specifications_status":"source_table_not_independently_verified",
                                 "specification_row_count":len(allrows),"source_name":"دیجی‌کالا",
@@ -123,17 +139,20 @@ jobs:
                               m=im.evaluate("""e=>({alt:e.alt,aria:e.parentElement?.getAttribute('aria-label')||'',w:e.naturalWidth,h:e.naturalHeight,r:e.getBoundingClientRect().width,src:e.currentSrc||e.src})""")
                               u=urlsplit(m["src"])
                               if min(m["w"],m["h"],m["r"])>=150:
-                                  row["main_candidates"].append({"alt":m["alt"],"aria":m["aria"],"width":m["w"],"height":m["h"],"display_width":m["r"],"host":u.hostname,"title_match":key(m["alt"])==key(title) or key(m["aria"])==key(title)})
-                              if u.scheme=="https" and u.hostname=="dkstatics-public.digikala.com" and min(m["w"],m["h"],m["r"])>=150 and (key(m["alt"])==key(title) or key(m["aria"])==key(title)):
+                                  row["main_candidates"].append({"alt":m["alt"],"aria":m["aria"],"width":m["w"],"height":m["h"],"display_width":m["r"],"host":u.hostname,"title_match":title_key(m["alt"])==title_key(title) or title_key(m["aria"])==title_key(title)})
+                              if u.scheme=="https" and u.hostname=="dkstatics-public.digikala.com" and min(m["w"],m["h"],m["r"])>=150 and (title_key(m["alt"])==title_key(title) or title_key(m["aria"])==title_key(title)):
                                   main=m;break
                           if not main:raise ValueError("Main image did not match title")
                           asset=images.get(main["src"])
-                          if asset is None:
+                          raw=None
+                          if asset is not None:
+                              try:raw=asset.body()
+                              except Exception:pass
+                          if not raw:
                               response=ctx.request.get(main["src"],timeout=12000,max_redirects=0)
                               if response.status in (403,429):raise PermissionError("Image access restricted")
                               if response.status!=200:raise ValueError("No matching image response")
                               raw=response.body()
-                          else:raw=asset.body()
                           if len(raw)>25*1024*1024:raise ValueError("Image too large")
                           with Image.open(io.BytesIO(raw)) as im:
                               im.load()
@@ -157,6 +176,7 @@ jobs:
                       finally:
                           page.remove_listener("response",record)
                           print(pid,row["status"],row.get("specification_row_count"),row.get("error"),flush=True)
+                          print(f"PROGRESS checked={len(report['rows'])}/{len(ids)} successful={len(records)}",flush=True)
                           failed_streak=failed_streak+1 if row["status"]=="FAILED" else 0
                           time.sleep(2)
                   browser.close()
@@ -188,3 +208,8 @@ jobs:
             individual-report.json
             individual-export/*.zip
           retention-days: 7
+
+      - name: Require complete validated product export
+        if: always()
+        run: |
+          python3 -c 'import json; from pathlib import Path; r=json.loads(Path("individual-report.json").read_text()); assert r.get("complete") and r.get("zip_file"), "Incomplete extraction; inspect uploaded report and any partial ZIP"'
