@@ -112,5 +112,55 @@ class BatchTests(unittest.TestCase):
         self.assertEqual({p.name for p in files}, {archive_name(1,2), archive_name(3,3)})
 
 
+
+    def ranked_fixture(self, i, title=None, image=True):
+        folder = self.fixture(i, title, image=image)
+        data = json.loads((folder/"product.json").read_text())
+        data.update(rank=i, introduction="Fixture introduction", introduction_status="source_summary",
+                    specifications=[{"title":"مشخصات","rows":[{"name":"حجم","value":"1 لیتر"}]}],
+                    specifications_status="source_table", specification_row_count=1,
+                    source_url="https://example.test/source", nested={"source_url":"https://example.test/item", "note":"source https://example.test/other"})
+        (folder/"product.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+        self.rows[-1].update(rank=i, title=title or f"محصول {i}")
+        self.manifest.write_text(json.dumps(self.rows, ensure_ascii=False), encoding="utf-8")
+        return folder
+
+    def test_ranked_boundaries_and_no_urls(self):
+        for i in range(51, 255):
+            self.ranked_fixture(i, "بسته 2 عددی" if i in (51, 100, 250, 252) else None,
+                                image=i not in (51, 100, 250, 252))
+        out = self.base/"out"
+        files = package(self.source,self.manifest,out,200,51,254)
+        self.assertEqual({p.name for p in files},{archive_name(51,250),archive_name(251,254)})
+        for a,b,excluded in [(51,250,{51,100,250}),(251,254,{252})]:
+            with ZipFile(out/archive_name(a,b)) as z:
+                ranks = set()
+                for n in z.namelist():
+                    if n.endswith("/product.json"):
+                        d=json.loads(z.read(n))
+                        ranks.add(d["rank"])
+                        self.assertNotIn("https://",json.dumps(d))
+                        self.assertNotIn("source_url",d)
+                        self.assertEqual(d["specification_row_count"],1)
+                self.assertEqual(ranks,set(range(a,b+1))-excluded)
+                self.assertEqual(len(z.namelist()),2*len(ranks))
+
+    def test_ranked_gap_is_rejected(self):
+        self.ranked_fixture(51)
+        self.ranked_fixture(53)
+        with self.assertRaises(ValueError):
+            package(self.source,self.manifest,self.base/"out",200,51,53)
+        self.assertFalse((self.base/"out").exists())
+
+    def test_ranked_missing_details_rejected(self):
+        folder=self.ranked_fixture(51)
+        d=json.loads((folder/"product.json").read_text())
+        del d["specifications"]
+        (folder/"product.json").write_text(json.dumps(d),encoding="utf-8")
+        with self.assertRaises(ValueError):
+            package(self.source,self.manifest,self.base/"out",200,51,51)
+        self.assertFalse((self.base/"out").exists())
+
+
 if __name__ == "__main__":
     unittest.main()

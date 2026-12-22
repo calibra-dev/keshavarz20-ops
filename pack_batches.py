@@ -49,12 +49,49 @@ def validate_jpeg(data):
         im.load()
 
 
-def package(source, manifest, destination, size=200):
+def strip_urls(value):
+    """Remove link fields and literal HTTP(S) links from delivery, not source evidence."""
+    if isinstance(value, dict):
+        return {k: strip_urls(v) for k,v in value.items()
+                if not re.search(r"(?:^|_)(?:url|urls|uri|link|links)(?:_|$)", k, re.I)}
+    if isinstance(value, list):
+        return [strip_urls(v) for v in value]
+    if isinstance(value, str):
+        return re.sub(r"https?://[^\s<>\"']+", "", value, flags=re.I)
+    return value
+
+
+def validate_details(data):
+    intro = data.get("introduction")
+    if not isinstance(intro, str) or not intro.strip() or not data.get("introduction_status"):
+        raise ValueError("Missing or unlabeled introduction")
+    sections = data.get("specifications")
+    if not isinstance(sections, list) or not sections or not data.get("specifications_status"):
+        raise ValueError("Missing source specification table")
+    count = 0
+    for section in sections:
+        if not isinstance(section, dict) or not isinstance(section.get("rows"), list) or not section["rows"]:
+            raise ValueError("Invalid specification section")
+        for row in section["rows"]:
+            if not isinstance(row, dict) or not str(row.get("name") or row.get("label") or "").strip() or not str(row.get("value") or "").strip():
+                raise ValueError("Invalid specification row")
+            count += 1
+    if data.get("specification_row_count") != count:
+        raise ValueError("Specification row count mismatch")
+
+
+def package(source, manifest, destination, size=200, start_rank=None, end_rank=None):
     source, destination = Path(source).resolve(), Path(destination).resolve()
     records = json.loads(Path(manifest).read_text(encoding="utf-8-sig"))
     if not isinstance(records, list) or not records:
         raise ValueError("A nonempty ordered manifest is required")
     plan(0, size)
+    ranked = start_rank is not None or end_rank is not None
+    if ranked:
+        if type(start_rank) is not int or type(end_rank) is not int or not 1 <= start_rank <= end_rank:
+            raise ValueError("Both original rank bounds are required")
+        if len(records) != end_rank - start_rank + 1 or any(type(r.get("rank")) is not int or r["rank"] != start_rank+i for i,r in enumerate(records)):
+            raise ValueError("Missing, duplicate or reordered source rank; no export")
     if destination.exists():
         raise FileExistsError("Output directory must not already exist")
     ids, folders, entries = set(), set(), []
@@ -65,6 +102,9 @@ def package(source, manifest, destination, size=200):
         if not isinstance(folder, str) or folder in ("", ".", "..") or "/" in folder or chr(92) in folder or folder.casefold() in folders:
             raise ValueError("Unsafe or duplicate product folder")
         ids.add(pid); folders.add(folder.casefold())
+        # A clearly labeled multi-unit record can be excluded before opening its folder.
+        if ranked and is_multipack(r):
+            continue
         p = source / folder
         if p.is_symlink() or not p.is_dir() or p.resolve().parent != source:
             raise ValueError("Invalid product directory: " + folder)
@@ -79,6 +119,10 @@ def package(source, manifest, destination, size=200):
             raise ValueError("Missing product name")
         if is_multipack(data) or is_multipack(r):
             continue
+        if ranked:
+            if data.get("rank") != r["rank"]:
+                raise ValueError("Manifest/product rank mismatch")
+            validate_details(data)
         image = p / "main.jpg"
         if image.is_symlink() or not image.is_file() or image.stat().st_size == 0:
             raise ValueError("Missing main.jpg: " + folder)
@@ -89,18 +133,24 @@ def package(source, manifest, destination, size=200):
         data["image_status"] = "main_only_by_user_request"
         if isinstance(data.get("missing_fields"), list):
             data["missing_fields"] = [x for x in data["missing_fields"] if "گالری" not in str(x) and "gallery" not in str(x).lower()]
-        entries.append((folder, json.dumps(data, ensure_ascii=False, indent=2).encode("utf-8"), raw))
+        data = strip_urls(data)
+        entries.append((r.get("rank") if ranked else len(entries)+1, folder, json.dumps(data, ensure_ascii=False, indent=2).encode("utf-8"), raw))
     if not entries:
         raise ValueError("No eligible single products")
     destination.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=destination.parent) as temp:
         stage = Path(temp) / "output"; stage.mkdir()
-        for start, end in plan(len(entries), size):
-            batch = entries[start-1:end]
+        ranges = ([(i, min(i + size - 1, end_rank)) for i in range(start_rank, end_rank+1, size)]
+                  if ranked else plan(len(entries), size))
+        for start, end in ranges:
+            batch = [entry for entry in entries if start <= entry[0] <= end]
+            if not batch:
+                print(f"No eligible products in original range {start}-{end}")
+                continue
             path = stage / archive_name(start, end)
-            expected = {f"{folder}/{filename}" for folder, _, _ in batch for filename in REQUIRED}
+            expected = {f"{folder}/{filename}" for _, folder, _, _ in batch for filename in REQUIRED}
             with ZipFile(path, "w", compression=ZIP_DEFLATED) as z:
-                for folder, product, image in batch:
+                for _, folder, product, image in batch:
                     z.writestr(folder + "/product.json", product)
                     z.writestr(folder + "/main.jpg", image)
             with ZipFile(path) as z:
@@ -114,5 +164,7 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("source"); p.add_argument("manifest"); p.add_argument("destination")
     p.add_argument("--size", type=int, default=200)
+    p.add_argument("--start-rank", type=int)
+    p.add_argument("--end-rank", type=int)
     a = p.parse_args()
-    for path in package(a.source, a.manifest, a.destination, a.size): print(path)
+    for path in package(a.source, a.manifest, a.destination, a.size, a.start_rank, a.end_rank): print(path)
