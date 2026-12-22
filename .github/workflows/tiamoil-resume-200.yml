@@ -1,0 +1,90 @@
+name: TIAMOIL verified resume batches
+on:
+  push:
+    branches: [product-count-engine-lab]
+    paths: ['.github/workflows/tiamoil-resume-200.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: tiamoil-resume
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      more: ${{ steps.seed.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: TIAMOIL-1826-Chromium-export
+          run-id: 51045440232
+          github-token: ${{ github.token }}
+          path: previous
+      - run: python3 -m pip install playwright pillow
+      - id: seed
+        run: PYTHONPATH=. python3 research-input/tiamoil_batch_resume.py prepare
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tiamoil-verified-checkpoint
+          path: prepared/checkpoint.json
+          if-no-files-found: error
+          retention-days: 7
+  batch1:
+    needs: prepare
+    if: needs.prepare.outputs.more == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: tiamoil-verified-checkpoint
+          path: previous
+      - run: |
+          python3 -m pip install playwright pillow
+          python3 -m playwright install --with-deps chromium
+      - id: extract
+        run: PYTHONPATH=. python3 research-input/tiamoil_batch_resume.py batch 1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: TIAMOIL-resume-batch-01
+          path: batch-output/
+          if-no-files-found: error
+          retention-days: 7
+  batch2:
+    needs: batch1
+    if: needs.batch1.outputs.more == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: TIAMOIL-resume-batch-01
+          path: previous
+      - run: |
+          python3 -m pip install playwright pillow
+          python3 -m playwright install --with-deps chromium
+      - id: extract
+        run: PYTHONPATH=. python3 research-input/tiamoil_batch_resume.py batch 2
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: TIAMOIL-resume-batch-02
+          path: batch-output/
+          if-no-files-found: error
+          retention-days: 7
+      - name: Require all remaining IDs resolved
+        run: python3 -c 'import json; r=json.load(open("batch-output/checkpoint.json")); assert not r["pending"] and not r["blocked"], "Unresolved IDs remain; see checkpoint"'
