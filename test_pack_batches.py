@@ -4,7 +4,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 from PIL import Image
-from pack_batches import plan, archive_name, package, REQUIRED, is_multipack
+from pack_batches import plan, archive_name, package, REQUIRED, is_multipack, image_filename
 
 
 class BatchTests(unittest.TestCase):
@@ -52,7 +52,7 @@ class BatchTests(unittest.TestCase):
         package(self.source, self.manifest, out)
         for start, end in [(1, 200), (201, 201)]:
             with ZipFile(out / archive_name(start, end)) as z:
-                expected = {f"محصول {i}/{f}" for i in range(start, end + 1) for f in REQUIRED}
+                expected = {f"محصول {i}/{f}" for i in range(start, end + 1) for f in ("product.json", f"محصول {i}.jpg")}
                 self.assertEqual(set(z.namelist()), expected)
                 self.assertEqual(len(z.namelist()), len(expected))
                 self.assertIsNone(z.testzip())
@@ -61,7 +61,8 @@ class BatchTests(unittest.TestCase):
                     self.assertEqual(d["gallery_image_count"], 0)
                     self.assertEqual(d["missing_fields"], ["مشخصات مستقل"])
                     self.assertEqual(d["brand"], "fixture")
-                    self.assertEqual(z.read(f"محصول {i}/main.jpg"), (self.source / f"محصول {i}/main.jpg").read_bytes())
+                    self.assertEqual(d["main_image_filename"], f"محصول {i}.jpg")
+                    self.assertEqual(z.read(f"محصول {i}/محصول {i}.jpg"), (self.source / f"محصول {i}/main.jpg").read_bytes())
 
     def test_multipacks_are_removed(self):
         self.fixture(1, "روغن موتور حجم 4 لیتر")
@@ -74,7 +75,10 @@ class BatchTests(unittest.TestCase):
         out = self.base / "out"
         package(self.source, self.manifest, out)
         with ZipFile(out / archive_name(1, 3)) as z:
-            self.assertEqual(set(z.namelist()), {f"محصول {i}/{f}" for i in (1, 5, 7) for f in REQUIRED})
+            expected = {"محصول 1/product.json", "محصول 1/روغن موتور حجم 4 لیتر.jpg",
+                        "محصول 5/product.json", "محصول 5/محصول بسته یک عددی.jpg",
+                        "محصول 7/product.json", "محصول 7/ضدیخ 50 به 50 حجم 1.8 لیتر.jpg"}
+            self.assertEqual(set(z.namelist()), expected)
 
     def test_duplicate_rejected(self):
         self.fixture(1)
@@ -142,8 +146,28 @@ class BatchTests(unittest.TestCase):
                         self.assertNotIn("https://",json.dumps(d))
                         self.assertNotIn("source_url",d)
                         self.assertEqual(d["specification_row_count"],1)
+                        self.assertEqual(d["main_image_filename"],f"محصول {d['rank']}.jpg")
+                        self.assertIn(n.rsplit("/",1)[0]+"/"+d["main_image_filename"],z.namelist())
                 self.assertEqual(ranks,set(range(a,b+1))-excluded)
                 self.assertEqual(len(z.namelist()),2*len(ranks))
+
+    def test_filename_exact_title_and_safe_characters(self):
+        title = "روغن موتور بهران 25W SL"
+        self.assertEqual(image_filename(title), title + ".jpg")
+        self.assertEqual(image_filename("فیلتر FW68/80"), "فیلتر FW68-80.jpg")
+        self.assertEqual(image_filename("CON"), "_CON.jpg")
+        long_name = image_filename("روغن " * 200)
+        self.assertLessEqual(len(long_name.encode("utf-8")), 255)
+        self.assertTrue(long_name.endswith(".jpg"))
+        self.fixture(1, title)
+        out = self.base / "out"
+        package(self.source,self.manifest,out)
+        with ZipFile(out / archive_name(1,1)) as z:
+            self.assertEqual(set(z.namelist()), {"محصول 1/product.json","محصول 1/"+title+".jpg"})
+            d = json.loads(z.read("محصول 1/product.json"))
+            self.assertEqual(d["main_image_filename"], title+".jpg")
+            self.assertEqual(d["name_fa"], title)
+            self.assertEqual(z.read("محصول 1/"+title+".jpg"),(self.source/"محصول 1"/"main.jpg").read_bytes())
 
     def test_ranked_gap_is_rejected(self):
         self.ranked_fixture(51)

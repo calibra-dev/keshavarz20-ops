@@ -4,13 +4,31 @@ import io
 import json
 import re
 import tempfile
+import unicodedata
 from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
 from PIL import Image
 
 DIGITS = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
 ASCII_DIGITS = str.maketrans("۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩", "01234567890123456789")
-REQUIRED = ("product.json", "main.jpg")
+REQUIRED = ("product.json", "main.jpg")  # Internal staging inputs only.
+
+
+def image_filename(title):
+    """Use the exact product title wherever filesystem rules permit."""
+    if not isinstance(title, str) or not title.strip():
+        raise ValueError("Missing product title for JPEG name")
+    title = unicodedata.normalize("NFC", title)
+    title = re.sub(r'[<>:"/\\|?*\x00-\x1f\x7f]', "-", title).strip().rstrip(". ")
+    if not title or title in (".", ".."):
+        raise ValueError("Invalid title for JPEG name")
+    if re.fullmatch(r"(?:CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])(?:\..*)?", title, re.I):
+        title = "_" + title
+    # Stay below common 255-byte filename limits, including extension.
+    title = title.encode("utf-8")[:251].decode("utf-8", errors="ignore").rstrip(". ")
+    if not title:
+        raise ValueError("Empty JPEG filename")
+    return title + ".jpg"
 
 
 def archive_name(start, end):
@@ -133,8 +151,10 @@ def package(source, manifest, destination, size=200, start_rank=None, end_rank=N
         data["image_status"] = "main_only_by_user_request"
         if isinstance(data.get("missing_fields"), list):
             data["missing_fields"] = [x for x in data["missing_fields"] if "گالری" not in str(x) and "gallery" not in str(x).lower()]
+        photo_name = image_filename(name)
         data = strip_urls(data)
-        entries.append((r.get("rank") if ranked else len(entries)+1, folder, json.dumps(data, ensure_ascii=False, indent=2).encode("utf-8"), raw))
+        data["main_image_filename"] = photo_name
+        entries.append((r.get("rank") if ranked else len(entries)+1, folder, photo_name, json.dumps(data, ensure_ascii=False, indent=2).encode("utf-8"), raw))
     if not entries:
         raise ValueError("No eligible single products")
     destination.parent.mkdir(parents=True, exist_ok=True)
@@ -148,11 +168,11 @@ def package(source, manifest, destination, size=200, start_rank=None, end_rank=N
                 print(f"No eligible products in original range {start}-{end}")
                 continue
             path = stage / archive_name(start, end)
-            expected = {f"{folder}/{filename}" for _, folder, _, _ in batch for filename in REQUIRED}
+            expected = {f"{folder}/{filename}" for _, folder, photo_name, _, _ in batch for filename in ("product.json", photo_name)}
             with ZipFile(path, "w", compression=ZIP_DEFLATED) as z:
-                for _, folder, product, image in batch:
+                for _, folder, photo_name, product, image in batch:
                     z.writestr(folder + "/product.json", product)
-                    z.writestr(folder + "/main.jpg", image)
+                    z.writestr(folder + "/" + photo_name, image)
             with ZipFile(path) as z:
                 if z.testzip() is not None or len(z.namelist()) != len(expected) or set(z.namelist()) != expected:
                     raise ValueError("ZIP contents or CRC validation failed")
