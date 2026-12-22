@@ -1,0 +1,155 @@
+name: Extract exact product gallery photos
+on:
+  push:
+    branches: [product-count-engine-lab]
+    paths: ['.github/workflows/research-gallery.yml']
+permissions:
+  contents: read
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m pip install playwright pillow
+          python3 -m playwright install --with-deps chromium
+      - name: Capture main and two distinct gallery views
+        run: |
+          python3 - <<'PY'
+          import json,re,io,hashlib,time,unicodedata,urllib.robotparser,urllib.request
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          from PIL import Image,ImageOps
+          from playwright.sync_api import sync_playwright
+          ids="302208 9975369 9717603 12539315 487232 9229300 13797773 12733815 9434869 3364307 9434348 21433690 18430242 8401168 487538 14502874 12559357 9434399".split()
+          out=Path("photos"); out.mkdir()
+          report={"purpose":"noncommercial research","products":[],"max_gallery":2}
+          def norm(s):
+              s=unicodedata.normalize("NFKC",s or "").replace("\u200c"," ").replace("ي","ی").replace("ك","ک")
+              return re.sub(r"\s+"," ",s).strip().removeprefix("خرید و قیمت ").strip()
+          def fingerprint(im):
+              im=ImageOps.grayscale(im).resize((16,16)); return list(im.getdata())
+          def same(a,b):
+              return sum(abs(x-y) for x,y in zip(a,b))/len(a)<3.0
+          rp=urllib.robotparser.RobotFileParser()
+          try:
+              with urllib.request.urlopen("https://www.digikala.com/robots.txt",timeout=15) as f: rp.parse(f.read().decode().splitlines())
+              robots_ok=True
+          except Exception as e:
+              robots_ok=False; report["robots_error"]=str(e)
+          with sync_playwright() as p:
+              browser=p.chromium.launch()
+              ctx=browser.new_context(locale="fa-IR",viewport={"width":1280,"height":900})
+              page=ctx.new_page()
+              for pid in ids:
+                  row={"dkp":pid,"images":[],"errors":[]}
+                  report["products"].append(row)
+                  src="https://www.digikala.com/product/dkp-"+pid+"/"
+                  observed={}
+                  def capture(r):
+                      if r.request.resource_type=="image" and r.status==200: observed[r.url]=r
+                  page.on("response",capture)
+                  try:
+                      if not robots_ok or not rp.can_fetch("*",src): raise ValueError("Robots permission unavailable")
+                      resp=page.goto(src,wait_until="load",timeout=30000)
+                      if not resp or resp.status!=200: raise ValueError("HTTP "+str(resp.status if resp else "none"))
+                      if not re.match(r"^/product/dkp-"+pid+r"(?:/|$)",urlsplit(page.url).path) or urlsplit(page.url).hostname!="www.digikala.com": raise ValueError("Wrong page")
+                      title=page.locator("h1").first.inner_text(timeout=10000); row["title"]=title
+                      page.wait_for_function("document.readyState === 'complete'",timeout=10000)
+                      page.wait_for_function("""() => [...document.images].some(e=>e.complete&&e.naturalWidth>=150&&e.getBoundingClientRect().width>=200)""",timeout=15000)
+                      main=None
+                      for i in range(page.locator("img").count()):
+                          im=page.locator("img").nth(i)
+                          try:
+                              d=im.evaluate("e=>({alt:e.alt,w:e.naturalWidth,r:e.getBoundingClientRect().width})")
+                              if norm(d["alt"])==norm(title) and d["w"]>=150 and d["r"]>=200: main=im; break
+                          except Exception: pass
+                      if main is None: raise ValueError("No matching main image")
+                      seen=[]
+                      def save(im,role):
+                          im.scroll_into_view_if_needed(timeout=5000)
+                          im.evaluate("""async e=>{await Promise.race([e.decode(),new Promise((_,j)=>setTimeout(()=>j(Error('decode timeout')),8000))])}""")
+                          m=im.evaluate("e=>({src:e.currentSrc,alt:e.alt,w:e.naturalWidth,h:e.naturalHeight})")
+                          u=urlsplit(m["src"])
+                          if u.scheme!="https" or u.hostname!="dkstatics-public.digikala.com" or min(m["w"],m["h"])<60: return False
+                          data=observed[m["src"]].body() if m["src"] in observed else None
+                          if not data:
+                              r=ctx.request.get(m["src"],timeout=12000,max_redirects=0)
+                              if r.status in (403,429): raise PermissionError("Image access restricted")
+                              if r.status!=200: return False
+                              data=r.body()
+                          with Image.open(io.BytesIO(data)) as inp:
+                              inp.load(); pic=inp.convert("RGB")
+                          fp=fingerprint(pic)
+                          if any(same(fp,x) for x in seen): return False
+                          seen.append(fp)
+                          path=out/(pid+"-"+role+".jpg"); pic.save(path,quality=95,subsampling=0)
+                          row["images"].append({"role":role,"file":path.name,"width":pic.width,"height":pic.height,"sha256":hashlib.sha256(path.read_bytes()).hexdigest(),"alt":m["alt"]})
+                          return True
+                      if not save(main,"main"): raise ValueError("Main image failed verification")
+                      # Use the product media section verified by the preceding diagnostic.
+                      section=main.locator("xpath=ancestor::div[contains(@class,'InfoSection__rightSection')][1]")
+                      if section.count()==0: raise ValueError("Media section not found")
+                      # Main gallery preview may include the main image itself; deduplicate.
+                      thumbs=[]
+                      for i in range(section.locator("img").count()):
+                          im=section.locator("img").nth(i)
+                          try:
+                              d=im.evaluate("e=>({src:e.currentSrc,alt:e.alt,w:e.naturalWidth,r:e.getBoundingClientRect().width,h:e.getBoundingClientRect().height})")
+                              if 35<=d["r"]<=150 and 35<=d["h"]<=150 and d["src"].startswith("https://dkstatics-public.digikala.com/"):
+                                  thumbs.append(im)
+                          except Exception: pass
+                      row["preview_count"]=len(thumbs)
+                      # Open the actual product gallery and choose unique loaded thumbnails.
+                      try:
+                          main.click(timeout=5000)
+                          dialog=page.get_by_role("dialog").first
+                          dialog.wait_for(state="visible",timeout=5000)
+                          row["dialog_open"]=True
+                          for i in range(dialog.locator("img").count()):
+                              if len(row["images"])>=3: break
+                              im=dialog.locator("img").nth(i)
+                              try:
+                                  d=im.evaluate("e=>({src:e.currentSrc,r:e.getBoundingClientRect().width,h:e.getBoundingClientRect().height})")
+                                  if not (35<=d["r"]<=150 and 35<=d["h"]<=150 and d["src"].startswith("https://dkstatics-public.digikala.com/")): continue
+                                  im.click(timeout=3000)
+                                  big=dialog.locator("img").filter(visible=True)
+                                  for k in range(big.count()):
+                                      cand=big.nth(k)
+                                      cd=cand.evaluate("e=>({r:e.getBoundingClientRect().width,h:e.getBoundingClientRect().height})")
+                                      if cd["r"]>=200 and cd["h"]>=200:
+                                          if save(cand,"gallery-%02d"%len(row["images"])): break
+                              except PermissionError: raise
+                              except Exception as e: row["errors"].append(str(e)[:120])
+                          page.keyboard.press("Escape")
+                      except PermissionError: raise
+                      except Exception as e: row["errors"].append("Dialog: "+str(e)[:150])
+                      # Fallback only to actual source thumbnails in the verified media section.
+                      for im in thumbs:
+                          if len(row["images"])>=3: break
+                          try: save(im,"gallery-%02d"%len(row["images"]))
+                          except PermissionError: raise
+                          except Exception as e: row["errors"].append(str(e)[:150])
+                  except PermissionError as e:
+                      row["errors"].append(str(e)); break
+                  except Exception as e: row["errors"].append(str(e)[:250])
+                  finally: page.remove_listener("response",capture)
+                  print(pid,"images",len(row["images"]),flush=True)
+                  time.sleep(2)
+              browser.close()
+          report["main_count"]=sum(any(i["role"]=="main" for i in r["images"]) for r in report["products"])
+          report["gallery_count"]=sum(sum(i["role"].startswith("gallery") for i in r["images"]) for r in report["products"])
+          Path("gallery-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+          print(json.dumps(report,ensure_ascii=False,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: research-gallery
+          path: |
+            photos/
+            gallery-report.json
+          retention-days: 7
