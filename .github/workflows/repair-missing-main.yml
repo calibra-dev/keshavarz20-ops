@@ -26,6 +26,7 @@ jobs:
           from playwright.sync_api import sync_playwright
           ids="302208 9975369 9229300 3364307 9434348 21433690 18430242 8401168 487538 14502874 12559357 9434399".split()
           output=Path("photos"); output.mkdir()
+          review=Path("review"); review.mkdir()
           report={"purpose":"noncommercial research","photos":[],"missing":[]}
           robots=urllib.robotparser.RobotFileParser()
           try:
@@ -38,7 +39,13 @@ jobs:
               browser=p.chromium.launch()
               context=browser.new_context(locale="fa-IR",viewport={"width":1280,"height":900})
               page=context.new_page()
+              observed={}
+              def remember(response):
+                  if response.request.resource_type=="image" and response.status==200:
+                      observed[response.url]=response
+              page.on("response",remember)
               for pid in ids:
+                  observed.clear()
                   source="https://www.digikala.com/product/dkp-"+pid+"/"
                   try:
                       if not robots_ok or not robots.can_fetch("*",source): raise ValueError("Robots permission unavailable or disallowed")
@@ -88,15 +95,52 @@ jobs:
                           return a;
                       }""")
                       report["page_readiness"][-1]["candidate_count"]=len(candidates)
+                      # Capture evidence for loaded DOM images even if alt is missing.
+                      # A candidate without product-specific association is NOT accepted.
+                      visible=page.evaluate("""() => Array.from(document.images).map((e,i)=>{
+                          const r=e.getBoundingClientRect();
+                          let ancestors=[], a=e.parentElement;
+                          for(let j=0;a&&j<5;j++,a=a.parentElement) ancestors.push({tag:a.tagName,cls:String(a.className||''),test:a.getAttribute('data-testid'),label:a.getAttribute('aria-label')});
+                          return {i,url:e.currentSrc||e.src,alt:e.alt,aria:e.getAttribute('aria-label'),width:e.naturalWidth,height:e.naturalHeight,renderWidth:r.width,renderHeight:r.height,top:r.top,complete:e.complete,ancestors};
+                      }).filter(e=>e.complete&&e.width>=150&&e.height>=150&&e.renderWidth>=100&&e.renderHeight>=100&&e.top>=0&&e.top<innerHeight)""")
+                      page.screenshot(path=str(review/(pid+"-page.png")),timeout=10000)
+                      for v in visible:
+                          u=urlsplit(v["url"])
+                          if u.scheme!="https" or u.hostname!="dkstatics-public.digikala.com": continue
+                          try:
+                              data=observed[v["url"]].body() if v["url"] in observed else page.locator("img").nth(v["i"]).screenshot(timeout=5000)
+                              with Image.open(io.BytesIO(data)) as im:
+                                  im.verify()
+                              with Image.open(io.BytesIO(data)) as im:
+                                  ext={"JPEG":"jpg","PNG":"png","WEBP":"webp","AVIF":"avif"}.get(im.format)
+                              if not ext: continue
+                              filename=pid+"-candidate-"+str(v["i"])+"."+ext
+                              (review/filename).write_bytes(data)
+                              v["file"]=filename
+                              v["sha256"]=hashlib.sha256(data).hexdigest()
+                              v["mode"]="browser response" if v["url"] in observed else "rendered element"
+                              # Only accept a product-gallery association from semantic
+                              # attributes, not arbitrary logos or any lone large image.
+                              semantic=" ".join(str(a.get(k) or "") for a in v["ancestors"] for k in ("test","label","cls"))
+                              if re.search(r"product[-_ ]?(?:image|gallery)|gallery[-_ ]?(?:main|image)|گالری تصاویر|تصویر اصلی محصول",semantic,re.I):
+                                  candidates.append({"url":v["url"],"method":"explicit product gallery ancestor"})
+                          except Exception as exc:
+                              v["error"]=str(exc)[:180]
+                      report["page_readiness"][-1]["title"]=title
+                      report["page_readiness"][-1]["visible_details"]=visible
+                      report["page_readiness"][-1]["candidate_count_after"]=len(candidates)
                       success=False
                       for candidate in candidates:
                           image_url=urljoin(page.url,candidate.get("url") or "")
                           u=urlsplit(image_url)
                           if u.scheme!="https" or u.hostname not in ("dkstatics-public.digikala.com",): continue
-                          r=context.request.get(image_url,timeout=15000,max_redirects=0)
-                          if r.status in (403,429): raise PermissionError("Image access restricted")
-                          if r.status!=200: continue
-                          data=r.body()
+                          if image_url in observed:
+                              data=observed[image_url].body()
+                          else:
+                              r=context.request.get(image_url,timeout=15000,max_redirects=0)
+                              if r.status in (403,429): raise PermissionError("Image access restricted")
+                              if r.status!=200: continue
+                              data=r.body()
                           try:
                               with Image.open(io.BytesIO(data)) as im:
                                   im.verify()
@@ -116,7 +160,17 @@ jobs:
                       report["missing"].append({"dkp":pid,"error":str(e)[:250]})
                   time.sleep(2)
               browser.close()
-          report["count"]=len(report["photos"])
+          # A shared exact image across different IDs is ambiguous: quarantine.
+          from collections import Counter
+          counts=Counter(x["sha256"] for x in report["photos"])
+          kept=[]
+          for x in report["photos"]:
+              if counts[x["sha256"]]>1:
+                  (output/x["file"]).replace(review/x["file"])
+                  report["missing"].append({"dkp":x["dkp"],"error":"Identical image across distinct IDs; needs review"})
+              else: kept.append(x)
+          report["photos"]=kept
+          report["count"]=len(kept)
           Path("photo-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
           print(json.dumps(report,ensure_ascii=False,indent=2))
           PY
@@ -126,5 +180,6 @@ jobs:
           name: missing-main-photos
           path: |
             photos/
+            review/
             photo-report.json
           retention-days: 7
