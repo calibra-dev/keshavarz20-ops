@@ -1,0 +1,75 @@
+name: Identify catalog IDs from public January 2026 dataset
+on:
+  push:
+    branches: [product-count-engine-lab]
+    paths: ['.github/workflows/research-published-id-catalog.yml']
+permissions:
+  contents: read
+jobs:
+  identify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Download publicly released research dataset once
+        run: curl --fail --location --retry 1 --max-time 120 --output public-catalog.zip https://github.com/zahraEskandari/digikala_crawler/releases/download/2026-01-20/products-2026-01-20.zip
+      - name: Identify numeric brand IDs and exact consumable category ancestry
+        run: |
+          python3 - <<'PY'
+          import csv,io,json,re,unicodedata,hashlib,collections
+          from pathlib import Path
+          from zipfile import ZipFile
+          target={4203,13669,4319,7439,2446,9543,15657,3928,5845,8840,3606,2980,2983,39128,13850,42964,51180,49902,6867,50905,3488,2717,11}
+          known=set("302208 9975369 12539315 9717603 487232 9229300 13797773 9434869 12733815 3364307 21433690 9434348 487538 8401168 18430242 14502874 12559357 9434399 659577 12987236 8162269 16905598 20955129 20441852 20693633 22537750 14881616 21317860 20981805 487503 20441849 17060756 15902932 14016485 21867596 8306227 9252270 16278828 17539469 14881651 15523937 21359166 13886446 12926288 2338710 742348 753838 13216754 13263378 148602 763326 12427224 20471586".split())
+          csv.field_size_limit(32*1024*1024)
+          def norm(s):
+              return re.sub(r"\s+"," ",unicodedata.normalize("NFKC",s or "").replace("\u200c"," ").replace("ي","ی").replace("ك","ک")).strip().casefold()
+          def num(s):
+              s=str(s or "").strip()
+              return int(s.split(".")[0]) if re.fullmatch(r"[0-9]+(?:\.0+)?",s) else None
+          out=Path("identified");out.mkdir()
+          source="https://github.com/zahraEskandari/digikala_crawler/releases/tag/2026-01-20"
+          report={"source":source,"snapshot_date":"2026-01-20","not_current_catalog":True,"requested_brand_ids":sorted(target),"rows":0,"dataset_sha256":hashlib.sha256(Path("public-catalog.zip").read_bytes()).hexdigest()}
+          matches={};brands=collections.defaultdict(collections.Counter);paths=collections.Counter();known_observed=[];unmatched_paths=collections.Counter()
+          with ZipFile("public-catalog.zip") as z:
+              members=[x for x in z.infolist() if x.filename.lower().endswith(".csv")]
+              if not members or sum(x.file_size for x in members)>2*1024**3:raise ValueError("Unexpected dataset layout")
+              for f in members:
+                  with z.open(f) as raw:
+                      first=raw.readline().decode("utf-8-sig")
+                      delim="\t" if first.count("\t")>first.count(",") else ","
+                  with z.open(f) as raw:
+                      reader=csv.DictReader(io.TextIOWrapper(raw,encoding="utf-8-sig",newline=""),delimiter=delim)
+                      fields=set(reader.fieldnames or [])
+                      report["columns"]=sorted(fields)
+                      if not {"id","brand_id","category_code"}.issubset(fields):raise ValueError("Required columns absent")
+                      cats=[k for k in ("category_code","category_title_fa","category_title_en","item_category2","item_category3","item_category4","item_category5") if k in fields]
+                      for r in reader:
+                          report["rows"]+=1
+                          bid=num(r["brand_id"]);pid=num(r["id"])
+                          if pid is None:continue
+                          path=tuple((r.get(k) or "").strip() for k in cats)
+                          if str(pid) in known:
+                              known_observed.append({"id":pid,"brand_id":bid,"brand":r.get("brand_title_fa"),"category_path":path})
+                          if bid not in target:continue
+                          brands[bid][(r.get("brand_title_fa") or r.get("brand_code") or "")]+=1
+                          paths[path]+=1
+                          if not any(norm(v) in ("لوازم مصرفی خودرو","قطعات مصرفی خودرو","consumable-parts","consumable parts") for v in path):
+                              unmatched_paths[path]+=1;continue
+                          matches[pid]={"id":pid,"brand_id":bid,"category_code":r["category_code"]}
+          report["brand_mapping"]={str(k):dict(v) for k,v in sorted(brands.items())}
+          report["known_observed"]=known_observed
+          report["matched_unique_ids"]=len(matches)
+          report["matched_per_brand"]=dict(collections.Counter(str(v["brand_id"]) for v in matches.values()))
+          report["category_paths"]=[{"path":p,"count":n} for p,n in paths.most_common()]
+          report["missing_brand_ids"]=sorted(target-set(brands))
+          (out/"DKP-IDs-2026-01-20.txt").write_text("".join(str(p)+"\n" for p in sorted(matches)),encoding="utf-8")
+          (out/"identification-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+          print(json.dumps({k:v for k,v in report.items() if k not in ("category_paths","known_observed")},ensure_ascii=False,indent=2))
+          print("Known historical paths",json.dumps(known_observed[:8],ensure_ascii=False))
+          print("Top category paths",json.dumps(report["category_paths"][:20],ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: published-catalog-ids
+          path: identified/
+          retention-days: 7
