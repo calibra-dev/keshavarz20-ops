@@ -1,0 +1,78 @@
+name: Read explicitly supplied category page in normal Chromium
+on:
+  push:
+    branches: [product-count-engine-lab]
+    paths: ['.github/workflows/read-category-visible-ids.yml']
+permissions:
+  contents: read
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m pip install playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Observe rendered product IDs in one user-directed navigation
+        run: |
+          python3 - <<'PY'
+          import json,re
+          from datetime import datetime,timezone
+          from pathlib import Path
+          from urllib.parse import urlsplit,parse_qsl,urljoin
+          from playwright.sync_api import sync_playwright
+          url=Path("category-url.txt").read_text().strip()
+          parts=urlsplit(url)
+          expected={4203,13669,4319,7439,2446,9543,15657,3928,5845,8840,3606,2980,2983,39128,13850,42964,51180,49902,6867,50905,3488,2717,11}
+          params=parse_qsl(parts.query)
+          assert parts.scheme=="https" and parts.hostname=="www.digikala.com" and parts.path.rstrip("/")=="/search/category-consumable-parts"
+          assert len(params)==23 and all(re.fullmatch(r"brands\[\d+\]",k) for k,v in params) and {int(v) for k,v in params}==expected
+          out=Path("visible-category-ids");out.mkdir()
+          report={"scope":"one explicitly supplied page; no pagination, no automated catalog crawl","observed_at":datetime.now(timezone.utc).isoformat(),"status":"UNVERIFIED","category_url":url,"records":[],"complete_catalog":False}
+          with sync_playwright() as p:
+              browser=p.chromium.launch()
+              page=browser.new_page(locale="fa-IR",viewport={"width":1440,"height":1080})
+              failed=[]
+              page.on("requestfailed",lambda req:failed.append({"host":urlsplit(req.url).hostname,"failure":req.failure}))
+              try:
+                  resp=page.goto(url,wait_until="domcontentloaded",timeout=30000)
+                  report["http_status"]=resp.status if resp else None
+                  report["final_url"]=page.url
+                  if not resp or resp.status!=200:
+                      raise ValueError("Access or HTTP failure; no retry")
+                  final=urlsplit(page.url)
+                  if final.hostname!="www.digikala.com" or final.path.rstrip("/")!=parts.path.rstrip("/") or set(parse_qsl(final.query))!=set(params):
+                      raise ValueError("Category or filter changed")
+                  loc=page.locator('a[href*="/product/dkp-"]')
+                  loc.first.wait_for(state="visible",timeout=20000)
+                  body=page.locator("body").inner_text(timeout=5000)
+                  report["count_labels"]=[s.strip()[:120] for s in body.splitlines() if re.search(r'[0-9۰-۹٠-٩][0-9۰-۹٠-٩,.،٬\s]*\s*(کالا|محصول|نتیجه)',s)][:20]
+                  cards=loc.evaluate_all("""els=>els.filter(e=>e.getClientRects().length&&e.getBoundingClientRect().width>0&&e.getBoundingClientRect().height>0).map(e=>({href:e.getAttribute('href'),label:(e.innerText||e.getAttribute('aria-label')||'').trim().slice(0,200)}))""")
+                  seen=set()
+                  for card in cards:
+                      target=urlsplit(urljoin(page.url,card["href"]))
+                      m=re.match(r"^/product/dkp-(\d+)(?:/|$)",target.path)
+                      if target.hostname!="www.digikala.com" or not m or m[1] in seen:continue
+                      seen.add(m[1])
+                      report["records"].append({"dkp":m[1],"label":card["label"]})
+                  report["status"]="VISIBLE_IDS_CAPTURED" if seen else "NO_VISIBLE_IDS"
+                  page.screenshot(path=str(out/"page.png"),timeout=10000)
+              except Exception as e:
+                  report.update(status="INCOMPLETE",error=str(e)[:400])
+              finally:
+                  report["failed_requests"]=failed[:20]
+                  browser.close()
+          report["unique_count"]=len(report["records"])
+          (out/"DKP-visible-page.txt").write_text("".join(r["dkp"]+"\n" for r in report["records"]),encoding="utf-8")
+          (out/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+          print(json.dumps(report,ensure_ascii=False,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: visible-category-ids
+          path: visible-category-ids/
+          retention-days: 7
