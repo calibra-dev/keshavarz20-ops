@@ -1,0 +1,147 @@
+name: Individual product research export - observed sample
+on:
+  push:
+    branches: [product-count-engine-lab]
+    paths: ['.github/workflows/research-observed-single-products.yml']
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python3 -m pip install playwright pillow
+          python3 -m playwright install --with-deps chromium
+      - name: Read four independently identified public product pages
+        run: |
+          python3 - <<'PY'
+          import json,re,io,hashlib,time,unicodedata,urllib.robotparser,urllib.request
+          from datetime import datetime,timezone
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          from PIL import Image
+          from playwright.sync_api import sync_playwright
+          from pack_batches import package,image_filename,is_multipack,validate_details
+          observed_ids=[(47,"763326"),(48,"148602"),(49,"12427224"),(50,"20471586")]
+          source=Path("individual-products");source.mkdir()
+          report={"scope":"four observed listing records only; not a fresh complete catalog","purpose":"noncommercial research with attribution","rows":[]}
+          records=[]
+          def norm(s):
+              return re.sub(r"\s+"," ",unicodedata.normalize("NFKC",s or "").replace("\u200c"," ").replace("ي","ی").replace("ك","ک")).strip()
+          def key(s):
+              return re.sub(r"[\s\u200e\u200f\u202a-\u202e\u2066-\u2069]","",norm(s)).translate(str.maketrans("۰۱۲۳۴۵۶۷۸۹٠١٢٣٤٥٦٧٨٩","01234567890123456789")).casefold()
+          try:
+              with urllib.request.urlopen("https://www.digikala.com/robots.txt",timeout=15) as f:
+                  text=f.read().decode()
+              rp=urllib.robotparser.RobotFileParser();rp.parse(text.splitlines())
+              with sync_playwright() as p:
+                  browser=p.chromium.launch()
+                  ctx=browser.new_context(locale="fa-IR",viewport={"width":1280,"height":900})
+                  page=ctx.new_page()
+                  for rank,pid in observed_ids:
+                      row={"rank":rank,"dkp":pid,"status":"UNVERIFIED"};report["rows"].append(row)
+                      src="https://www.digikala.com/product/dkp-"+pid+"/"
+                      images={}
+                      def record(r):
+                          if r.request.resource_type=="image" and r.status==200:images[r.url]=r
+                      page.on("response",record)
+                      try:
+                          if not rp.can_fetch("*",src):raise PermissionError("Published product restriction")
+                          response=page.goto(src,wait_until="load",timeout=30000)
+                          if response and response.status in (403,429):raise PermissionError("Page access restricted")
+                          if not response or response.status!=200:raise ValueError("Invalid HTTP response")
+                          target=urlsplit(page.url)
+                          if target.hostname!="www.digikala.com" or target.query or not re.match(r"^/product/dkp-"+pid+r"(?:/|$)",target.path) or not rp.can_fetch("*",page.url):
+                              raise PermissionError("Unexpected or restricted product page")
+                          title=page.locator("h1").first.inner_text(timeout=12000).strip()
+                          row["title"]=title
+                          if is_multipack({"title":title}):row["status"]="EXCLUDED_MULTIPACK";continue
+                          info=page.evaluate("""() => {
+                            const clean=s=>(s||'').trim();
+                            const norm=s=>clean(s).replace(/\\s+/g,' ');
+                            const sections=[];
+                            for(const box of document.querySelectorAll('[class*="SpecificationBox__main"]')){
+                              const rows=[];
+                              for(const el of box.querySelectorAll('[class*="SpecificationAttribute__valuesBox"]')){
+                                const children=[...el.children].map(c=>clean(c.innerText||c.textContent)).filter(Boolean);
+                                if(children.length>=2)rows.push({name:norm(children[0]),value:children.slice(1).join('\\n')});
+                              }
+                              if(rows.length)sections.push({title:norm(box.querySelector('[class*="SpecificationBox__title"]')?.innerText)||'مشخصات',rows});
+                            }
+                            const brands=[...new Set([...document.querySelectorAll('a[href*="/brand/"]')].map(e=>norm(e.innerText)).filter(Boolean))];
+                            return {sections,brands};
+                          }""")
+                          specs=info["sections"]
+                          allrows=[r for s in specs for r in s["rows"]]
+                          if not allrows:raise ValueError("No source specifications recovered")
+                          facts={"specs":[[r["name"],r["value"]] for r in allrows]}
+                          if is_multipack({"source_page_facts_unverified":facts}):row["status"]="EXCLUDED_MULTIPACK";continue
+                          concise=[r for r in allrows if len(r["value"].split())<=12 and not re.search(r"سایر توضیحات|توضیحات",r["name"])]
+                          intro="این کالا با عنوان «"+title+"» عرضه شده است."
+                          if concise:intro+=" مشخصات اعلام‌شده شامل "+ "؛ ".join(r["name"]+": "+r["value"] for r in concise[:5])+" است."
+                          data={"rank":rank,"dkp":pid,"name_fa":title,"brand":info["brands"][0] if len(info["brands"])==1 else None,
+                                "introduction":intro,"introduction_status":"summary_of_source_specifications",
+                                "specifications":specs,"specifications_status":"source_table_not_independently_verified",
+                                "specification_row_count":len(allrows),"source_name":"دیجی‌کالا",
+                                "source_date_utc":datetime.now(timezone.utc).isoformat(),"purpose":"تحقیق غیرتجاری",
+                                "additional_description":[r["value"] for r in allrows if "توضیحات" in r["name"]],
+                                "listing_rank_status":"partial_prior_observation_not_complete_snapshot"}
+                          validate_details(data)
+                          section=page.locator('div[class*="InfoSection__rightSection"]').first
+                          section.wait_for(state="visible",timeout=12000)
+                          section.scroll_into_view_if_needed(timeout=8000)
+                          page.wait_for_function("""() => [...document.querySelectorAll('div[class*="InfoSection__rightSection"] img')].some(e=>e.complete&&e.naturalWidth>=150&&e.getBoundingClientRect().width>=150)""",timeout=15000)
+                          main=None
+                          for i in range(section.locator("img").count()):
+                              im=section.locator("img").nth(i)
+                              m=im.evaluate("""e=>({alt:e.alt,aria:e.parentElement?.getAttribute('aria-label')||'',w:e.naturalWidth,h:e.naturalHeight,r:e.getBoundingClientRect().width,src:e.currentSrc||e.src})""")
+                              u=urlsplit(m["src"])
+                              if u.scheme=="https" and u.hostname=="dkstatics-public.digikala.com" and min(m["w"],m["h"],m["r"])>=150 and (key(m["alt"])==key(title) or key(m["aria"])==key(title)):
+                                  main=m;break
+                          if not main:raise ValueError("Main image did not match title")
+                          asset=images.get(main["src"])
+                          if asset is None:raise ValueError("No image response captured")
+                          raw=asset.body()
+                          if len(raw)>25*1024*1024:raise ValueError("Image too large")
+                          with Image.open(io.BytesIO(raw)) as im:
+                              im.load()
+                              if im.format!="JPEG":
+                                  b=io.BytesIO();im.convert("RGB").save(b,format="JPEG",quality=95,subsampling=0);raw=b.getvalue()
+                          folder=f"{rank:04d} - DKP-{pid} - "+image_filename(title)[:-4].encode("utf-8")[:180].decode("utf-8","ignore").rstrip(". ")
+                          dest=source/folder;dest.mkdir()
+                          (dest/"main.jpg").write_bytes(raw)
+                          (dest/"product.json").write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding="utf-8")
+                          records.append({"dkp":pid,"folder":folder})
+                          row.update(status="PASS",specification_row_count=len(allrows),main_sha256=hashlib.sha256(raw).hexdigest())
+                      except PermissionError as e:
+                          row.update(status="BLOCKED",error=str(e));break
+                      except Exception as e:
+                          row.update(status="FAILED",error=str(e)[:250])
+                      finally:
+                          page.remove_listener("response",record)
+                          print(pid,row["status"],row.get("specification_row_count"),row.get("error"),flush=True)
+                          time.sleep(2)
+                  browser.close()
+              if records:
+                  Path("individual-manifest.json").write_text(json.dumps(records,ensure_ascii=False),encoding="utf-8")
+                  paths=package(source,Path("individual-manifest.json"),Path("individual-export"))
+                  paths[0].rename(Path("individual-export")/"TIAMOIL-observed-products-PARTIAL.zip")
+              report["successful"]=len(records)
+          except Exception as e:
+              report["error"]=str(e)[:300]
+          finally:
+              Path("individual-report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+              print(json.dumps(report,ensure_ascii=False,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: individual-research-export
+          path: |
+            individual-report.json
+            individual-export/*.zip
+          retention-days: 7
