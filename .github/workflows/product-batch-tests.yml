@@ -13,4 +13,5 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - run: python3 -m pip install Pillow
       - run: python3 -m unittest -v test_count test_pack_batches
