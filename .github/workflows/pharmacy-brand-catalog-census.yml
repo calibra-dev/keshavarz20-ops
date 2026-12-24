@@ -1,0 +1,125 @@
+name: Pharmacy brand catalog census
+on:
+  push:
+    branches: [pharmacy-digikala-match-20261224]
+    paths: ['.github/workflows/pharmacy-brand-catalog-census.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  census:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: pharmacy-digikala-link-index
+          run-id: 51476575639
+          github-token: ${{ github.token }}
+          path: input
+      - name: Read public product brand IDs and catalog counts
+        shell: bash
+        run: |
+          mkdir -p output
+          python -u - <<'PY'
+          import json, time, collections, urllib.request, urllib.parse, urllib.error, csv, pathlib
+          from concurrent.futures import ThreadPoolExecutor
+          from threading import Lock, Event
+          root=pathlib.Path("output")
+          rows=json.loads(pathlib.Path("input/results.json").read_text())
+          products={c["id"].removeprefix("dkp-"):c["title"] for r in rows for c in r["candidates"]}
+          assert len(products)==1701, len(products)
+          endpoint="https://api.digikala.com"
+          lock=Lock()
+          stop=Event()
+          last=0.0
+          failures=[]
+          brands={}
+          observations={}
+          checked={}
+          def fetch(path,params=None):
+              global last
+              with lock:
+                  if stop.is_set(): raise RuntimeError("stopped_after_access_error")
+                  time.sleep(max(0,0.65-(time.monotonic()-last)))
+                  last=time.monotonic()
+              url=endpoint+path
+              if params: url+="?"+urllib.parse.urlencode(params)
+              try:
+                  with urllib.request.urlopen(urllib.request.Request(url,headers={"Accept":"application/json","User-Agent":"Pharmacy-Catalog-Read/1.0"}),timeout=15) as response:
+                      data=json.load(response)
+                      if not isinstance(data.get("data"),dict): raise ValueError("missing_data")
+                      return data["data"]
+              except urllib.error.HTTPError as e:
+                  if e.code in (403,429):
+                      stop.set()
+                  raise
+              except (urllib.error.URLError,TimeoutError):
+                  stop.set()
+                  raise
+          def brand_lookup(pid):
+              try:
+                  data=fetch("/product/v1/products/"+pid+"/")
+                  p=data.get("product") or {}
+                  if str(p.get("id")) != pid: raise ValueError("wrong_product_id")
+                  b=p.get("brand") or {}
+                  bid=b.get("id")
+                  if not isinstance(bid,int) or bid<=0: raise ValueError("missing_brand_id")
+                  return pid,{"id":bid,"title_fa":b.get("title_fa") or b.get("title") or "","title_en":b.get("title_en") or "","code":b.get("code") or "","url":b.get("url")},None
+              except Exception as e: return pid,None,str(e)[:200]
+          def listing_of(d):
+              if isinstance(d.get("pager"),dict): return d,d.get("products",[])
+              for w in d.get("widgets",[]):
+                  v=w.get("data") or {}
+                  if isinstance(v.get("pager"),dict) and isinstance(v.get("widgets"),list):
+                      return v,[i.get("data",{}) for i in v["widgets"] if i.get("type")=="product"]
+              raise ValueError("no_catalog_pager")
+          def count_brand(b):
+              bid=b["id"]
+              try:
+                  d=fetch("/discovery/api/v2/search",{"brands[0]":bid,"columns_per_page":2})
+                  listing,ps=listing_of(d)
+                  count=listing["pager"].get("total_items")
+                  if not isinstance(count,int) or count<0: raise ValueError("missing_total_items")
+                  pageids={p.get("brand",{}).get("id") for p in ps if isinstance(p.get("brand"),dict)}
+                  if not pageids or pageids!={bid}: raise ValueError("brand_scope_not_verified:"+str(pageids))
+                  return bid,{"total_items":count,"source":"https://www.digikala.com/search/?brands%5B0%5D="+str(bid),"scope":"catalog_search_without_stock_filter","sample_brand_ids":list(pageids)},None
+              except Exception as e:return bid,None,str(e)[:200]
+          def save():
+              report={"source_run_id":51476575639,"input_unique_products":len(products),"resolved_product_brand_ids":len(checked),"distinct_brand_ids":len(brands),"verified_brand_counts":len(observations),"subtotal_catalog_counts":sum(r["total_items"] for r in observations.values()),"access_stopped":stop.is_set(),"errors":failures,"product_brands":checked,"brands":[dict(b,source_products=sum(v==bid for v in checked.values()),catalog=observations.get(bid)) for bid,b in sorted(brands.items())]}
+              (root/"report.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))
+              with (root/"brands.tsv").open("w",encoding="utf-8-sig",newline="") as f:
+                  w=csv.writer(f,delimiter="\t");w.writerow(["brand_id","title_fa","title_en","source_products","catalog_count","source"])
+                  for b in report["brands"]:
+                      c=b.get("catalog") or {}
+                      w.writerow([b["id"],b["title_fa"],b["title_en"],b["source_products"],c.get("total_items","UNVERIFIED"),c.get("source","")])
+              print("CENSUS",json.dumps({k:v for k,v in report.items() if k not in ("errors","brands","product_brands")}),flush=True)
+          ordered=list(products)
+          try:
+              with ThreadPoolExecutor(max_workers=2) as pool:
+                  for offset in range(0,len(ordered),20):
+                      if stop.is_set(): break
+                      for pid,b,e in pool.map(brand_lookup,ordered[offset:offset+20]):
+                          if b:
+                              checked[pid]=b["id"]
+                              brands[b["id"]]=b
+                          else: failures.append({"product_id":pid,"error":e})
+                      if not stop.is_set():
+                          pending=[b for bid,b in brands.items() if bid not in observations and not any(f.get("brand_id")==bid for f in failures)]
+                          for bid,c,e in pool.map(count_brand,pending):
+                              if c:
+                                  observations[bid]=c
+                                  print("BRAND",bid,c["total_items"],flush=True)
+                              else: failures.append({"brand_id":bid,"error":e})
+                      save()
+          finally:
+              save()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pharmacy-brand-catalog-census
+          path: output/
+          if-no-files-found: warn
+          retention-days: 7
