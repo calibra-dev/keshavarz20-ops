@@ -1,0 +1,5186 @@
+[
+  {
+    "id": "0001",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "Actovit (اکتوویت)",
+    "product": "Power، بسته 30 عددی",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0002",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "Armstrong (آرمسترانگ)",
+    "product": "Creatine Monohydrate 100% Pure",
+    "photos": "1346",
+    "needs_review": false
+  },
+  {
+    "id": "0003",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "Armstrong (آرمسترانگ)",
+    "product": "Whey Protein، طعم وانیل، 12 ساشه",
+    "photos": "1346",
+    "needs_review": false
+  },
+  {
+    "id": "0004",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "Athlen Sport",
+    "product": "Massive، Carbohydrate + Protein",
+    "photos": "1349",
+    "needs_review": false
+  },
+  {
+    "id": "0005",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "Basix (بیسیکس)",
+    "product": "Pure Creatine، Creatine Monohydrate Powder",
+    "photos": "1347",
+    "needs_review": false
+  },
+  {
+    "id": "0006",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "Bio Formula USA",
+    "product": "Whey Protein Complex، Concentrate/Hydrolyzed، شکلات",
+    "photos": "1349, 1363",
+    "needs_review": false
+  },
+  {
+    "id": "0007",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "Bio Formula USA",
+    "product": "Whey Protein Complex، Concentrate/Hydrolyzed، وانیل",
+    "photos": "1349",
+    "needs_review": false
+  },
+  {
+    "id": "0008",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "Doobis (دوبیس)",
+    "product": "Amino Energy",
+    "photos": "1349",
+    "needs_review": false
+  },
+  {
+    "id": "0009",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "Doobis (دوبیس)",
+    "product": "ISO WHEY، Whey Protein Isolate",
+    "photos": "1349",
+    "needs_review": false
+  },
+  {
+    "id": "0010",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "DY Nutrition",
+    "product": "Creatine Monohydrate، 300 g، Unflavoured",
+    "photos": "1347, 1363",
+    "needs_review": false
+  },
+  {
+    "id": "0011",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "DY Nutrition",
+    "product": "HIT EAA Amino Acid Complex، کولا، 360 g",
+    "photos": "1347",
+    "needs_review": false
+  },
+  {
+    "id": "0012",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "EuRho Vital (یوروویتال)",
+    "product": "L-Arginin 1000",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0013",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "EuRho Vital (یوروویتال)",
+    "product": "L-Carnitin 1000",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0014",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "Golden Muscle (گلدن ماسل)",
+    "product": "Creatine Monohydrate، 300 g، بدون طعم",
+    "photos": "1347",
+    "needs_review": false
+  },
+  {
+    "id": "0015",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "MarathonTime (ماراتن تایم)",
+    "product": "ISO TIME، Whey Protein Isolate، Dark Chocolate، 2000 g",
+    "photos": "1363",
+    "needs_review": false
+  },
+  {
+    "id": "0016",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "Max Avenue",
+    "product": "L-Arginine 2000 mg",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0017",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "Muscle Herb (ماسل هرب)",
+    "product": "Tribulus 2000، 60 کپسول",
+    "photos": "1346",
+    "needs_review": false
+  },
+  {
+    "id": "0018",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "Nextyle (نکستایل)",
+    "product": "L-Carnitine 2000، محلول خوراکی با طعم پرتقال",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0019",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "Nutrasen (نوتراسن)",
+    "product": "Creatine Monohydrate، 300 g",
+    "photos": "1346, 1363",
+    "needs_review": false
+  },
+  {
+    "id": "0020",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "Pharmatech (فارماتک)",
+    "product": "Creatine Monohydrate",
+    "photos": "1346, 1363",
+    "needs_review": false
+  },
+  {
+    "id": "0021",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "Pharmatech (فارماتک)",
+    "product": "Whey High Quality Protein Complex، شکلات",
+    "photos": "1349, 1363",
+    "needs_review": false
+  },
+  {
+    "id": "0022",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "SNN / Super Natural Nutrition",
+    "product": "Gainer Natural Gainer، Anabolic Mass Gainer",
+    "photos": "1349",
+    "needs_review": false
+  },
+  {
+    "id": "0023",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "SNN / Super Natural Nutrition",
+    "product": "Whey Natural Whey، شکلات، 2000 g (4.4 lb)",
+    "photos": "1346, 1349",
+    "needs_review": false
+  },
+  {
+    "id": "0024",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "Wisser (ویسر)",
+    "product": "Whey Protein، 600 g",
+    "photos": "1349",
+    "needs_review": false
+  },
+  {
+    "id": "0025",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "Pharma Tech [خوانش برند روی پاکت]",
+    "product": "Carbo Complex، Performance Carbohydrates [تطبیق لازم]",
+    "photos": "1349",
+    "needs_review": true
+  },
+  {
+    "id": "0026",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "Prime Whey [نام روی بسته]",
+    "product": "Whey Protein Concentrate، 500 g (برند سازنده خوانا نیست) [تطبیق لازم]",
+    "photos": "1349",
+    "needs_review": true
+  },
+  {
+    "id": "0027",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "Vigorous [نام تجاری]",
+    "product": "مکمل Vigorous، مدل روی جعبه خوانا نیست [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0028",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "نام برند خوانا نیست",
+    "product": "Creatine 5000، قوطی مشکی و قرمز، 60 سروینگ روی بسته [تطبیق لازم]",
+    "photos": "1347",
+    "needs_review": true
+  },
+  {
+    "id": "0029",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "نام برند خوانا نیست",
+    "product": "L-Carnitine 3000، محلول خوراکی، 10 ویال [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0030",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "نام برند خوانا نیست",
+    "product": "ZMA، قوطی سفید [تطبیق لازم]",
+    "photos": "1362",
+    "needs_review": true
+  },
+  {
+    "id": "0031",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "نام برند خوانا نیست",
+    "product": "کراتین میکرونایزد، قوطی مشکی با برچسب فارسی [تطبیق لازم]",
+    "photos": "1363",
+    "needs_review": true
+  },
+  {
+    "id": "0032",
+    "category": "مکمل ورزشی و بدنسازی",
+    "brand": "نام تجاری روی بسته: DAA",
+    "product": "D-Aspartic Acid 3000 (لوگوی برند کامل خوانا نیست) [تطبیق لازم]",
+    "photos": "1349",
+    "needs_review": true
+  },
+  {
+    "id": "0033",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Actovit (اکتوویت)",
+    "product": "Collagen",
+    "photos": "1362",
+    "needs_review": false
+  },
+  {
+    "id": "0034",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Apacal (آپاکل)",
+    "product": "Apacal",
+    "photos": "1362",
+    "needs_review": false
+  },
+  {
+    "id": "0035",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Argitall (آرژیتال)",
+    "product": "شربت آرژیتال",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0036",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "ArthroBEST (آرتروبست)",
+    "product": "ArthroBEST",
+    "photos": "1362",
+    "needs_review": false
+  },
+  {
+    "id": "0037",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Asmavit (آسماویت)",
+    "product": "شربت مولتی ویتامین و مواد معدنی",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0038",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Avifer (آویفر)",
+    "product": "Multi Avifer",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0039",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Avifer (آویفر)",
+    "product": "مکمل Avifer",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0040",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Avodin (آوودین)",
+    "product": "Avodin",
+    "photos": "1362",
+    "needs_review": false
+  },
+  {
+    "id": "0041",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "AvoSoy (آووسوی)",
+    "product": "AvoSoy",
+    "photos": "1362",
+    "needs_review": false
+  },
+  {
+    "id": "0042",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "BioColl (بیوکول)",
+    "product": "BioColl، جعبه سفید/آبی",
+    "photos": "1362",
+    "needs_review": false
+  },
+  {
+    "id": "0043",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "BiotiHealth (بیوتی هلث)",
+    "product": "BiotiHealth",
+    "photos": "1362",
+    "needs_review": false
+  },
+  {
+    "id": "0044",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Calmagenic (کالمژنیک)",
+    "product": "Calmagenic",
+    "photos": "1362",
+    "needs_review": false
+  },
+  {
+    "id": "0045",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Cartigen (کارتیژن)",
+    "product": "Cartigen، جعبه با نوار آبی",
+    "photos": "1362",
+    "needs_review": false
+  },
+  {
+    "id": "0046",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Cartigen (کارتیژن)",
+    "product": "Cartigen، جعبه سفید",
+    "photos": "1362",
+    "needs_review": false
+  },
+  {
+    "id": "0047",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Collagino (کلاژینو)",
+    "product": "Beauty، بسته صورتی",
+    "photos": "1362",
+    "needs_review": false
+  },
+  {
+    "id": "0048",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Collagino (کلاژینو)",
+    "product": "Collagen Peptides، بسته آبی",
+    "photos": "1362",
+    "needs_review": false
+  },
+  {
+    "id": "0049",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "D-Vigel (دی ویژل)",
+    "product": "Vitamin D، جعبه نارنجی/سفید",
+    "photos": "1372",
+    "needs_review": false
+  },
+  {
+    "id": "0050",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "DiabeSure (دیابشور)",
+    "product": "DiabeSure",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0051",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Double Bull (دابل بول)",
+    "product": "مکمل Double Bull",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0052",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "DuraLife (دورالایف)",
+    "product": "مکمل DuraLife",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0053",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "EuRho Vital (یوروویتال)",
+    "product": "A-Z Multivitamin، Women",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0054",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "EuRho Vital (یوروویتال)",
+    "product": "ArgiPlus",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0055",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "EuRho Vital (یوروویتال)",
+    "product": "Ashwagandha 450",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0056",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "EuRho Vital (یوروویتال)",
+    "product": "ASU 300",
+    "photos": "1362",
+    "needs_review": false
+  },
+  {
+    "id": "0057",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "EuRho Vital (یوروویتال)",
+    "product": "FokusPlus Kids",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0058",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "EuRho Vital (یوروویتال)",
+    "product": "L-Glutathion Plus NAC & Vit C",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0059",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "EuRho Vital (یوروویتال)",
+    "product": "LiverVit",
+    "photos": "1358",
+    "needs_review": false
+  },
+  {
+    "id": "0060",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "EuRho Vital (یوروویتال)",
+    "product": "Macavit F، Women",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0061",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "EuRho Vital (یوروویتال)",
+    "product": "Magnesium Bisglycinat",
+    "photos": "1362",
+    "needs_review": false
+  },
+  {
+    "id": "0062",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "EuRho Vital (یوروویتال)",
+    "product": "Mental Energie",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0063",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "EuRho Vital (یوروویتال)",
+    "product": "MultiPlus Women 50+",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0064",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "EuRho Vital (یوروویتال)",
+    "product": "NeuroVial، 1000 µg (مقدار قابل خواندن روی بسته)",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0065",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "EuRho Vital (یوروویتال)",
+    "product": "Omega-3، 500 mg Omega-3",
+    "photos": "1372",
+    "needs_review": false
+  },
+  {
+    "id": "0066",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "EuRho Vital (یوروویتال)",
+    "product": "Tremoless",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0067",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "EuRho Vital (یوروویتال)",
+    "product": "Vitamin B-Complex، 60 عددی",
+    "photos": "1372",
+    "needs_review": false
+  },
+  {
+    "id": "0068",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "EuRho Vital (یوروویتال)",
+    "product": "Vitamin C، جعبه سفید با نشان پرتقال",
+    "photos": "1372",
+    "needs_review": false
+  },
+  {
+    "id": "0069",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "EuRho Vital (یوروویتال)",
+    "product": "Zink Plus Juice",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0070",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "EuRho Vital (یوروویتال)",
+    "product": "Zink Plus، جعبه سفید/آبی",
+    "photos": "1361, 1362",
+    "needs_review": false
+  },
+  {
+    "id": "0071",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Fastrun (فست ران)",
+    "product": "Fastrun",
+    "photos": "1361, 1362",
+    "needs_review": false
+  },
+  {
+    "id": "0072",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Hair-X (هیر ایکس)",
+    "product": "For Men",
+    "photos": "1362",
+    "needs_review": false
+  },
+  {
+    "id": "0073",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Hair-X (هیر ایکس)",
+    "product": "For Women",
+    "photos": "1361, 1362",
+    "needs_review": false
+  },
+  {
+    "id": "0074",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Hairvit (هیرویت)",
+    "product": "Hairvit",
+    "photos": "1362",
+    "needs_review": false
+  },
+  {
+    "id": "0075",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "HealthAid (هلث اید)",
+    "product": "Omega-3، قوطی سفید",
+    "photos": "1372",
+    "needs_review": false
+  },
+  {
+    "id": "0076",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "HealthAid (هلث اید)",
+    "product": "Vitamin B12 1000 µg",
+    "photos": "1372",
+    "needs_review": false
+  },
+  {
+    "id": "0077",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "HealthAid (هلث اید)",
+    "product": "Vitamin D3، جعبه آبی",
+    "photos": "1372",
+    "needs_review": false
+  },
+  {
+    "id": "0078",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Healthway (هلث وی)",
+    "product": "Complete Man",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0079",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Healthway (هلث وی)",
+    "product": "Complete Woman",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0080",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Immusense (ایمیوسنس)",
+    "product": "Immusense",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0081",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Liqo (لیکو)",
+    "product": "Lip",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0082",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Liqo (لیکو)",
+    "product": "Multi",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0083",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Liqo (لیکو)",
+    "product": "Royal",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0084",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "MagniChek (مگنی چک)",
+    "product": "MagniChek",
+    "photos": "1362",
+    "needs_review": false
+  },
+  {
+    "id": "0085",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Osteocare (استئوکر)",
+    "product": "Osteocare، جعبه سفید",
+    "photos": "1362",
+    "needs_review": false
+  },
+  {
+    "id": "0086",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Pedia Best (پدیابست)",
+    "product": "Appetite، جعبه با طرح ملخ",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0087",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Pedia Best (پدیابست)",
+    "product": "Sleep، جعبه قهوه ای با طرح حیوان",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0088",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Powerfit (پاورفیت)",
+    "product": "Natural Healthy Living",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0089",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Priotin (پریوتین)",
+    "product": "مکمل مو، پوست و ناخن",
+    "photos": "1362",
+    "needs_review": false
+  },
+  {
+    "id": "0090",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Sanostol (سانستول)",
+    "product": "Multi-Sanostol",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0091",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Sanostol (سانستول)",
+    "product": "شربت سانستول، بسته سبز",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0092",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "SiderAL (سیدرال)",
+    "product": "SiderAL، جعبه سفید/قرمز",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0093",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Simodiabet (سیمودیابت)",
+    "product": "Simodiabet",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0094",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "SkyMan (اسکای من)",
+    "product": "مکمل SkyMan",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0095",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "SkyWoman (اسکای وومن)",
+    "product": "مکمل SkyWoman",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0096",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Uniflex (یونی فلکس)",
+    "product": "Uniflex",
+    "photos": "1362",
+    "needs_review": false
+  },
+  {
+    "id": "0097",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "UNIZINC (یونی زینک)",
+    "product": "Unizinc+",
+    "photos": "1362",
+    "needs_review": false
+  },
+  {
+    "id": "0098",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Vitabiotics (ویتابیوتیکس)",
+    "product": "Feroglobin Liquid Iron",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0099",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Vitabiotics (ویتابیوتیکس)",
+    "product": "Immunace Original",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0100",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Vitabiotics (ویتابیوتیکس)",
+    "product": "Immune WellChild",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0101",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Vitabiotics (ویتابیوتیکس)",
+    "product": "Osteo WellChild، Calcium Magnesium",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0102",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Vitabiotics (ویتابیوتیکس)",
+    "product": "Wellman Original",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0103",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Vitabiotics (ویتابیوتیکس)",
+    "product": "Wellwoman Original",
+    "photos": "1361",
+    "needs_review": false
+  },
+  {
+    "id": "0104",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Yana Max (یانا مکس)",
+    "product": "مکمل Yana Max",
+    "photos": "1372",
+    "needs_review": false
+  },
+  {
+    "id": "0105",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Alflut / Alf le II [نام روی بسته نیازمند تطبیق]",
+    "product": "مکمل مفاصل، جعبه آبی [تطبیق لازم]",
+    "photos": "1362",
+    "needs_review": true
+  },
+  {
+    "id": "0106",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Artrolistica [خوانش نام تجاری]",
+    "product": "Artrolistica [تطبیق لازم]",
+    "photos": "1362",
+    "needs_review": true
+  },
+  {
+    "id": "0107",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "B-Complex [نام روی بسته]",
+    "product": "B-complex Dietary Supplement، جعبه بنفش [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0108",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Bear Bears [نام تجاری]",
+    "product": "Bear Bears، Kids Multivitamin [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0109",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Bear Bears [نام تجاری]",
+    "product": "Vitamin D3، قوطی با برچسب زرد (خوانش مدل نیازمند تطبیق) [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0110",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "CalciBest [خوانش نام روی جعبه]",
+    "product": "مکمل کلسیم کودک [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0111",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "CalciCare [نام تجاری]",
+    "product": "Calcium & Vitamin D3، بسته کرم (سازنده ناخوانا) [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0112",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "CalciFC [خوانش نام روی جعبه]",
+    "product": "مکمل CalciFC [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0113",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Cartigen (کارتیژن)",
+    "product": "Cartigen، مدل Plus (خوانش پسوند نیازمند تطبیق) [تطبیق لازم]",
+    "photos": "1362",
+    "needs_review": true
+  },
+  {
+    "id": "0114",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Caspian [نام تجاری روی بسته نیازمند تطبیق]",
+    "product": "مکمل بسته سبز با طرح خانواده [تطبیق لازم]",
+    "photos": "1362",
+    "needs_review": true
+  },
+  {
+    "id": "0115",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Chromium [نام تجاری روی بسته]",
+    "product": "Chromium 200 µg، بسته خاکستری [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0116",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Chromogel [خوانش نام روی جعبه]",
+    "product": "مکمل، بسته سفید/نارنجی [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0117",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Dermax [خوانش نام تجاری روی جعبه]",
+    "product": "مکمل Dermax، جعبه سرخابی [تطبیق لازم]",
+    "photos": "1362",
+    "needs_review": true
+  },
+  {
+    "id": "0118",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Dramin-F [نام تجاری]",
+    "product": "مکمل Dramin-F [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0119",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "ElfaJoint / الفا جوینت [خوانش نام تجاری]",
+    "product": "مکمل مفاصل، جعبه ارغوانی [تطبیق لازم]",
+    "photos": "1362",
+    "needs_review": true
+  },
+  {
+    "id": "0120",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "EuRho Vital (یوروویتال)",
+    "product": "Kinder Multivitamin، جعبه زرد (خوانش نام نیازمند تطبیق) [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0121",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "FOLIMAX [نام تجاری]",
+    "product": "مکمل Folimax [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0122",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "HealthAid (هلث اید)",
+    "product": "Megan / Mega Omega (خوانش نام روی جعبه سفید/کرم) [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0123",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Ketocal [خوانش نام تجاری؛ نیازمند تطبیق]",
+    "product": "مکمل Ketocal، جعبه زرد با طرح کلیه [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0124",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Liqo (لیکو)",
+    "product": "زینک، جعبه قرمز (نام مدل نیازمند تطبیق) [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0125",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Magnesium [نام روی جعبه]",
+    "product": "Magnesium 400، جعبه سفید/آبی [تطبیق لازم]",
+    "photos": "1361, 1362",
+    "needs_review": true
+  },
+  {
+    "id": "0126",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Magnesium [نام روی جعبه]",
+    "product": "Magnesium، جعبه سفید/صورتی (دوز دقیق خوانا نیست) [تطبیق لازم]",
+    "photos": "1362",
+    "needs_review": true
+  },
+  {
+    "id": "0127",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Magni 7 [خوانش نام تجاری]",
+    "product": "Magni 7، Magnesium [تطبیق لازم]",
+    "photos": "1362",
+    "needs_review": true
+  },
+  {
+    "id": "0128",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Magni One [خوانش نام تجاری]",
+    "product": "Magni One [تطبیق لازم]",
+    "photos": "1362",
+    "needs_review": true
+  },
+  {
+    "id": "0129",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Manvit [نام تجاری]",
+    "product": "مکمل آقایان Manvit [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0130",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Mester B [خوانش نام تجاری]",
+    "product": "Mester B [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0131",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "MSM [نام روی بسته]",
+    "product": "MSM 1000، بسته نارنجی (برند سازنده خوانا نیست) [تطبیق لازم]",
+    "photos": "1362",
+    "needs_review": true
+  },
+  {
+    "id": "0132",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Multi Daily [نام تجاری]",
+    "product": "Multivitamin، جعبه سفید/سبز [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0133",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Multi Daily [نام تجاری]",
+    "product": "Multivitamin، قوطی سفید [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0134",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Multi-Life [نام تجاری]",
+    "product": "Multivitamin & Minerals [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0135",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Nutrase / Nutra [خوانش برند نامطمئن]",
+    "product": "JointFlex، قوطی سفید با در آبی [تطبیق لازم]",
+    "photos": "1362",
+    "needs_review": true
+  },
+  {
+    "id": "0136",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Omega Vision [نام تجاری]",
+    "product": "Omega Vision [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0137",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "One A Day [نام تجاری روی بسته]",
+    "product": "Multivitamin One A Day [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0138",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "OptiBEST [نام تجاری]",
+    "product": "OptiBEST [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0139",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Osteo Quinone [نام تجاری]",
+    "product": "Vitamin K2 & Essential Minerals [تطبیق لازم]",
+    "photos": "1361, 1362",
+    "needs_review": true
+  },
+  {
+    "id": "0140",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Osteokid [نام تجاری]",
+    "product": "مکمل Osteokid [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0141",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Pedia Best (پدیابست)",
+    "product": "جعبه طرح حیوان نارنجی، مدل خوانا نیست [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0142",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Pedia Best (پدیابست)",
+    "product": "جعبه طرح زرافه، مدل دقیق ناخوانا [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0143",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Pedia Best (پدیابست)",
+    "product": "جعبه طرح پرنده، مدل دقیق ناخوانا [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0144",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Pedia Best (پدیابست)",
+    "product": "جعبه طرح کاکتوس، مدل خوانا نیست [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0145",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Pedia Best (پدیابست)",
+    "product": "جعبه طرح گوزن، مدل خوانا نیست [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0146",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Quali [خوانش نام تجاری ناقص]",
+    "product": "مکمل قوطی زرد/مشکی [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0147",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Sanostol (سانستول)",
+    "product": "شربت سانستول، بسته نارنجی/آبی با طرح ماهی (مدل دقیق خوانا نیست) [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0148",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Visionall / Visional [خوانش نام تجاری]",
+    "product": "مکمل Visional [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0149",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Vitavell / VitaWell [خوانش برند]",
+    "product": "Multi For Her [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0150",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Vitavell / VitaWell [خوانش برند]",
+    "product": "Multi For Him [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0151",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "VitaWell (ویتاول)",
+    "product": "Neurogen Forte / Neurogen (خوانش نام روی جعبه) [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0152",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Wellbody [نام تجاری]",
+    "product": "Immune System [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0153",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "WomanVit [نام تجاری]",
+    "product": "Women Multivitamin [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0154",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "XOBOX [خوانش نام روی بسته]",
+    "product": "مکمل مفاصل، 30 عددی [تطبیق لازم]",
+    "photos": "1362",
+    "needs_review": true
+  },
+  {
+    "id": "0155",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "Zinc Plus [نام روی جعبه]",
+    "product": "Zinc Plus، جعبه بنفش [تطبیق لازم]",
+    "photos": "1362",
+    "needs_review": true
+  },
+  {
+    "id": "0156",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام برند خوانا نیست",
+    "product": "Cal Flex، قوطی سفید [تطبیق لازم]",
+    "photos": "1362",
+    "needs_review": true
+  },
+  {
+    "id": "0157",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام برند خوانا نیست",
+    "product": "Chrom + B3، بسته سفید/خاکستری [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0158",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام برند خوانا نیست",
+    "product": "Folic Acid، جعبه صورتی [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0159",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام برند خوانا نیست",
+    "product": "Multivitamin، بسته طرح میوه با نوار سبز [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0160",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام برند خوانا نیست",
+    "product": "Omega-3، جعبه سفید/بنفش [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0161",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام برند خوانا نیست",
+    "product": "Omega-3، جعبه کرم/سفید [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0162",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام برند خوانا نیست",
+    "product": "Omega-3، قوطی شفاف با برچسب سفید/سبز [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0163",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام برند خوانا نیست",
+    "product": "Vitamin C، جعبه قرمز/نارنجی [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0164",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام برند خوانا نیست",
+    "product": "Vitamin C، جعبه نارنجی [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0165",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام برند خوانا نیست",
+    "product": "Vitamin D3، جعبه آبی با نوشته نارنجی [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0166",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام برند خوانا نیست",
+    "product": "Vitamin D3، جعبه زرد با نوار آبی [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0167",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام برند خوانا نیست",
+    "product": "Vitamin D3، جعبه سفید/نارنجی [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0168",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام برند خوانا نیست",
+    "product": "Vitamin E، جعبه سبز [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0169",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام برند خوانا نیست",
+    "product": "جعبه های شربت کودک قرمز، سبز و آبی با طرح کودک؛ نام کامل خوانا نیست [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0170",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام برند خوانا نیست",
+    "product": "شربت کودک با طرح میوه های رنگی (جعبه زرد) [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0171",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام تجاری فارسی: فرفیکس [خوانش نام نیازمند تطبیق]",
+    "product": "مکمل آهن، جعبه سفید [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0172",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام تجاری فارسی: فروفورت [خوانش نام نیازمند تطبیق]",
+    "product": "مکمل آهن، جعبه سفید با نقش گلبول قرمز [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0173",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام تجاری فارسی: فرومکس [خوانش نام نیازمند تطبیق]",
+    "product": "مکمل آهن، جعبه قرمز/سفید [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0174",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام تجاری فارسی: مگنی فورت",
+    "product": "مگنی فورت، جعبه سفید [تطبیق لازم]",
+    "photos": "1362",
+    "needs_review": true
+  },
+  {
+    "id": "0175",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام تجاری: A-Vigel",
+    "product": "A-Vigel 25000، جعبه فیروزه ای (دوز نیازمند تطبیق) [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0176",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام تجاری: E-Vigel",
+    "product": "E-Vigel، جعبه بنفش/سفید [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0177",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام تجاری: E-Vigel",
+    "product": "E-Vigel، جعبه سبز/آبی/سفید [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0178",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام تجاری: E-Vigel",
+    "product": "E-Vigel، جعبه صورتی/سفید [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0179",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام تجاری: Fefol",
+    "product": "Fefol Max 100 [خوانش نام نیازمند تطبیق] [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0180",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام تجاری: Fefol",
+    "product": "Fefol Pregnancy [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0181",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام تجاری: Felip",
+    "product": "Felip 20 [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0182",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام تجاری: Felip",
+    "product": "Felip 30 [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0183",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام تجاری: Langvital / Langevit [خوانش نام نیازمند تطبیق]",
+    "product": "Vitamin C، جعبه زرد [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0184",
+    "category": "ویتامین ها و مکمل های عمومی، پوست و مو، استخوان و مفاصل",
+    "brand": "نام تجاری: Royal Sleep",
+    "product": "Royal Sleep، بسته طرح پاندا [تطبیق لازم]",
+    "photos": "1361",
+    "needs_review": true
+  },
+  {
+    "id": "0185",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "Alithoral (آلیتورال)",
+    "product": "Alithoral 10",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0186",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "Biobion (بیوبیون)",
+    "product": "Biobion، جعبه سفید/قرمز",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0187",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "BioFem (بیوفم)",
+    "product": "BioFem، 30 عددی",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0188",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "BioFlora (بیوفلورا)",
+    "product": "BioFlora، 30 عددی",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0189",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "BioIBS (بیو آی بی اس)",
+    "product": "BioIBS، 30 عددی",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0190",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "Dino (دینو)",
+    "product": "Dino Plant / Phyto، جعبه سفید/سبز",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0191",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "EuRho Vital (یوروویتال)",
+    "product": "5-HTP، جعبه سفید/سبز",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0192",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "Ginso (جینسو)",
+    "product": "Korean Red Ginseng Extract، 1000 mg، 30 عددی",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0193",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "Lactogum (لاکتوگام)",
+    "product": "Lactogum",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0194",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "Lactol (لاکتول)",
+    "product": "Lactol، جعبه سفید/سبز با نشان بدن انسان",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0195",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "Licotage (لیکوتاژ)",
+    "product": "Beauty، جعبه خاکستری",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0196",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "Neurobeen-BSK (نوروبین بی اس کی)",
+    "product": "B-Complex with B12، بسته قرمز",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0197",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "Neurobeen-BSK (نوروبین بی اس کی)",
+    "product": "Neurobeen-BSK، بسته نارنجی",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0198",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "Nutrax (نوتراکس)",
+    "product": "Male Boost",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0199",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "Nutrax (نوتراکس)",
+    "product": "Mood Plus",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0200",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "VitaFizz (ویتافیز)",
+    "product": "قرص جوشان Vitamin B، تیوب سفید/نارنجی",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0201",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "Yomogi (یوموگی)",
+    "product": "Yomogi",
+    "photos": "1357",
+    "needs_review": false
+  },
+  {
+    "id": "0202",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "Digestive Aid [نام روی جعبه]",
+    "product": "Digestive Aid [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0203",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "Herbaviva [خوانش برند نیازمند تطبیق]",
+    "product": "EnergyFlex [خوانش نام] [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0204",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "Herbaviva [خوانش برند نیازمند تطبیق]",
+    "product": "PerforMax [خوانش نام] [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0205",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "NeuroCare (نوروکر)",
+    "product": "Brain Boost [خوانش پسوند نیازمند تطبیق] [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0206",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "Nextyle (نکستایل)",
+    "product": "قرص جوشان، تیوب بنفش/آبی (مدل خوانا نیست) [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0207",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "Nextyle (نکستایل)",
+    "product": "قرص جوشان، تیوب نارنجی/آبی (مدل خوانا نیست) [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0208",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "Prominta [نام تجاری روی جعبه]",
+    "product": "Prominta، بسته آبی [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0209",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "Prominta [نام تجاری روی جعبه]",
+    "product": "Prominta، بسته سبز [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0210",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "Rhodio Relax [نام تجاری]",
+    "product": "Rhodio Relax [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0211",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "Royal Jelly [نام محصول]",
+    "product": "Royal Jelly، قوطی سفید/مشکی (برند خوانا نیست) [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0212",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "SkyFizz [خوانش نام تجاری]",
+    "product": "قرص جوشان، جعبه سفید/آبی [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0213",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "نام برند خوانا نیست",
+    "product": "CoQ10، قوطی سفید [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0214",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "نام برند خوانا نیست",
+    "product": "Vitamin C 2000، تیوب قرمز/سفید [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0215",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "نام برند خوانا نیست",
+    "product": "قرص جوشان Vitamin C، تیوب قرمز/سفید [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0216",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "نام برند خوانا نیست",
+    "product": "قرص جوشان Vitamin C، تیوب نارنجی/سفید [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0217",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "نام تجاری روی تیوب: Zinc C",
+    "product": "قرص جوشان Zinc C [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0218",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "نام تجاری فارسی: آناهیل پلاس [خوانش نام نیازمند تطبیق]",
+    "product": "جعبه سفید/نارنجی [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0219",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "نام تجاری: Anahill 500 [خوانش نام نیازمند تطبیق]",
+    "product": "مکمل، جعبه زرد/سفید [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0220",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "نام تجاری: AntiAge",
+    "product": "AntiAge، قوطی سفید [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0221",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "نام تجاری: Brain Brite [خوانش نام روی قوطی]",
+    "product": "مکمل Brain Brite، قوطی مشکی (برند ناخوانا) [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0222",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "نام تجاری: Drink",
+    "product": "قرص جوشان، تیوب مشکی با در سبز [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0223",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "نام تجاری: Hansal [خوانش نام]",
+    "product": "قرص جوشان، تیوب زرد/نارنجی [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0224",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "نام تجاری: Hansal [خوانش نام]",
+    "product": "قرص جوشان، تیوب سفید/نارنجی [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0225",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "نام تجاری: Relaxen",
+    "product": "Relaxen، جعبه بنفش [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0226",
+    "category": "مکمل های تخصصی و جوشان",
+    "brand": "نام تجاری: Vita Fit [خوانش نام]",
+    "product": "قرص جوشان Calcium، تیوب سفید با در آبی [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0227",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "Barij (باریج اسانس)",
+    "product": "CM Barij، جعبه سفید/بنفش",
+    "photos": "1358",
+    "needs_review": false
+  },
+  {
+    "id": "0228",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "Barij (باریج اسانس)",
+    "product": "Highsense",
+    "photos": "1358",
+    "needs_review": false
+  },
+  {
+    "id": "0229",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "Dineh (دینه)",
+    "product": "Pidrolax (پیدرولاکس)",
+    "photos": "1359",
+    "needs_review": false
+  },
+  {
+    "id": "0230",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "Dineh (دینه)",
+    "product": "Plantagel (پلانتاژل)",
+    "photos": "1359",
+    "needs_review": false
+  },
+  {
+    "id": "0231",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "Dineh (دینه)",
+    "product": "Psyllium، جعبه سفید/نارنجی",
+    "photos": "1359",
+    "needs_review": false
+  },
+  {
+    "id": "0232",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "Dineh (دینه)",
+    "product": "Rulax (رولاکس)",
+    "photos": "1359",
+    "needs_review": false
+  },
+  {
+    "id": "0233",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "Gol Daru (گل دارو)",
+    "product": "Galega",
+    "photos": "1358",
+    "needs_review": false
+  },
+  {
+    "id": "0234",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "Gol Daru (گل دارو)",
+    "product": "Ginsen، کپسول",
+    "photos": "1358",
+    "needs_review": false
+  },
+  {
+    "id": "0235",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "Barij (باریج اسانس)",
+    "product": "فرآورده با تصویر تمشک، جعبه سفید/آبی (مدل خوانا نیست) [تطبیق لازم]",
+    "photos": "1359",
+    "needs_review": true
+  },
+  {
+    "id": "0236",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "Barij (باریج اسانس)",
+    "product": "فرآورده با تصویر زیره، جعبه سفید/آبی (نام کامل ناخوانا) [تطبیق لازم]",
+    "photos": "1358",
+    "needs_review": true
+  },
+  {
+    "id": "0237",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "Barij (باریج اسانس)",
+    "product": "فرآورده با تصویر لیمو، جعبه سفید/آبی (نام کامل ناخوانا) [تطبیق لازم]",
+    "photos": "1358",
+    "needs_review": true
+  },
+  {
+    "id": "0238",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "Barij (باریج اسانس)",
+    "product": "فرآورده با تصویر پیچک، جعبه سفید/آبی (مدل خوانا نیست) [تطبیق لازم]",
+    "photos": "1359",
+    "needs_review": true
+  },
+  {
+    "id": "0239",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "Barij (باریج اسانس)",
+    "product": "فرآورده با تصویر کلیه، جعبه سفید/آبی (مدل خوانا نیست) [تطبیق لازم]",
+    "photos": "1359",
+    "needs_review": true
+  },
+  {
+    "id": "0240",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "Barij (باریج اسانس)",
+    "product": "فرآورده با تصویر گل بنفش، جعبه سفید/آبی (مدل خوانا نیست) [تطبیق لازم]",
+    "photos": "1359",
+    "needs_review": true
+  },
+  {
+    "id": "0241",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "Barij (باریج اسانس)",
+    "product": "فرآورده با تصویر گیاه سبز، جعبه سفید/سبز (نام کامل ناخوانا) [تطبیق لازم]",
+    "photos": "1358",
+    "needs_review": true
+  },
+  {
+    "id": "0242",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "Barij (باریج اسانس)",
+    "product": "فرآورده روغنی، جعبه سفید/آبی با طرح قطره (مدل خوانا نیست) [تطبیق لازم]",
+    "photos": "1358",
+    "needs_review": true
+  },
+  {
+    "id": "0243",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "Dineh (دینه)",
+    "product": "فرآورده با جعبه سفید/بنفش و نشان دینه؛ نام خوانا نیست [تطبیق لازم]",
+    "photos": "1359",
+    "needs_review": true
+  },
+  {
+    "id": "0244",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "Dineh (دینه)",
+    "product": "فرآورده با جعبه سفید/فیروزه ای و نشان دینه؛ نام خوانا نیست [تطبیق لازم]",
+    "photos": "1359",
+    "needs_review": true
+  },
+  {
+    "id": "0245",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "Gol Daru (گل دارو)",
+    "product": "فرآورده با جعبه سفید و برچسب بنفش (نام دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1358",
+    "needs_review": true
+  },
+  {
+    "id": "0246",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "Gol Daru (گل دارو)",
+    "product": "فرآورده با جعبه سفید و برچسب زرد (نام دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1358",
+    "needs_review": true
+  },
+  {
+    "id": "0247",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "Gol Daru (گل دارو)",
+    "product": "فرآورده با جعبه سفید و برچسب سبز (نام دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1358",
+    "needs_review": true
+  },
+  {
+    "id": "0248",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "Gol Daru (گل دارو)",
+    "product": "فرآورده با جعبه سفید و برچسب سرمه ای (نام دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1358",
+    "needs_review": true
+  },
+  {
+    "id": "0249",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "Gol Daru (گل دارو)",
+    "product": "فرآورده با جعبه سفید و برچسب فیروزه ای (نام دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1358, 1359",
+    "needs_review": true
+  },
+  {
+    "id": "0250",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری فارسی: کلرول [خوانش نام]",
+    "product": "فرآورده، جعبه سفید/زرد با تصویر برگ [تطبیق لازم]",
+    "photos": "1358",
+    "needs_review": true
+  },
+  {
+    "id": "0251",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری فارسی: کیدترول [خوانش نام]",
+    "product": "شربت، جعبه سفید [تطبیق لازم]",
+    "photos": "1359",
+    "needs_review": true
+  },
+  {
+    "id": "0252",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Allium-S",
+    "product": "Allium-S، جعبه سفید/بنفش [تطبیق لازم]",
+    "photos": "1358",
+    "needs_review": true
+  },
+  {
+    "id": "0253",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Althadin [خوانش نام]",
+    "product": "Althadin [تطبیق لازم]",
+    "photos": "1358",
+    "needs_review": true
+  },
+  {
+    "id": "0254",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Balgham",
+    "product": "Balgham، جعبه سبز [تطبیق لازم]",
+    "photos": "1358",
+    "needs_review": true
+  },
+  {
+    "id": "0255",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Bio-Memorial G [خوانش نام]",
+    "product": "مکمل، جعبه سفید/سبز [تطبیق لازم]",
+    "photos": "1358",
+    "needs_review": true
+  },
+  {
+    "id": "0256",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Broncold",
+    "product": "Broncold Syrup [تطبیق لازم]",
+    "photos": "1359",
+    "needs_review": true
+  },
+  {
+    "id": "0257",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: C-Lax [خوانش نام روی جعبه]",
+    "product": "C-Lax، جعبه سفید/خاکستری [تطبیق لازم]",
+    "photos": "1359",
+    "needs_review": true
+  },
+  {
+    "id": "0258",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Caffee [خوانش نام]",
+    "product": "مکمل، قوطی مشکی [تطبیق لازم]",
+    "photos": "1358",
+    "needs_review": true
+  },
+  {
+    "id": "0259",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Cetaline DC [خوانش نام]",
+    "product": "Cetaline DC [تطبیق لازم]",
+    "photos": "1359",
+    "needs_review": true
+  },
+  {
+    "id": "0260",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Curcumax",
+    "product": "Curcumax، جعبه نارنجی [تطبیق لازم]",
+    "photos": "1359",
+    "needs_review": true
+  },
+  {
+    "id": "0261",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Cystone",
+    "product": "Cystone [تطبیق لازم]",
+    "photos": "1358",
+    "needs_review": true
+  },
+  {
+    "id": "0262",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Entercalf 200 [خوانش نام]",
+    "product": "فرآورده، جعبه مشکی/سبز [تطبیق لازم]",
+    "photos": "1358",
+    "needs_review": true
+  },
+  {
+    "id": "0263",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Fumodine / Fumadine [خوانش نام تجاری نیازمند تطبیق]",
+    "product": "جعبه بنفش، تصویر کودک [تطبیق لازم]",
+    "photos": "1359",
+    "needs_review": true
+  },
+  {
+    "id": "0264",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Gas Active",
+    "product": "Gas Active [تطبیق لازم]",
+    "photos": "1358",
+    "needs_review": true
+  },
+  {
+    "id": "0265",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Gelax",
+    "product": "Gelax 1000، Castor Oil [تطبیق لازم]",
+    "photos": "1359",
+    "needs_review": true
+  },
+  {
+    "id": "0266",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Livercare",
+    "product": "Livercare [تطبیق لازم]",
+    "photos": "1358",
+    "needs_review": true
+  },
+  {
+    "id": "0267",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: LiverMed",
+    "product": "LiverMed [تطبیق لازم]",
+    "photos": "1358",
+    "needs_review": true
+  },
+  {
+    "id": "0268",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: MenoSlim / MucroSlim [خوانش نام نامطمئن]",
+    "product": "مکمل، جعبه سفید/سبز با عبارت Slim [تطبیق لازم]",
+    "photos": "1358",
+    "needs_review": true
+  },
+  {
+    "id": "0269",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Menthol / منتول",
+    "product": "منتول، جعبه صورتی [تطبیق لازم]",
+    "photos": "1358",
+    "needs_review": true
+  },
+  {
+    "id": "0270",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Nurse Harvey's",
+    "product": "Nurse Harvey's، جعبه سفید با تصویر کودک [تطبیق لازم]",
+    "photos": "1359",
+    "needs_review": true
+  },
+  {
+    "id": "0271",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Pelargin",
+    "product": "Pelargin، جعبه بنفش [تطبیق لازم]",
+    "photos": "1359",
+    "needs_review": true
+  },
+  {
+    "id": "0272",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Pelargin",
+    "product": "Pelargin، جعبه سفید با گل آبی [تطبیق لازم]",
+    "photos": "1359",
+    "needs_review": true
+  },
+  {
+    "id": "0273",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Pelion",
+    "product": "Pelion Syrup [تطبیق لازم]",
+    "photos": "1359",
+    "needs_review": true
+  },
+  {
+    "id": "0274",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Prospan",
+    "product": "Prospan، شربت پیچک [تطبیق لازم]",
+    "photos": "1359",
+    "needs_review": true
+  },
+  {
+    "id": "0275",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Rectol",
+    "product": "Rectol، جعبه سبز/سفید [تطبیق لازم]",
+    "photos": "1359",
+    "needs_review": true
+  },
+  {
+    "id": "0276",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Remens",
+    "product": "رمنس، جعبه سفید (خوانش نیازمند تطبیق) [تطبیق لازم]",
+    "photos": "1359",
+    "needs_review": true
+  },
+  {
+    "id": "0277",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Renorm",
+    "product": "Renorm Vaginal Gel [تطبیق لازم]",
+    "photos": "1359",
+    "needs_review": true
+  },
+  {
+    "id": "0278",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: RipaxGut",
+    "product": "Ginger Herbal Extract [تطبیق لازم]",
+    "photos": "1358",
+    "needs_review": true
+  },
+  {
+    "id": "0279",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Spirulina",
+    "product": "Spirulina، جعبه سبز/آبی [تطبیق لازم]",
+    "photos": "1358",
+    "needs_review": true
+  },
+  {
+    "id": "0280",
+    "category": "فرآورده های گیاهی و اقلام سلامت تخصصی",
+    "brand": "نام تجاری: Thymex",
+    "product": "Thymex، شربت [تطبیق لازم]",
+    "photos": "1359",
+    "needs_review": true
+  },
+  {
+    "id": "0281",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Aqua+ (آکوا پلاس)",
+    "product": "Daily Hydrating Restoring Cream، Normal Skin",
+    "photos": "1342, 1348",
+    "needs_review": false
+  },
+  {
+    "id": "0282",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Aqua+ (آکوا پلاس)",
+    "product": "Passion Berry Extract، کاسه ای",
+    "photos": "1348",
+    "needs_review": false
+  },
+  {
+    "id": "0283",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Ardene (آردن)",
+    "product": "Expert Age Hydra-Lift",
+    "photos": "1342, 1348",
+    "needs_review": false
+  },
+  {
+    "id": "0284",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Ardene (آردن)",
+    "product": "Sebuma، شوینده/محصول پوست چرب، جعبه سفید/سبز",
+    "photos": "1354, 1356",
+    "needs_review": false
+  },
+  {
+    "id": "0285",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Ardene (آردن)",
+    "product": "کرم مرطوب کننده، کاسه ای سفید/آبی",
+    "photos": "1342, 1347",
+    "needs_review": false
+  },
+  {
+    "id": "0286",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Bitroy (بیتروی)",
+    "product": "Face Wash Gel، جعبه سفید",
+    "photos": "1356",
+    "needs_review": false
+  },
+  {
+    "id": "0287",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Cinere (سینره)",
+    "product": "Aloe Vera Gel، تیوپ سبز",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0288",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Cinere (سینره)",
+    "product": "Depilatory Cream، جعبه سفید/سبز",
+    "photos": "1342",
+    "needs_review": false
+  },
+  {
+    "id": "0289",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Cinere (سینره)",
+    "product": "ضدآفتاب SPF 30، جعبه زرد با نوار نارنجی",
+    "photos": "1356",
+    "needs_review": false
+  },
+  {
+    "id": "0290",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Cinere (سینره)",
+    "product": "ضدآفتاب SPF 60، جعبه زرد/آبی",
+    "photos": "1356",
+    "needs_review": false
+  },
+  {
+    "id": "0291",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Com (کام)",
+    "product": "100% Aloe Concentrate، Vitamin E، Hydrate",
+    "photos": "1354",
+    "needs_review": false
+  },
+  {
+    "id": "0292",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Dermalift (درمالیفت)",
+    "product": "Aqualift، جعبه سفید/بنفش",
+    "photos": "1356",
+    "needs_review": false
+  },
+  {
+    "id": "0293",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Dermalift (درمالیفت)",
+    "product": "Hydralift، جعبه آبی",
+    "photos": "1356",
+    "needs_review": false
+  },
+  {
+    "id": "0294",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Dermalift (درمالیفت)",
+    "product": "Rosalift، جعبه قرمز",
+    "photos": "1356",
+    "needs_review": false
+  },
+  {
+    "id": "0295",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Dermalift (درمالیفت)",
+    "product": "Sebolift، جعبه سفید/سبزآبی",
+    "photos": "1356",
+    "needs_review": false
+  },
+  {
+    "id": "0296",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Dilan (دیلان)",
+    "product": "Argan Oil Hydrating Cream، پمپی",
+    "photos": "1347",
+    "needs_review": false
+  },
+  {
+    "id": "0297",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Dilan (دیلان)",
+    "product": "Macadamia Oil Hand & Body Cream، پمپی",
+    "photos": "1347",
+    "needs_review": false
+  },
+  {
+    "id": "0298",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "EYESOL (آیسول)",
+    "product": "Eyelid Cleansing Wipes",
+    "photos": "1351",
+    "needs_review": false
+  },
+  {
+    "id": "0299",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "EYESOL (آیسول)",
+    "product": "Ophthalmic Cleansing Foam",
+    "photos": "1351",
+    "needs_review": false
+  },
+  {
+    "id": "0300",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "EYESOL (آیسول)",
+    "product": "Ophthalmic Cleansing Shampoo",
+    "photos": "1351",
+    "needs_review": false
+  },
+  {
+    "id": "0301",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Hydroderm (هیدرودرم)",
+    "product": "Moisturizing Cream، کاسه ای سفید/آبی",
+    "photos": "1342",
+    "needs_review": false
+  },
+  {
+    "id": "0302",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "My (مای)",
+    "product": "Nourishing Cream، Aloe Vera، Vitamin E، کاسه ای",
+    "photos": "1342, 1348",
+    "needs_review": false
+  },
+  {
+    "id": "0303",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "NeuDerm (نئودرم)",
+    "product": "کرم مرطوب کننده، کاسه ای سفید/آبی",
+    "photos": "1342",
+    "needs_review": false
+  },
+  {
+    "id": "0304",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Orifab (اوری فب)",
+    "product": "کرم موبر، جعبه صورتی",
+    "photos": "1342",
+    "needs_review": false
+  },
+  {
+    "id": "0305",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Parisan (پاریسان)",
+    "product": "کرم موبر، جعبه نارنجی/سفید",
+    "photos": "1342",
+    "needs_review": false
+  },
+  {
+    "id": "0306",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Pigmenta (پیگمنتا)",
+    "product": "Ultimate Brightening Cream Gel",
+    "photos": "1356",
+    "needs_review": false
+  },
+  {
+    "id": "0307",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Proderma (پرودرما)",
+    "product": "Sunvest، جعبه سفید/آبی/نارنجی SPF 50",
+    "photos": "1356",
+    "needs_review": false
+  },
+  {
+    "id": "0308",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Proderma (پرودرما)",
+    "product": "Sunvest، جعبه سفید/نارنجی SPF 50",
+    "photos": "1356",
+    "needs_review": false
+  },
+  {
+    "id": "0309",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Schon (شون)",
+    "product": "Body Wash، بسته قهوه ای با تصویر نارگیل",
+    "photos": "1354",
+    "needs_review": false
+  },
+  {
+    "id": "0310",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Schon (شون)",
+    "product": "Hand & Face Cream، آووکادو",
+    "photos": "1342, 1347",
+    "needs_review": false
+  },
+  {
+    "id": "0311",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Schon (شون)",
+    "product": "Hand & Face Cream، بادام (تصویر بادام روی بسته)",
+    "photos": "1342, 1347",
+    "needs_review": false
+  },
+  {
+    "id": "0312",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Seagull (سی گل)",
+    "product": "Sunscreen SPF 55، جعبه مشکی",
+    "photos": "1356",
+    "needs_review": false
+  },
+  {
+    "id": "0313",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Seagull (سی گل)",
+    "product": "Sunscreen، جعبه طلایی",
+    "photos": "1356",
+    "needs_review": false
+  },
+  {
+    "id": "0314",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Sivand (سیوند)",
+    "product": "Eucerin Cream 20%، جعبه سفید/آبی",
+    "photos": "1356",
+    "needs_review": false
+  },
+  {
+    "id": "0315",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Sivand (سیوند)",
+    "product": "Tea Tree Wash، Liquid Syndet، Face & Body",
+    "photos": "1355",
+    "needs_review": false
+  },
+  {
+    "id": "0316",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "St. Ives (سنت ایوز)",
+    "product": "Renewing Moisturizer، Collagen Elastin",
+    "photos": "1342, 1348",
+    "needs_review": false
+  },
+  {
+    "id": "0317",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Voche (وچه)",
+    "product": "Sunscreen Cream، جعبه نارنجی/سفید",
+    "photos": "1356",
+    "needs_review": false
+  },
+  {
+    "id": "0318",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Aqua+ (آکوا پلاس)",
+    "product": "کرم کاسه ای با نوار نارنجی، مدل ناخوانا [تطبیق لازم]",
+    "photos": "1342, 1348",
+    "needs_review": true
+  },
+  {
+    "id": "0319",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Bitroy (بیتروی)",
+    "product": "فرآورده پاک کننده پوست، جعبه سفید (مدل دوم ناخوانا) [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0320",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Bright Max (برایت مکس)",
+    "product": "ضدآفتاب SPF 50، جعبه سفید (مدل دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0321",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Cinere (سینره)",
+    "product": "محصول ضدآفتاب SPF 50، جعبه زرد/آبی (مدل کامل ناخوانا) [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0322",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Dermalift (درمالیفت)",
+    "product": "Aqualift، جعبه سفید/سرمه ای، مدل کامل ناخوانا [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0323",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Dermalift (درمالیفت)",
+    "product": "Niacid، جعبه سفید (مدل های دقیق از روی عکس تفکیک نمی شوند) [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0324",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Dermalift (درمالیفت)",
+    "product": "Tonalift / Tonolift [خوانش نام نیازمند تطبیق]، جعبه آبی [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0325",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Dermalift (درمالیفت)",
+    "product": "فرآورده ضدآفتاب، جعبه سفید/نارنجی (مدل خوانا نیست) [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0326",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Hydroderm (هیدرودرم)",
+    "product": "شوینده/محصول مراقبت پوست، جعبه سفید (مدل خوانا نیست) [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0327",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Hydroderm (هیدرودرم)",
+    "product": "فرآورده با طرح پا، جعبه سفید/آبی (عنوان کامل ناخوانا) [تطبیق لازم]",
+    "photos": "1342, 1356",
+    "needs_review": true
+  },
+  {
+    "id": "0328",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Hydroderm (هیدرودرم)",
+    "product": "کرم موبر، جعبه سفید/بنفش (مدل 1؛ نوشته ریز ناخوانا) [تطبیق لازم]",
+    "photos": "1342",
+    "needs_review": true
+  },
+  {
+    "id": "0329",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Hydroderm (هیدرودرم)",
+    "product": "کرم موبر، جعبه سفید/بنفش (مدل 2؛ نوشته ریز ناخوانا) [تطبیق لازم]",
+    "photos": "1342",
+    "needs_review": true
+  },
+  {
+    "id": "0330",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Lafarrerr (لافارر)",
+    "product": "فرآورده پوست، جعبه قرمز (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0331",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Lafarrerr (لافارر)",
+    "product": "فرآورده پوست، جعبه قرمز بلند (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0332",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Lemaris / Lemeria [خوانش برند نیازمند تطبیق]",
+    "product": "Tranexamic Acid، جعبه سفید [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0333",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Lemaris / Lemeria [خوانش برند نیازمند تطبیق]",
+    "product": "فرآورده ضد آفتاب SPF 55، جعبه سفید [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0334",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Liporex / Liprex [خوانش برند نیازمند تطبیق]",
+    "product": "Sunscreen SPF 50 [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0335",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "MQ (ام کیو)",
+    "product": "ضدآفتاب، جعبه سفید با نوار نارنجی (مدل های دقیق از روی عکس تفکیک نمی شوند) [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0336",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "My (مای)",
+    "product": "کرم کاسه ای با بسته سفید/سبز، مدل دیگر خوانا نیست [تطبیق لازم]",
+    "photos": "1342",
+    "needs_review": true
+  },
+  {
+    "id": "0337",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Orifab (اوری فب)",
+    "product": "Urea 10% Cream، جعبه کرم (خوانش درصد نیازمند تطبیق) [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0338",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Orifab (اوری فب)",
+    "product": "فرآورده پوست، جعبه خاکستری/بنفش (مدل خوانا نیست) [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0339",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Orifab (اوری فب)",
+    "product": "فرآورده پوست، جعبه خاکستری/سبز (مدل خوانا نیست) [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0340",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Orifab (اوری فب)",
+    "product": "فرآورده پوست، جعبه صورتی/هلویی (مدل خوانا نیست) [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0341",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Orifab (اوری فب)",
+    "product": "فرآورده پوست، جعبه کرم بلند (مدل خوانا نیست) [تطبیق لازم]",
+    "photos": "1354",
+    "needs_review": true
+  },
+  {
+    "id": "0342",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Orifab (اوری فب)",
+    "product": "فرآورده پوست، جعبه کرم رنگ (مدل خوانا نیست) [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0343",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Proderma (پرودرما)",
+    "product": "فرآورده مراقبت پوست، جعبه سفید/بنفش (مدل نیازمند تطبیق) [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0344",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Saj (ساج)",
+    "product": "فرآورده مراقبت پوست، جعبه سفید/سبز (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1354",
+    "needs_review": true
+  },
+  {
+    "id": "0345",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Schon (شون)",
+    "product": "Body Wash، بسته سفید، رایحه ناخوانا [تطبیق لازم]",
+    "photos": "1354",
+    "needs_review": true
+  },
+  {
+    "id": "0346",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Schon (شون)",
+    "product": "Body Wash، بسته صورتی، رایحه ناخوانا [تطبیق لازم]",
+    "photos": "1354",
+    "needs_review": true
+  },
+  {
+    "id": "0347",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Schon (شون)",
+    "product": "Hand & Face Cream، بسته زرد با تصویر گل؛ مدل دقیق ناخوانا [تطبیق لازم]",
+    "photos": "1342, 1347",
+    "needs_review": true
+  },
+  {
+    "id": "0348",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Schon (شون)",
+    "product": "ضد آفتاب SPF 50، جعبه سفید/سبز (مدل دقیق خوانا نیست) [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0349",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "St. Ives (سنت ایوز)",
+    "product": "کرم کاسه ای با طرح زردآلو، مدل دقیق ناخوانا [تطبیق لازم]",
+    "photos": "1342",
+    "needs_review": true
+  },
+  {
+    "id": "0350",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "St. Ives (سنت ایوز)",
+    "product": "کرم کاسه ای با طرح پرتقال/میوه، مدل دقیق ناخوانا [تطبیق لازم]",
+    "photos": "1353",
+    "needs_review": true
+  },
+  {
+    "id": "0351",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "Veet (ویت)",
+    "product": "Easy-Gel Wax Strips، بسته سفید/صورتی (مدل کامل نیازمند تطبیق) [تطبیق لازم]",
+    "photos": "1346",
+    "needs_review": true
+  },
+  {
+    "id": "0352",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "نام برند خوانا نیست",
+    "product": "Body Depilatory Cream، جعبه سفید [تطبیق لازم]",
+    "photos": "1342",
+    "needs_review": true
+  },
+  {
+    "id": "0353",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "نام برند خوانا نیست",
+    "product": "Clean Nation Body Wash، بطری پمپی سبز روشن (خوانش نام) [تطبیق لازم]",
+    "photos": "1354",
+    "needs_review": true
+  },
+  {
+    "id": "0354",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "نام برند خوانا نیست",
+    "product": "Eucerin، جعبه سفید/آبی (مدل کامل ناخوانا) [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0355",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "نام برند خوانا نیست",
+    "product": "Face Depilatory Cream، جعبه سفید [تطبیق لازم]",
+    "photos": "1342",
+    "needs_review": true
+  },
+  {
+    "id": "0356",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "نام برند خوانا نیست",
+    "product": "Lavender، کرم کاسه ای سفید با برچسب بنفش/سبز [تطبیق لازم]",
+    "photos": "1342, 1348",
+    "needs_review": true
+  },
+  {
+    "id": "0357",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "نام برند خوانا نیست",
+    "product": "Mixed Berry Hand & Body Cream، پمپی بنفش/آبی [تطبیق لازم]",
+    "photos": "1347, 1363",
+    "needs_review": true
+  },
+  {
+    "id": "0358",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "نام برند خوانا نیست",
+    "product": "Shea Butter Lip Care، بسته نارنجی [تطبیق لازم]",
+    "photos": "1346",
+    "needs_review": true
+  },
+  {
+    "id": "0359",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "نام برند خوانا نیست",
+    "product": "Shea Butter، کرم کاسه ای سفید با برچسب زرد [تطبیق لازم]",
+    "photos": "1342, 1348",
+    "needs_review": true
+  },
+  {
+    "id": "0360",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "نام برند خوانا نیست",
+    "product": "Urea Cream، جعبه سفید با برچسب سبز تیره (درصد دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0361",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "نام برند خوانا نیست",
+    "product": "Urea Cream، جعبه سفید با برچسب سبز روشن (درصد دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0362",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "نام برند خوانا نیست",
+    "product": "ضد آفتاب، جعبه سفید/نارنجی، طرح مادر و کودک (مدل کامل ناخوانا) [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0363",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "نام برند خوانا نیست",
+    "product": "ضدآفتاب SPF 50، جعبه سفید/آبی با تصویر صورت [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0364",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "نام برند خوانا نیست",
+    "product": "ضدآفتاب SPF 50، جعبه سفید/نارنجی با تصویر صورت [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0365",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "نام برند خوانا نیست",
+    "product": "محصول با نام Vitamin C، جعبه طلایی با حرف C [تطبیق لازم]",
+    "photos": "1356",
+    "needs_review": true
+  },
+  {
+    "id": "0366",
+    "category": "مراقبت پوست، صورت، دست و بدن",
+    "brand": "نام برند خوانا نیست",
+    "product": "ژل Aloe Vera، بطری سبز [تطبیق لازم]",
+    "photos": "1354",
+    "needs_review": true
+  },
+  {
+    "id": "0367",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Bath (بس)",
+    "product": "شامپو حاوی پروتئین و ویتامین، بطری کهربایی",
+    "photos": "1354",
+    "needs_review": false
+  },
+  {
+    "id": "0368",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Bath (بس)",
+    "product": "شامپو هلو، Peach، موهای معمولی",
+    "photos": "1354",
+    "needs_review": false
+  },
+  {
+    "id": "0369",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Cerita (سریتا)",
+    "product": "Alopecia Areata، جعبه سفید/خاکستری",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0370",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Cerita (سریتا)",
+    "product": "Anti-Chute، جعبه سفید",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0371",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Cerita (سریتا)",
+    "product": "Anti-Dandruff، جعبه سفید",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0372",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Cerita (سریتا)",
+    "product": "Anti-Fungal، جعبه سفید",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0373",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Cerita (سریتا)",
+    "product": "Anti-Hair Loss، جعبه سفید",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0374",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Cerita (سریتا)",
+    "product": "Eyebrow Serum، جعبه سفید/خاکستری",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0375",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Cerita (سریتا)",
+    "product": "Lotion، جعبه مشکی",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0376",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Cerita (سریتا)",
+    "product": "Nourishing، جعبه سفید",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0377",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Cinere (سینره)",
+    "product": "شامپو، بطری سفید با طرح برگ سبز",
+    "photos": "1354",
+    "needs_review": false
+  },
+  {
+    "id": "0378",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Cinere (سینره)",
+    "product": "شامپو، بطری سفید با نوار بنفش",
+    "photos": "1354",
+    "needs_review": false
+  },
+  {
+    "id": "0379",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Cinere (سینره)",
+    "product": "شامپو، بطری کرم/طلایی با طرح جوانه گندم",
+    "photos": "1354",
+    "needs_review": false
+  },
+  {
+    "id": "0380",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Clear (کلیر)",
+    "product": "Women Ice Cool Menthol، 400 ml",
+    "photos": "1355",
+    "needs_review": false
+  },
+  {
+    "id": "0381",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Clear (کلیر)",
+    "product": "شامپو مردانه، بطری سرمه ای با برچسب آبی",
+    "photos": "1354",
+    "needs_review": false
+  },
+  {
+    "id": "0382",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Clear (کلیر)",
+    "product": "شامپو مردانه، بطری سرمه ای با برچسب سبز",
+    "photos": "1354",
+    "needs_review": false
+  },
+  {
+    "id": "0383",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Clear (کلیر)",
+    "product": "شامپو مردانه، بطری سرمه ای با تصویر قهوه ای/نارنجی",
+    "photos": "1354",
+    "needs_review": false
+  },
+  {
+    "id": "0384",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Cyspersa (سیسپرسا)",
+    "product": "B6 [عبارت روی جعبه]، فرآورده مو",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0385",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Dermalift (درمالیفت)",
+    "product": "Vitaker، شامپو ضد شوره، جعبه سفید/آبی",
+    "photos": "1352",
+    "needs_review": false
+  },
+  {
+    "id": "0386",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Ellaro (الارو)",
+    "product": "Super Balance Shampoo، بطری سفید/سبز",
+    "photos": "1354",
+    "needs_review": false
+  },
+  {
+    "id": "0387",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Eviderm (اویدرم)",
+    "product": "Evicolor، جعبه قرمز",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0388",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Eviderm (اویدرم)",
+    "product": "شامپو/محصول مراقبت مو، مدل Palminex",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0389",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Fulica (فولیکا)",
+    "product": "Keratin E، بطری مشکی",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0390",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Fulica (فولیکا)",
+    "product": "Kids، شامپو/شوینده کودک، بطری آبی",
+    "photos": "1352",
+    "needs_review": false
+  },
+  {
+    "id": "0391",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Fulica (فولیکا)",
+    "product": "Men، شامپو/شوینده، بطری مشکی",
+    "photos": "1352",
+    "needs_review": false
+  },
+  {
+    "id": "0392",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Fulica (فولیکا)",
+    "product": "Silver، بطری سرمه ای",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0393",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Fulica (فولیکا)",
+    "product": "شامپو، جعبه سفید با نوار آبی",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0394",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Fulica (فولیکا)",
+    "product": "شامپو، جعبه سفید با نوار سبز",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0395",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Fulica (فولیکا)",
+    "product": "شامپو، جعبه سفید با نوار سرمه ای",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0396",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Fulica (فولیکا)",
+    "product": "شامپو، جعبه سفید با نوار نارنجی",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0397",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Hydroderm (هیدرودرم)",
+    "product": "شامپو، بطری سفید با طرح گیاهی",
+    "photos": "1354",
+    "needs_review": false
+  },
+  {
+    "id": "0398",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Irox (ایروکس)",
+    "product": "شامپو، جعبه سفید با نوار زرد",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0399",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Irox (ایروکس)",
+    "product": "شامپو، جعبه سفید با نوار سبز",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0400",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Irox (ایروکس)",
+    "product": "شامپو، جعبه سفید با نوار سرمه ای",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0401",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Irox (ایروکس)",
+    "product": "شامپو، جعبه سفید با نوار فیروزه ای",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0402",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Irox (ایروکس)",
+    "product": "شامپو، جعبه سفید با نوار قهوه ای",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0403",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Irox (ایروکس)",
+    "product": "شامپو، جعبه سفید با نوار کرم",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0404",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Prime (پرایم)",
+    "product": "LS Choked Lice، Anti-Lice & Nit Topical Serum",
+    "photos": "1355",
+    "needs_review": false
+  },
+  {
+    "id": "0405",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Stem Cell (استم سل)",
+    "product": "Hair Mask، قوطی خاکستری/صورتی",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0406",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Stem Cell (استم سل)",
+    "product": "محصول مراقبت مو، جعبه مشکی",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0407",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Sunsilk (سان سیلک)",
+    "product": "شامپو، بطری صورتی",
+    "photos": "1354",
+    "needs_review": false
+  },
+  {
+    "id": "0408",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Sunsilk (سان سیلک)",
+    "product": "شامپو، بطری قرمز",
+    "photos": "1354",
+    "needs_review": false
+  },
+  {
+    "id": "0409",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Versoz (ورسوژ)",
+    "product": "فرآورده مو، جعبه سفید/آبی",
+    "photos": "1353",
+    "needs_review": false
+  },
+  {
+    "id": "0410",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Cinere (سینره)",
+    "product": "شامپو، بطری مشکی (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1354",
+    "needs_review": true
+  },
+  {
+    "id": "0411",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Dermalift (درمالیفت)",
+    "product": "Vitaker، شامپو ضد ریزش، جعبه سفید/سبز (مدل کامل ناخوانا) [تطبیق لازم]",
+    "photos": "1352",
+    "needs_review": true
+  },
+  {
+    "id": "0412",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Dove (داو)",
+    "product": "شامپو، بطری سفید با نقش آبی (مدل دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1354",
+    "needs_review": true
+  },
+  {
+    "id": "0413",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Dove (داو)",
+    "product": "شامپو، بطری سفید با نقش سبز (مدل دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1354",
+    "needs_review": true
+  },
+  {
+    "id": "0414",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Ellaro (الارو)",
+    "product": "شامپو، بطری بنفش (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1354",
+    "needs_review": true
+  },
+  {
+    "id": "0415",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Ellaro (الارو)",
+    "product": "شامپو، بطری سفید با برچسب صورتی (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1354",
+    "needs_review": true
+  },
+  {
+    "id": "0416",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Eviderm (اویدرم)",
+    "product": "فرآورده مو، جعبه سبز با نوار فیروزه ای (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1353",
+    "needs_review": true
+  },
+  {
+    "id": "0417",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Eviderm (اویدرم)",
+    "product": "فرآورده مو، جعبه سبز با نوار نارنجی (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1353",
+    "needs_review": true
+  },
+  {
+    "id": "0418",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Eviderm (اویدرم)",
+    "product": "فرآورده مو، جعبه سرمه ای با نوار سبز (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1353",
+    "needs_review": true
+  },
+  {
+    "id": "0419",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Eviderm (اویدرم)",
+    "product": "فرآورده مو، جعبه سرمه ای با نوار نارنجی (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1353",
+    "needs_review": true
+  },
+  {
+    "id": "0420",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Eviderm (اویدرم)",
+    "product": "فرآورده مو، جعبه سفید با نوار آبی (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1353",
+    "needs_review": true
+  },
+  {
+    "id": "0421",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Eviderm (اویدرم)",
+    "product": "فرآورده مو، جعبه سفید با نوار سبز (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1353",
+    "needs_review": true
+  },
+  {
+    "id": "0422",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Eviderm (اویدرم)",
+    "product": "فرآورده مو، جعبه سفید با نوار صورتی (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1353",
+    "needs_review": true
+  },
+  {
+    "id": "0423",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Fulica (فولیکا)",
+    "product": "Sulfate [عبارت قابل خواندن؛ مدل کامل نامشخص]، جعبه سفید [تطبیق لازم]",
+    "photos": "1353",
+    "needs_review": true
+  },
+  {
+    "id": "0424",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Parmoon (پرمون)",
+    "product": "شامپو/محصول مو، جعبه زرد (مدل دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1352",
+    "needs_review": true
+  },
+  {
+    "id": "0425",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Parmoon (پرمون)",
+    "product": "شامپو/محصول مو، جعبه سبز (مدل دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1352",
+    "needs_review": true
+  },
+  {
+    "id": "0426",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Parmoon (پرمون)",
+    "product": "شامپو/محصول مو، جعبه صورتی (مدل دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1352",
+    "needs_review": true
+  },
+  {
+    "id": "0427",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Prime (پرایم)",
+    "product": "A+، محصول مراقبت مو، جعبه سفید (نام کامل ناخوانا) [تطبیق لازم]",
+    "photos": "1352",
+    "needs_review": true
+  },
+  {
+    "id": "0428",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Prime (پرایم)",
+    "product": "K+، محصول مراقبت مو، جعبه سفید (نام کامل ناخوانا) [تطبیق لازم]",
+    "photos": "1352",
+    "needs_review": true
+  },
+  {
+    "id": "0429",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Prime (پرایم)",
+    "product": "U+، محصول مراقبت مو، جعبه سفید (نام کامل ناخوانا) [تطبیق لازم]",
+    "photos": "1352",
+    "needs_review": true
+  },
+  {
+    "id": "0430",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Saj (ساج)",
+    "product": "محصول مراقبت مو، بسته سفید/سبز (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1354",
+    "needs_review": true
+  },
+  {
+    "id": "0431",
+    "category": "مراقبت مو و شامپو",
+    "brand": "Scalpia (اسکالپیا)",
+    "product": "Sebocalm [خوانش مدل نیازمند تطبیق]، جعبه سفید/آبی [تطبیق لازم]",
+    "photos": "1352",
+    "needs_review": true
+  },
+  {
+    "id": "0432",
+    "category": "مراقبت مو و شامپو",
+    "brand": "نام برند خوانا نیست",
+    "product": "Anti-Hair Loss Tonic، جعبه قرمز [تطبیق لازم]",
+    "photos": "1352",
+    "needs_review": true
+  },
+  {
+    "id": "0433",
+    "category": "مراقبت مو و شامپو",
+    "brand": "نام برند خوانا نیست",
+    "product": "Nourishes Anti-Frizz، ماسک مو، قوطی بنفش [تطبیق لازم]",
+    "photos": "1353",
+    "needs_review": true
+  },
+  {
+    "id": "0434",
+    "category": "مراقبت مو و شامپو",
+    "brand": "نام برند خوانا نیست",
+    "product": "Repairs Anti-Frizz، ماسک مو، قوطی بنفش [تطبیق لازم]",
+    "photos": "1353",
+    "needs_review": true
+  },
+  {
+    "id": "0435",
+    "category": "مراقبت مو و شامپو",
+    "brand": "نام برند خوانا نیست",
+    "product": "Revitalizes Anti-Frizz، ماسک مو، قوطی بنفش [تطبیق لازم]",
+    "photos": "1353",
+    "needs_review": true
+  },
+  {
+    "id": "0436",
+    "category": "مراقبت مو و شامپو",
+    "brand": "نام برند خوانا نیست",
+    "product": "شامپو/شوینده کودک پمپی با طرح شخصیت کارتونی، بنفش [تطبیق لازم]",
+    "photos": "1354",
+    "needs_review": true
+  },
+  {
+    "id": "0437",
+    "category": "مراقبت مو و شامپو",
+    "brand": "نام برند خوانا نیست",
+    "product": "شامپو/شوینده کودک پمپی با طرح شخصیت کارتونی، زرد [تطبیق لازم]",
+    "photos": "1354",
+    "needs_review": true
+  },
+  {
+    "id": "0438",
+    "category": "بهداشت دهان و دندان",
+    "brand": "AllWhite (آل وایت)",
+    "product": "مسواک Gum Comfort، Soft، رنگ بنفش",
+    "photos": "1350, 1366",
+    "needs_review": false
+  },
+  {
+    "id": "0439",
+    "category": "بهداشت دهان و دندان",
+    "brand": "AllWhite (آل وایت)",
+    "product": "مسواک Gum Comfort، Soft، رنگ سبز",
+    "photos": "1350, 1366",
+    "needs_review": false
+  },
+  {
+    "id": "0440",
+    "category": "بهداشت دهان و دندان",
+    "brand": "AllWhite (آل وایت)",
+    "product": "مسواک Kick Off Plaque، Medium",
+    "photos": "1350",
+    "needs_review": false
+  },
+  {
+    "id": "0441",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Babyland (بیبی لند)",
+    "product": "مسواک Kids Soft، مدل آبی با طرح شخصیت کارتونی",
+    "photos": "1350",
+    "needs_review": false
+  },
+  {
+    "id": "0442",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Babyland (بیبی لند)",
+    "product": "مسواک Kids Soft، مدل سبز با طرح شخصیت کارتونی",
+    "photos": "1350",
+    "needs_review": false
+  },
+  {
+    "id": "0443",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Babyland (بیبی لند)",
+    "product": "مسواک Kids، مدل صورتی",
+    "photos": "1350",
+    "needs_review": false
+  },
+  {
+    "id": "0444",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Babyland (بیبی لند)",
+    "product": "مسواک Kids، مدل فیروزه ای",
+    "photos": "1350",
+    "needs_review": false
+  },
+  {
+    "id": "0445",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Babyland (بیبی لند)",
+    "product": "مسواک Kids، مدل قرمز/آبی",
+    "photos": "1350",
+    "needs_review": false
+  },
+  {
+    "id": "0446",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Banat (بانات)",
+    "product": "مسواک TooFresh Tri Action، رنگ آبی/سبز",
+    "photos": "1350, 1366",
+    "needs_review": false
+  },
+  {
+    "id": "0447",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Banat (بانات)",
+    "product": "مسواک TooFresh Tri Action، رنگ سفید/قرمز",
+    "photos": "1350, 1366",
+    "needs_review": false
+  },
+  {
+    "id": "0448",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Bencer (بنسر)",
+    "product": "خمیردندان، بسته مشکی",
+    "photos": "1350",
+    "needs_review": false
+  },
+  {
+    "id": "0449",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Closeup (کلوزآپ)",
+    "product": "خمیردندان Triple Fresh Formula، سبز",
+    "photos": "1350",
+    "needs_review": false
+  },
+  {
+    "id": "0450",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Closeup (کلوزآپ)",
+    "product": "خمیردندان Triple Fresh Formula، قرمز",
+    "photos": "1350",
+    "needs_review": false
+  },
+  {
+    "id": "0451",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Kappus (کاپوس)",
+    "product": "مسواک Mermaid، Soft",
+    "photos": "1350, 1366",
+    "needs_review": false
+  },
+  {
+    "id": "0452",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Medical (مدیکال)",
+    "product": "مسواک Soft، رنگ زرد",
+    "photos": "1350, 1366",
+    "needs_review": false
+  },
+  {
+    "id": "0453",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Medical (مدیکال)",
+    "product": "مسواک Soft، رنگ سبز",
+    "photos": "1350, 1366",
+    "needs_review": false
+  },
+  {
+    "id": "0454",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Merident (مریدنت)",
+    "product": "خمیردندان Complete 12",
+    "photos": "1350",
+    "needs_review": false
+  },
+  {
+    "id": "0455",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Merident (مریدنت)",
+    "product": "خمیردندان کودک، جعبه زرد",
+    "photos": "1350",
+    "needs_review": false
+  },
+  {
+    "id": "0456",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Mint (مینت)",
+    "product": "مسواک Triple Function، Soft، رنگ آبی",
+    "photos": "1350, 1366",
+    "needs_review": false
+  },
+  {
+    "id": "0457",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Mint (مینت)",
+    "product": "مسواک Triple Function، Soft، رنگ بنفش",
+    "photos": "1350, 1366",
+    "needs_review": false
+  },
+  {
+    "id": "0458",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Mint (مینت)",
+    "product": "مسواک Triple Function، Soft، رنگ سبز",
+    "photos": "1350, 1366",
+    "needs_review": false
+  },
+  {
+    "id": "0459",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Misswake (میسویک)",
+    "product": "خمیردندان Kids، جعبه آبی/زرد",
+    "photos": "1350",
+    "needs_review": false
+  },
+  {
+    "id": "0460",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Misswake (میسویک)",
+    "product": "خمیردندان Total 8",
+    "photos": "1351",
+    "needs_review": false
+  },
+  {
+    "id": "0461",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Misswake (میسویک)",
+    "product": "دهانشویه کودک Calcium، Zero Alcohol",
+    "photos": "1350",
+    "needs_review": false
+  },
+  {
+    "id": "0462",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Patrix (پاتریکس)",
+    "product": "مسواک کودک، طرح بازیکن فوتبال، سفید/قرمز",
+    "photos": "1350, 1351",
+    "needs_review": false
+  },
+  {
+    "id": "0463",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Pierrot (پیروت)",
+    "product": "مسواک، بسته سفید/آبی/نارنجی",
+    "photos": "1350",
+    "needs_review": false
+  },
+  {
+    "id": "0464",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Rejoy (ریجوی)",
+    "product": "مسواک کودک، طرح پرنده کارتونی",
+    "photos": "1350",
+    "needs_review": false
+  },
+  {
+    "id": "0465",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Sensident (سنسیدنت)",
+    "product": "خمیردندان، جعبه سفید/فیروزه ای",
+    "photos": "1350",
+    "needs_review": false
+  },
+  {
+    "id": "0466",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Signal (سیگنال)",
+    "product": "خمیردندان Cavity Fighter",
+    "photos": "1350, 1351",
+    "needs_review": false
+  },
+  {
+    "id": "0467",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Signal (سیگنال)",
+    "product": "خمیردندان Sensitive Expert",
+    "photos": "1351",
+    "needs_review": false
+  },
+  {
+    "id": "0468",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Signal (سیگنال)",
+    "product": "خمیردندان کودک، بسته صورتی/سفید",
+    "photos": "1350",
+    "needs_review": false
+  },
+  {
+    "id": "0469",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Signal (سیگنال)",
+    "product": "مسواک Medium، رنگ آبی",
+    "photos": "1350, 1366",
+    "needs_review": false
+  },
+  {
+    "id": "0470",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Signal (سیگنال)",
+    "product": "مسواک Medium، رنگ قرمز",
+    "photos": "1350, 1366",
+    "needs_review": false
+  },
+  {
+    "id": "0471",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Signal (سیگنال)",
+    "product": "مسواک Plaque Removal، Sensitive Clean، Medium",
+    "photos": "1350",
+    "needs_review": false
+  },
+  {
+    "id": "0472",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Signal (سیگنال)",
+    "product": "مسواک Soft، رنگ سبز",
+    "photos": "1350, 1366",
+    "needs_review": false
+  },
+  {
+    "id": "0473",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Signal (سیگنال)",
+    "product": "مسواک Soft، رنگ صورتی",
+    "photos": "1350, 1366",
+    "needs_review": false
+  },
+  {
+    "id": "0474",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Vi-one (وی وان)",
+    "product": "Junior Bubble Gum Mouthwash، طرح هالک",
+    "photos": "1351",
+    "needs_review": false
+  },
+  {
+    "id": "0475",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Vi-one (وی وان)",
+    "product": "Mouthwash کودک، طرح باب اسفنجی",
+    "photos": "1342",
+    "needs_review": false
+  },
+  {
+    "id": "0476",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Misswake (میسویک)",
+    "product": "خمیردندان، جعبه سفید با تصویر لبخند (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1351",
+    "needs_review": true
+  },
+  {
+    "id": "0477",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Misswake (میسویک)",
+    "product": "خمیردندان، جعبه سفید/آبی با طرح دندان (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1351",
+    "needs_review": true
+  },
+  {
+    "id": "0478",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Onyx [خوانش نام برند]",
+    "product": "مسواک Onyx، Soft، رنگ تیره [تطبیق لازم]",
+    "photos": "1350",
+    "needs_review": true
+  },
+  {
+    "id": "0479",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Signal (سیگنال)",
+    "product": "خمیردندان سفید/سرمه ای، مدل دقیق ناخوانا [تطبیق لازم]",
+    "photos": "1351",
+    "needs_review": true
+  },
+  {
+    "id": "0480",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Vi-one (وی وان)",
+    "product": "دهانشویه Chlorhexidine 0.2% (درصد روی عکس نیازمند تطبیق)، بطری سفید [تطبیق لازم]",
+    "photos": "1350",
+    "needs_review": true
+  },
+  {
+    "id": "0481",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Vi-one (وی وان)",
+    "product": "دهانشویه، بطری آبی، مدل دقیق ناخوانا [تطبیق لازم]",
+    "photos": "1350",
+    "needs_review": true
+  },
+  {
+    "id": "0482",
+    "category": "بهداشت دهان و دندان",
+    "brand": "Vi-one (وی وان)",
+    "product": "دهانشویه، بطری سبز، مدل دقیق ناخوانا [تطبیق لازم]",
+    "photos": "1350",
+    "needs_review": true
+  },
+  {
+    "id": "0483",
+    "category": "اصلاح، اپیلاسیون و ابزار بهداشتی",
+    "brand": "Dorco (دورکو)",
+    "product": "Pace 6 Portable، تک عددی",
+    "photos": "1355",
+    "needs_review": false
+  },
+  {
+    "id": "0484",
+    "category": "اصلاح، اپیلاسیون و ابزار بهداشتی",
+    "brand": "Dorco (دورکو)",
+    "product": "TG-II Plus، بسته 5 عددی",
+    "photos": "1355",
+    "needs_review": false
+  },
+  {
+    "id": "0485",
+    "category": "اصلاح، اپیلاسیون و ابزار بهداشتی",
+    "brand": "Gillette (ژیلت)",
+    "product": "Mach3 Turbo، تیغ یدک 4 عددی",
+    "photos": "1355",
+    "needs_review": false
+  },
+  {
+    "id": "0486",
+    "category": "اصلاح، اپیلاسیون و ابزار بهداشتی",
+    "brand": "Gillette (ژیلت)",
+    "product": "Mach3، تیغ یدک، بسته سبزآبی",
+    "photos": "1355",
+    "needs_review": false
+  },
+  {
+    "id": "0487",
+    "category": "اصلاح، اپیلاسیون و ابزار بهداشتی",
+    "brand": "Gillette (ژیلت)",
+    "product": "Mach3، دسته خودتراش با تیغ",
+    "photos": "1355",
+    "needs_review": false
+  },
+  {
+    "id": "0488",
+    "category": "اصلاح، اپیلاسیون و ابزار بهداشتی",
+    "brand": "Gillette Venus (ژیلت ونوس)",
+    "product": "ComfortGlide Breeze، تیغ یدک 4 عددی",
+    "photos": "1355",
+    "needs_review": false
+  },
+  {
+    "id": "0489",
+    "category": "اصلاح، اپیلاسیون و ابزار بهداشتی",
+    "brand": "Gillette Venus (ژیلت ونوس)",
+    "product": "ComfortGlide، خودتراش زنانه",
+    "photos": "1355",
+    "needs_review": false
+  },
+  {
+    "id": "0490",
+    "category": "اصلاح، اپیلاسیون و ابزار بهداشتی",
+    "brand": "Lord (لرد)",
+    "product": "خودتراش، بسته سبز",
+    "photos": "1355",
+    "needs_review": false
+  },
+  {
+    "id": "0491",
+    "category": "اصلاح، اپیلاسیون و ابزار بهداشتی",
+    "brand": "MasterShave (مسترشیو)",
+    "product": "INOVA 6 Ultra Shave",
+    "photos": "1355",
+    "needs_review": false
+  },
+  {
+    "id": "0492",
+    "category": "اصلاح، اپیلاسیون و ابزار بهداشتی",
+    "brand": "MasterShave (مسترشیو)",
+    "product": "Race 3 Ultra Shave",
+    "photos": "1355",
+    "needs_review": false
+  },
+  {
+    "id": "0493",
+    "category": "اصلاح، اپیلاسیون و ابزار بهداشتی",
+    "brand": "MasterShave (مسترشیو)",
+    "product": "Speed 3 Flex Ultra Shave",
+    "photos": "1355",
+    "needs_review": false
+  },
+  {
+    "id": "0494",
+    "category": "اصلاح، اپیلاسیون و ابزار بهداشتی",
+    "brand": "Nitro (نیترو)",
+    "product": "برس مو تخت، قهوه ای",
+    "photos": "1342",
+    "needs_review": false
+  },
+  {
+    "id": "0495",
+    "category": "اصلاح، اپیلاسیون و ابزار بهداشتی",
+    "brand": "Rejoy (ریجوی)",
+    "product": "خودتراش زنانه، بسته صورتی/بنفش",
+    "photos": "1351, 1367",
+    "needs_review": false
+  },
+  {
+    "id": "0496",
+    "category": "اصلاح، اپیلاسیون و ابزار بهداشتی",
+    "brand": "Super-Max (سوپرمکس)",
+    "product": "Long Handle 2، خودتراش 5 عددی",
+    "photos": "1355",
+    "needs_review": false
+  },
+  {
+    "id": "0497",
+    "category": "اصلاح، اپیلاسیون و ابزار بهداشتی",
+    "brand": "MasterShave (مسترشیو)",
+    "product": "6 Blade / 6، خودتراش (نام مدل دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1355",
+    "needs_review": true
+  },
+  {
+    "id": "0498",
+    "category": "اصلاح، اپیلاسیون و ابزار بهداشتی",
+    "brand": "Nolon [خوانش برند روی بسته]",
+    "product": "برس مو، چوبی/قهوه ای [تطبیق لازم]",
+    "photos": "1342",
+    "needs_review": true
+  },
+  {
+    "id": "0499",
+    "category": "اصلاح، اپیلاسیون و ابزار بهداشتی",
+    "brand": "Winsar (وینسار)",
+    "product": "خودتراش GT Plus (خوانش نام مدل) [تطبیق لازم]",
+    "photos": "1355",
+    "needs_review": true
+  },
+  {
+    "id": "0500",
+    "category": "اصلاح، اپیلاسیون و ابزار بهداشتی",
+    "brand": "نام برند خوانا نیست",
+    "product": "Eyebrow Razor، تیغ اصلاح ابرو، بسته چندرنگ [تطبیق لازم]",
+    "photos": "1363",
+    "needs_review": true
+  },
+  {
+    "id": "0501",
+    "category": "اصلاح، اپیلاسیون و ابزار بهداشتی",
+    "brand": "نام برند خوانا نیست",
+    "product": "برس موی کودک، آبی با طرح شخصیت کارتونی [تطبیق لازم]",
+    "photos": "1342",
+    "needs_review": true
+  },
+  {
+    "id": "0502",
+    "category": "اصلاح، اپیلاسیون و ابزار بهداشتی",
+    "brand": "نام برند خوانا نیست",
+    "product": "برس موی کودک، صورتی با طرح شخصیت کارتونی [تطبیق لازم]",
+    "photos": "1342",
+    "needs_review": true
+  },
+  {
+    "id": "0503",
+    "category": "عطر، بادی اسپلش و ضدتعریق",
+    "brand": "Police (پلیس)",
+    "product": "Icon، اسپری بدن",
+    "photos": "1351, 1367",
+    "needs_review": false
+  },
+  {
+    "id": "0504",
+    "category": "عطر، بادی اسپلش و ضدتعریق",
+    "brand": "Umbro (آمبرو)",
+    "product": "رول ضدتعریق، مدل با برچسب آبی",
+    "photos": "1351",
+    "needs_review": false
+  },
+  {
+    "id": "0505",
+    "category": "عطر، بادی اسپلش و ضدتعریق",
+    "brand": "Umbro (آمبرو)",
+    "product": "رول ضدتعریق، مدل با برچسب زرد",
+    "photos": "1351",
+    "needs_review": false
+  },
+  {
+    "id": "0506",
+    "category": "عطر، بادی اسپلش و ضدتعریق",
+    "brand": "Umbro (آمبرو)",
+    "product": "رول ضدتعریق، مدل با برچسب سرمه ای",
+    "photos": "1351",
+    "needs_review": false
+  },
+  {
+    "id": "0507",
+    "category": "عطر، بادی اسپلش و ضدتعریق",
+    "brand": "212 VIP [نام روی بسته]",
+    "product": "اسپری بدن 212 VIP، قوطی مشکی/نقره ای (سازنده نامشخص) [تطبیق لازم]",
+    "photos": "1351",
+    "needs_review": true
+  },
+  {
+    "id": "0508",
+    "category": "عطر، بادی اسپلش و ضدتعریق",
+    "brand": "Axe (اکس)",
+    "product": "اسپری بدن، قوطی مشکی (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1351",
+    "needs_review": true
+  },
+  {
+    "id": "0509",
+    "category": "عطر، بادی اسپلش و ضدتعریق",
+    "brand": "Ellaro (الارو)",
+    "product": "بادی اسپلش، بطری رزگلد با در طلایی (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1351",
+    "needs_review": true
+  },
+  {
+    "id": "0510",
+    "category": "عطر، بادی اسپلش و ضدتعریق",
+    "brand": "Ellaro (الارو)",
+    "product": "بادی اسپلش، بطری صورتی با در طلایی (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1351",
+    "needs_review": true
+  },
+  {
+    "id": "0511",
+    "category": "عطر، بادی اسپلش و ضدتعریق",
+    "brand": "Espura (اسپورا)",
+    "product": "Stronger With You Intensely، عطر با رایحه مشابه (نام روی جعبه) [تطبیق لازم]",
+    "photos": "1347",
+    "needs_review": true
+  },
+  {
+    "id": "0512",
+    "category": "عطر، بادی اسپلش و ضدتعریق",
+    "brand": "Espura (اسپورا)",
+    "product": "Victoria's Secret Bombshell، عطر با رایحه مشابه (نام روی جعبه) [تطبیق لازم]",
+    "photos": "1347",
+    "needs_review": true
+  },
+  {
+    "id": "0513",
+    "category": "عطر، بادی اسپلش و ضدتعریق",
+    "brand": "Miss Dior [نام رایحه روی بسته]",
+    "product": "اسپری بدن Miss Dior، قوطی بنفش (سازنده نامشخص) [تطبیق لازم]",
+    "photos": "1351",
+    "needs_review": true
+  },
+  {
+    "id": "0514",
+    "category": "عطر، بادی اسپلش و ضدتعریق",
+    "brand": "Rodier [خوانش نام روی استند]",
+    "product": "عطر جیبی، بطری صورتی (مدل خوانا نیست) [تطبیق لازم]",
+    "photos": "1347",
+    "needs_review": true
+  },
+  {
+    "id": "0515",
+    "category": "عطر، بادی اسپلش و ضدتعریق",
+    "brand": "Rodier [خوانش نام روی استند]",
+    "product": "عطر جیبی، مدل Eros SE، بطری آبی [تطبیق لازم]",
+    "photos": "1347",
+    "needs_review": true
+  },
+  {
+    "id": "0516",
+    "category": "عطر، بادی اسپلش و ضدتعریق",
+    "brand": "Rodier [خوانش نام روی استند]",
+    "product": "عطر جیبی، مدل Eros SE، بطری سبز [تطبیق لازم]",
+    "photos": "1347",
+    "needs_review": true
+  },
+  {
+    "id": "0517",
+    "category": "عطر، بادی اسپلش و ضدتعریق",
+    "brand": "Seagull (سی گل)",
+    "product": "اسپری/بادی اسپلش، بطری مشکی (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1351",
+    "needs_review": true
+  },
+  {
+    "id": "0518",
+    "category": "عطر، بادی اسپلش و ضدتعریق",
+    "brand": "نام برند خوانا نیست",
+    "product": "رول ضدتعریق، بدنه سفید/در سبز [تطبیق لازم]",
+    "photos": "1351",
+    "needs_review": true
+  },
+  {
+    "id": "0519",
+    "category": "عطر، بادی اسپلش و ضدتعریق",
+    "brand": "نام برند خوانا نیست",
+    "product": "رول ضدتعریق، بدنه سفید/در صورتی [تطبیق لازم]",
+    "photos": "1351",
+    "needs_review": true
+  },
+  {
+    "id": "0520",
+    "category": "عطر، بادی اسپلش و ضدتعریق",
+    "brand": "نام برند خوانا نیست",
+    "product": "رول ضدتعریق، بدنه سفید/در مشکی، برچسب آبی [تطبیق لازم]",
+    "photos": "1351",
+    "needs_review": true
+  },
+  {
+    "id": "0521",
+    "category": "عطر، بادی اسپلش و ضدتعریق",
+    "brand": "نام برند خوانا نیست",
+    "product": "رول ضدتعریق، بدنه سفید/در مشکی، برچسب مشکی [تطبیق لازم]",
+    "photos": "1351",
+    "needs_review": true
+  },
+  {
+    "id": "0522",
+    "category": "عطر، بادی اسپلش و ضدتعریق",
+    "brand": "نام تجاری: Body Splash",
+    "product": "بادی اسپلش، بطری صورتی بلند (برند ناخوانا) [تطبیق لازم]",
+    "photos": "1351",
+    "needs_review": true
+  },
+  {
+    "id": "0523",
+    "category": "عطر، بادی اسپلش و ضدتعریق",
+    "brand": "نام تجاری: Body Splash",
+    "product": "بادی اسپلش، بطری طلایی بلند (برند ناخوانا) [تطبیق لازم]",
+    "photos": "1351",
+    "needs_review": true
+  },
+  {
+    "id": "0524",
+    "category": "صابون و شست وشوی بدن",
+    "brand": "EJE / eje (اژه)",
+    "product": "صابون، جعبه سفید/زرد",
+    "photos": "1351",
+    "needs_review": false
+  },
+  {
+    "id": "0525",
+    "category": "صابون و شست وشوی بدن",
+    "brand": "EJE / eje (اژه)",
+    "product": "صابون، جعبه سفید/سبز",
+    "photos": "1351",
+    "needs_review": false
+  },
+  {
+    "id": "0526",
+    "category": "صابون و شست وشوی بدن",
+    "brand": "EJE / eje (اژه)",
+    "product": "صابون، جعبه سفید/قرمز",
+    "photos": "1351",
+    "needs_review": false
+  },
+  {
+    "id": "0527",
+    "category": "صابون و شست وشوی بدن",
+    "brand": "Golnar (گل نار)",
+    "product": "صابون، جعبه زرد/سفید",
+    "photos": "1351",
+    "needs_review": false
+  },
+  {
+    "id": "0528",
+    "category": "صابون و شست وشوی بدن",
+    "brand": "Lux (لوکس)",
+    "product": "صابون قالبی، بسته بنفش",
+    "photos": "1351",
+    "needs_review": false
+  },
+  {
+    "id": "0529",
+    "category": "صابون و شست وشوی بدن",
+    "brand": "Lux (لوکس)",
+    "product": "صابون قالبی، بسته هلویی",
+    "photos": "1351",
+    "needs_review": false
+  },
+  {
+    "id": "0530",
+    "category": "صابون و شست وشوی بدن",
+    "brand": "نام تجاری: Ditron",
+    "product": "صابون/پن، جعبه نارنجی [تطبیق لازم]",
+    "photos": "1351",
+    "needs_review": true
+  },
+  {
+    "id": "0531",
+    "category": "صابون و شست وشوی بدن",
+    "brand": "نام تجاری: Oatmeal [نام محصول]",
+    "product": "صابون/پن جو دوسر، جعبه قهوه ای (برند دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1351",
+    "needs_review": true
+  },
+  {
+    "id": "0532",
+    "category": "صابون و شست وشوی بدن",
+    "brand": "نام تجاری: Vi once / Vione [خوانش نام]",
+    "product": "صابون، جعبه سفید با نوار سبز [تطبیق لازم]",
+    "photos": "1351",
+    "needs_review": true
+  },
+  {
+    "id": "0533",
+    "category": "صابون و شست وشوی بدن",
+    "brand": "نام تجاری: Vi once / Vione [خوانش نام]",
+    "product": "صابون، جعبه سفید با نوار نارنجی [تطبیق لازم]",
+    "photos": "1351",
+    "needs_review": true
+  },
+  {
+    "id": "0534",
+    "category": "بهداشت جنسی و زناشویی",
+    "brand": "Body Guard (بادی گارد)",
+    "product": "Advanced Lubricant Gel، Water Based",
+    "photos": "1345",
+    "needs_review": false
+  },
+  {
+    "id": "0535",
+    "category": "بهداشت جنسی و زناشویی",
+    "brand": "Body Guard (بادی گارد)",
+    "product": "Lubricant Gel Long Time، Water Based",
+    "photos": "1345",
+    "needs_review": false
+  },
+  {
+    "id": "0536",
+    "category": "بهداشت جنسی و زناشویی",
+    "brand": "Kodex (کدکس)",
+    "product": "Classic Gel، Ultra Moisturising Water Gel",
+    "photos": "1345",
+    "needs_review": false
+  },
+  {
+    "id": "0537",
+    "category": "بهداشت جنسی و زناشویی",
+    "brand": "Kodex (کدکس)",
+    "product": "Delay Gel، Max Time Stop Cool Gel",
+    "photos": "1345",
+    "needs_review": false
+  },
+  {
+    "id": "0538",
+    "category": "بهداشت جنسی و زناشویی",
+    "brand": "Kodex (کدکس)",
+    "product": "Double Delay Spray",
+    "photos": "1345",
+    "needs_review": false
+  },
+  {
+    "id": "0539",
+    "category": "بهداشت جنسی و زناشویی",
+    "brand": "Kodex (کدکس)",
+    "product": "NACH 690 Big Dots For G-Spot، کاندوم",
+    "photos": "1345",
+    "needs_review": false
+  },
+  {
+    "id": "0540",
+    "category": "بهداشت جنسی و زناشویی",
+    "brand": "Kodex (کدکس)",
+    "product": "NACH Antifungal، کاندوم",
+    "photos": "1345",
+    "needs_review": false
+  },
+  {
+    "id": "0541",
+    "category": "بهداشت جنسی و زناشویی",
+    "brand": "Kodex (کدکس)",
+    "product": "NACH Classic 0.03، کاندوم",
+    "photos": "1345",
+    "needs_review": false
+  },
+  {
+    "id": "0542",
+    "category": "بهداشت جنسی و زناشویی",
+    "brand": "Kodex (کدکس)",
+    "product": "NACH Classic Aloe Vera، کاندوم",
+    "photos": "1345",
+    "needs_review": false
+  },
+  {
+    "id": "0543",
+    "category": "بهداشت جنسی و زناشویی",
+    "brand": "Kodex (کدکس)",
+    "product": "NACH Double Delay، کاندوم",
+    "photos": "1345",
+    "needs_review": false
+  },
+  {
+    "id": "0544",
+    "category": "بهداشت جنسی و زناشویی",
+    "brand": "Kodex (کدکس)",
+    "product": "NACH Red Largo، کاندوم",
+    "photos": "1345",
+    "needs_review": false
+  },
+  {
+    "id": "0545",
+    "category": "بهداشت جنسی و زناشویی",
+    "brand": "Kodex (کدکس)",
+    "product": "Real Banana Gel، Ultra Moisturising Water Gel",
+    "photos": "1345",
+    "needs_review": false
+  },
+  {
+    "id": "0546",
+    "category": "بهداشت جنسی و زناشویی",
+    "brand": "Kodex (کدکس)",
+    "product": "Sensitive Delay Spray",
+    "photos": "1345",
+    "needs_review": false
+  },
+  {
+    "id": "0547",
+    "category": "بهداشت جنسی و زناشویی",
+    "brand": "Power Man (پاورمن)",
+    "product": "Delta، اسپری موضعی، مدل Coffee",
+    "photos": "1345",
+    "needs_review": false
+  },
+  {
+    "id": "0548",
+    "category": "بهداشت جنسی و زناشویی",
+    "brand": "Power Man (پاورمن)",
+    "product": "Delta، اسپری موضعی، مدل Honey",
+    "photos": "1345",
+    "needs_review": false
+  },
+  {
+    "id": "0549",
+    "category": "بهداشت جنسی و زناشویی",
+    "brand": "Power Man (پاورمن)",
+    "product": "Delta، اسپری موضعی، مدل Vanilla",
+    "photos": "1345",
+    "needs_review": false
+  },
+  {
+    "id": "0550",
+    "category": "بهداشت جنسی و زناشویی",
+    "brand": "Emotion (ایموشن)",
+    "product": "Confidence، ژل/اسپری با بطری مشکی (نوع دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1345",
+    "needs_review": true
+  },
+  {
+    "id": "0551",
+    "category": "بهداشت جنسی و زناشویی",
+    "brand": "Emotion (ایموشن)",
+    "product": "Extreme Long، اسپری با بطری مشکی (نام کامل ناخوانا) [تطبیق لازم]",
+    "photos": "1345",
+    "needs_review": true
+  },
+  {
+    "id": "0552",
+    "category": "بهداشت جنسی و زناشویی",
+    "brand": "Emotion (ایموشن)",
+    "product": "Romance، ژل/اسپری با بطری زرد (نوع دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1345",
+    "needs_review": true
+  },
+  {
+    "id": "0553",
+    "category": "بهداشت جنسی و زناشویی",
+    "brand": "Emotion (ایموشن)",
+    "product": "محصول با بطری قرمز، مدل ناخوانا [تطبیق لازم]",
+    "photos": "1345",
+    "needs_review": true
+  },
+  {
+    "id": "0554",
+    "category": "بهداشت جنسی و زناشویی",
+    "brand": "Kodex (کدکس)",
+    "product": "Delay Spray، قوطی آبی (مدل سوم کامل ناخوانا) [تطبیق لازم]",
+    "photos": "1345",
+    "needs_review": true
+  },
+  {
+    "id": "0555",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "Luminescent Pacifier، پستانک شب تاب آبی/خاکستری",
+    "photos": "1360",
+    "needs_review": false
+  },
+  {
+    "id": "0556",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "Luminescent Pacifier، پستانک شب تاب بنفش",
+    "photos": "1360",
+    "needs_review": false
+  },
+  {
+    "id": "0557",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "Nasal Cleaner، پوآر بینی سفید",
+    "photos": "1360",
+    "needs_review": false
+  },
+  {
+    "id": "0558",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "Pacifier Holder، بند پستانک صورتی با طرح خرگوش",
+    "photos": "1360",
+    "needs_review": false
+  },
+  {
+    "id": "0559",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "Silicone Pacifier، پستانک آبی/سبز در ردیف دوم",
+    "photos": "1360",
+    "needs_review": false
+  },
+  {
+    "id": "0560",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "Silicone Pacifier، پستانک آبی، کد 392",
+    "photos": "1360",
+    "needs_review": false
+  },
+  {
+    "id": "0561",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "Silicone Pacifier، پستانک بنفش/آبی در ردیف دوم",
+    "photos": "1360",
+    "needs_review": false
+  },
+  {
+    "id": "0562",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "Silicone Teether، دندان گیر سیلیکونی صورتی",
+    "photos": "1360",
+    "needs_review": false
+  },
+  {
+    "id": "0563",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "UltraSoft Nipple Touch، پستانک سفید/خاکستری",
+    "photos": "1360",
+    "needs_review": false
+  },
+  {
+    "id": "0564",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "برس شست وشوی شیشه شیر، دسته سبز",
+    "photos": "1360",
+    "needs_review": false
+  },
+  {
+    "id": "0565",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Firooz (فیروز)",
+    "product": "Deet، قلم دافع حشرات",
+    "photos": "1351, 1352, 1367",
+    "needs_review": false
+  },
+  {
+    "id": "0566",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Firooz (فیروز)",
+    "product": "روغن بچه، بطری پمپی طلایی",
+    "photos": "1352, 1367",
+    "needs_review": false
+  },
+  {
+    "id": "0567",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Firooz (فیروز)",
+    "product": "صابون بچه، بسته زرد",
+    "photos": "1352, 1367",
+    "needs_review": false
+  },
+  {
+    "id": "0568",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Firooz (فیروز)",
+    "product": "پودر بچه Baby Powder، 200 g",
+    "photos": "1352, 1367",
+    "needs_review": false
+  },
+  {
+    "id": "0569",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Nestle Cerelac (نستله سرلاک)",
+    "product": "NutriBiscuit، بیسکویت گندمی کودک",
+    "photos": "1342, 1348",
+    "needs_review": false
+  },
+  {
+    "id": "0570",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Nestle Cerelac (نستله سرلاک)",
+    "product": "سرلاک برنج، Rice، قوطی سفید/آبی",
+    "photos": "1364",
+    "needs_review": false
+  },
+  {
+    "id": "0571",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Nestle Cerelac (نستله سرلاک)",
+    "product": "سرلاک گندم و تکه های خرما، Wheat & Date Pieces",
+    "photos": "1364",
+    "needs_review": false
+  },
+  {
+    "id": "0572",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Nestle Cerelac (نستله سرلاک)",
+    "product": "سرلاک گندم و خرما، Wheat & Date",
+    "photos": "1364",
+    "needs_review": false
+  },
+  {
+    "id": "0573",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Sivand (سیوند)",
+    "product": "Baby Liquid Syndet، Face and Body",
+    "photos": "1352",
+    "needs_review": false
+  },
+  {
+    "id": "0574",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Sivand (سیوند)",
+    "product": "C-Z Cream، جعبه سفید/نارنجی",
+    "photos": "1352",
+    "needs_review": false
+  },
+  {
+    "id": "0575",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "Silicone Nipple، سرشیشه ارتودنسی/زاویه دار (نوع نیازمند تطبیق)، بسته زرد [تطبیق لازم]",
+    "photos": "1360",
+    "needs_review": true
+  },
+  {
+    "id": "0576",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "Silicone Nipple، سرشیشه سیلیکونی پهن، بسته سفید/زرد (سایزها و کدهای مختلف ناخوانا) [تطبیق لازم]",
+    "photos": "1360",
+    "needs_review": true
+  },
+  {
+    "id": "0577",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "Silicone Nipple، سرشیشه سیلیکونی کلاسیک، بسته سفید/زرد (سایزها و کدهای مختلف ناخوانا) [تطبیق لازم]",
+    "photos": "1360",
+    "needs_review": true
+  },
+  {
+    "id": "0578",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "Silicone Nipple، سرشیشه پهن، بسته زرد (سایز دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1360",
+    "needs_review": true
+  },
+  {
+    "id": "0579",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "Silicone Pacifier، پستانک نارنجی/سبز، کد 384 (خوانش کد نیازمند تطبیق) [تطبیق لازم]",
+    "photos": "1360",
+    "needs_review": true
+  },
+  {
+    "id": "0580",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "Silicone Pacifier، پستانک نارنجی/سبز، کد 387 (خوانش کد نیازمند تطبیق) [تطبیق لازم]",
+    "photos": "1360",
+    "needs_review": true
+  },
+  {
+    "id": "0581",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "Silicone Teether Orthodontic، دندان گیر شفاف (خوانش عبارت نیازمند تطبیق) [تطبیق لازم]",
+    "photos": "1360",
+    "needs_review": true
+  },
+  {
+    "id": "0582",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "برس شست وشوی شیشه شیر، دسته آبی (برند روی این بسته نیازمند تطبیق) [تطبیق لازم]",
+    "photos": "1360",
+    "needs_review": true
+  },
+  {
+    "id": "0583",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "شیشه شیر PP، سبز/آبی (حجم و کد ناخوانا) [تطبیق لازم]",
+    "photos": "1360",
+    "needs_review": true
+  },
+  {
+    "id": "0584",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "شیشه شیر PP، شفاف/سفید (حجم و کد ناخوانا) [تطبیق لازم]",
+    "photos": "1360",
+    "needs_review": true
+  },
+  {
+    "id": "0585",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "شیشه شیر PP، صورتی (حجم و کد ناخوانا) [تطبیق لازم]",
+    "photos": "1360",
+    "needs_review": true
+  },
+  {
+    "id": "0586",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "شیشه شیر دسته دار PP، صورتی (حجم و کد ناخوانا) [تطبیق لازم]",
+    "photos": "1360",
+    "needs_review": true
+  },
+  {
+    "id": "0587",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "شیشه شیر/لوازم تغذیه، جعبه کوچک سفید (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1360",
+    "needs_review": true
+  },
+  {
+    "id": "0588",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Babyland (بیبی لند)",
+    "product": "لوازم کودک، بسته کوچک زرد/صورتی (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1360",
+    "needs_review": true
+  },
+  {
+    "id": "0589",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Ensure [خوانش نام روی بخش قابل مشاهده قوطی]",
+    "product": "محصول تغذیه ای Ensure، مدل نامشخص [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0590",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Firooz (فیروز)",
+    "product": "Soap with Rose Extract، جعبه سفید/صورتی (خوانش نیازمند تطبیق) [تطبیق لازم]",
+    "photos": "1352",
+    "needs_review": true
+  },
+  {
+    "id": "0591",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Firooz (فیروز)",
+    "product": "شامپو بچه، بطری بنفش (مدل دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1352, 1367",
+    "needs_review": true
+  },
+  {
+    "id": "0592",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Firooz (فیروز)",
+    "product": "شامپو بچه، بطری سبز روشن (مدل دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1352, 1367",
+    "needs_review": true
+  },
+  {
+    "id": "0593",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Firooz (فیروز)",
+    "product": "شامپو بچه، بطری صورتی (مدل دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1352, 1367",
+    "needs_review": true
+  },
+  {
+    "id": "0594",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Firooz (فیروز)",
+    "product": "شوینده کودک، بطری بزرگ سفید/آبی دسته دار (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1342",
+    "needs_review": true
+  },
+  {
+    "id": "0595",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Firooz (فیروز)",
+    "product": "لوسیون بچه، بطری بنفش روشن (خوانش نوع نیازمند تطبیق) [تطبیق لازم]",
+    "photos": "1352",
+    "needs_review": true
+  },
+  {
+    "id": "0596",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Firooz (فیروز)",
+    "product": "محصول کودک، بطری اسپری آبی (مدل دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1352, 1367",
+    "needs_review": true
+  },
+  {
+    "id": "0597",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Firooz (فیروز)",
+    "product": "محصول کودک، بطری اسپری صورتی (مدل دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1352, 1367",
+    "needs_review": true
+  },
+  {
+    "id": "0598",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Firooz (فیروز)",
+    "product": "محصول کودک، بطری شفاف آبی (مدل دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1352",
+    "needs_review": true
+  },
+  {
+    "id": "0599",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Firooz (فیروز)",
+    "product": "محصول کودک، بطری شفاف بنفش (مدل دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1352, 1367",
+    "needs_review": true
+  },
+  {
+    "id": "0600",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Firooz (فیروز)",
+    "product": "محصول کودک، بطری شفاف سبز (مدل دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1352, 1367",
+    "needs_review": true
+  },
+  {
+    "id": "0601",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Firooz (فیروز)",
+    "product": "محصول کودک، جعبه سفید/آبی (مدل دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1352",
+    "needs_review": true
+  },
+  {
+    "id": "0602",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Firooz (فیروز)",
+    "product": "محصول کودک، جعبه سفید/سبز (مدل دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1352",
+    "needs_review": true
+  },
+  {
+    "id": "0603",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Firooz (فیروز)",
+    "product": "پودر بچه، قوطی سفید با در صورتی (مدل دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1352",
+    "needs_review": true
+  },
+  {
+    "id": "0604",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Firooz (فیروز)",
+    "product": "پودر بچه، قوطی سفید بزرگ (وزن دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1352, 1367",
+    "needs_review": true
+  },
+  {
+    "id": "0605",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Irox (ایروکس)",
+    "product": "محصول کودک، جعبه آبی/زرد (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1352, 1367",
+    "needs_review": true
+  },
+  {
+    "id": "0606",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Irox (ایروکس)",
+    "product": "محصول کودک، جعبه سفید/آبی (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1352, 1367",
+    "needs_review": true
+  },
+  {
+    "id": "0607",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Nestle Cerelac (نستله سرلاک)",
+    "product": "سرلاک، قوطی سفید با تصویر موز/میوه (مدل دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1364",
+    "needs_review": true
+  },
+  {
+    "id": "0608",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Nestle Cerelac (نستله سرلاک)",
+    "product": "سرلاک، قوطی سفید با طرح گندم و کاسه نارنجی (مدل دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1364",
+    "needs_review": true
+  },
+  {
+    "id": "0609",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Nestle Resource (نستله ریسورس)",
+    "product": "Resource Junior، قوطی 400 g (وزن خوانده شده؛ نیازمند تطبیق) [تطبیق لازم]",
+    "photos": "1372",
+    "needs_review": true
+  },
+  {
+    "id": "0610",
+    "category": "مادر، نوزاد، کودک و غذای کمکی",
+    "brand": "Proderma (پرودرما)",
+    "product": "فرآورده کودک، جعبه سفید/آبی (مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1352",
+    "needs_review": true
+  },
+  {
+    "id": "0611",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "CleanUp (کلین آپ)",
+    "product": "دستمال مرطوب، بسته فیروزه ای",
+    "photos": "1342, 1357",
+    "needs_review": false
+  },
+  {
+    "id": "0612",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "EasyLife (ایزی لایف)",
+    "product": "پوشینه بزرگسال، بسته جعبه ای سایز M، 12 عددی",
+    "photos": "1346, 1347, 1367",
+    "needs_review": false
+  },
+  {
+    "id": "0613",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "EasyLife (ایزی لایف)",
+    "product": "پوشینه بزرگسال، بسته فیروزه ای سایز L",
+    "photos": "1346, 1347, 1367",
+    "needs_review": false
+  },
+  {
+    "id": "0614",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "MyLady (مای لیدی)",
+    "product": "نوار بهداشتی، بسته بنفش",
+    "photos": "1365",
+    "needs_review": false
+  },
+  {
+    "id": "0615",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "MyLady (مای لیدی)",
+    "product": "نوار بهداشتی، بسته سرمه ای با علامت ماه",
+    "photos": "1365",
+    "needs_review": false
+  },
+  {
+    "id": "0616",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "MyLady (مای لیدی)",
+    "product": "نوار بهداشتی، بسته سفید/بنفش",
+    "photos": "1365",
+    "needs_review": false
+  },
+  {
+    "id": "0617",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "MyLady (مای لیدی)",
+    "product": "نوار بهداشتی، بسته سفید/فیروزه ای",
+    "photos": "1365",
+    "needs_review": false
+  },
+  {
+    "id": "0618",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "Select (سلکت)",
+    "product": "دستمال مرطوب کودک، 50 عددی، بسته صورتی",
+    "photos": "1342",
+    "needs_review": false
+  },
+  {
+    "id": "0619",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "Select (سلکت)",
+    "product": "دستمال مرطوب، بسته سفید/سبز",
+    "photos": "1342",
+    "needs_review": false
+  },
+  {
+    "id": "0620",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "Select (سلکت)",
+    "product": "دستمال مرطوب، بسته سفید/نارنجی",
+    "photos": "1342",
+    "needs_review": false
+  },
+  {
+    "id": "0621",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "Adult Wet Wipes [نام روی بسته]",
+    "product": "دستمال مرطوب بزرگسال، بسته آبی (برند ناخوانا) [تطبیق لازم]",
+    "photos": "1342",
+    "needs_review": true
+  },
+  {
+    "id": "0622",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "CleanUp (کلین آپ)",
+    "product": "دستمال مرطوب، بسته قرمز (مدل دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1357",
+    "needs_review": true
+  },
+  {
+    "id": "0623",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "Dafi (دافی)",
+    "product": "دستمال مرطوب، بسته زرد (مدل دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1342",
+    "needs_review": true
+  },
+  {
+    "id": "0624",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "EasyLife (ایزی لایف)",
+    "product": "پوشینه بزرگسال، بسته سرمه ای سایز L (تطبیق سایز روی بسته لازم است) [تطبیق لازم]",
+    "photos": "1365, 1367",
+    "needs_review": true
+  },
+  {
+    "id": "0625",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "EasyLife (ایزی لایف)",
+    "product": "پوشینه بزرگسال، بسته سرمه ای سایز M (تطبیق سایز روی بسته لازم است) [تطبیق لازم]",
+    "photos": "1347, 1365, 1367",
+    "needs_review": true
+  },
+  {
+    "id": "0626",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "EasyLife (ایزی لایف)",
+    "product": "پوشینه بزرگسال، بسته سرمه ای سایز S (تطبیق سایز روی بسته لازم است) [تطبیق لازم]",
+    "photos": "1365, 1367",
+    "needs_review": true
+  },
+  {
+    "id": "0627",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "EasyLife (ایزی لایف)",
+    "product": "پوشینه بزرگسال، بسته فیروزه ای، سایر سایزها ناخوانا [تطبیق لازم]",
+    "photos": "1346, 1347, 1367",
+    "needs_review": true
+  },
+  {
+    "id": "0628",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "MyLady (مای لیدی)",
+    "product": "نوار بهداشتی، بسته سفید/صورتی (سایز و مدل ناخوانا) [تطبیق لازم]",
+    "photos": "1365",
+    "needs_review": true
+  },
+  {
+    "id": "0629",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "Select (سلکت)",
+    "product": "دستمال مرطوب کودک، بسته سفید/صورتی (مدل دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1342",
+    "needs_review": true
+  },
+  {
+    "id": "0630",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "Wet Wipes Collection [نام روی بسته]",
+    "product": "دستمال مرطوب، بسته مقوایی قهوه ای (برند ناخوانا) [تطبیق لازم]",
+    "photos": "1342",
+    "needs_review": true
+  },
+  {
+    "id": "0631",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "نام برند خوانا نیست",
+    "product": "دستمال مرطوب، بسته بنفش در انتهای سمت راست قفسه [تطبیق لازم]",
+    "photos": "1342",
+    "needs_review": true
+  },
+  {
+    "id": "0632",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "نام برند خوانا نیست",
+    "product": "دستمال مرطوب، قوطی استوانه ای با در نارنجی [تطبیق لازم]",
+    "photos": "1342",
+    "needs_review": true
+  },
+  {
+    "id": "0633",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "نام برند خوانا نیست",
+    "product": "نوار بهداشتی Sleep، بسته بنفش/سفید [تطبیق لازم]",
+    "photos": "1365",
+    "needs_review": true
+  },
+  {
+    "id": "0634",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "نام برند خوانا نیست",
+    "product": "نوار بهداشتی، بسته صورتی/سفید، ردیف بالای استند [تطبیق لازم]",
+    "photos": "1365",
+    "needs_review": true
+  },
+  {
+    "id": "0635",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "نام برند خوانا نیست",
+    "product": "نوار بهداشتی، بسته فیروزه ای/سفید، ردیف دوم استند [تطبیق لازم]",
+    "photos": "1365",
+    "needs_review": true
+  },
+  {
+    "id": "0636",
+    "category": "بهداشت فردی، بانوان، دستمال مرطوب، پوشک",
+    "brand": "نام برند خوانا نیست",
+    "product": "نوار بهداشتی، بسته هلویی، سمت چپ استند [تطبیق لازم]",
+    "photos": "1365",
+    "needs_review": true
+  },
+  {
+    "id": "0637",
+    "category": "تجهیزات پزشکی و لوازم عمومی",
+    "brand": "Caspian (کاسپین)",
+    "product": "اسپری حالت دهنده مو، قوطی نقره ای بزرگ",
+    "photos": "1366",
+    "needs_review": false
+  },
+  {
+    "id": "0638",
+    "category": "تجهیزات پزشکی و لوازم عمومی",
+    "brand": "Caspian (کاسپین)",
+    "product": "اسپری حالت دهنده مو، قوطی نقره ای متوسط",
+    "photos": "1366",
+    "needs_review": false
+  },
+  {
+    "id": "0639",
+    "category": "تجهیزات پزشکی و لوازم عمومی",
+    "brand": "Caspian (کاسپین)",
+    "product": "اسپری حالت دهنده مو، قوطی نقره ای کوچک",
+    "photos": "1366",
+    "needs_review": false
+  },
+  {
+    "id": "0640",
+    "category": "تجهیزات پزشکی و لوازم عمومی",
+    "brand": "Rossmax (رزمکس)",
+    "product": "فشارسنج دیجیتال بازویی Z1، Automatic Blood Pressure Monitor",
+    "photos": "1342, 1348",
+    "needs_review": false
+  },
+  {
+    "id": "0641",
+    "category": "تجهیزات پزشکی و لوازم عمومی",
+    "brand": "Taro Mar (تارومار)",
+    "product": "اسپری حشره کش، قوطی آبی",
+    "photos": "1366",
+    "needs_review": false
+  },
+  {
+    "id": "0642",
+    "category": "تجهیزات پزشکی و لوازم عمومی",
+    "brand": "Taro Mar (تارومار)",
+    "product": "اسپری حشره کش، قوطی سبز",
+    "photos": "1366",
+    "needs_review": false
+  },
+  {
+    "id": "0643",
+    "category": "تجهیزات پزشکی و لوازم عمومی",
+    "brand": "Taro Mar (تارومار)",
+    "product": "اسپری حشره کش، قوطی نارنجی",
+    "photos": "1366",
+    "needs_review": false
+  },
+  {
+    "id": "0644",
+    "category": "تجهیزات پزشکی و لوازم عمومی",
+    "brand": "Afrooz (افروز)",
+    "product": "محلول/اسپری سبز، بطری تریگری (کاربری دقیق ناخوانا) [تطبیق لازم]",
+    "photos": "1366",
+    "needs_review": true
+  },
+  {
+    "id": "0645",
+    "category": "تجهیزات پزشکی و لوازم عمومی",
+    "brand": "Anisaz (آنی ساز)",
+    "product": "دستگاه بخور، مدل 2010 (نام و مدل روی جعبه نیازمند تطبیق) [تطبیق لازم]",
+    "photos": "1345, 1346, 1366",
+    "needs_review": true
+  },
+  {
+    "id": "0646",
+    "category": "تجهیزات پزشکی و لوازم عمومی",
+    "brand": "نام برند خوانا نیست",
+    "product": "تجهیزات پزشکی، جعبه آبی با تصویر فرد در حال استفاده از وسیله در پایین ویترین [تطبیق لازم]",
+    "photos": "1349",
+    "needs_review": true
+  },
+  {
+    "id": "0647",
+    "category": "تجهیزات پزشکی و لوازم عمومی",
+    "brand": "نام برند خوانا نیست",
+    "product": "تجهیزات پزشکی، جعبه با تصویر کمربند یا پشتی طبی در پایین ویترین [تطبیق لازم]",
+    "photos": "1349",
+    "needs_review": true
+  },
+  {
+    "id": "0648",
+    "category": "تجهیزات پزشکی و لوازم عمومی",
+    "brand": "نام برند خوانا نیست",
+    "product": "دستگاه بخور التراسونیک، جعبه سفید با تصویر دستگاه [تطبیق لازم]",
+    "photos": "1366",
+    "needs_review": true
+  }
+]
