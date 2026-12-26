@@ -1,0 +1,84 @@
+"""Sequential brand census using the existing NestAPI search transport. IDs only."""
+import json,re,sys,time,unicodedata
+from pathlib import Path
+import nestapi_lookup as n
+
+BRANDS=json.loads((Path(__file__).parent/"photo_brands.json").read_text())
+OUT=Path("brand-output");OUT.mkdir(exist_ok=True)
+LIMIT=20
+MAX_PAGES=100
+AMBIGUOUS={"مای","my","medical","مدیکال","select","سلکت","prime","پرایم","mint","مینت","clear","کلیر","bath","بس","deet","دیت","resource","ریسورس","emotion","ایموشن","dy","nitro","نیترو","police","پلیس","lord","لرد","saj"}
+def norm(x):
+    return " ".join(re.sub(r"[^\w]+"," ",unicodedata.normalize("NFKD",str(x)).translate(n.DIGITS).lower().replace("\u0640","").replace("\u200c"," ")).split())
+def compact(x):
+    return norm(x).replace(" ","")
+def brandmatch(b,p):
+    aliases=[b["brand"]]+b["aliases"]
+    explicit=p.get("brand")
+    if isinstance(explicit,dict):explicit=explicit.get("title_fa") or explicit.get("title") or explicit.get("name")
+    if isinstance(explicit,str) and explicit.strip():
+        return "explicit_brand" if compact(explicit) in {compact(a) for a in aliases} else ""
+    for t in n.titles(p):
+        for a in aliases:
+            aa=norm(a)
+            if not aa or aa in AMBIGUOUS:continue
+            if re.search(r"(?<!\w)"+re.escape(aa)+r"(?!\w)",norm(t)):
+                return "title_brand"
+    return ""
+def query_page(q,page):
+    raw=n.call({"q":q,"sort":"relevance","in_stock":"false","page":page,"limit":LIMIT})
+    if raw is None:return []
+    ps=n.product_objects(raw)
+    if not ps and not (isinstance(raw,list) and not raw or isinstance(raw,dict) and any(raw.get(k)==[] for k in n.WRAPPERS)):
+        raise n.Stop("unrecognized_product_schema")
+    return ps
+def selftest():
+    assert len(BRANDS)==152 and len({b["brand"] for b in BRANDS})==152
+    b={"brand":"سینره","aliases":["Cinere"]}
+    assert brandmatch(b,{"title_fa":"شامپو سینره مدل الف"})=="title_brand"
+    assert not brandmatch(b,{"title_fa":"شامپو سینره","brand":"دیگر"})
+    assert not brandmatch({"brand":"مای","aliases":["MY"]},{"title_fa":"شامپو مای"})
+    assert n.get_id({"id":123,"url":"https://www.digikala.com/product/dkp-123/"})=="123"
+    print("SELFTEST PASS",flush=True)
+def run():
+    selftest()
+    records=[];ids=set();blocked=""
+    deadline=time.monotonic()+320*60
+    for i,b in enumerate(BRANDS):
+        r={"brand":b["brand"],"queries":[],"ids":[],"status":"searched"}
+        found=set()
+        # Persian plus primary English spelling; additional variants only when distinct.
+        queries=list(dict.fromkeys([b["brand"]]+b["aliases"]))
+        try:
+            for q in queries:
+                if time.monotonic()>deadline:raise n.Stop("time_budget")
+                seen_pages=set();qr={"query":q,"pages":0,"results":0,"stop":""}
+                r["queries"].append(qr)
+                for page in range(1,MAX_PAGES+1):
+                    if time.monotonic()>deadline:raise n.Stop("time_budget")
+                    ps=query_page(q,page)
+                    signature=tuple(sorted({n.get_id(p) for p in ps if n.get_id(p)}))
+                    qr["pages"]+=1;qr["results"]+=len(ps)
+                    if not ps:qr["stop"]="empty_page";break
+                    if signature in seen_pages:qr["stop"]="repeated_page";r["status"]="pagination_unverified";break
+                    seen_pages.add(signature)
+                    for p in ps:
+                        pid=n.get_id(p)
+                        if pid and n.url_id(p.get("url"))==pid and brandmatch(b,p):found.add(pid)
+                    if len(ps)<LIMIT:qr["stop"]="short_page";break
+                else:
+                    qr["stop"]="page_cap";r["status"]="page_cap_reached"
+        except n.Stop as e:
+            blocked=str(e);r["status"]="blocked";r["reason"]=blocked
+        r["ids"]=sorted(found,key=int);ids.update(found);records.append(r)
+        (OUT/"brand-audit.json").write_text(json.dumps(records,ensure_ascii=False,indent=2))
+        (OUT/"Product-IDs-PARTIAL.txt").write_text("".join(x+"\n" for x in sorted(ids,key=int)))
+        print("BRAND",i+1,b["brand"],r["status"],"ids",len(found),"total",len(ids),"requests",n.REQUESTS,flush=True)
+        if blocked:break
+    full=len(records)==len(BRANDS) and all(r["status"]=="searched" for r in records)
+    summary={"brands":len(BRANDS),"processed":len(records),"unique_ids":len(ids),"all_query_pages_exhausted":full,"blocked":blocked,"requests":n.REQUESTS,"limitations":"Brand inferred from explicit field or distinctive title tokens. Ambiguous names without explicit brand excluded. Keyword search does not establish complete catalog coverage. No stock filter, no detail or image downloads."}
+    (OUT/"summary.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2))
+    if full:(OUT/"Product-IDs-PARTIAL.txt").rename(OUT/"Product-IDs.txt")
+    print("SUMMARY",json.dumps(summary,ensure_ascii=False),flush=True)
+    return 3 if blocked else 0
+if __name__=="__main__":sys.exit(run())
