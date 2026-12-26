@@ -1,0 +1,42 @@
+name: Raiti pharmacy catalog page verification
+on:
+  push:
+    branches: [raiti-pharmacy-excel-match-20261226]
+    paths: ['.github/workflows/raiti-pharmacy-excel-match.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: pharmacy-digikala-link-index
+          run-id: 51476575639
+          github-token: ${{ github.token }}
+          path: prior-index
+      - name: Install Chromium
+        run: |
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - name: Validate and verify catalog
+        run: |
+          python -m py_compile raiti-pharmacy-excel-match/catalog_verify.py
+          python -u raiti-pharmacy-excel-match/catalog_verify.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: raiti-pharmacy-catalog-verification
+          path: raiti-pharmacy-result/
+          if-no-files-found: warn
+          retention-days: 7
