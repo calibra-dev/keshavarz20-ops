@@ -1,0 +1,27 @@
+name: Raiti NestAPI photo brands ID census
+on:
+  push:
+    branches: [raiti-pharmacy-excel-match-20261226]
+    paths: ['.github/workflows/raiti-pharmacy-nestapi-brands.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: raiti-nestapi-brands
+  cancel-in-progress: false
+jobs:
+  lookup:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m py_compile raiti-pharmacy-excel-match/nestapi_brand_lookup.py
+      - run: python3 -u raiti-pharmacy-excel-match/nestapi_brand_lookup.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: raiti-nestapi-brand-ids
+          path: brand-output/
+          retention-days: 7
