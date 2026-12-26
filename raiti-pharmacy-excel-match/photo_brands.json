@@ -1,0 +1,967 @@
+[
+  {
+    "brand": "راس‌مکس",
+    "aliases": [
+      "Rossmax",
+      "راس مکس"
+    ]
+  },
+  {
+    "brand": "نستله",
+    "aliases": [
+      "Nestlé",
+      "Nestle"
+    ]
+  },
+  {
+    "brand": "سرلاک",
+    "aliases": [
+      "Cerelac"
+    ]
+  },
+  {
+    "brand": "ایزی لایف",
+    "aliases": [
+      "EasyLife",
+      "ایزیلایف"
+    ]
+  },
+  {
+    "brand": "آنی‌ساز",
+    "aliases": [
+      "Anisaz",
+      "آنی ساز"
+    ]
+  },
+  {
+    "brand": "مای",
+    "aliases": [
+      "MY"
+    ]
+  },
+  {
+    "brand": "آردن",
+    "aliases": [
+      "Ardene"
+    ]
+  },
+  {
+    "brand": "سنت ایوز",
+    "aliases": [
+      "St. Ives",
+      "سنت ایوز",
+      "سنت آیوز",
+      "St Ives"
+    ]
+  },
+  {
+    "brand": "هیدرودرم",
+    "aliases": [
+      "Hydroderm"
+    ]
+  },
+  {
+    "brand": "نئودرم",
+    "aliases": [
+      "Neuderm",
+      "نیو درم"
+    ]
+  },
+  {
+    "brand": "شون",
+    "aliases": [
+      "Schön",
+      "Schon"
+    ]
+  },
+  {
+    "brand": "دیلمون",
+    "aliases": [
+      "Dilmon"
+    ]
+  },
+  {
+    "brand": "سینره",
+    "aliases": [
+      "Cinere"
+    ]
+  },
+  {
+    "brand": "اوریفاب",
+    "aliases": [
+      "Orifab"
+    ]
+  },
+  {
+    "brand": "پاریسان",
+    "aliases": [
+      "Parisan"
+    ]
+  },
+  {
+    "brand": "سروینا",
+    "aliases": [
+      "Servina"
+    ]
+  },
+  {
+    "brand": "وی وان",
+    "aliases": [
+      "Vi-One",
+      "وی‌وان",
+      "Vione"
+    ]
+  },
+  {
+    "brand": "فیروز",
+    "aliases": [
+      "Firooz"
+    ]
+  },
+  {
+    "brand": "وی کر",
+    "aliases": [
+      "Wee Care",
+      "ویکر"
+    ]
+  },
+  {
+    "brand": "کلین آپ",
+    "aliases": [
+      "CleanUp",
+      "کلیناپ"
+    ]
+  },
+  {
+    "brand": "سلکت",
+    "aliases": [
+      "Select"
+    ]
+  },
+  {
+    "brand": "دافی",
+    "aliases": [
+      "Dafi"
+    ]
+  },
+  {
+    "brand": "کوتون",
+    "aliases": [
+      "Koton"
+    ]
+  },
+  {
+    "brand": "نیترو",
+    "aliases": [
+      "Nitro"
+    ]
+  },
+  {
+    "brand": "کدکس",
+    "aliases": [
+      "Kodex"
+    ]
+  },
+  {
+    "brand": "پاور من",
+    "aliases": [
+      "Power Man",
+      "پاورمن"
+    ]
+  },
+  {
+    "brand": "بادی گارد",
+    "aliases": [
+      "Body Guard",
+      "بادیگارد"
+    ]
+  },
+  {
+    "brand": "ایموشن",
+    "aliases": [
+      "Emotion"
+    ]
+  },
+  {
+    "brand": "آرمسترانگ",
+    "aliases": [
+      "Armstrong"
+    ]
+  },
+  {
+    "brand": "ماسل هرب",
+    "aliases": [
+      "Muscle Herb"
+    ]
+  },
+  {
+    "brand": "نوتراسن",
+    "aliases": [
+      "Nutrasen"
+    ]
+  },
+  {
+    "brand": "اس ان ان",
+    "aliases": [
+      "SNN"
+    ]
+  },
+  {
+    "brand": "فارما تک",
+    "aliases": [
+      "Pharmatech",
+      "فارماتک"
+    ]
+  },
+  {
+    "brand": "بسیکس",
+    "aliases": [
+      "Basix"
+    ]
+  },
+  {
+    "brand": "دوریان یتس",
+    "aliases": [
+      "Dorian Yates",
+      "DY"
+    ]
+  },
+  {
+    "brand": "گلدن ماسل",
+    "aliases": [
+      "Golden Muscle"
+    ]
+  },
+  {
+    "brand": "اتلن اسپرت",
+    "aliases": [
+      "Athlen Sport"
+    ]
+  },
+  {
+    "brand": "ویسر",
+    "aliases": [
+      "Wisser"
+    ]
+  },
+  {
+    "brand": "بایوفرمولا",
+    "aliases": [
+      "BioFormula",
+      "بایو فرمولا"
+    ]
+  },
+  {
+    "brand": "دوبیس",
+    "aliases": [
+      "Doobis"
+    ]
+  },
+  {
+    "brand": "مینت",
+    "aliases": [
+      "Mint"
+    ]
+  },
+  {
+    "brand": "کاپوس",
+    "aliases": [
+      "Kappus"
+    ]
+  },
+  {
+    "brand": "آل وایت",
+    "aliases": [
+      "AllWhite",
+      "آل‌وایت"
+    ]
+  },
+  {
+    "brand": "اونیکس",
+    "aliases": [
+      "Onyx",
+      "انیکس"
+    ]
+  },
+  {
+    "brand": "مدیکال",
+    "aliases": [
+      "Medical"
+    ]
+  },
+  {
+    "brand": "بنات",
+    "aliases": [
+      "Banat"
+    ]
+  },
+  {
+    "brand": "سیگنال",
+    "aliases": [
+      "Signal"
+    ]
+  },
+  {
+    "brand": "بیبی لند",
+    "aliases": [
+      "Babyland",
+      "بیبی‌لند"
+    ]
+  },
+  {
+    "brand": "ریجوی",
+    "aliases": [
+      "Rejoy",
+      "ری جوی"
+    ]
+  },
+  {
+    "brand": "پاتریکس",
+    "aliases": [
+      "Patrix"
+    ]
+  },
+  {
+    "brand": "پیروت",
+    "aliases": [
+      "Pierrot"
+    ]
+  },
+  {
+    "brand": "میسویک",
+    "aliases": [
+      "Misswake",
+      "میس ویک"
+    ]
+  },
+  {
+    "brand": "کلوزآپ",
+    "aliases": [
+      "Closeup",
+      "کلوز آپ"
+    ]
+  },
+  {
+    "brand": "بنسر",
+    "aliases": [
+      "Bencer"
+    ]
+  },
+  {
+    "brand": "مریدنت",
+    "aliases": [
+      "Merident"
+    ]
+  },
+  {
+    "brand": "الارو",
+    "aliases": [
+      "Ellaro"
+    ]
+  },
+  {
+    "brand": "پلیس",
+    "aliases": [
+      "Police"
+    ]
+  },
+  {
+    "brand": "هکتور",
+    "aliases": [
+      "Hector"
+    ]
+  },
+  {
+    "brand": "میس بل",
+    "aliases": [
+      "Miss Bell"
+    ]
+  },
+  {
+    "brand": "اکس",
+    "aliases": [
+      "Axe"
+    ]
+  },
+  {
+    "brand": "سی گل",
+    "aliases": [
+      "Seagull",
+      "سی‌گل"
+    ]
+  },
+  {
+    "brand": "آمبرو",
+    "aliases": [
+      "Umbro"
+    ]
+  },
+  {
+    "brand": "رکسونا",
+    "aliases": [
+      "Rexona"
+    ]
+  },
+  {
+    "brand": "آیسول",
+    "aliases": [
+      "Eyesol",
+      "آی سول"
+    ]
+  },
+  {
+    "brand": "دیترون",
+    "aliases": [
+      "Ditron"
+    ]
+  },
+  {
+    "brand": "اژه",
+    "aliases": [
+      "EJE"
+    ]
+  },
+  {
+    "brand": "گلمر",
+    "aliases": [
+      "Golmar",
+      "گلنار"
+    ]
+  },
+  {
+    "brand": "لوکس",
+    "aliases": [
+      "Lux"
+    ]
+  },
+  {
+    "brand": "ایروکس",
+    "aliases": [
+      "Irox"
+    ]
+  },
+  {
+    "brand": "ساژ",
+    "aliases": [
+      "SAJ"
+    ]
+  },
+  {
+    "brand": "داو",
+    "aliases": [
+      "Dove"
+    ]
+  },
+  {
+    "brand": "فولیکا",
+    "aliases": [
+      "Fulica"
+    ]
+  },
+  {
+    "brand": "سیوند",
+    "aliases": [
+      "Sivand"
+    ]
+  },
+  {
+    "brand": "پرودرما",
+    "aliases": [
+      "Proderma",
+      "پرو درما"
+    ]
+  },
+  {
+    "brand": "پرایم",
+    "aliases": [
+      "Prime"
+    ]
+  },
+  {
+    "brand": "بیتروی",
+    "aliases": [
+      "Bitroy"
+    ]
+  },
+  {
+    "brand": "پرمون",
+    "aliases": [
+      "Parmoon"
+    ]
+  },
+  {
+    "brand": "اسکالپیا",
+    "aliases": [
+      "Scalpia"
+    ]
+  },
+  {
+    "brand": "درمالیفت",
+    "aliases": [
+      "Dermalift",
+      "درما لیفت"
+    ]
+  },
+  {
+    "brand": "اویدرم",
+    "aliases": [
+      "Eviderm"
+    ]
+  },
+  {
+    "brand": "سریتا",
+    "aliases": [
+      "Cerita"
+    ]
+  },
+  {
+    "brand": "ورسوز",
+    "aliases": [
+      "Versoz"
+    ]
+  },
+  {
+    "brand": "ژاک آندرل",
+    "aliases": [
+      "Jacques Andhrel"
+    ]
+  },
+  {
+    "brand": "سیسپرسا",
+    "aliases": [
+      "Cyspersa"
+    ]
+  },
+  {
+    "brand": "استم سل",
+    "aliases": [
+      "Stem Cell"
+    ]
+  },
+  {
+    "brand": "سانوایل",
+    "aliases": [
+      "Sun Oil",
+      "سان اویل"
+    ]
+  },
+  {
+    "brand": "کلیر",
+    "aliases": [
+      "Clear"
+    ]
+  },
+  {
+    "brand": "سان سیلک",
+    "aliases": [
+      "Sunsilk",
+      "سانسیلک"
+    ]
+  },
+  {
+    "brand": "بس",
+    "aliases": [
+      "Bath"
+    ]
+  },
+  {
+    "brand": "کامان",
+    "aliases": [
+      "Comeon",
+      "Come on"
+    ]
+  },
+  {
+    "brand": "ژیلت",
+    "aliases": [
+      "Gillette"
+    ]
+  },
+  {
+    "brand": "ونوس",
+    "aliases": [
+      "Venus"
+    ]
+  },
+  {
+    "brand": "مستر شیو",
+    "aliases": [
+      "Master Shave",
+      "مسترشیو"
+    ]
+  },
+  {
+    "brand": "سوپرمکس",
+    "aliases": [
+      "Super-Max",
+      "سوپر مکس"
+    ]
+  },
+  {
+    "brand": "دورکو",
+    "aliases": [
+      "Dorco"
+    ]
+  },
+  {
+    "brand": "لرد",
+    "aliases": [
+      "Lord"
+    ]
+  },
+  {
+    "brand": "وینسار",
+    "aliases": [
+      "Winsar"
+    ]
+  },
+  {
+    "brand": "لافارر",
+    "aliases": [
+      "La Farrerr",
+      "لافارِر",
+      "Lafarrerr"
+    ]
+  },
+  {
+    "brand": "برایت مکس",
+    "aliases": [
+      "Bright Max",
+      "برایت‌مکس"
+    ]
+  },
+  {
+    "brand": "ام کیو",
+    "aliases": [
+      "MQ"
+    ]
+  },
+  {
+    "brand": "لیپورکس",
+    "aliases": [
+      "Liporex"
+    ]
+  },
+  {
+    "brand": "لموریا",
+    "aliases": [
+      "Lemuria"
+    ]
+  },
+  {
+    "brand": "بیوتیکال",
+    "aliases": [
+      "Beautical"
+    ]
+  },
+  {
+    "brand": "وچه",
+    "aliases": [
+      "Voche"
+    ]
+  },
+  {
+    "brand": "لامینین",
+    "aliases": [
+      "Laminin"
+    ]
+  },
+  {
+    "brand": "مدیلن",
+    "aliases": [
+      "Medilann"
+    ]
+  },
+  {
+    "brand": "نکس استایل",
+    "aliases": [
+      "Nextyle",
+      "نکستایل"
+    ]
+  },
+  {
+    "brand": "اکتی ویت",
+    "aliases": [
+      "Actovit",
+      "اکتوویت"
+    ]
+  },
+  {
+    "brand": "مکس اونیو",
+    "aliases": [
+      "Max Avenue"
+    ]
+  },
+  {
+    "brand": "زیست تخمیر",
+    "aliases": [
+      "Zist Takhmir"
+    ]
+  },
+  {
+    "brand": "بی اس کی",
+    "aliases": [
+      "BSK"
+    ]
+  },
+  {
+    "brand": "یوروویتال",
+    "aliases": [
+      "Eurho Vital",
+      "Eurhovital",
+      "یورو ویتال"
+    ]
+  },
+  {
+    "brand": "نوتراکس",
+    "aliases": [
+      "Nutrax"
+    ]
+  },
+  {
+    "brand": "گلدن لایف",
+    "aliases": [
+      "Golden Life"
+    ]
+  },
+  {
+    "brand": "هلث اید",
+    "aliases": [
+      "HealthAid",
+      "هلث‌اید"
+    ]
+  },
+  {
+    "brand": "ویتافیز",
+    "aliases": [
+      "VitaFizz"
+    ]
+  },
+  {
+    "brand": "هانسال",
+    "aliases": [
+      "Hansal"
+    ]
+  },
+  {
+    "brand": "نچرال ورلد",
+    "aliases": [
+      "Natural World"
+    ]
+  },
+  {
+    "brand": "گرین نیچر",
+    "aliases": [
+      "Green Nature"
+    ]
+  },
+  {
+    "brand": "باریج اسانس",
+    "aliases": [
+      "Barij",
+      "باریج"
+    ]
+  },
+  {
+    "brand": "گل دارو",
+    "aliases": [
+      "Goldaru",
+      "گلدارو"
+    ]
+  },
+  {
+    "brand": "دینه",
+    "aliases": [
+      "Dineh"
+    ]
+  },
+  {
+    "brand": "هیمالیا",
+    "aliases": [
+      "Himalaya"
+    ]
+  },
+  {
+    "brand": "پدیا بست",
+    "aliases": [
+      "PediaBest",
+      "پدیابست"
+    ]
+  },
+  {
+    "brand": "نورس هارویز",
+    "aliases": [
+      "Nurse Harvey’s",
+      "Nurse Harveys"
+    ]
+  },
+  {
+    "brand": "سولوویتا",
+    "aliases": [
+      "Solovita"
+    ]
+  },
+  {
+    "brand": "پروسپان",
+    "aliases": [
+      "Prospan"
+    ]
+  },
+  {
+    "brand": "سانستول",
+    "aliases": [
+      "Sanostol",
+      "سان استول"
+    ]
+  },
+  {
+    "brand": "ویتـابیوتیکس",
+    "aliases": [
+      "Vitabiotics",
+      "ویتابیوتیکس"
+    ]
+  },
+  {
+    "brand": "لیکو",
+    "aliases": [
+      "Liqo"
+    ]
+  },
+  {
+    "brand": "دیر بیر",
+    "aliases": [
+      "Dear Bear"
+    ]
+  },
+  {
+    "brand": "سیدرال",
+    "aliases": [
+      "SiderAL"
+    ]
+  },
+  {
+    "brand": "ویواتون",
+    "aliases": [
+      "VivaTune",
+      "ویوا تون"
+    ]
+  },
+  {
+    "brand": "ویتا استار",
+    "aliases": [
+      "VitaStar"
+    ]
+  },
+  {
+    "brand": "هلث والت",
+    "aliases": [
+      "Health Vault"
+    ]
+  },
+  {
+    "brand": "اسکای ویت",
+    "aliases": [
+      "SkyVit"
+    ]
+  },
+  {
+    "brand": "سوپرابیون",
+    "aliases": [
+      "Suprabion"
+    ]
+  },
+  {
+    "brand": "بایوکول",
+    "aliases": [
+      "BioColl"
+    ]
+  },
+  {
+    "brand": "کلاژینو",
+    "aliases": [
+      "Collagino"
+    ]
+  },
+  {
+    "brand": "ویتـاول",
+    "aliases": [
+      "Vitawell",
+      "ویتاول"
+    ]
+  },
+  {
+    "brand": "ویتان",
+    "aliases": [
+      "Vitane"
+    ]
+  },
+  {
+    "brand": "نچرال فیت",
+    "aliases": [
+      "Nature Fit"
+    ]
+  },
+  {
+    "brand": "نوتری سنتری",
+    "aliases": [
+      "Nutri Century"
+    ]
+  },
+  {
+    "brand": "ففول",
+    "aliases": [
+      "Fefol"
+    ]
+  },
+  {
+    "brand": "ماراتن تایم",
+    "aliases": [
+      "Marathon Time"
+    ]
+  },
+  {
+    "brand": "مای لیدی",
+    "aliases": [
+      "MyLady",
+      "مای‌لیدی"
+    ]
+  },
+  {
+    "brand": "پنبه ریز",
+    "aliases": [
+      "Panberes",
+      "پنبه‌ریز"
+    ]
+  },
+  {
+    "brand": "تارومار",
+    "aliases": [
+      "TaroMar",
+      "تارو مار"
+    ]
+  },
+  {
+    "brand": "کاسپین",
+    "aliases": [
+      "Caspian"
+    ]
+  },
+  {
+    "brand": "افروز",
+    "aliases": [
+      "Afrooz"
+    ]
+  },
+  {
+    "brand": "دیت",
+    "aliases": [
+      "Deet"
+    ]
+  },
+  {
+    "brand": "ریسورس",
+    "aliases": [
+      "Resource"
+    ]
+  }
+]
