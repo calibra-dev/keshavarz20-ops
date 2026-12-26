@@ -1,0 +1,94 @@
+name: Raiti pharmacy sequential product verification
+on:
+  push:
+    branches: [raiti-pharmacy-excel-match-20261226]
+    paths: ['.github/workflows/raiti-pharmacy-sequential.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  stop_previous:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      actions: write
+      contents: read
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: calibra-dev/keshavarz20-ops
+    steps:
+      - name: Cancel only the superseded sitemap run
+        shell: bash
+        run: |
+          set -euo pipefail
+          run_id=51918720308
+          status=$(gh api "repos/$GH_REPO/actions/runs/$run_id" --jq .status)
+          echo "PREVIOUS_STATUS=$status"
+          if [ "$status" != completed ]; then
+            gh api --method POST "repos/$GH_REPO/actions/runs/$run_id/cancel" --silent
+            for i in $(seq 1 36); do
+              status=$(gh api "repos/$GH_REPO/actions/runs/$run_id" --jq .status)
+              if [ "$status" = completed ]; then break; fi
+              sleep 5
+            done
+          fi
+          gh api "repos/$GH_REPO/actions/runs/$run_id" --jq '{id,status,conclusion}'
+          test "$(gh api "repos/$GH_REPO/actions/runs/$run_id" --jq .status)" = completed
+  verify:
+    needs: stop_previous
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: pharmacy-digikala-link-index
+          run-id: 51476575639
+          github-token: ${{ github.token }}
+          path: prior-index
+      - name: Install Chromium
+        run: |
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - name: Sequentially verify previously discovered candidate product pages
+        run: |
+          python -u - <<'PY'
+          import sys, json, time, urllib.request, urllib.robotparser
+          from pathlib import Path
+          sys.path.insert(0,"raiti-pharmacy-excel-match")
+          import catalog_verify as c
+          c.prior_index()
+          # Candidate discovery is from the already saved index; no sitemap or
+          # automated requests to disallowed search-query URLs.
+          c.STATE["method"]="prior candidate index + sequential Chromium product-page verification"
+          c.STATE["full_name_search_complete"]=False
+          c.export({})
+          rp=urllib.robotparser.RobotFileParser()
+          with urllib.request.urlopen(urllib.request.Request(c.BASE+"/robots.txt",headers={"User-Agent":c.AGENT}),timeout=20) as r:
+              rp.parse(r.read().decode("utf-8").splitlines())
+          if not rp.can_fetch(c.AGENT,c.BASE+"/product/dkp-1234/"):
+              c.STATE["access_blocked"]=True
+              c.STATE["block_reason"]="product_path_disallowed"
+              c.export({})
+              raise SystemExit(3)
+          cache=c.check_pages()
+          c.export(cache)
+          out=c.OUT
+          # Explicitly label the output partial; prior index is not full coverage.
+          (out/"confirmed-ids.txt").rename(out/"partial-confirmed-ids.txt")
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: raiti-pharmacy-sequential-partial
+          path: raiti-pharmacy-result/
+          if-no-files-found: warn
+          retention-days: 7
