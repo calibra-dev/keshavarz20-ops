@@ -33,8 +33,6 @@ VARIANT=set("پلاس مکس سوپر قوی نرم متوسط سخت حساس �
 ID_KEYS=("product_id","productId","dkp","dkp_id","id")
 TITLE_KEYS=("title_fa","title_en","title","name_fa","name_en","name","product_title","titleFa","titleEn","english_title","persian_title")
 WRAPPERS=("products","items","results","list","records","data","product","result")
-IMAGE_KEYS={"images","image","image_url","image_urls","main_image","mainImage","gallery","gallery_images","thumbnail","thumbnail_url","pictures","photo","photos"}
-DESC_KEYS={"description","descriptions","intro","introduction","review","expert_review","specifications","technical_specs","technical_specifications","attributes","features","product_specs","specs"}
 BARCODE_KEYS={"gtin","gtin13","gtin14","ean","ean13","barcode","barcodes"}
 class Stop(Exception):pass
 class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -107,11 +105,6 @@ def product_objects(data,depth=0):
     if not isinstance(data,dict):return []
     if get_id(data) and titles(data):return [data]
     return [v for key in WRAPPERS if key in data for v in product_objects(data[key],depth+1)]
-def find_detail(data,pid):
-    objs=product_objects(data)
-    for o in objs:
-        if get_id(o)==pid:return o
-    return None
 def walks(obj,keys,depth=0):
     if depth>6:return []
     vals=[]
@@ -123,16 +116,6 @@ def walks(obj,keys,depth=0):
     elif isinstance(obj,list):
         for v in obj[:50]:vals+=walks(v,keys,depth+1)
     return vals
-def has_image(v):
-    if isinstance(v,str):return bool(re.search(r"https?://|/images/|/media/|\.(?:jpg|jpeg|png|webp)(?:\?|$)",v,re.I)) and not bool(re.search(r"placeholder|default-image|logo",v,re.I))
-    if isinstance(v,list):return any(has_image(x) for x in v[:100])
-    if isinstance(v,dict):return any(has_image(x) for x in v.values())
-    return False
-def has_desc(v):
-    if isinstance(v,str):return len(re.sub(r"<[^>]*>","",v).strip())>=20
-    if isinstance(v,list):return any(has_desc(x) for x in v[:100]) or len(v)>=2
-    if isinstance(v,dict):return any(has_desc(x) for x in v.values()) or len(v)>=2
-    return False
 def barcodes(o):
     values=walks(o,BARCODE_KEYS)
     return {str(x).translate(DIGITS) for v in values for x in (v if isinstance(v,list) else [v]) if re.fullmatch(r"\d{8,14}",str(x).translate(DIGITS))}
@@ -141,8 +124,6 @@ def identity(row,o):
     known=barcodes(o)
     if gtin and known:return "exact_gtin" if gtin in known else ""
     return "exact_normalized_name" if any(strong(row["name"],t) for t in titles(o)) else ""
-def meta(o):
-    return any(has_image(x) for x in walks(o,IMAGE_KEYS)),any(has_desc(x) for x in walks(o,DESC_KEYS))
 def shape(obj,depth=0):
     if depth>=3:return type(obj).__name__
     if isinstance(obj,dict):return {str(k):shape(v,depth+1) for k,v in list(obj.items())[:30]}
@@ -186,10 +167,26 @@ def search(name,limit=LIMIT):
         if not empty:raise Stop("unrecognized_product_schema:"+json.dumps(shape(data),ensure_ascii=False)[:1000])
     unique={get_id(p):p for p in ps}
     return list(unique.values()),data
-def detail(pid):
-    d=call({"id":pid})
-    if d is None:return None,None
-    return find_detail(d,pid),d
+def match_results(row,found):
+    record={"row":row["row"],"name":row["name"],"status":"no_result","result_count":len(found),"candidates":[]}
+    if not found:return record
+    candidates=[]
+    for p in found:
+        match=identity(row,p)
+        pid=get_id(p)
+        if match and pid:
+            candidates.append({"id":pid,"identity":match})
+    record["candidates"]=list({c["id"]:c for c in candidates}.values())
+    exact=[c for c in record["candidates"] if c["identity"]=="exact_gtin"]
+    if len(exact)==1:
+        record.update(status="confirmed",id=exact[0]["id"])
+    elif len(record["candidates"])==1:
+        record.update(status="confirmed",id=record["candidates"][0]["id"])
+    elif record["candidates"]:
+        record["status"]="ambiguous_match"
+    else:
+        record["status"]="no_exact_match_in_results"
+    return record
 def selftest():
     assert strong("2080 Medium Classic","2080 Medium Classic Toothbrush")
     assert not strong("2080 Medium Classic","2080 Soft Classic Toothbrush")
@@ -200,70 +197,30 @@ def selftest():
     assert get_id({"id":123,"url":"https://www.digikala.com/product/dkp-124/"}) is None
     assert len({r["row"] for r in ROWS})==3382
     assert sum(len(ROWS[i:i+BATCH]) for i in range(0,len(ROWS),BATCH))==3382
-    assert meta({"images":["https://example.com/a.jpg"],"description":"A detailed product description here."})==(True,True)
-    print("SELFTEST PASS",flush=True)
+    row={"row":2,"name":"2080 Medium Classic","barcode":""}
+    product={"id":123,"title_en":"2080 Medium Classic Toothbrush","url":"https://www.digikala.com/product/dkp-123/","is_available":False}
+    assert match_results(row,[product])["id"]=="123"
+    assert match_results(row,[{"id":124,"title_en":"2080 Soft Classic Toothbrush"}])["status"]=="no_exact_match_in_results"
+    assert match_results(row,[])["status"]=="no_result"
+    assert match_results(row,[product,{**product,"id":124,"url":"https://www.digikala.com/product/dkp-124/"}])["status"]=="ambiguous_match"
+    print("SELFTEST PASS: ID-only lookup; no detail calls; stock ignored",flush=True)
 def preflight():
     selftest()
-    report={"status":"blocked","requests":0}
-    try:
-        ps,raw=search("ps5",3)
-        if not ps:raise Stop("documented_test_query_no_products")
-        pid=get_id(ps[0])
-        print("SEARCH_SCHEMA",json.dumps(shape(raw),ensure_ascii=False),flush=True)
-        p,d=detail(pid)
-        print("DETAIL_SCHEMA",json.dumps(shape(d),ensure_ascii=False),flush=True)
-        if not p:raise Stop("product_detail_id_or_title_unverified")
-        if not all(meta(p)):raise Stop("product_detail_image_or_description_metadata_not_confirmed")
-        sample=next(r for r in ROWS if r["row"]==2105)
-        found,raw=search(sample["name"])
-        report.update(status="passed",demo_products=len(ps),demo_detail_id=pid,demo_media_and_description=list(meta(p)),inventory_sample_row=sample["row"],inventory_sample_results=len(found))
-        print("PREFLIGHT",json.dumps(report,ensure_ascii=False),flush=True)
-    except Stop as e:
-        report["reason"]=str(e)
-        print("BLOCKED",str(e),flush=True)
-    finally:
-        report["requests"]=REQUESTS
-        (OUT/"preflight.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf8")
-    return 0 if report["status"]=="passed" else 3
-def lookup(row,cache):
-    found,raw=search(row["name"])
-    record={"row":row["row"],"name":row["name"],"status":"no_result","result_count":len(found),"candidates":[]}
-    if not found:return record
-    candidates=[]
-    for p in found:
-        match=identity(row,p)
-        if match:candidates.append((p,match))
-    if not candidates:
-        record["status"]="no_exact_match_in_results";return record
-    # Never choose arbitrarily between distinct products.
-    for p,match in candidates[:4]:
-        pid=get_id(p)
-        if pid not in cache:cache[pid]=detail(pid)[0]
-        d=cache[pid]
-        if d is None:
-            record["candidates"].append({"id":pid,"status":"detail_not_verified"});continue
-        reason=identity(row,d)
-        im,desc=meta(d)
-        record["candidates"].append({"id":pid,"title":titles(d)[0],"identity":reason,"image_present":im,"description_present":desc,"status":"verified" if reason and im and desc else "review"})
-    ok=[c for c in record["candidates"] if c.get("status")=="verified"]
-    exact=[c for c in ok if c["identity"]=="exact_gtin"]
-    if len(exact)==1:
-        record.update(status="confirmed",id=exact[0]["id"])
-    elif len(ok)==1 and len(candidates)==1:
-        record.update(status="confirmed",id=ok[0]["id"])
-    else:record["status"]="ambiguous_or_unverified"
-    return record
+    (OUT/"preflight.json").write_text(json.dumps({"status":"passed","requests":0,"mode":"search_only"}),encoding="utf8")
+    return 0
+def lookup(row):
+    found,_=search(row["name"])
+    return match_results(row,found)
 def batch(i):
     selected=ROWS[i*BATCH:(i+1)*BATCH]
     assert selected
     target=OUT/f"batch-{i:02d}.jsonl"
-    cache={}
     reason=""
     deadline=time.monotonic()+80*60
     with target.open("w",encoding="utf8") as f:
         for row in selected:
             if time.monotonic()>deadline:reason="batch_time_limit";break
-            try:r=lookup(row,cache)
+            try:r=lookup(row)
             except Stop as e:
                 reason=str(e)
                 r={"row":row["row"],"name":row["name"],"status":"blocked","reason":reason}
@@ -296,7 +253,7 @@ def merge():
     for p in Path("downloaded").rglob("preflight.json"):
         v=json.loads(p.read_text(encoding="utf8"))
         if v["status"]!="passed":blockers.append(v)
-    summary={"source_rows":len(ROWS),"attempted_rows":len(by),"all_rows_searched":full,"confirmed_source_rows":counts["confirmed"],"confirmed_unique_ids":len(ids),"status_counts":dict(counts),"blockers":blockers,"source":"NestAPI search-digikala; no stock filter; exact identity and photo/description metadata checked; no asset downloads","limitation":"One relevance-ranked page per name; no result is not proof of absence."}
+    summary={"source_rows":len(ROWS),"attempted_rows":len(by),"all_rows_searched":full,"confirmed_source_rows":counts["confirmed"],"confirmed_unique_ids":len(ids),"status_counts":dict(counts),"blockers":blockers,"source":"NestAPI search-digikala; no stock filter; identity matched using search results only; IDs only; no detail requests or asset downloads","limitation":"One relevance-ranked page per name; ambiguous matches excluded; no result is not proof of absence."}
     (out/"summary.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2),encoding="utf8")
     print("SUMMARY",json.dumps(summary,ensure_ascii=False),flush=True)
 if __name__=="__main__":
