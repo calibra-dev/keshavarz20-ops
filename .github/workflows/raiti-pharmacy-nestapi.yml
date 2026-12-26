@@ -1,4 +1,4 @@
-name: Raiti NestAPI sequential inventory lookup
+name: Raiti NestAPI ID-only sequential lookup
 on:
   push:
     branches: [raiti-pharmacy-excel-match-20261226]
