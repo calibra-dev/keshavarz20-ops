@@ -1,6 +1,6 @@
 {
-  "batch": 10,
-  "phase": "batch_uploaded",
+  "batch": 11,
+  "phase": "starting",
   "checked_unique": 4297,
   "resolved": 4192,
   "successful": 3554,
@@ -20,14 +20,7 @@
   "current_brand": null,
   "current_status": null,
   "retry_attempted": 12,
-  "packages": [
-    {
-      "filename": "Dr-Hosseini-products-03001-03500.zip",
-      "products": 500
-    }
-  ],
-  "stop_reason": null,
   "total": 6028,
-  "last_update_utc": "2026-12-27T19:07:20.852390+00:00",
+  "last_update_utc": "2026-12-27T19:08:02.234589+00:00",
   "run_id": "52100373028"
 }
