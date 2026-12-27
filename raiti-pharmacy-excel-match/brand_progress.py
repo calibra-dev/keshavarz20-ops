@@ -82,6 +82,7 @@ class Reporter:
         self.error = None
         self.ids = set()
         self.seed_ids = 0
+        self.prior_finished_indices = None
         self.skipped_brands = []
         self.records = []
         self.current = None
@@ -111,13 +112,17 @@ class Reporter:
             finished = sum(r["status"] != "blocked" for r in self.records)
             uncertain = sum(r["status"] not in ("searched", "blocked") for r in self.records)
             remaining = self.total - finished
-            newly_finished = sum(r["index"] not in range(1,65) for r in self.records if r["status"] != "blocked") if self.skipped_brands == [64] else finished
+            prior = self.prior_finished_indices
+            if prior is None:
+                prior = set(range(1,65)) if self.skipped_brands == [64] else set()
+            newly_finished = sum(r["index"] not in prior for r in self.records if r["status"] != "blocked")
             return {"schema": 2, "mode": self.mode, "run_id": os.environ.get("GITHUB_RUN_ID", "local"),
                     "attempt": os.environ.get("GITHUB_RUN_ATTEMPT", "1"),
                     "sequence": self.seq, "status": self.status, "started_at": self.started_at,
                     "updated_at": utc_now(), "elapsed_seconds": round(elapsed),
                     "total_brands": self.total, "finished_brands": finished,
                     "remaining_brands": remaining, "uncertain_brands": uncertain,
+                    "newly_finished_brands": newly_finished,
                     "zero_id_brands": sum(r["status"] != "blocked" and r["count"] == 0 for r in self.records),
                     "progress_percent": round(100 * finished / max(self.total, 1), 2),
                     "unique_ids": len(self.ids), "prior_unique_ids": self.seed_ids, "new_unique_ids": len(self.ids)-self.seed_ids, "skipped_brands": self.skipped_brands, "ids": sorted(self.ids, key=int),
