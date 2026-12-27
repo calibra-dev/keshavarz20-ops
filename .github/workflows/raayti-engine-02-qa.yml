@@ -1,0 +1,19 @@
+name: Raayti engine-02 offline QA
+on:
+  push:
+    branches: [raiti-export-engine-02]
+    paths: ['.github/workflows/raayti-engine-02-qa.yml','research-input/engine-02/export.py']
+permissions:
+  contents: read
+jobs:
+  selftest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - run: python -m py_compile research-input/engine-02/export.py
+      - run: PYTHONPATH=. python -u research-input/engine-02/export.py selftest
