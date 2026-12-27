@@ -1,6 +1,6 @@
 {
-  "batch": 3,
-  "phase": "batch_uploaded",
+  "batch": 4,
+  "phase": "starting",
   "checked_unique": 1500,
   "resolved": 1473,
   "successful": 1389,
@@ -20,16 +20,9 @@
   "current_brand": null,
   "current_status": null,
   "retry_attempted": 0,
-  "packages": [
-    {
-      "filename": "Raayti-engine-02-products-00501-01000.zip",
-      "products": 500
-    }
-  ],
-  "stop_reason": null,
   "engine_id": "engine-02",
   "input_sha256": "75d19ae463214b988f7f00e18aa0f76635a9a94956fe256a5b33edc17de20cc8",
   "total": 3729,
-  "last_update_utc": "2026-12-27T21:10:49.075830+00:00",
+  "last_update_utc": "2026-12-27T21:11:50.244951+00:00",
   "run_id": "52123474549"
 }
