@@ -1,5 +1,5 @@
 """Sequential brand census using the existing NestAPI search transport. IDs only."""
-import json,re,sys,time,unicodedata
+import json,re,sys,time,unicodedata,os
 from pathlib import Path
 import nestapi_lookup as n
 from brand_progress import Reporter, GitHubSink, ReportingError
@@ -43,16 +43,40 @@ def selftest():
     print("SELFTEST PASS",flush=True)
 def run(reporter):
     selftest()
-    reporter.start()
+    start=int(os.environ.get("BRAND_START","1"))
+    if not 1<=start<=len(BRANDS):raise ValueError("invalid start brand")
     records=[];ids=set();blocked=""
+    if start!=1:
+        prior=Path(os.environ["PRIOR_BRAND_OUTPUT"])
+        records=json.loads((prior/"brand-audit.json").read_text(encoding="utf-8"))
+        assert start==65 and len(records)==64, "unexpected prior checkpoint"
+        assert [r["brand"] for r in records]==[b["brand"] for b in BRANDS[:64]], "prior brand order mismatch"
+        assert records[63]["status"]=="blocked", "expected blocked brand 64"
+        assert all(r["status"]!="blocked" for r in records[:63])
+        seed=(prior/"Product-IDs-PARTIAL.txt").read_text(encoding="utf-8").splitlines()
+        assert len(seed)==6028 and len(set(seed))==6028 and all(re.fullmatch(r"[1-9][0-9]*",x) for x in seed), "invalid prior ID set"
+        assert set(seed)=={x for r in records for x in r["ids"]}, "prior audit ID mismatch"
+        ids=set(seed)
+        for j,r in enumerate(records[:63],1):
+            reporter.complete_brand(j,r,0)
+        # Brand 64 was blocked. Preserve the audit record but never mark it finished.
+        records[63]["status"]="skipped_after_prior_block"
+        reporter.skipped_brands=[64]
+        reporter.seed_ids=len(ids)
+        reporter.ids.update(ids)
+        (OUT/"brand-audit.json").write_text(json.dumps(records,ensure_ascii=False,indent=2))
+        (OUT/"Product-IDs-PARTIAL.txt").write_text("".join(x+"\n" for x in sorted(ids,key=int)))
+        print("RESUME_VERIFIED",start,"prior_unique_ids",len(ids),"skipped",64,flush=True)
+    reporter.start()
     deadline=time.monotonic()+320*60
-    for i,b in enumerate(BRANDS):
+    for i in range(start-1,len(BRANDS)):
+        b=BRANDS[i]
         r={"brand":b["brand"],"queries":[],"ids":[],"status":"searched"}
         found=set()
-        reporter.observe(index=i+1,brand=b['brand'],requests=n.REQUESTS)
         # Persian plus primary English spelling; additional variants only when distinct.
         queries=list(dict.fromkeys([b["brand"]]+b["aliases"]))
         try:
+            reporter.observe(index=i+1,brand=b['brand'],requests=n.REQUESTS)
             for q in queries:
                 if time.monotonic()>deadline:raise n.Stop("time_budget")
                 seen_pages=set();qr={"query":q,"pages":0,"results":0,"stop":""}
@@ -83,7 +107,7 @@ def run(reporter):
         reporter.complete_brand(i+1,r,n.REQUESTS)
         if blocked:break
     full=len(records)==len(BRANDS) and all(r["status"]=="searched" for r in records)
-    summary={"brands":len(BRANDS),"processed":len(records),"unique_ids":len(ids),"all_query_pages_exhausted":full,"blocked":blocked,"requests":n.REQUESTS,"limitations":"Brand inferred from explicit field or distinctive title tokens. Ambiguous names without explicit brand excluded. Keyword search does not establish complete catalog coverage. No stock filter, no detail or image downloads."}
+    summary={"brands":len(BRANDS),"processed":sum(r["status"] not in ("blocked","skipped_after_prior_block") for r in records),"skipped_brands":[64] if start==65 else [],"unique_ids":len(ids),"all_query_pages_exhausted":full,"blocked":blocked,"requests":n.REQUESTS,"limitations":"Brand inferred from explicit field or distinctive title tokens. Ambiguous names without explicit brand excluded. Keyword search does not establish complete catalog coverage. No stock filter, no detail or image downloads."}
     (OUT/"summary.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2))
     if full:(OUT/"Product-IDs-PARTIAL.txt").rename(OUT/"Product-IDs.txt")
     print("SUMMARY",json.dumps(summary,ensure_ascii=False),flush=True)
