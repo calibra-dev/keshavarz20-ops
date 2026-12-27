@@ -2,6 +2,7 @@
 import json,re,sys,time,unicodedata
 from pathlib import Path
 import nestapi_lookup as n
+from brand_progress import Reporter, GitHubSink, ReportingError
 
 BRANDS=json.loads((Path(__file__).parent/"photo_brands.json").read_text())
 OUT=Path("brand-output");OUT.mkdir(exist_ok=True)
@@ -40,13 +41,15 @@ def selftest():
     assert not brandmatch({"brand":"مای","aliases":["MY"]},{"title_fa":"شامپو مای"})
     assert n.get_id({"id":123,"url":"https://www.digikala.com/product/dkp-123/"})=="123"
     print("SELFTEST PASS",flush=True)
-def run():
+def run(reporter):
     selftest()
+    reporter.start()
     records=[];ids=set();blocked=""
     deadline=time.monotonic()+320*60
     for i,b in enumerate(BRANDS):
         r={"brand":b["brand"],"queries":[],"ids":[],"status":"searched"}
         found=set()
+        reporter.observe(index=i+1,brand=b['brand'],requests=n.REQUESTS)
         # Persian plus primary English spelling; additional variants only when distinct.
         queries=list(dict.fromkeys([b["brand"]]+b["aliases"]))
         try:
@@ -56,29 +59,58 @@ def run():
                 r["queries"].append(qr)
                 for page in range(1,MAX_PAGES+1):
                     if time.monotonic()>deadline:raise n.Stop("time_budget")
+                    reporter.observe(index=i+1,brand=b['brand'],query=q,page=page,requests=n.REQUESTS)
                     ps=query_page(q,page)
                     signature=tuple(sorted({n.get_id(p) for p in ps if n.get_id(p)}))
                     qr["pages"]+=1;qr["results"]+=len(ps)
+                    reporter.observe(index=i+1,brand=b['brand'],query=q,page=page,requests=n.REQUESTS,page_done=True)
                     if not ps:qr["stop"]="empty_page";break
                     if signature in seen_pages:qr["stop"]="repeated_page";r["status"]="pagination_unverified";break
                     seen_pages.add(signature)
                     for p in ps:
                         pid=n.get_id(p)
                         if pid and n.url_id(p.get("url"))==pid and brandmatch(b,p):found.add(pid)
+                    reporter.observe(index=i+1,brand=b['brand'],query=q,page=page,requests=n.REQUESTS,new_ids=found)
                     if len(ps)<LIMIT:qr["stop"]="short_page";break
                 else:
                     qr["stop"]="page_cap";r["status"]="page_cap_reached"
-        except n.Stop as e:
+        except (n.Stop, ReportingError) as e:
             blocked=str(e);r["status"]="blocked";r["reason"]=blocked
         r["ids"]=sorted(found,key=int);ids.update(found);records.append(r)
         (OUT/"brand-audit.json").write_text(json.dumps(records,ensure_ascii=False,indent=2))
         (OUT/"Product-IDs-PARTIAL.txt").write_text("".join(x+"\n" for x in sorted(ids,key=int)))
         print("BRAND",i+1,b["brand"],r["status"],"ids",len(found),"total",len(ids),"requests",n.REQUESTS,flush=True)
+        reporter.complete_brand(i+1,r,n.REQUESTS)
         if blocked:break
     full=len(records)==len(BRANDS) and all(r["status"]=="searched" for r in records)
     summary={"brands":len(BRANDS),"processed":len(records),"unique_ids":len(ids),"all_query_pages_exhausted":full,"blocked":blocked,"requests":n.REQUESTS,"limitations":"Brand inferred from explicit field or distinctive title tokens. Ambiguous names without explicit brand excluded. Keyword search does not establish complete catalog coverage. No stock filter, no detail or image downloads."}
     (OUT/"summary.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2))
     if full:(OUT/"Product-IDs-PARTIAL.txt").rename(OUT/"Product-IDs.txt")
     print("SUMMARY",json.dumps(summary,ensure_ascii=False),flush=True)
+    reporter.finish('blocked' if blocked else ('queries_finished' if full else 'incomplete'),blocked)
     return 3 if blocked else 0
-if __name__=="__main__":sys.exit(run())
+def smoke():
+    import tempfile
+    original_brands,original_query,original_out,original_limit=BRANDS[:],query_page,OUT,LIMIT
+    # Exercise genuine engine code with deterministic synthetic responses; zero provider requests.
+    test_brand={"brand":"FixtureBrand","aliases":[]}
+    def fake(q,page):
+        assert q=="FixtureBrand" and page==1
+        time.sleep(2)
+        return [{"id":123456789,"title_en":"FixtureBrand sample","url":"https://www.digikala.com/product/dkp-123456789/"}]
+    reporter=Reporter(1,OUT,GitHubSink(),interval=1,mode="smoke_test")
+    reporter.start()
+    reporter.observe(index=1,brand=test_brand["brand"],query="FixtureBrand",page=1)
+    products=fake("FixtureBrand",1)
+    ids=[n.get_id(p) for p in products if brandmatch(test_brand,p) and n.url_id(p.get("url"))==n.get_id(p)]
+    reporter.observe(index=1,brand=test_brand["brand"],query="FixtureBrand",page=1,new_ids=ids,page_done=True)
+    reporter.complete_brand(1,{"brand":test_brand["brand"],"status":"searched","ids":ids},0)
+    reporter.finish("smoke_passed")
+    snap=json.loads((OUT/"progress.json").read_text())
+    assert snap["unique_ids"]==1 and snap["finished_brands"]==1 and snap["requests"]==0 and snap["sequence"]>=3
+    print("LIVE_SMOKE_PASS",flush=True)
+if __name__=="__main__":
+    if "--smoke" in sys.argv:
+        smoke()
+    else:
+        sys.exit(run(Reporter(len(BRANDS),OUT,GitHubSink())))
