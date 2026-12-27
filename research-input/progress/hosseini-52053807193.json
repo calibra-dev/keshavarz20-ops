@@ -1,6 +1,6 @@
 {
   "batch": 2,
-  "phase": "diagnosing",
+  "phase": "diagnostic_hold",
   "checked_unique": 168,
   "resolved": 154,
   "successful": 154,
@@ -17,7 +17,111 @@
   "current_brand": null,
   "current_status": null,
   "retry_attempted": 0,
+  "diagnostics": [
+    {
+      "role": "previous_title_timeout",
+      "dkp": "98942",
+      "status": "FAILED",
+      "http_status": 200,
+      "page_diagnostic": {
+        "classification": "UNKNOWN",
+        "evidence": "No confirmed product or explicit missing-page marker",
+        "document_title": "هایپرمارکت دیجی‌کالا",
+        "heading": "",
+        "product_section": false,
+        "exact_product_metadata": 0,
+        "exact_product_links": 0,
+        "public_layout": {
+          "canonical": "",
+          "headings": [],
+          "exact_links": [],
+          "exact_products": [],
+          "controls": [
+            {
+              "label": "تغییر آدرس",
+              "tag": "BUTTON"
+            },
+            {
+              "label": "بستن",
+              "tag": "BUTTON"
+            },
+            {
+              "label": "جستجوی کالا، فروشگاه، برند، دسته بندی و ...",
+              "tag": "INPUT"
+            },
+            {
+              "label": "ورود | ثبت نام",
+              "tag": "BUTTON"
+            },
+            {
+              "label": "جزئیات محصول",
+              "tag": "BUTTON"
+            },
+            {
+              "label": "بازگشت به دیجی‌کالا",
+              "tag": "BUTTON"
+            },
+            {
+              "label": "ناموجود",
+              "tag": "BUTTON"
+            }
+          ],
+          "body_excerpt": "سوپرمارکت فعلاً در این آدرس فعال نیست\n\nنسخه جدید سوپرمارکت هنوز در این محدوده فعال نشده است. می‌توانید آدرس را تغییر دهید یا از نسخه قبلی استفاده کنید.\n\nتغییر آدرس\n\nارسال به\n\nمیدان تجریش\n\nورود | ثبت نام\n\nجزئیات محصول\n\nبازگشت به دیجی‌کالا\n\nناموجود"
+        }
+      },
+      "error": "No exact product details in public alternate layout"
+    },
+    {
+      "role": "next_unattempted",
+      "dkp": "98989",
+      "status": "FAILED",
+      "http_status": 200,
+      "page_diagnostic": {
+        "classification": "UNKNOWN",
+        "evidence": "No confirmed product or explicit missing-page marker",
+        "document_title": "هایپرمارکت دیجی‌کالا",
+        "heading": "",
+        "product_section": false,
+        "exact_product_metadata": 0,
+        "exact_product_links": 0,
+        "public_layout": {
+          "canonical": "",
+          "headings": [],
+          "exact_links": [],
+          "exact_products": [],
+          "controls": [
+            {
+              "label": "بستن",
+              "tag": "BUTTON"
+            },
+            {
+              "label": "جستجوی کالا، فروشگاه، برند، دسته بندی و ...",
+              "tag": "INPUT"
+            },
+            {
+              "label": "ورود | ثبت نام",
+              "tag": "BUTTON"
+            },
+            {
+              "label": "جزئیات محصول",
+              "tag": "BUTTON"
+            },
+            {
+              "label": "بازگشت به دیجی‌کالا",
+              "tag": "BUTTON"
+            },
+            {
+              "label": "افزودن به سبد",
+              "tag": "BUTTON"
+            }
+          ],
+          "body_excerpt": "جستجوهای محبوب\n\nشیر\n\nروغن\n\nتخم مرغ\n\nپنیر\n\nماست\n\nارسال به\n\nمیدان تجریش\n\nورود | ثبت نام\n\nقفسه های سوپرمارکتی\n\nپک خرید به صرفه\n\nتنقلات\n\nلبنیات و بستنی\n\nنوشیدنی\n\nخواربار و نان\n\nپروتئین و تخم‌مرغ\n\nمیوه و سبزیجات تازه\n\nچاشنی و افزودنی\n\nخانه و سبک زندگی\n\nکنسرو و غذای‌آماده\n\nآرایشی و بهداشتی\n\nکودک و نوزاد\n\nخشکبار، شیرینی و دسر\n\nشوینده و دستمال\n\nصبحانه\n\nجزئیات محصول\n\nبازگشت به دیجی‌کالا\n\nشامپو و مراقبت مو\n\nاسپری نرم کننده مو کودک مدل 001 فیروز حجم 300 میلی لیتر\n\n300 میلی‌لیتر\n\n230,100\n\nافزودن به سبد"
+        }
+      },
+      "error": "No exact product details in public alternate layout"
+    }
+  ],
   "total": 6028,
-  "last_update_utc": "2026-12-27T03:59:49.597726+00:00",
+  "last_update_utc": "2026-12-27T04:00:50.581103+00:00",
   "run_id": "52053807193"
 }
