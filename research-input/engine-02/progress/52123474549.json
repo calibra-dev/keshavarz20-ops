@@ -1,9 +1,9 @@
 {
   "batch": 5,
-  "phase": "extracting",
-  "checked_unique": 2499,
-  "resolved": 2452,
-  "successful": 2220,
+  "phase": "packaged_pending_upload",
+  "checked_unique": 2500,
+  "resolved": 2453,
+  "successful": 2221,
   "excluded_multipack": 219,
   "excluded_duplicate": 13,
   "source_not_found": 0,
@@ -11,18 +11,24 @@
   "deferred_public_access": 36,
   "deferred_missing_description": 10,
   "successful_without_specifications": 0,
-  "remaining_unchecked": 1230,
-  "unresolved": 1277,
+  "remaining_unchecked": 1229,
+  "unresolved": 1276,
   "durable_successful": 1797,
-  "delivery_products": 1500,
-  "current_dkp": "9401934",
-  "current_title": "ضد یخ کاسپین مدل Zedyakh1L حجم 1 لیتر",
-  "current_brand": "برند کاسپین",
-  "current_status": "PASS",
+  "delivery_products": 2000,
+  "current_dkp": null,
+  "current_title": null,
+  "current_brand": null,
+  "current_status": null,
   "retry_attempted": 0,
+  "packages": [
+    {
+      "filename": "Raayti-engine-02-products-01501-02000.zip",
+      "products": 500
+    }
+  ],
   "engine_id": "engine-02",
   "input_sha256": "75d19ae463214b988f7f00e18aa0f76635a9a94956fe256a5b33edc17de20cc8",
   "total": 3729,
-  "last_update_utc": "2026-12-27T23:52:04.921456+00:00",
+  "last_update_utc": "2026-12-27T23:52:25.528672+00:00",
   "run_id": "52123474549"
 }
