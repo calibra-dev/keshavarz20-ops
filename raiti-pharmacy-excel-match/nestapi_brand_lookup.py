@@ -46,7 +46,28 @@ def run(reporter):
     start=int(os.environ.get("BRAND_START","1"))
     if not 1<=start<=len(BRANDS):raise ValueError("invalid start brand")
     records=[];ids=set();blocked=""
-    if start!=1:
+    pending=list(range(start-1,len(BRANDS)))
+    if start==135:
+        prior=Path(os.environ["PRIOR_BRAND_OUTPUT"])
+        audit=json.loads((prior/"brand-audit.json").read_text(encoding="utf-8"))
+        seed=(prior/"Product-IDs-PARTIAL.txt").read_text(encoding="utf-8").splitlines()
+        assert len(audit)==135 and [r["brand"] for r in audit]==[b["brand"] for b in BRANDS[:135]]
+        assert audit[63]["status"]=="skipped_after_prior_block" and audit[134]["status"]=="blocked"
+        assert len(seed)==11777 and len(set(seed))==11777 and all(re.fullmatch(r"[1-9][0-9]*",x) for x in seed)
+        assert set(seed)=={x for r in audit for x in r["ids"]}
+        records=[r for j,r in enumerate(audit,1) if j not in (64,135)]
+        assert len(records)==133 and all(r["status"]=="searched" for r in records)
+        ids=set(seed)
+        reporter.prior_finished_indices={j for j in range(1,135) if j!=64}
+        for j,r in enumerate(audit,1):
+            if j in reporter.prior_finished_indices:reporter.complete_brand(j,r,0)
+        reporter.seed_ids=len(ids)
+        reporter.ids.update(ids)
+        pending=list(range(134,len(BRANDS)))+[63]
+        (OUT/"brand-audit.json").write_text(json.dumps(records,ensure_ascii=False,indent=2))
+        (OUT/"Product-IDs-PARTIAL.txt").write_text("".join(x+"\n" for x in sorted(ids,key=int)))
+        print("RESUME_VERIFIED",start,"prior_unique_ids",len(ids),"pending",len(pending),flush=True)
+    elif start!=1:
         prior=Path(os.environ["PRIOR_BRAND_OUTPUT"])
         records=json.loads((prior/"brand-audit.json").read_text(encoding="utf-8"))
         assert start==65 and len(records)==64, "unexpected prior checkpoint"
@@ -69,10 +90,10 @@ def run(reporter):
         print("RESUME_VERIFIED",start,"prior_unique_ids",len(ids),"skipped",64,flush=True)
     reporter.start()
     deadline=time.monotonic()+320*60
-    for i in range(start-1,len(BRANDS)):
+    for i in pending:
         b=BRANDS[i]
         r={"brand":b["brand"],"queries":[],"ids":[],"status":"searched"}
-        found=set()
+        found=set(audit[i]["ids"]) if start==135 and i in (63,134) else set()
         # Persian plus primary English spelling; additional variants only when distinct.
         queries=list(dict.fromkeys([b["brand"]]+b["aliases"]))
         try:
@@ -101,12 +122,15 @@ def run(reporter):
         except (n.Stop, ReportingError) as e:
             blocked=str(e);r["status"]="blocked";r["reason"]=blocked
         r["ids"]=sorted(found,key=int);ids.update(found);records.append(r)
+        if start==135:
+            order={b["brand"]:j for j,b in enumerate(BRANDS)}
+            records.sort(key=lambda rec:order[rec["brand"]])
         (OUT/"brand-audit.json").write_text(json.dumps(records,ensure_ascii=False,indent=2))
         (OUT/"Product-IDs-PARTIAL.txt").write_text("".join(x+"\n" for x in sorted(ids,key=int)))
         print("BRAND",i+1,b["brand"],r["status"],"ids",len(found),"total",len(ids),"requests",n.REQUESTS,flush=True)
         reporter.complete_brand(i+1,r,n.REQUESTS)
         if blocked:break
-    full=len(records)==len(BRANDS) and all(r["status"]=="searched" for r in records)
+    full=len(records)==len(BRANDS) and {r["brand"] for r in records}=={b["brand"] for b in BRANDS} and all(r["status"]=="searched" for r in records)
     summary={"brands":len(BRANDS),"processed":sum(r["status"] not in ("blocked","skipped_after_prior_block") for r in records),"skipped_brands":[64] if start==65 else [],"unique_ids":len(ids),"all_query_pages_exhausted":full,"blocked":blocked,"requests":n.REQUESTS,"limitations":"Brand inferred from explicit field or distinctive title tokens. Ambiguous names without explicit brand excluded. Keyword search does not establish complete catalog coverage. No stock filter, no detail or image downloads."}
     (OUT/"summary.json").write_text(json.dumps(summary,ensure_ascii=False,indent=2))
     if full:(OUT/"Product-IDs-PARTIAL.txt").rename(OUT/"Product-IDs.txt")
