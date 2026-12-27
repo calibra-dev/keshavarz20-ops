@@ -701,6 +701,62 @@ def summarize(state,batch,phase,rows=(),durable=None):
     last=rows[-1] if rows else {}
     return {"batch":batch,"phase":phase,"checked_unique":attempts,"resolved":resolved,"successful":counts["PASS"],"excluded_multipack":counts["EXCLUDED_COLLECTION_OR_MULTIPACK"],"excluded_duplicate":counts["EXCLUDED_DUPLICATE"],"source_not_found":counts["EXCLUDED_SOURCE_NOT_FOUND"],"errors":counts["FAILED"]+counts["BLOCKED"],"deferred_public_access":counts["DEFERRED_PUBLIC_ACCESS"],"deferred_missing_description":counts["DEFERRED_MISSING_DESCRIPTION"],"successful_without_specifications":len(set(state.get("missing_spec_ids",[]))|{r["dkp"] for r in rows if r["status"]=="PASS" and r.get("specifications_status")==MISSING_SPECS}),"remaining_unchecked":len(ids)-attempts,"unresolved":len(ids)-resolved,"durable_successful":len(state["seen"]) if durable is None else durable,"delivery_products":state["delivered"],"current_dkp":last.get("dkp"),"current_title":last.get("title"),"current_brand":last.get("brand"),"current_status":last.get("status"),"retry_attempted":len(state.get("retry_attempted",[]))}
 
+def run_bounded_canary():
+    # A single ordinary public product navigation, never a load test.
+    # No output delivery or mutation of the ongoing extraction checkpoint.
+    assert os.environ.get("GITHUB_REPOSITORY")=="calibra-dev/keshavarz20-ops"
+    pid=ids[0]
+    row={"engine_id":ENGINE_ID,"dkp":pid,"status":"UNVERIFIED","explicit_navigations":0}
+    out=Path("canary-"+ENGINE_ID+".json")
+    try:
+        rp,delay=load_robots()
+        src="https://www.digikala.com/product/dkp-"+pid+"/"
+        if not permitted_url(src,rp):raise PermissionError("Published product restriction")
+        # Conservative spacing for this bounded diagnostic, not a bulk worker.
+        time.sleep(max(15,delay))
+        with sync_playwright() as p:
+            browser=p.chromium.launch()
+            ctx=browser.new_context(locale="fa-IR",viewport={"width":1280,"height":900})
+            page=ctx.new_page()
+            nav=install_navigation_guard(page,rp)
+            try:
+                row["explicit_navigations"]=1
+                resp=page.goto(src,wait_until="domcontentloaded",timeout=30000)
+                check_nav_trace(nav,row)
+                row["http_status"]=checked_status(resp,rp)
+                try:
+                    page.wait_for_function("""() => !!document.querySelector('h1') && !!document.querySelector('div[class*="InfoSection__rightSection"]')""",timeout=12000)
+                except Exception:pass
+                check_nav_trace(nav,row)
+                shape=snapshot(page)
+                kind,evidence=classify_shape(shape)
+                row.update(classification=kind,evidence=evidence,exact_product_url=exact_product_url(page.url,pid))
+                if kind=="BLOCKED":raise PermissionError("Explicit source challenge")
+                if not permitted_url(page.url,rp):raise PermissionError("Unexpected or restricted product page")
+                if row["http_status"]==200 and kind=="PRODUCT" and row["exact_product_url"]:
+                    row["title"]=clean_title(shape["heading"])
+                    row["status"]="PUBLIC_PRODUCT_OK"
+                else:
+                    row["status"]="UNCONFIRMED_PRODUCT"
+            except Exception:
+                check_nav_trace(nav,row)
+                raise
+            finally:
+                browser.close()
+    except PermissionError as e:
+        row.update(status="BLOCKED",error=str(e)[:250])
+    except ProductAccessDeferred as e:
+        row.update(status="DEFERRED_PUBLIC_ACCESS",error=str(e)[:250])
+    except Exception as e:
+        row.update(status="FAILED",error=str(e)[:250])
+    finally:
+        out.write_text(json.dumps(row,ensure_ascii=False,indent=2),encoding="utf-8")
+        print("BOUNDED_CANARY "+json.dumps(row,ensure_ascii=False),flush=True)
+    return 0 if row["status"]=="PUBLIC_PRODUCT_OK" else 1
+
+if sys.argv[1:]==["canary"]:
+    sys.exit(run_bounded_canary())
+
 def read_launch():
     launch=json.loads((ENGINE_ROOT/"launch.json").read_text(encoding="utf-8"))
     assert launch.get("engine_id")==ENGINE_ID,"Launch belongs to another engine"
