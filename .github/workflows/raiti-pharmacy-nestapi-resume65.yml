@@ -1,0 +1,42 @@
+name: Raiti NestAPI resume from brand 65
+on:
+  push:
+    branches: [raiti-pharmacy-excel-match-20261226]
+    paths: ['.github/workflows/raiti-pharmacy-nestapi-resume65.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: raiti-nestapi-brands
+  cancel-in-progress: false
+jobs:
+  resume:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m py_compile raiti-pharmacy-excel-match/nestapi_brand_lookup.py raiti-pharmacy-excel-match/brand_progress.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: raiti-nestapi-brand-ids
+          run-id: 51995254669
+          github-token: ${{ github.token }}
+          path: prior-brand-output
+      - name: Resume from brand 65 with live progress
+        env:
+          PROGRESS_TOKEN: ${{ github.token }}
+          BRAND_START: '65'
+          PRIOR_BRAND_OUTPUT: prior-brand-output
+        run: python3 -u raiti-pharmacy-excel-match/nestapi_brand_lookup.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: raiti-nestapi-resume65-ids
+          path: brand-output/
+          retention-days: 7
