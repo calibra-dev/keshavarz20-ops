@@ -1,9 +1,9 @@
 {
   "batch": 13,
-  "phase": "extracting",
-  "checked_unique": 5795,
-  "resolved": 5655,
-  "successful": 4907,
+  "phase": "packaged_pending_upload",
+  "checked_unique": 5797,
+  "resolved": 5657,
+  "successful": 4909,
   "excluded_multipack": 715,
   "excluded_duplicate": 33,
   "source_not_found": 0,
@@ -11,16 +11,22 @@
   "deferred_public_access": 99,
   "deferred_missing_description": 24,
   "successful_without_specifications": 0,
-  "remaining_unchecked": 233,
-  "unresolved": 373,
+  "remaining_unchecked": 231,
+  "unresolved": 371,
   "durable_successful": 4459,
-  "delivery_products": 4000,
-  "current_dkp": "23129859",
-  "current_title": "دستبند دست ساز مردانه مدل اونیکس و حدید",
-  "current_brand": "برند متفرقه",
-  "current_status": "PASS",
+  "delivery_products": 4500,
+  "current_dkp": null,
+  "current_title": null,
+  "current_brand": null,
+  "current_status": null,
   "retry_attempted": 12,
+  "packages": [
+    {
+      "filename": "Dr-Hosseini-products-04001-04500.zip",
+      "products": 500
+    }
+  ],
   "total": 6028,
-  "last_update_utc": "2026-12-27T23:39:07.200287+00:00",
+  "last_update_utc": "2026-12-27T23:39:43.229210+00:00",
   "run_id": "52100373028"
 }
