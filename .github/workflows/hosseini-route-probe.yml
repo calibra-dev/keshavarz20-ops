@@ -20,7 +20,7 @@ jobs:
       - run: python -m pip install playwright
       - run: python -m py_compile research-input/hosseini_route_probe.py
       - run: python -m playwright install --with-deps chromium
-      - name: Trace one public product navigation
+      - name: Trace public navigation with failure evidence
         run: python -u research-input/hosseini_route_probe.py
       - uses: actions/upload-artifact@v4
         if: always()
