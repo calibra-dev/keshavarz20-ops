@@ -1,0 +1,8 @@
+{
+  "engine_id": "engine-03",
+  "mode": "start",
+  "input_sha256": "c93e5b7dd7be35208d6eee31188d4f7ecc0c667b1c5d57c52cf81185f2b33934",
+  "input_count": 3729,
+  "source_policy": "shared-exclusive-source-queue",
+  "part": 2
+}
