@@ -1,9 +1,9 @@
 {
   "batch": 3,
-  "phase": "extracting",
-  "checked_unique": 1498,
-  "resolved": 1471,
-  "successful": 1387,
+  "phase": "packaged_pending_upload",
+  "checked_unique": 1500,
+  "resolved": 1473,
+  "successful": 1389,
   "excluded_multipack": 74,
   "excluded_duplicate": 10,
   "source_not_found": 0,
@@ -11,18 +11,24 @@
   "deferred_public_access": 21,
   "deferred_missing_description": 5,
   "successful_without_specifications": 0,
-  "remaining_unchecked": 2231,
-  "unresolved": 2258,
+  "remaining_unchecked": 2229,
+  "unresolved": 2256,
   "durable_successful": 931,
-  "delivery_products": 500,
-  "current_dkp": "5260609",
-  "current_title": "قرص اولترا ویتامین د 1000IU ویتابیوتیکس بسته 90 عددی",
-  "current_brand": "برند ویتابیوتیکس",
-  "current_status": "PASS",
+  "delivery_products": 1000,
+  "current_dkp": null,
+  "current_title": null,
+  "current_brand": null,
+  "current_status": null,
   "retry_attempted": 0,
+  "packages": [
+    {
+      "filename": "Raayti-engine-02-products-00501-01000.zip",
+      "products": 500
+    }
+  ],
   "engine_id": "engine-02",
   "input_sha256": "75d19ae463214b988f7f00e18aa0f76635a9a94956fe256a5b33edc17de20cc8",
   "total": 3729,
-  "last_update_utc": "2026-12-27T21:10:15.215613+00:00",
+  "last_update_utc": "2026-12-27T21:10:42.611441+00:00",
   "run_id": "52123474549"
 }
