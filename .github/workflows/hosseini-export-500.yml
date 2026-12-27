@@ -1,0 +1,813 @@
+name: Dr Hosseini 6028 Chromium export - 500 products
+on:
+  push:
+    branches: [raiti-hosseini-6028-export-20261227]
+    paths: ['.github/workflows/hosseini-export-500.yml']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: hosseini-6028-export
+  cancel-in-progress: false
+jobs:
+  batch1:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - run: python -m py_compile research-input/hosseini_export_500.py
+      - run: PYTHONPATH=. python -u research-input/hosseini_export_500.py selftest
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract and validate batch 1
+        id: extract
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py batch 1
+      - name: Upload verified product ZIP files
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-products-batch-1
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Upload checkpoint and evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-checkpoint-1
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish uploaded status
+        if: success()
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py uploaded 1
+      - name: Validate continuation or final completeness
+        if: success()
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted; stop"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"], "Batch incomplete"
+          assert s["last_batch"]==1
+          PY
+  batch2:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    needs: batch1
+    if: needs.batch1.outputs.more == 'true'
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - run: python -m py_compile research-input/hosseini_export_500.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: hosseini-checkpoint-1
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract and validate batch 2
+        id: extract
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py batch 2
+      - name: Upload verified product ZIP files
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-products-batch-2
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Upload checkpoint and evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-checkpoint-2
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish uploaded status
+        if: success()
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py uploaded 2
+      - name: Validate continuation or final completeness
+        if: success()
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted; stop"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"], "Batch incomplete"
+          assert s["last_batch"]==2
+          PY
+  batch3:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    needs: batch2
+    if: needs.batch2.outputs.more == 'true'
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - run: python -m py_compile research-input/hosseini_export_500.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: hosseini-checkpoint-2
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract and validate batch 3
+        id: extract
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py batch 3
+      - name: Upload verified product ZIP files
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-products-batch-3
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Upload checkpoint and evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-checkpoint-3
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish uploaded status
+        if: success()
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py uploaded 3
+      - name: Validate continuation or final completeness
+        if: success()
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted; stop"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"], "Batch incomplete"
+          assert s["last_batch"]==3
+          PY
+  batch4:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    needs: batch3
+    if: needs.batch3.outputs.more == 'true'
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - run: python -m py_compile research-input/hosseini_export_500.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: hosseini-checkpoint-3
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract and validate batch 4
+        id: extract
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py batch 4
+      - name: Upload verified product ZIP files
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-products-batch-4
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Upload checkpoint and evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-checkpoint-4
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish uploaded status
+        if: success()
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py uploaded 4
+      - name: Validate continuation or final completeness
+        if: success()
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted; stop"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"], "Batch incomplete"
+          assert s["last_batch"]==4
+          PY
+  batch5:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    needs: batch4
+    if: needs.batch4.outputs.more == 'true'
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - run: python -m py_compile research-input/hosseini_export_500.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: hosseini-checkpoint-4
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract and validate batch 5
+        id: extract
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py batch 5
+      - name: Upload verified product ZIP files
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-products-batch-5
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Upload checkpoint and evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-checkpoint-5
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish uploaded status
+        if: success()
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py uploaded 5
+      - name: Validate continuation or final completeness
+        if: success()
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted; stop"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"], "Batch incomplete"
+          assert s["last_batch"]==5
+          PY
+  batch6:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    needs: batch5
+    if: needs.batch5.outputs.more == 'true'
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - run: python -m py_compile research-input/hosseini_export_500.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: hosseini-checkpoint-5
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract and validate batch 6
+        id: extract
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py batch 6
+      - name: Upload verified product ZIP files
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-products-batch-6
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Upload checkpoint and evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-checkpoint-6
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish uploaded status
+        if: success()
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py uploaded 6
+      - name: Validate continuation or final completeness
+        if: success()
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted; stop"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"], "Batch incomplete"
+          assert s["last_batch"]==6
+          PY
+  batch7:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    needs: batch6
+    if: needs.batch6.outputs.more == 'true'
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - run: python -m py_compile research-input/hosseini_export_500.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: hosseini-checkpoint-6
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract and validate batch 7
+        id: extract
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py batch 7
+      - name: Upload verified product ZIP files
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-products-batch-7
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Upload checkpoint and evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-checkpoint-7
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish uploaded status
+        if: success()
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py uploaded 7
+      - name: Validate continuation or final completeness
+        if: success()
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted; stop"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"], "Batch incomplete"
+          assert s["last_batch"]==7
+          PY
+  batch8:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    needs: batch7
+    if: needs.batch7.outputs.more == 'true'
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - run: python -m py_compile research-input/hosseini_export_500.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: hosseini-checkpoint-7
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract and validate batch 8
+        id: extract
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py batch 8
+      - name: Upload verified product ZIP files
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-products-batch-8
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Upload checkpoint and evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-checkpoint-8
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish uploaded status
+        if: success()
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py uploaded 8
+      - name: Validate continuation or final completeness
+        if: success()
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted; stop"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"], "Batch incomplete"
+          assert s["last_batch"]==8
+          PY
+  batch9:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    needs: batch8
+    if: needs.batch8.outputs.more == 'true'
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - run: python -m py_compile research-input/hosseini_export_500.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: hosseini-checkpoint-8
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract and validate batch 9
+        id: extract
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py batch 9
+      - name: Upload verified product ZIP files
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-products-batch-9
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Upload checkpoint and evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-checkpoint-9
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish uploaded status
+        if: success()
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py uploaded 9
+      - name: Validate continuation or final completeness
+        if: success()
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted; stop"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"], "Batch incomplete"
+          assert s["last_batch"]==9
+          PY
+  batch10:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    needs: batch9
+    if: needs.batch9.outputs.more == 'true'
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - run: python -m py_compile research-input/hosseini_export_500.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: hosseini-checkpoint-9
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract and validate batch 10
+        id: extract
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py batch 10
+      - name: Upload verified product ZIP files
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-products-batch-10
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Upload checkpoint and evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-checkpoint-10
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish uploaded status
+        if: success()
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py uploaded 10
+      - name: Validate continuation or final completeness
+        if: success()
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted; stop"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"], "Batch incomplete"
+          assert s["last_batch"]==10
+          PY
+  batch11:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    needs: batch10
+    if: needs.batch10.outputs.more == 'true'
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - run: python -m py_compile research-input/hosseini_export_500.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: hosseini-checkpoint-10
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract and validate batch 11
+        id: extract
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py batch 11
+      - name: Upload verified product ZIP files
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-products-batch-11
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Upload checkpoint and evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-checkpoint-11
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish uploaded status
+        if: success()
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py uploaded 11
+      - name: Validate continuation or final completeness
+        if: success()
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted; stop"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"], "Batch incomplete"
+          assert s["last_batch"]==11
+          PY
+  batch12:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    needs: batch11
+    if: needs.batch11.outputs.more == 'true'
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - run: python -m py_compile research-input/hosseini_export_500.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: hosseini-checkpoint-11
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract and validate batch 12
+        id: extract
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py batch 12
+      - name: Upload verified product ZIP files
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-products-batch-12
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Upload checkpoint and evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-checkpoint-12
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish uploaded status
+        if: success()
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py uploaded 12
+      - name: Validate continuation or final completeness
+        if: success()
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted; stop"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"], "Batch incomplete"
+          assert s["last_batch"]==12
+          PY
+  batch13:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    needs: batch12
+    if: needs.batch12.outputs.more == 'true'
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - run: python -m py_compile research-input/hosseini_export_500.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: hosseini-checkpoint-12
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract and validate batch 13
+        id: extract
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py batch 13
+      - name: Upload verified product ZIP files
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-products-batch-13
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Upload checkpoint and evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hosseini-checkpoint-13
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish uploaded status
+        if: success()
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_export_500.py uploaded 13
+      - name: Validate continuation or final completeness
+        if: success()
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted; stop"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"], "Batch incomplete"
+          assert r["all_resolved"], "Unresolved IDs remain"
+          PY
