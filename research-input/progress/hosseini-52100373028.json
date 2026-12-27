@@ -1,6 +1,6 @@
 {
   "batch": 12,
-  "phase": "packaged_pending_upload",
+  "phase": "batch_uploaded",
   "checked_unique": 5297,
   "resolved": 5159,
   "successful": 4459,
@@ -13,7 +13,7 @@
   "successful_without_specifications": 0,
   "remaining_unchecked": 731,
   "unresolved": 869,
-  "durable_successful": 4019,
+  "durable_successful": 4459,
   "delivery_products": 4000,
   "current_dkp": null,
   "current_title": null,
@@ -21,7 +21,8 @@
   "current_status": null,
   "retry_attempted": 12,
   "packages": [],
+  "stop_reason": null,
   "total": 6028,
-  "last_update_utc": "2026-12-27T22:12:49.653247+00:00",
+  "last_update_utc": "2026-12-27T22:12:55.372775+00:00",
   "run_id": "52100373028"
 }
