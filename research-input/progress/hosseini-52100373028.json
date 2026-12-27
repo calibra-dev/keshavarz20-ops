@@ -1,9 +1,9 @@
 {
   "batch": 7,
-  "phase": "extracting",
-  "checked_unique": 2793,
-  "resolved": 2706,
-  "successful": 2212,
+  "phase": "packaged_pending_upload",
+  "checked_unique": 2797,
+  "resolved": 2710,
+  "successful": 2216,
   "excluded_multipack": 477,
   "excluded_duplicate": 17,
   "source_not_found": 0,
@@ -11,16 +11,22 @@
   "deferred_public_access": 53,
   "deferred_missing_description": 19,
   "successful_without_specifications": 0,
-  "remaining_unchecked": 3235,
-  "unresolved": 3322,
+  "remaining_unchecked": 3231,
+  "unresolved": 3318,
   "durable_successful": 1860,
-  "delivery_products": 1500,
-  "current_dkp": "12228799",
-  "current_title": "کیف کلاسوری بادیگارد مدل CVC مناسب برای گوشی موبایل سامسونگ Galaxy S23 Ultra",
-  "current_brand": "برند بادیگارد",
-  "current_status": "PASS",
-  "retry_attempted": 0,
+  "delivery_products": 2000,
+  "current_dkp": null,
+  "current_title": null,
+  "current_brand": null,
+  "current_status": null,
+  "retry_attempted": 12,
+  "packages": [
+    {
+      "filename": "Dr-Hosseini-products-01501-02000.zip",
+      "products": 500
+    }
+  ],
   "total": 6028,
-  "last_update_utc": "2026-12-27T12:39:47.007415+00:00",
+  "last_update_utc": "2026-12-27T12:40:33.749504+00:00",
   "run_id": "52100373028"
 }
