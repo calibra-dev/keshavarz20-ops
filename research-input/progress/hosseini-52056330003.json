@@ -1,24 +1,30 @@
 {
   "batch": 2,
-  "phase": "extracting",
-  "checked_unique": 667,
-  "resolved": 623,
+  "phase": "packaged_pending_upload",
+  "checked_unique": 668,
+  "resolved": 624,
   "successful": 592,
-  "excluded_multipack": 31,
+  "excluded_multipack": 32,
   "excluded_duplicate": 0,
   "source_not_found": 0,
   "errors": 15,
   "deferred_public_access": 29,
-  "remaining_unchecked": 5361,
-  "unresolved": 5405,
+  "remaining_unchecked": 5360,
+  "unresolved": 5404,
   "durable_successful": 154,
-  "delivery_products": 0,
-  "current_dkp": "1794804",
-  "current_title": "پد لاک پاک کن دافی مدل c2 مجموعه 3 عددی",
+  "delivery_products": 500,
+  "current_dkp": null,
+  "current_title": null,
   "current_brand": null,
-  "current_status": "EXCLUDED_COLLECTION_OR_MULTIPACK",
+  "current_status": null,
   "retry_attempted": 0,
+  "packages": [
+    {
+      "filename": "Dr-Hosseini-products-00001-00500.zip",
+      "products": 500
+    }
+  ],
   "total": 6028,
-  "last_update_utc": "2026-12-27T05:58:46.287352+00:00",
+  "last_update_utc": "2026-12-27T05:59:05.985657+00:00",
   "run_id": "52056330003"
 }
