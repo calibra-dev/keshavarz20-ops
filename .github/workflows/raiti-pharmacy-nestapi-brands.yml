@@ -13,12 +13,23 @@ jobs:
   lookup:
     runs-on: ubuntu-24.04
     timeout-minutes: 360
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - run: python3 -m py_compile raiti-pharmacy-excel-match/nestapi_brand_lookup.py
-      - run: python3 -u raiti-pharmacy-excel-match/nestapi_brand_lookup.py
+      - run: python3 -m py_compile raiti-pharmacy-excel-match/nestapi_brand_lookup.py raiti-pharmacy-excel-match/brand_progress.py
+      - name: Live reporting smoke test (no provider calls)
+        if: github.event_name == 'push'
+        env:
+          PROGRESS_TOKEN: ${{ github.token }}
+        run: python3 -u raiti-pharmacy-excel-match/nestapi_brand_lookup.py --smoke
+      - name: Extract with live reporting
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          PROGRESS_TOKEN: ${{ github.token }}
+        run: python3 -u raiti-pharmacy-excel-match/nestapi_brand_lookup.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
