@@ -8,7 +8,7 @@ permissions:
   actions: read
 concurrency:
   group: raayti-engine-03-live-run
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event.head_commit.message == 'Activate independent Raayti engine 03' }}
 jobs:
   prepare:
     runs-on: ubuntu-latest
@@ -28,27 +28,8 @@ jobs:
       - run: python research-input/engine-03/source_guard.py selftest
       - id: config
         run: PYTHONPATH=. python -u research-input/engine-03/export.py prepare
-  await_original:
-    needs: prepare
-    runs-on: ubuntu-latest
-    timeout-minutes: 180
-    steps:
-      - name: Wait for original engine without accessing product source
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          for i in $(seq 1 175); do
-            status=$(gh api repos/calibra-dev/keshavarz20-ops/actions/runs/52100373028 --jq .status)
-            if [ "$status" = completed ]; then exit 0; fi
-            sleep 60
-          done
-          echo "Original engine still active; no source requests made"
-          exit 1
   batch1:
-    needs: [prepare, await_original]
-    concurrency:
-      group: raayti-shared-live-source
-      cancel-in-progress: false
+    needs: prepare
     runs-on: ubuntu-latest
     timeout-minutes: 180
     outputs:
@@ -119,9 +100,6 @@ jobs:
   batch2:
     needs: [prepare, batch1]
     if: needs.batch1.outputs.more == 'true'
-    concurrency:
-      group: raayti-shared-live-source
-      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 180
     outputs:
@@ -189,9 +167,6 @@ jobs:
   batch3:
     needs: [prepare, batch2]
     if: needs.batch2.outputs.more == 'true'
-    concurrency:
-      group: raayti-shared-live-source
-      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 180
     outputs:
@@ -259,9 +234,6 @@ jobs:
   batch4:
     needs: [prepare, batch3]
     if: needs.batch3.outputs.more == 'true'
-    concurrency:
-      group: raayti-shared-live-source
-      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 180
     outputs:
@@ -329,9 +301,6 @@ jobs:
   batch5:
     needs: [prepare, batch4]
     if: needs.batch4.outputs.more == 'true'
-    concurrency:
-      group: raayti-shared-live-source
-      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 180
     outputs:
@@ -399,9 +368,6 @@ jobs:
   batch6:
     needs: [prepare, batch5]
     if: needs.batch5.outputs.more == 'true'
-    concurrency:
-      group: raayti-shared-live-source
-      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 180
     outputs:
@@ -469,9 +435,6 @@ jobs:
   batch7:
     needs: [prepare, batch6]
     if: needs.batch6.outputs.more == 'true'
-    concurrency:
-      group: raayti-shared-live-source
-      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 180
     outputs:
@@ -539,9 +502,6 @@ jobs:
   batch8:
     needs: [prepare, batch7]
     if: needs.batch7.outputs.more == 'true'
-    concurrency:
-      group: raayti-shared-live-source
-      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 180
     outputs:
@@ -609,9 +569,6 @@ jobs:
   batch9:
     needs: [prepare, batch8]
     if: needs.batch8.outputs.more == 'true'
-    concurrency:
-      group: raayti-shared-live-source
-      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 180
     outputs:
@@ -679,9 +636,6 @@ jobs:
   batch10:
     needs: [prepare, batch9]
     if: needs.batch9.outputs.more == 'true'
-    concurrency:
-      group: raayti-shared-live-source
-      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 180
     outputs:
@@ -749,9 +703,6 @@ jobs:
   batch11:
     needs: [prepare, batch10]
     if: needs.batch10.outputs.more == 'true'
-    concurrency:
-      group: raayti-shared-live-source
-      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 180
     outputs:
@@ -819,9 +770,6 @@ jobs:
   batch12:
     needs: [prepare, batch11]
     if: needs.batch11.outputs.more == 'true'
-    concurrency:
-      group: raayti-shared-live-source
-      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 180
     outputs:
@@ -889,9 +837,6 @@ jobs:
   batch13:
     needs: [prepare, batch12]
     if: needs.batch12.outputs.more == 'true'
-    concurrency:
-      group: raayti-shared-live-source
-      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 180
     outputs:
@@ -959,9 +904,6 @@ jobs:
   batch14:
     needs: [prepare, batch13]
     if: needs.batch13.outputs.more == 'true'
-    concurrency:
-      group: raayti-shared-live-source
-      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 180
     outputs:
@@ -1029,9 +971,6 @@ jobs:
   batch15:
     needs: [prepare, batch14]
     if: needs.batch14.outputs.more == 'true'
-    concurrency:
-      group: raayti-shared-live-source
-      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 180
     outputs:
@@ -1099,9 +1038,6 @@ jobs:
   batch16:
     needs: [prepare, batch15]
     if: needs.batch15.outputs.more == 'true'
-    concurrency:
-      group: raayti-shared-live-source
-      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 180
     outputs:
