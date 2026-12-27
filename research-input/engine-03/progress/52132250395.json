@@ -1,9 +1,9 @@
 {
   "batch": 4,
-  "phase": "extracting",
-  "checked_unique": 1995,
-  "resolved": 1952,
-  "successful": 1810,
+  "phase": "packaged_pending_upload",
+  "checked_unique": 2000,
+  "resolved": 1957,
+  "successful": 1815,
   "excluded_multipack": 132,
   "excluded_duplicate": 10,
   "source_not_found": 0,
@@ -11,18 +11,24 @@
   "deferred_public_access": 35,
   "deferred_missing_description": 7,
   "successful_without_specifications": 0,
-  "remaining_unchecked": 1734,
-  "unresolved": 1777,
+  "remaining_unchecked": 1729,
+  "unresolved": 1772,
   "durable_successful": 1373,
-  "delivery_products": 1000,
-  "current_dkp": "20816823",
-  "current_title": "شیر آشپزخانه ایران گروه مزدک مدل ونوس کد 2032",
-  "current_brand": "برند ایران گروه مزدک",
-  "current_status": "PASS",
+  "delivery_products": 1500,
+  "current_dkp": null,
+  "current_title": null,
+  "current_brand": null,
+  "current_status": null,
   "retry_attempted": 0,
+  "packages": [
+    {
+      "filename": "Raayti-engine-03-products-01001-01500.zip",
+      "products": 500
+    }
+  ],
   "engine_id": "engine-03",
   "input_sha256": "c93e5b7dd7be35208d6eee31188d4f7ecc0c667b1c5d57c52cf81185f2b33934",
   "total": 3729,
-  "last_update_utc": "2026-12-27T23:43:58.831944+00:00",
+  "last_update_utc": "2026-12-27T23:45:03.878341+00:00",
   "run_id": "52132250395"
 }
