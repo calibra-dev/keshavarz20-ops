@@ -1,6 +1,6 @@
 {
   "batch": 2,
-  "phase": "diagnosing",
+  "phase": "diagnostic_hold",
   "checked_unique": 168,
   "resolved": 154,
   "successful": 154,
@@ -17,7 +17,37 @@
   "current_brand": null,
   "current_status": null,
   "retry_attempted": 0,
+  "diagnostics": [
+    {
+      "role": "previous_title_timeout",
+      "dkp": "98942",
+      "status": "FAILED",
+      "http_status": 200,
+      "page_diagnostic": {
+        "classification": "UNKNOWN",
+        "evidence": "No confirmed product or explicit missing-page marker",
+        "document_title": "هایپرمارکت دیجی‌کالا",
+        "heading": "",
+        "product_section": false
+      },
+      "error": "Product title/container not confirmed: No confirmed product or explicit missing-page marker"
+    },
+    {
+      "role": "next_unattempted",
+      "dkp": "98989",
+      "status": "FAILED",
+      "http_status": 200,
+      "page_diagnostic": {
+        "classification": "UNKNOWN",
+        "evidence": "No confirmed product or explicit missing-page marker",
+        "document_title": "هایپرمارکت دیجی‌کالا",
+        "heading": "",
+        "product_section": false
+      },
+      "error": "Product title/container not confirmed: No confirmed product or explicit missing-page marker"
+    }
+  ],
   "total": 6028,
-  "last_update_utc": "2026-12-27T03:53:45.732158+00:00",
+  "last_update_utc": "2026-12-27T03:54:46.606505+00:00",
   "run_id": "52053216264"
 }
