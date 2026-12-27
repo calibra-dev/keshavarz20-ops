@@ -1,6 +1,6 @@
 {
   "batch": 12,
-  "phase": "extracting",
+  "phase": "packaged_pending_upload",
   "checked_unique": 5297,
   "resolved": 5159,
   "successful": 4459,
@@ -15,12 +15,13 @@
   "unresolved": 869,
   "durable_successful": 4019,
   "delivery_products": 4000,
-  "current_dkp": "21884424",
-  "current_title": "دستبند طلا 18 عیار مردانه با بند چرمی لیردا مدل اسم فیروز 125050",
-  "current_brand": "برند لیردا",
-  "current_status": "PASS",
+  "current_dkp": null,
+  "current_title": null,
+  "current_brand": null,
+  "current_status": null,
   "retry_attempted": 12,
+  "packages": [],
   "total": 6028,
-  "last_update_utc": "2026-12-27T22:12:36.327388+00:00",
+  "last_update_utc": "2026-12-27T22:12:49.653247+00:00",
   "run_id": "52100373028"
 }
