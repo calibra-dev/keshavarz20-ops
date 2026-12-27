@@ -2,7 +2,7 @@
 import json,re,time,urllib.request,urllib.robotparser
 from pathlib import Path
 from urllib.parse import urlsplit,parse_qsl,unquote
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeout
 HOSTS={"www.digikala.com","digikala.com"}
 pid="98989"
 start="https://www.digikala.com/product/dkp-"+pid+"/"
@@ -22,8 +22,15 @@ def permitted(url):
     u=urlsplit(url)
     return u.scheme=="https" and u.hostname in HOSTS and not u.username and not u.password and u.port in (443,None) and rp.can_fetch("*",url) and not re.search(r"/(?:account|login|register|checkout|payment|cart)(?:/|$)",u.path,re.I)
 assert permitted(start)
+def save(trace):
+    tmp=out/"trace.tmp"
+    tmp.write_text(json.dumps(trace,ensure_ascii=False,indent=2),encoding="utf-8")
+    tmp.replace(out/"trace.json")
+
 def run():
     events=[];blocks=[]
+    trace={"input_dkp":pid,"initial":safe_url(start),"events":events,"blocked_navigation":blocks,"phase":"starting","errors":[]}
+    save(trace)
     with sync_playwright() as p:
         browser=p.chromium.launch()
         ctx=browser.new_context(locale="fa-IR",viewport={"width":1280,"height":900})
@@ -42,12 +49,29 @@ def run():
         page.on("framenavigated",lambda frame:events.append({"navigation":safe_url(frame.url)}) if frame==page.main_frame else None)
         try:
             res=page.goto(start,wait_until="load",timeout=30000)
-            assert res and res.status==200 and not blocks and permitted(page.url)
-            page.wait_for_function("""() => (document.body?.innerText||'').includes('جزئیات محصول') || !!document.querySelector('h1')""",timeout=25000)
-            page.wait_for_timeout(1800)
+            trace.update(phase="navigated",current=safe_url(page.url),response=safe_url(res.url) if res else None,http_status=res.status if res else None)
+            save(trace)
+            if not res or res.status in (401,403,429,503) or blocks or not permitted(page.url):
+                trace["phase"]="access_or_navigation_hold"
+                return trace
+            if res.status!=200:
+                trace["phase"]="non_success_http"
+                return trace
+            try:
+                page.wait_for_function("""() => { const t=(document.body?.innerText||'').replace(/\u200c/g,' '); return t.includes('جزئیات محصول')||t.includes('در این آدرس فعال نیست')||!!document.querySelector('h1'); }""",timeout=25000)
+                trace["layout_wait"]="ready"
+            except PlaywrightTimeout:
+                trace["layout_wait"]="timeout"
+            page.wait_for_timeout(1200)
+            if blocks or not permitted(page.url):
+                trace["phase"]="navigation_hold"
+                return trace
             text=page.locator("body").inner_text(timeout=5000)
+            trace.update(current=safe_url(page.url),title=page.title()[:250],body_excerpt=text[:1800])
+            save(trace)
             stop=bool(re.search(r"Access denied|verify you are human|too many requests|سوپرمارکت\s+فعلا[ً]?\s+در این آدرس فعال نیست|نسخه جدید سوپرمارکت هنوز در این محدوده فعال نشده است",text,re.I))
-            trace={"input_dkp":pid,"initial":safe_url(start),"current":safe_url(page.url),"response":safe_url(res.url),"events":events,"blocked_navigation":blocks,"region_or_access_notice":stop}
+            trace.update(region_or_access_notice=stop,phase="source_notice" if stop else "layout_inspection")
+            save(trace)
             if not stop:
                 trace["drawer"]=page.evaluate(r"""() => {
                   const vis=e=>!!e&&!!e.getClientRects().length&&getComputedStyle(e).visibility!=='hidden';
@@ -65,10 +89,22 @@ def run():
                   const selected=[...document.querySelectorAll('[data-product-id],[data-productid],[data-sku],[data-dkp],[itemprop="productID"],[itemprop="sku"]')].filter(vis).slice(0,40).map(e=>({tag:e.tagName,attrs:[...e.attributes].filter(a=>/^(data-(product-id|productid|sku|dkp)|itemprop|content)$/.test(a.name)).map(a=>[a.name,a.value.slice(0,100)])}));
                   return {panels,selected};
                 }""")
-                page.screenshot(path=str(out/"drawer.png"),full_page=False,timeout=10000)
+                trace["phase"]="inspected"
+            return trace
+        except Exception as e:
+            trace["errors"].append(type(e).__name__)
+            trace["phase"]="diagnostic_exception"
             return trace
         finally:
+            try:trace["current"]=safe_url(page.url)
+            except Exception:pass
+            save(trace)
+            if not blocks and permitted(page.url):
+                try:page.screenshot(path=str(out/"drawer.png"),full_page=False,timeout=10000)
+                except Exception as e:trace["errors"].append("screenshot:"+type(e).__name__)
+            save(trace)
             browser.close()
 trace=run()
-(out/"trace.json").write_text(json.dumps(trace,ensure_ascii=False,indent=2),encoding="utf-8")
+save(trace)
 print("ROUTE_TRACE "+json.dumps(trace,ensure_ascii=False),flush=True)
+if trace.get("phase")!="inspected" or trace.get("layout_wait")!="ready" or trace.get("errors"):raise SystemExit("Diagnostic evidence saved; product layout remains unverified")
