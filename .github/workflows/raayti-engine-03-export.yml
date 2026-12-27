@@ -1,0 +1,1168 @@
+name: Raayti engine-03 export
+on:
+  push:
+    branches: [raiti-export-engine-03]
+    paths: ['.github/workflows/raayti-engine-03-export.yml']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: raayti-engine-03-live-run
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      mode: ${{ steps.config.outputs.mode }}
+      run_id: ${{ steps.config.outputs.run_id }}
+      artifact: ${{ steps.config.outputs.artifact }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - run: python -m py_compile research-input/engine-03/export.py research-input/engine-03/source_guard.py
+      - run: PYTHONPATH=. python -u research-input/engine-03/export.py selftest
+      - run: python research-input/engine-03/source_guard.py selftest
+      - id: config
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py prepare
+  await_original:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Wait for original engine without accessing product source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 175); do
+            status=$(gh api repos/calibra-dev/keshavarz20-ops/actions/runs/52100373028 --jq .status)
+            if [ "$status" = completed ]; then exit 0; fi
+            sleep 60
+          done
+          echo "Original engine still active; no source requests made"
+          exit 1
+  batch1:
+    needs: [prepare, await_original]
+    concurrency:
+      group: raayti-shared-live-source
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - name: Shared source admission
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: python research-input/engine-03/source_guard.py admit
+      - uses: actions/download-artifact@v4
+        if: needs.prepare.outputs.mode == 'resume'
+        with:
+          name: ${{ needs.prepare.outputs.artifact }}
+          run-id: ${{ needs.prepare.outputs.run_id }}
+          github-token: ${{ github.token }}
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract batch
+        id: extract
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+          RAITI_ALLOW_INITIAL: '1'
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py batch auto
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: engine-03-products-1
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: engine-03-checkpoint-1
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish durable progress
+        if: success()
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py uploaded auto
+      - name: Validate continuation
+        if: success()
+        env:
+          MORE: ${{ steps.extract.outputs.more }}
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"] or r.get("time_slice_complete"), "Incomplete batch"
+          if os.environ["MORE"]!="true":
+              assert r["all_resolved"], "Unresolved IDs remain"
+          PY
+  batch2:
+    needs: [prepare, batch1]
+    if: needs.batch1.outputs.more == 'true'
+    concurrency:
+      group: raayti-shared-live-source
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - name: Shared source admission
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: python research-input/engine-03/source_guard.py admit
+      - uses: actions/download-artifact@v4
+        with:
+          name: engine-03-checkpoint-1
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract batch
+        id: extract
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+          RAITI_ALLOW_INITIAL: '0'
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py batch auto
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: engine-03-products-2
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: engine-03-checkpoint-2
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish durable progress
+        if: success()
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py uploaded auto
+      - name: Validate continuation
+        if: success()
+        env:
+          MORE: ${{ steps.extract.outputs.more }}
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"] or r.get("time_slice_complete"), "Incomplete batch"
+          if os.environ["MORE"]!="true":
+              assert r["all_resolved"], "Unresolved IDs remain"
+          PY
+  batch3:
+    needs: [prepare, batch2]
+    if: needs.batch2.outputs.more == 'true'
+    concurrency:
+      group: raayti-shared-live-source
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - name: Shared source admission
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: python research-input/engine-03/source_guard.py admit
+      - uses: actions/download-artifact@v4
+        with:
+          name: engine-03-checkpoint-2
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract batch
+        id: extract
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+          RAITI_ALLOW_INITIAL: '0'
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py batch auto
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: engine-03-products-3
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: engine-03-checkpoint-3
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish durable progress
+        if: success()
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py uploaded auto
+      - name: Validate continuation
+        if: success()
+        env:
+          MORE: ${{ steps.extract.outputs.more }}
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"] or r.get("time_slice_complete"), "Incomplete batch"
+          if os.environ["MORE"]!="true":
+              assert r["all_resolved"], "Unresolved IDs remain"
+          PY
+  batch4:
+    needs: [prepare, batch3]
+    if: needs.batch3.outputs.more == 'true'
+    concurrency:
+      group: raayti-shared-live-source
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - name: Shared source admission
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: python research-input/engine-03/source_guard.py admit
+      - uses: actions/download-artifact@v4
+        with:
+          name: engine-03-checkpoint-3
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract batch
+        id: extract
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+          RAITI_ALLOW_INITIAL: '0'
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py batch auto
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: engine-03-products-4
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: engine-03-checkpoint-4
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish durable progress
+        if: success()
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py uploaded auto
+      - name: Validate continuation
+        if: success()
+        env:
+          MORE: ${{ steps.extract.outputs.more }}
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"] or r.get("time_slice_complete"), "Incomplete batch"
+          if os.environ["MORE"]!="true":
+              assert r["all_resolved"], "Unresolved IDs remain"
+          PY
+  batch5:
+    needs: [prepare, batch4]
+    if: needs.batch4.outputs.more == 'true'
+    concurrency:
+      group: raayti-shared-live-source
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - name: Shared source admission
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: python research-input/engine-03/source_guard.py admit
+      - uses: actions/download-artifact@v4
+        with:
+          name: engine-03-checkpoint-4
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract batch
+        id: extract
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+          RAITI_ALLOW_INITIAL: '0'
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py batch auto
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: engine-03-products-5
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: engine-03-checkpoint-5
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish durable progress
+        if: success()
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py uploaded auto
+      - name: Validate continuation
+        if: success()
+        env:
+          MORE: ${{ steps.extract.outputs.more }}
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"] or r.get("time_slice_complete"), "Incomplete batch"
+          if os.environ["MORE"]!="true":
+              assert r["all_resolved"], "Unresolved IDs remain"
+          PY
+  batch6:
+    needs: [prepare, batch5]
+    if: needs.batch5.outputs.more == 'true'
+    concurrency:
+      group: raayti-shared-live-source
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - name: Shared source admission
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: python research-input/engine-03/source_guard.py admit
+      - uses: actions/download-artifact@v4
+        with:
+          name: engine-03-checkpoint-5
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract batch
+        id: extract
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+          RAITI_ALLOW_INITIAL: '0'
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py batch auto
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: engine-03-products-6
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: engine-03-checkpoint-6
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish durable progress
+        if: success()
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py uploaded auto
+      - name: Validate continuation
+        if: success()
+        env:
+          MORE: ${{ steps.extract.outputs.more }}
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"] or r.get("time_slice_complete"), "Incomplete batch"
+          if os.environ["MORE"]!="true":
+              assert r["all_resolved"], "Unresolved IDs remain"
+          PY
+  batch7:
+    needs: [prepare, batch6]
+    if: needs.batch6.outputs.more == 'true'
+    concurrency:
+      group: raayti-shared-live-source
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - name: Shared source admission
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: python research-input/engine-03/source_guard.py admit
+      - uses: actions/download-artifact@v4
+        with:
+          name: engine-03-checkpoint-6
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract batch
+        id: extract
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+          RAITI_ALLOW_INITIAL: '0'
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py batch auto
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: engine-03-products-7
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: engine-03-checkpoint-7
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish durable progress
+        if: success()
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py uploaded auto
+      - name: Validate continuation
+        if: success()
+        env:
+          MORE: ${{ steps.extract.outputs.more }}
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"] or r.get("time_slice_complete"), "Incomplete batch"
+          if os.environ["MORE"]!="true":
+              assert r["all_resolved"], "Unresolved IDs remain"
+          PY
+  batch8:
+    needs: [prepare, batch7]
+    if: needs.batch7.outputs.more == 'true'
+    concurrency:
+      group: raayti-shared-live-source
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - name: Shared source admission
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: python research-input/engine-03/source_guard.py admit
+      - uses: actions/download-artifact@v4
+        with:
+          name: engine-03-checkpoint-7
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract batch
+        id: extract
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+          RAITI_ALLOW_INITIAL: '0'
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py batch auto
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: engine-03-products-8
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: engine-03-checkpoint-8
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish durable progress
+        if: success()
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py uploaded auto
+      - name: Validate continuation
+        if: success()
+        env:
+          MORE: ${{ steps.extract.outputs.more }}
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"] or r.get("time_slice_complete"), "Incomplete batch"
+          if os.environ["MORE"]!="true":
+              assert r["all_resolved"], "Unresolved IDs remain"
+          PY
+  batch9:
+    needs: [prepare, batch8]
+    if: needs.batch8.outputs.more == 'true'
+    concurrency:
+      group: raayti-shared-live-source
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - name: Shared source admission
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: python research-input/engine-03/source_guard.py admit
+      - uses: actions/download-artifact@v4
+        with:
+          name: engine-03-checkpoint-8
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract batch
+        id: extract
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+          RAITI_ALLOW_INITIAL: '0'
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py batch auto
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: engine-03-products-9
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: engine-03-checkpoint-9
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish durable progress
+        if: success()
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py uploaded auto
+      - name: Validate continuation
+        if: success()
+        env:
+          MORE: ${{ steps.extract.outputs.more }}
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"] or r.get("time_slice_complete"), "Incomplete batch"
+          if os.environ["MORE"]!="true":
+              assert r["all_resolved"], "Unresolved IDs remain"
+          PY
+  batch10:
+    needs: [prepare, batch9]
+    if: needs.batch9.outputs.more == 'true'
+    concurrency:
+      group: raayti-shared-live-source
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - name: Shared source admission
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: python research-input/engine-03/source_guard.py admit
+      - uses: actions/download-artifact@v4
+        with:
+          name: engine-03-checkpoint-9
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract batch
+        id: extract
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+          RAITI_ALLOW_INITIAL: '0'
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py batch auto
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: engine-03-products-10
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: engine-03-checkpoint-10
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish durable progress
+        if: success()
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py uploaded auto
+      - name: Validate continuation
+        if: success()
+        env:
+          MORE: ${{ steps.extract.outputs.more }}
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"] or r.get("time_slice_complete"), "Incomplete batch"
+          if os.environ["MORE"]!="true":
+              assert r["all_resolved"], "Unresolved IDs remain"
+          PY
+  batch11:
+    needs: [prepare, batch10]
+    if: needs.batch10.outputs.more == 'true'
+    concurrency:
+      group: raayti-shared-live-source
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - name: Shared source admission
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: python research-input/engine-03/source_guard.py admit
+      - uses: actions/download-artifact@v4
+        with:
+          name: engine-03-checkpoint-10
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract batch
+        id: extract
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+          RAITI_ALLOW_INITIAL: '0'
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py batch auto
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: engine-03-products-11
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: engine-03-checkpoint-11
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish durable progress
+        if: success()
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py uploaded auto
+      - name: Validate continuation
+        if: success()
+        env:
+          MORE: ${{ steps.extract.outputs.more }}
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"] or r.get("time_slice_complete"), "Incomplete batch"
+          if os.environ["MORE"]!="true":
+              assert r["all_resolved"], "Unresolved IDs remain"
+          PY
+  batch12:
+    needs: [prepare, batch11]
+    if: needs.batch11.outputs.more == 'true'
+    concurrency:
+      group: raayti-shared-live-source
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - name: Shared source admission
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: python research-input/engine-03/source_guard.py admit
+      - uses: actions/download-artifact@v4
+        with:
+          name: engine-03-checkpoint-11
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract batch
+        id: extract
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+          RAITI_ALLOW_INITIAL: '0'
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py batch auto
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: engine-03-products-12
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: engine-03-checkpoint-12
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish durable progress
+        if: success()
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py uploaded auto
+      - name: Validate continuation
+        if: success()
+        env:
+          MORE: ${{ steps.extract.outputs.more }}
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"] or r.get("time_slice_complete"), "Incomplete batch"
+          if os.environ["MORE"]!="true":
+              assert r["all_resolved"], "Unresolved IDs remain"
+          PY
+  batch13:
+    needs: [prepare, batch12]
+    if: needs.batch12.outputs.more == 'true'
+    concurrency:
+      group: raayti-shared-live-source
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - name: Shared source admission
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: python research-input/engine-03/source_guard.py admit
+      - uses: actions/download-artifact@v4
+        with:
+          name: engine-03-checkpoint-12
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract batch
+        id: extract
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+          RAITI_ALLOW_INITIAL: '0'
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py batch auto
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: engine-03-products-13
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: engine-03-checkpoint-13
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish durable progress
+        if: success()
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py uploaded auto
+      - name: Validate continuation
+        if: success()
+        env:
+          MORE: ${{ steps.extract.outputs.more }}
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"] or r.get("time_slice_complete"), "Incomplete batch"
+          if os.environ["MORE"]!="true":
+              assert r["all_resolved"], "Unresolved IDs remain"
+          PY
+  batch14:
+    needs: [prepare, batch13]
+    if: needs.batch13.outputs.more == 'true'
+    concurrency:
+      group: raayti-shared-live-source
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - name: Shared source admission
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: python research-input/engine-03/source_guard.py admit
+      - uses: actions/download-artifact@v4
+        with:
+          name: engine-03-checkpoint-13
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract batch
+        id: extract
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+          RAITI_ALLOW_INITIAL: '0'
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py batch auto
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: engine-03-products-14
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: engine-03-checkpoint-14
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish durable progress
+        if: success()
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py uploaded auto
+      - name: Validate continuation
+        if: success()
+        env:
+          MORE: ${{ steps.extract.outputs.more }}
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"] or r.get("time_slice_complete"), "Incomplete batch"
+          if os.environ["MORE"]!="true":
+              assert r["all_resolved"], "Unresolved IDs remain"
+          PY
+  batch15:
+    needs: [prepare, batch14]
+    if: needs.batch14.outputs.more == 'true'
+    concurrency:
+      group: raayti-shared-live-source
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - name: Shared source admission
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: python research-input/engine-03/source_guard.py admit
+      - uses: actions/download-artifact@v4
+        with:
+          name: engine-03-checkpoint-14
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract batch
+        id: extract
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+          RAITI_ALLOW_INITIAL: '0'
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py batch auto
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: engine-03-products-15
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: engine-03-checkpoint-15
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish durable progress
+        if: success()
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py uploaded auto
+      - name: Validate continuation
+        if: success()
+        env:
+          MORE: ${{ steps.extract.outputs.more }}
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"] or r.get("time_slice_complete"), "Incomplete batch"
+          if os.environ["MORE"]!="true":
+              assert r["all_resolved"], "Unresolved IDs remain"
+          PY
+  batch16:
+    needs: [prepare, batch15]
+    if: needs.batch15.outputs.more == 'true'
+    concurrency:
+      group: raayti-shared-live-source
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    outputs:
+      more: ${{ steps.extract.outputs.more }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - name: Shared source admission
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: python research-input/engine-03/source_guard.py admit
+      - uses: actions/download-artifact@v4
+        with:
+          name: engine-03-checkpoint-15
+          path: previous
+      - run: python -m playwright install --with-deps chromium
+      - name: Extract batch
+        id: extract
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+          RAITI_ALLOW_INITIAL: '0'
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py batch auto
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: engine-03-products-16
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: engine-03-checkpoint-16
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Publish durable progress
+        if: success()
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py uploaded auto
+      - name: Validate continuation
+        if: success()
+        env:
+          MORE: ${{ steps.extract.outputs.more }}
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          r=json.loads(Path("batch-output/individual-report.json").read_text())
+          s=json.loads(Path("batch-output/checkpoint.json").read_text())
+          assert not s["blocked"], "Source access restricted"
+          assert not r.get("stop_reason"), r.get("stop_reason")
+          assert len(r["rows"])==r["requested"] or r.get("time_slice_complete"), "Incomplete batch"
+          if os.environ["MORE"]!="true":
+              assert r["all_resolved"], "Unresolved IDs remain"
+          PY
