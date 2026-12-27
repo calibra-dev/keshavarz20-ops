@@ -1,6 +1,6 @@
 {
   "batch": 2,
-  "phase": "diagnosing",
+  "phase": "diagnostic_pass",
   "checked_unique": 168,
   "resolved": 154,
   "successful": 154,
@@ -18,7 +18,219 @@
   "current_brand": null,
   "current_status": null,
   "retry_attempted": 0,
+  "diagnostics": [
+    {
+      "role": "known_public_control",
+      "dkp": "38117",
+      "status": "PRODUCT_PAGE",
+      "navigation_trace": {
+        "events": [
+          {
+            "host": "www.digikala.com",
+            "path": "/product/dkp-38117/",
+            "query_keys": [],
+            "status": 301
+          },
+          {
+            "host": "www.digikala.com",
+            "path": "/product/dkp-38117",
+            "query_keys": [],
+            "status": 200
+          }
+        ],
+        "holds": [],
+        "global_block": []
+      },
+      "http_status": 200,
+      "page_diagnostic": {
+        "classification": "PRODUCT",
+        "evidence": "کتاب راه نفوذ بر دلها اثر ران آردن",
+        "document_title": "قیمت و خرید کتاب راه نفوذ بر دلها اثر ران آردن",
+        "heading": "کتاب راه نفوذ بر دلها اثر ران آردن",
+        "product_section": true,
+        "exact_current_url": true
+      },
+      "title": "کتاب راه نفوذ بر دلها اثر ران آردن",
+      "spec_rows": 10,
+      "layout": "standard"
+    },
+    {
+      "role": "unattempted_sample",
+      "dkp": "98989",
+      "status": "DEFERRED_PUBLIC_ACCESS",
+      "navigation_trace": {
+        "events": [
+          {
+            "host": "www.digikala.com",
+            "path": "/product/dkp-98989/",
+            "query_keys": [],
+            "status": 301
+          },
+          {
+            "host": "www.digikala.com",
+            "path": "/product/dkp-98989",
+            "query_keys": [],
+            "status": 200
+          }
+        ],
+        "holds": [
+          {
+            "host": "api.digikala.com",
+            "path": "/v1/user/sso-redirect/",
+            "query_keys": [
+              "channel",
+              "redirect_url"
+            ],
+            "reason": "public_product_requires_authentication_or_session_transfer"
+          }
+        ],
+        "global_block": []
+      },
+      "http_status": 200,
+      "error": "Public page redirects to a session/login path; no authentication attempted"
+    },
+    {
+      "role": "unattempted_sample",
+      "dkp": "6597055",
+      "status": "PRODUCT_PAGE",
+      "navigation_trace": {
+        "events": [
+          {
+            "host": "www.digikala.com",
+            "path": "/product/dkp-6597055/",
+            "query_keys": [],
+            "status": 301
+          },
+          {
+            "host": "www.digikala.com",
+            "path": "/product/dkp-6597055",
+            "query_keys": [],
+            "status": 200
+          }
+        ],
+        "holds": [],
+        "global_block": []
+      },
+      "http_status": 200,
+      "page_diagnostic": {
+        "classification": "PRODUCT",
+        "evidence": "پستانک ارتودنسی وی کر مدل P124",
+        "document_title": "قیمت و خرید پستانک ارتودنسی وی کر مدل P124",
+        "heading": "پستانک ارتودنسی وی کر مدل P124",
+        "product_section": true,
+        "exact_current_url": true
+      },
+      "title": "پستانک ارتودنسی وی کر مدل P124",
+      "spec_rows": 4,
+      "layout": "standard"
+    },
+    {
+      "role": "unattempted_sample",
+      "dkp": "13408173",
+      "status": "PRODUCT_PAGE",
+      "navigation_trace": {
+        "events": [
+          {
+            "host": "www.digikala.com",
+            "path": "/product/dkp-13408173/",
+            "query_keys": [],
+            "status": 301
+          },
+          {
+            "host": "www.digikala.com",
+            "path": "/product/dkp-13408173",
+            "query_keys": [],
+            "status": 200
+          }
+        ],
+        "holds": [],
+        "global_block": []
+      },
+      "http_status": 200,
+      "page_diagnostic": {
+        "classification": "PRODUCT",
+        "evidence": "مگنت کاکتی طرح اسم فیروز firuz مدل گل و بلبل کد mg13365",
+        "document_title": "قیمت و خرید مگنت کاکتی طرح اسم فیروز firuz مدل گل و بلبل کد mg13365",
+        "heading": "مگنت کاکتی طرح اسم فیروز firuz مدل گل و بلبل کد mg13365",
+        "product_section": true,
+        "exact_current_url": true
+      },
+      "title": "مگنت کاکتی طرح اسم فیروز firuz مدل گل و بلبل کد mg13365",
+      "spec_rows": 3,
+      "layout": "standard"
+    },
+    {
+      "role": "unattempted_sample",
+      "dkp": "19904119",
+      "status": "DEFERRED_PUBLIC_ACCESS",
+      "navigation_trace": {
+        "events": [
+          {
+            "host": "www.digikala.com",
+            "path": "/product/dkp-19904119/",
+            "query_keys": [],
+            "status": 301
+          },
+          {
+            "host": "www.digikala.com",
+            "path": "/product/dkp-19904119",
+            "query_keys": [],
+            "status": 200
+          }
+        ],
+        "holds": [
+          {
+            "host": "api.digikala.com",
+            "path": "/v1/user/sso-redirect/",
+            "query_keys": [
+              "channel",
+              "redirect_url"
+            ],
+            "reason": "public_product_requires_authentication_or_session_transfer"
+          }
+        ],
+        "global_block": []
+      },
+      "http_status": 200,
+      "error": "Public page redirects to a session/login path; no authentication attempted"
+    },
+    {
+      "role": "unattempted_sample",
+      "dkp": "23638599",
+      "status": "PRODUCT_PAGE",
+      "navigation_trace": {
+        "events": [
+          {
+            "host": "www.digikala.com",
+            "path": "/product/dkp-23638599/",
+            "query_keys": [],
+            "status": 301
+          },
+          {
+            "host": "www.digikala.com",
+            "path": "/product/dkp-23638599",
+            "query_keys": [],
+            "status": 200
+          }
+        ],
+        "holds": [],
+        "global_block": []
+      },
+      "http_status": 200,
+      "page_diagnostic": {
+        "classification": "PRODUCT",
+        "evidence": "دستبند زنانه و مردانه مدل انیکس استون",
+        "document_title": "قیمت و خرید دستبند زنانه و مردانه مدل انیکس استون",
+        "heading": "دستبند زنانه و مردانه مدل انیکس استون",
+        "product_section": true,
+        "exact_current_url": true
+      },
+      "title": "دستبند زنانه و مردانه مدل انیکس استون",
+      "spec_rows": 11,
+      "layout": "standard"
+    }
+  ],
   "total": 6028,
-  "last_update_utc": "2026-12-27T04:24:13.153823+00:00",
+  "last_update_utc": "2026-12-27T04:25:40.724061+00:00",
   "run_id": "52056330003"
 }
