@@ -1,6 +1,6 @@
 {
-  "batch": 12,
-  "phase": "batch_uploaded",
+  "batch": 13,
+  "phase": "starting",
   "checked_unique": 5297,
   "resolved": 5159,
   "successful": 4459,
@@ -20,9 +20,7 @@
   "current_brand": null,
   "current_status": null,
   "retry_attempted": 12,
-  "packages": [],
-  "stop_reason": null,
   "total": 6028,
-  "last_update_utc": "2026-12-27T22:12:55.372775+00:00",
+  "last_update_utc": "2026-12-27T22:14:02.208326+00:00",
   "run_id": "52100373028"
 }
