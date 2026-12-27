@@ -1,24 +1,30 @@
 {
   "batch": 5,
-  "phase": "extracting",
-  "checked_unique": 2165,
-  "resolved": 2094,
-  "successful": 1765,
+  "phase": "packaged_pending_upload",
+  "checked_unique": 2168,
+  "resolved": 2097,
+  "successful": 1768,
   "excluded_multipack": 318,
   "excluded_duplicate": 11,
   "source_not_found": 0,
   "errors": 21,
   "deferred_public_access": 50,
-  "remaining_unchecked": 3863,
-  "unresolved": 3934,
+  "remaining_unchecked": 3860,
+  "unresolved": 3931,
   "durable_successful": 1466,
-  "delivery_products": 1000,
-  "current_dkp": "9163131",
-  "current_title": "محافظ صفحه نمایش بادیگارد مدل آنتی استاتیک مناسب برای گوشی موبایل اپل iPhone 14 Pro Max",
-  "current_brand": "برند بادیگارد",
-  "current_status": "PASS",
+  "delivery_products": 1500,
+  "current_dkp": null,
+  "current_title": null,
+  "current_brand": null,
+  "current_status": null,
   "retry_attempted": 0,
+  "packages": [
+    {
+      "filename": "Dr-Hosseini-products-01001-01500.zip",
+      "products": 500
+    }
+  ],
   "total": 6028,
-  "last_update_utc": "2026-12-27T10:16:53.936764+00:00",
+  "last_update_utc": "2026-12-27T10:17:38.701263+00:00",
   "run_id": "52056330003"
 }
