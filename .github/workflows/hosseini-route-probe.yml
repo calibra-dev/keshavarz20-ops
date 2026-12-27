@@ -1,0 +1,31 @@
+name: Dr Hosseini public route diagnostic
+on:
+  push:
+    branches: [raiti-hosseini-6028-export-20261227]
+    paths: ['.github/workflows/hosseini-route-probe.yml']
+permissions:
+  contents: read
+concurrency:
+  group: hosseini-6028-export
+  cancel-in-progress: false
+jobs:
+  route-probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright
+      - run: python -m py_compile research-input/hosseini_route_probe.py
+      - run: python -m playwright install --with-deps chromium
+      - name: Trace one public product navigation
+        run: python -u research-input/hosseini_route_probe.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hosseini-route-probe
+          path: route-probe/
+          if-no-files-found: warn
+          retention-days: 30
