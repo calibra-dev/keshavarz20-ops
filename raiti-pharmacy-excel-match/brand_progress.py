@@ -81,6 +81,8 @@ class Reporter:
         self.seq = 0
         self.error = None
         self.ids = set()
+        self.seed_ids = 0
+        self.skipped_brands = []
         self.records = []
         self.current = None
         self.pages = 0
@@ -109,6 +111,7 @@ class Reporter:
             finished = sum(r["status"] != "blocked" for r in self.records)
             uncertain = sum(r["status"] not in ("searched", "blocked") for r in self.records)
             remaining = self.total - finished
+            newly_finished = sum(r["index"] not in range(1,65) for r in self.records if r["status"] != "blocked") if self.skipped_brands == [64] else finished
             return {"schema": 2, "mode": self.mode, "run_id": os.environ.get("GITHUB_RUN_ID", "local"),
                     "attempt": os.environ.get("GITHUB_RUN_ATTEMPT", "1"),
                     "sequence": self.seq, "status": self.status, "started_at": self.started_at,
@@ -117,11 +120,11 @@ class Reporter:
                     "remaining_brands": remaining, "uncertain_brands": uncertain,
                     "zero_id_brands": sum(r["status"] != "blocked" and r["count"] == 0 for r in self.records),
                     "progress_percent": round(100 * finished / max(self.total, 1), 2),
-                    "unique_ids": len(self.ids), "ids": sorted(self.ids, key=int),
+                    "unique_ids": len(self.ids), "prior_unique_ids": self.seed_ids, "new_unique_ids": len(self.ids)-self.seed_ids, "skipped_brands": self.skipped_brands, "ids": sorted(self.ids, key=int),
                     "pages_completed": self.pages, "requests": self.requests,
-                    "ids_per_minute": round(60 * len(self.ids) / max(elapsed, 1), 1),
-                    "estimated_remaining_seconds": round(elapsed * remaining / finished)
-                        if finished >= 3 and self.status == "running" else None,
+                    "ids_per_minute": round(60 * (len(self.ids)-self.seed_ids) / max(elapsed, 1), 1),
+                    "estimated_remaining_seconds": round(elapsed * (remaining-len(self.skipped_brands)) / newly_finished)
+                        if newly_finished >= 3 and self.status == "running" else None,
                     "current": self.current.copy() if self.current else None,
                     "errors": int(bool(self.blocked)), "blocker": self.blocked,
                     "brands": [r.copy() for r in self.records],
