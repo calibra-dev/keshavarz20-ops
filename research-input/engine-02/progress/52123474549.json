@@ -1,6 +1,6 @@
 {
-  "batch": 1,
-  "phase": "batch_uploaded",
+  "batch": 2,
+  "phase": "starting",
   "checked_unique": 500,
   "resolved": 494,
   "successful": 484,
@@ -20,11 +20,9 @@
   "current_brand": null,
   "current_status": null,
   "retry_attempted": 0,
-  "packages": [],
-  "stop_reason": null,
   "engine_id": "engine-02",
   "input_sha256": "75d19ae463214b988f7f00e18aa0f76635a9a94956fe256a5b33edc17de20cc8",
   "total": 3729,
-  "last_update_utc": "2026-12-27T15:55:28.280517+00:00",
+  "last_update_utc": "2026-12-27T18:22:46.684656+00:00",
   "run_id": "52123474549"
 }
