@@ -1,6 +1,6 @@
 {
   "batch": 16,
-  "phase": "packaged_pending_upload",
+  "phase": "stopped",
   "checked_unique": 6028,
   "resolved": 5892,
   "successful": 5133,
@@ -21,7 +21,8 @@
   "current_status": null,
   "retry_attempted": 41,
   "packages": [],
+  "stop_reason": null,
   "total": 6028,
-  "last_update_utc": "2026-12-28T04:23:09.716801+00:00",
+  "last_update_utc": "2026-12-28T04:23:13.659688+00:00",
   "run_id": "52222681081"
 }
