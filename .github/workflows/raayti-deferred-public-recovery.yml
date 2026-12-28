@@ -1,0 +1,266 @@
+name: Raayti deferred public product recovery
+on:
+  push:
+    branches: [raiti-hosseini-6028-export-20261227]
+    paths: ['.github/workflows/raayti-deferred-public-recovery.yml']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: raayti-deferred-public-recovery
+  cancel-in-progress: false
+jobs:
+  recovery01:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - run: cp research-input/deferred-recovery/recover.py /tmp/raayti-recover.py
+      - name: Confirm final checkpoint and source admission
+        id: plan
+        env:
+          RECOVERY_TOKEN: ${{ github.token }}
+        run: python /tmp/raayti-recover.py prepare 01
+      - uses: actions/checkout@v4
+        with:
+          ref: raiti-hosseini-6028-export-20261227
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - run: PYTHONPATH=. python -u research-input/hosseini_optional_specs_resume.py selftest
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 52100373028
+          name: ${{ steps.plan.outputs.artifact }}
+          github-token: ${{ github.token }}
+          path: previous
+      - name: Verify preserved product state and eligible IDs
+        id: patch
+        env:
+          BASELINE: ${{ steps.plan.outputs.baseline }}
+          NEXT_BATCH: ${{ steps.plan.outputs.batch }}
+        run: python /tmp/raayti-recover.py patch 01
+      - name: Confirm source health before any new request
+        if: steps.patch.outputs.eligible != '0'
+        env:
+          RECOVERY_TOKEN: ${{ github.token }}
+        run: python /tmp/raayti-recover.py admit 01
+      - run: python -m playwright install --with-deps chromium
+        if: steps.patch.outputs.eligible != '0'
+      - name: Recover only eligible unresolved product IDs
+        if: steps.patch.outputs.eligible != '0'
+        id: extract
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+          RAITI_ALLOW_INITIAL: '0'
+        run: PYTHONPATH=. python -u research-input/hosseini_optional_specs_resume.py batch ${{ steps.plan.outputs.batch }}
+      - name: Upload verified supplemental products
+        if: success() && steps.patch.outputs.eligible != '0'
+        uses: actions/upload-artifact@v4
+        with:
+          name: raayti-deferred-engine-01-products
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Preserve recovery checkpoint
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: raayti-deferred-engine-01-checkpoint
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Publish durable supplemental progress
+        if: success() && steps.patch.outputs.eligible != '0'
+        env:
+          HOSSEINI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/hosseini_optional_specs_resume.py uploaded ${{ steps.plan.outputs.batch }}
+      - name: Verify recovery scope and final counts
+        if: success()
+        run: python /tmp/raayti-recover.py result 01
+      - name: Upload unresolved ID report and recovery evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: raayti-deferred-engine-01-report
+          path: |
+            recovery-selection.json
+            recovery-remaining.json
+            recovery-result.json
+          if-no-files-found: ignore
+          retention-days: 30
+  recovery02:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    needs: recovery01
+    steps:
+      - uses: actions/checkout@v4
+      - run: cp research-input/deferred-recovery/recover.py /tmp/raayti-recover.py
+      - name: Confirm final checkpoint and source admission
+        id: plan
+        env:
+          RECOVERY_TOKEN: ${{ github.token }}
+        run: python /tmp/raayti-recover.py prepare 02
+      - uses: actions/checkout@v4
+        with:
+          ref: raiti-export-engine-02
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - run: PYTHONPATH=. python -u research-input/engine-02/export.py selftest
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 52123474549
+          name: ${{ steps.plan.outputs.artifact }}
+          github-token: ${{ github.token }}
+          path: previous
+      - name: Verify preserved product state and eligible IDs
+        id: patch
+        env:
+          BASELINE: ${{ steps.plan.outputs.baseline }}
+          NEXT_BATCH: ${{ steps.plan.outputs.batch }}
+        run: python /tmp/raayti-recover.py patch 02
+      - name: Confirm source health before any new request
+        if: steps.patch.outputs.eligible != '0'
+        env:
+          RECOVERY_TOKEN: ${{ github.token }}
+        run: python /tmp/raayti-recover.py admit 02
+      - run: python -m playwright install --with-deps chromium
+        if: steps.patch.outputs.eligible != '0'
+      - name: Recover only eligible unresolved product IDs
+        if: steps.patch.outputs.eligible != '0'
+        id: extract
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+          RAITI_ALLOW_INITIAL: '0'
+        run: PYTHONPATH=. python -u research-input/engine-02/export.py batch auto
+      - name: Upload verified supplemental products
+        if: success() && steps.patch.outputs.eligible != '0'
+        uses: actions/upload-artifact@v4
+        with:
+          name: raayti-deferred-engine-02-products
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Preserve recovery checkpoint
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: raayti-deferred-engine-02-checkpoint
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Publish durable supplemental progress
+        if: success() && steps.patch.outputs.eligible != '0'
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/engine-02/export.py uploaded auto
+      - name: Verify recovery scope and final counts
+        if: success()
+        run: python /tmp/raayti-recover.py result 02
+      - name: Upload unresolved ID report and recovery evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: raayti-deferred-engine-02-report
+          path: |
+            recovery-selection.json
+            recovery-remaining.json
+            recovery-result.json
+          if-no-files-found: ignore
+          retention-days: 30
+  recovery03:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    needs: recovery02
+    steps:
+      - uses: actions/checkout@v4
+      - run: cp research-input/deferred-recovery/recover.py /tmp/raayti-recover.py
+      - name: Confirm final checkpoint and source admission
+        id: plan
+        env:
+          RECOVERY_TOKEN: ${{ github.token }}
+        run: python /tmp/raayti-recover.py prepare 03
+      - uses: actions/checkout@v4
+        with:
+          ref: raiti-export-engine-03
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright pillow
+      - run: PYTHONPATH=. python -u research-input/engine-03/export.py selftest
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 52132250395
+          name: ${{ steps.plan.outputs.artifact }}
+          github-token: ${{ github.token }}
+          path: previous
+      - name: Verify preserved product state and eligible IDs
+        id: patch
+        env:
+          BASELINE: ${{ steps.plan.outputs.baseline }}
+          NEXT_BATCH: ${{ steps.plan.outputs.batch }}
+        run: python /tmp/raayti-recover.py patch 03
+      - name: Confirm source health before any new request
+        if: steps.patch.outputs.eligible != '0'
+        env:
+          RECOVERY_TOKEN: ${{ github.token }}
+        run: python /tmp/raayti-recover.py admit 03
+      - run: python -m playwright install --with-deps chromium
+        if: steps.patch.outputs.eligible != '0'
+      - name: Recover only eligible unresolved product IDs
+        if: steps.patch.outputs.eligible != '0'
+        id: extract
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+          RAITI_ALLOW_INITIAL: '0'
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py batch auto
+      - name: Upload verified supplemental products
+        if: success() && steps.patch.outputs.eligible != '0'
+        uses: actions/upload-artifact@v4
+        with:
+          name: raayti-deferred-engine-03-products
+          path: batch-output/delivery/*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Preserve recovery checkpoint
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: raayti-deferred-engine-03-checkpoint
+          path: |
+            batch-output/checkpoint.json
+            batch-output/individual-report.json
+            batch-output/carry.zip
+            batch-output/recovery-*.zip
+          if-no-files-found: ignore
+          retention-days: 30
+      - name: Publish durable supplemental progress
+        if: success() && steps.patch.outputs.eligible != '0'
+        env:
+          RAITI_PROGRESS_TOKEN: ${{ github.token }}
+        run: PYTHONPATH=. python -u research-input/engine-03/export.py uploaded auto
+      - name: Verify recovery scope and final counts
+        if: success()
+        run: python /tmp/raayti-recover.py result 03
+      - name: Upload unresolved ID report and recovery evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: raayti-deferred-engine-03-report
+          path: |
+            recovery-selection.json
+            recovery-remaining.json
+            recovery-result.json
+          if-no-files-found: ignore
+          retention-days: 30
