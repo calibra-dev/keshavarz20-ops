@@ -1,0 +1,110 @@
+name: Raayti pharmacy product master ZIP
+on:
+  push:
+    branches: [raiti-hosseini-6028-export-20261227]
+    paths: ['.github/workflows/raayti-pharmacy-master-zip.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: raayti-pharmacy-master-zip
+  cancel-in-progress: false
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52056330003
+          pattern: hosseini-products-batch-*
+          path: inputs/motor1a
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52100373028
+          pattern: hosseini-products-batch-*
+          path: inputs/motor1b
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52123474549
+          pattern: engine-02-products-*
+          path: inputs/motor2
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 52132250395
+          pattern: engine-03-products-*
+          path: inputs/motor3
+      - name: Verify and combine all product folders
+        shell: bash
+        run: |
+          python -u - <<'PY'
+          import hashlib,json,re
+          from pathlib import Path
+          from zipfile import ZipFile
+          base=Path("inputs")
+          dest=Path("merged")
+          dest.mkdir()
+          expected={
+              "motor1a":({"hosseini-products-batch-"+str(x):500 for x in (2,3,5)},1500),
+              "motor1b":({**{"hosseini-products-batch-"+str(x):500 for x in (7,8,9,10,11,13,14)},"hosseini-products-batch-15":133},3633),
+              "motor2":({**{"engine-02-products-"+str(x):500 for x in (2,3,4,5,6,7)},"engine-02-products-9":294},3294),
+              "motor3":({**{"engine-03-products-"+str(x):500 for x in (2,3,4,5,6,7)},"engine-03-products-9":365},3365),
+          }
+          all_ids=set()
+          n_zip=0
+          stats={}
+          for group,(packages,group_count) in expected.items():
+              root=base/group
+              assert {p.name for p in root.iterdir()}==set(packages),f"Unexpected or missing artifacts: {group}"
+              start=len(all_ids)
+              for artifact,expected_count in packages.items():
+                  files=list((root/artifact).rglob("*.zip"))
+                  assert len(files)==1,f"Expected one product ZIP in {artifact}"
+                  with ZipFile(files[0]) as z:
+                      members=z.namelist()
+                      assert len(members)==len(set(members))==2*expected_count
+                      pairs={}
+                      for member in members:
+                          match=re.fullmatch(r"DKP-([0-9]+)/(main\.jpg|product\.json)",member)
+                          assert match is not None,f"Unexpected member {member}"
+                          pid,name=match.groups()
+                          pairs.setdefault(pid,set()).add(name)
+                      assert len(pairs)==expected_count
+                      assert not (set(pairs)&all_ids),"Duplicate DKP across packages"
+                      for pid,names in pairs.items():
+                          assert names=={"main.jpg","product.json"}
+                          folder="DKP-"+pid
+                          photo=z.read(folder+"/main.jpg")
+                          raw=z.read(folder+"/product.json")
+                          data=json.loads(raw)
+                          assert str(data["dkp"])==pid
+                          assert photo.startswith(b"\xff\xd8") and photo.endswith(b"\xff\xd9")
+                          assert hashlib.sha256(photo).hexdigest()==data["main_image_sha256"]
+                          target=dest/folder
+                          target.mkdir()
+                          (target/"main.jpg").write_bytes(photo)
+                          (target/"product.json").write_bytes(raw)
+                      all_ids.update(pairs)
+                  n_zip+=1
+                  print("VERIFIED_PACKAGE",artifact,expected_count,"TOTAL",len(all_ids),flush=True)
+              assert len(all_ids)-start==group_count
+              stats[group]=group_count
+          assert n_zip==25
+          assert len(all_ids)==11792
+          assert len(list(dest.iterdir()))==11792
+          assert sum(1 for p in dest.rglob("*") if p.is_file())==23584
+          print("MASTER_ZIP_VERIFIED "+json.dumps({"status":"PASS","source_packages":n_zip,"product_folders":len(all_ids),"main_images":len(all_ids),"json_files":len(all_ids),"total_files":23584,"group_counts":stats}),flush=True)
+          PY
+      - name: Upload single consolidated ZIP
+        id: final
+        uses: actions/upload-artifact@v4
+        with:
+          name: 'pharmacy product .dr hosseini'
+          path: merged/
+          if-no-files-found: error
+          compression-level: 1
+          retention-days: 30
