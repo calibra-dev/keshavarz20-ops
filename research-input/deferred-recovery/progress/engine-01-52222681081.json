@@ -1,6 +1,6 @@
 {
   "batch": 16,
-  "phase": "starting",
+  "phase": "extracting",
   "checked_unique": 6028,
   "resolved": 5892,
   "successful": 5133,
@@ -15,12 +15,12 @@
   "unresolved": 136,
   "durable_successful": 5133,
   "delivery_products": 5133,
-  "current_dkp": null,
-  "current_title": null,
+  "current_dkp": "7067810",
+  "current_title": "شامپو مو شون مدل آووکادو حجم 400 میلی لیتر به همراه نرم کننده حجم 400 میلی لیتر",
   "current_brand": null,
-  "current_status": null,
+  "current_status": "DEFERRED_MISSING_DESCRIPTION",
   "retry_attempted": 29,
   "total": 6028,
-  "last_update_utc": "2026-12-28T04:15:44.523052+00:00",
+  "last_update_utc": "2026-12-28T04:16:58.367533+00:00",
   "run_id": "52222681081"
 }
