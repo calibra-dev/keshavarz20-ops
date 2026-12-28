@@ -1,9 +1,9 @@
 {
   "batch": 6,
-  "phase": "extracting",
-  "checked_unique": 2996,
-  "resolved": 2941,
-  "successful": 2664,
+  "phase": "packaged_pending_upload",
+  "checked_unique": 3000,
+  "resolved": 2945,
+  "successful": 2668,
   "excluded_multipack": 257,
   "excluded_duplicate": 20,
   "source_not_found": 0,
@@ -11,18 +11,24 @@
   "deferred_public_access": 44,
   "deferred_missing_description": 10,
   "successful_without_specifications": 0,
-  "remaining_unchecked": 733,
-  "unresolved": 788,
+  "remaining_unchecked": 729,
+  "unresolved": 784,
   "durable_successful": 2221,
-  "delivery_products": 2000,
-  "current_dkp": "11255966",
-  "current_title": "نگهدارنده ژیلت مدل Male",
-  "current_brand": "برند متفرقه",
-  "current_status": "PASS",
+  "delivery_products": 2500,
+  "current_dkp": null,
+  "current_title": null,
+  "current_brand": null,
+  "current_status": null,
   "retry_attempted": 0,
+  "packages": [
+    {
+      "filename": "Raayti-engine-02-products-02001-02500.zip",
+      "products": 500
+    }
+  ],
   "engine_id": "engine-02",
   "input_sha256": "75d19ae463214b988f7f00e18aa0f76635a9a94956fe256a5b33edc17de20cc8",
   "total": 3729,
-  "last_update_utc": "2026-12-28T01:14:58.793660+00:00",
+  "last_update_utc": "2026-12-28T01:15:54.573798+00:00",
   "run_id": "52123474549"
 }
