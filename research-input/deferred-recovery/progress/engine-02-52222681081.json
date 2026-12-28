@@ -1,6 +1,6 @@
 {
   "batch": 10,
-  "phase": "starting",
+  "phase": "extracting",
   "checked_unique": 3729,
   "resolved": 3670,
   "successful": 3294,
@@ -15,14 +15,14 @@
   "unresolved": 59,
   "durable_successful": 3294,
   "delivery_products": 3294,
-  "current_dkp": null,
-  "current_title": null,
+  "current_dkp": "1826296",
+  "current_title": "شامپو مو اسکالپیا مدل SCALP FORT حجم 200 میلی لیتر، تقویت کننده، فاقد سولفات و اسانس، حاوی روغن زیتون، سویا، عصاره جینکوبیلوبا و لیمو، مناسب موهای حساس و شکننده",
   "current_brand": null,
-  "current_status": null,
+  "current_status": "DEFERRED_MISSING_DESCRIPTION",
   "retry_attempted": 1,
   "engine_id": "engine-02",
   "input_sha256": "75d19ae463214b988f7f00e18aa0f76635a9a94956fe256a5b33edc17de20cc8",
   "total": 3729,
-  "last_update_utc": "2026-12-28T04:24:03.040080+00:00",
+  "last_update_utc": "2026-12-28T04:25:14.077780+00:00",
   "run_id": "52222681081"
 }
