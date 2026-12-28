@@ -1,6 +1,6 @@
 {
   "batch": 10,
-  "phase": "packaged_pending_upload",
+  "phase": "stopped",
   "checked_unique": 3729,
   "resolved": 3651,
   "successful": 3365,
@@ -21,9 +21,10 @@
   "current_status": null,
   "retry_attempted": 14,
   "packages": [],
+  "stop_reason": null,
   "engine_id": "engine-03",
   "input_sha256": "c93e5b7dd7be35208d6eee31188d4f7ecc0c667b1c5d57c52cf81185f2b33934",
   "total": 3729,
-  "last_update_utc": "2026-12-28T04:49:26.561470+00:00",
+  "last_update_utc": "2026-12-28T04:49:30.159237+00:00",
   "run_id": "52222681081"
 }
