@@ -1,28 +1,34 @@
 {
   "batch": 9,
-  "phase": "starting",
+  "phase": "packaged_pending_upload",
   "checked_unique": 3729,
-  "resolved": 3669,
-  "successful": 3293,
+  "resolved": 3670,
+  "successful": 3294,
   "excluded_multipack": 348,
   "excluded_duplicate": 28,
   "source_not_found": 0,
-  "errors": 1,
+  "errors": 0,
   "deferred_public_access": 49,
   "deferred_missing_description": 10,
   "successful_without_specifications": 0,
   "remaining_unchecked": 0,
-  "unresolved": 60,
+  "unresolved": 59,
   "durable_successful": 3293,
-  "delivery_products": 3000,
+  "delivery_products": 3294,
   "current_dkp": null,
   "current_title": null,
   "current_brand": null,
   "current_status": null,
-  "retry_attempted": 0,
+  "retry_attempted": 1,
+  "packages": [
+    {
+      "filename": "Raayti-engine-02-products-03001-03294.zip",
+      "products": 294
+    }
+  ],
   "engine_id": "engine-02",
   "input_sha256": "75d19ae463214b988f7f00e18aa0f76635a9a94956fe256a5b33edc17de20cc8",
   "total": 3729,
-  "last_update_utc": "2026-12-28T03:17:05.450511+00:00",
+  "last_update_utc": "2026-12-28T03:17:18.362164+00:00",
   "run_id": "52123474549"
 }
